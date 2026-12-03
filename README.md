@@ -15,7 +15,7 @@ This is **not an official degree audit, institutional research report, or evalua
 | Catalog programs and courses | [`data/2026-28`](data/2026-28), [`data/2024-26`](data/2024-26), [`data/2022-24`](data/2022-24), [`data/2020-22`](data/2020-22) | Catalog editions 2020–22 through 2026–28 | 1,290 program records and 49,238 course entries across four editions |
 | Departments and course prefixes | [`data/departments/departments.json`](data/departments/departments.json) | Union of a 232-prefix course list and the 232 departments in the 2026–28 Courses A–Z index | 255 records: 209 in both sources, 23 prefix-list-only, 23 catalog-only |
 | Grade distributions | [`data/grades`](data/grades) | Fall 2022 through Spring 2026 (Fall and Spring semesters) | 255,708 source grade rows grouped losslessly into 45,040 section records |
-| Course Evaluation Survey (CES) | [`data/ces/ces-public.json`](data/ces/ces-public.json) | Public Blue faculty-results reports, Fall 2022 through Spring 2026 including summers | 50,366 minimized rows across 6,243 course keys and 11 semester labels |
+| Course Evaluation Survey (CES) | [`data/ces/ces-public.json`](data/ces/ces-public.json) | Public Blue faculty-results reports, Fall 2022 through Spring 2026 including summers | 50,409 minimized rows across 6,244 course keys and 11 semester labels |
 
 ## Quick start
 
@@ -397,10 +397,10 @@ The file is intentionally a drop-in replacement boundary: to update CES, replace
 | `syncedAt` | UTC timestamp when the minimized public dataset was produced |
 | `source` | Public CES faculty-results URL |
 | `scale` | Rating scale label: `1 (Very Unsatisfactory) – 5 (Excellent)` |
-| `semesters` | Array of semester names. Row field `0` is an index into this array. The array is newest-first in the initial snapshot. |
+| `semesters` | Array of semester names. Row field `0` is an index into this array. The array is newest-first in the current snapshot. |
 | `courses` | Object keyed by spaced course code, e.g. `A I 380E`, `C S 311` or `M 408C`. Each value is an array of compact rows. |
 
-The initial snapshot has 11 semester labels (Spring 2026 back through Fall 2022, including summers), 6,243 course keys and 50,366 rows.
+The current snapshot has 11 semester labels (Spring 2026 back through Fall 2022, including summers), 6,244 course keys and 50,409 rows.
 
 ### CES compact row format
 
@@ -443,8 +443,8 @@ jq -r '. as $root | .courses | to_entries[] | .key as $course | .value[] | selec
 ### CES limitations and data-quality notes
 
 * This is a minimized extract of public reports. It omits the rest of the report HTML and all non-public/Expanded data.
-* The initial snapshot is near-complete but not represented as final; a small number of public reports may be missing. Replacing `ces-public.json` with the final minimized export is intentional and requires no schema change.
-* Because the data comes from web reports, validate it before analysis. In the initial snapshot, 13 rows contain 14 comma-separated unique tokens that are not five digits, 62 rows repeat a unique within the comma list, two rows are exact duplicates within their course key, and six rows contain averages above the documented 1–5 scale. Those values are preserved verbatim rather than guessed or corrected; treat them as extraction defects. Zero response counts can produce zero averages, and a missing average is `null`.
+* This snapshot covers the completed public listing. Replacing `ces-public.json` with a newer minimized export remains intentional and requires no schema change.
+* Because the data comes from web reports, validate it before analysis. In the current snapshot, 13 rows contain 14 comma-separated unique tokens that are not five digits, 62 rows repeat a unique within the comma list, three rows appear twice exactly within their course key, and six rows contain averages above the documented 1–5 scale. Those values are preserved verbatim rather than guessed or corrected; treat them as extraction defects. Zero response counts can produce zero averages, and a missing average is `null`.
 * `audience` is the report denominator, not necessarily current enrollment in the course.
 * Instructor names are display strings, not stable person identifiers. The same person can appear with formatting variations, and different people can share a name.
 * Course keys use catalog-style spacing but are not normalized against the catalog dataset. Cross-listed courses can appear under more than one key.
