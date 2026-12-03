@@ -1,0 +1,97 @@
+{
+  "dataset": "grade-distributions",
+  "generatedAt": "2026-12-03T19:10:28Z",
+  "source": "https://reports.utexas.edu/institutional-data-reports/historical-reports/grading-distributions",
+  "layout": "one JSON file per semester, with each source grade row represented once in sections[].grades",
+  "totals": {
+    "files": 8,
+    "rows": 255708,
+    "sections": 45040,
+    "courseSemesters": 23999,
+    "reportedStudents": 1604475,
+    "distinctCourses": 9202,
+    "departmentPrograms": 185
+  },
+  "semesters": [
+    {
+      "semester": "Fall 2022",
+      "file": "fall-2022.json",
+      "sourceFile": "Fall 2022.csv",
+      "rows": 33566,
+      "sections": 5779,
+      "courses": 2974,
+      "departmentPrograms": 166,
+      "reportedStudents": 197715
+    },
+    {
+      "semester": "Spring 2023",
+      "file": "spring-2023.json",
+      "sourceFile": "Spring 2023.csv",
+      "rows": 31364,
+      "sections": 5415,
+      "courses": 2971,
+      "departmentPrograms": 162,
+      "reportedStudents": 185016
+    },
+    {
+      "semester": "Fall 2023",
+      "file": "fall-2023.json",
+      "sourceFile": "Fall 2023.csv",
+      "rows": 33071,
+      "sections": 5749,
+      "courses": 2981,
+      "departmentPrograms": 170,
+      "reportedStudents": 202173
+    },
+    {
+      "semester": "Spring 2024",
+      "file": "spring-2024.json",
+      "sourceFile": "Spring 2024.csv",
+      "rows": 30672,
+      "sections": 5409,
+      "courses": 2984,
+      "departmentPrograms": 163,
+      "reportedStudents": 190109
+    },
+    {
+      "semester": "Fall 2024",
+      "file": "fall-2024.json",
+      "sourceFile": "Fall 2024.csv",
+      "rows": 32614,
+      "sections": 5814,
+      "courses": 3019,
+      "departmentPrograms": 169,
+      "reportedStudents": 211609
+    },
+    {
+      "semester": "Spring 2025",
+      "file": "spring-2025.json",
+      "sourceFile": "Spring 2025.csv",
+      "rows": 30314,
+      "sections": 5443,
+      "courses": 3014,
+      "departmentPrograms": 159,
+      "reportedStudents": 196520
+    },
+    {
+      "semester": "Fall 2025",
+      "file": "fall-2025.json",
+      "sourceFile": "Fall 2025.csv",
+      "rows": 32598,
+      "sections": 5805,
+      "courses": 3005,
+      "departmentPrograms": 172,
+      "reportedStudents": 216760
+    },
+    {
+      "semester": "Spring 2026",
+      "file": "spring-2026.json",
+      "sourceFile": "Spring 2026.csv",
+      "rows": 31509,
+      "sections": 5626,
+      "courses": 3051,
+      "departmentPrograms": 166,
+      "reportedStudents": 204573
+    }
+  ]
+}
