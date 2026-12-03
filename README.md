@@ -26,7 +26,7 @@ Students follow the catalog in effect when they entered UT (or a later one), so 
 import index from "./data/2026-28/index.json" with { type: "json" };
 import cs from "./data/2026-28/courses/c-s.json" with { type: "json" };
 
-const bscs = index.programs.find((p) => p.degrees.includes("BSCompSci"));
+const bscs = index.programs.find((p) => p.slug === "computer-science-computer-science-option-bscompsci");
 const c311 = cs.courses.find((c) => c.code === "C S 311");
 console.log(bscs.name, bscs.totalHours, c311.title, c311.hours.min);
 ```
