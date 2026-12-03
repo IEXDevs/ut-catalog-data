@@ -1,0 +1,364 @@
+{
+  "slug": "swe",
+  "prefix": "SWE",
+  "name": "Swedish",
+  "file": "swe.json",
+  "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/swe/",
+  "courseCount": 8,
+  "format": "summary",
+  "catalog": "2025-26",
+  "courses": [
+    {
+      "code": "SWE 604",
+      "codes": [
+        "SWE 604"
+      ],
+      "prefix": "SWE",
+      "number": "604",
+      "title": "Accelerated First-Year Swedish",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SWE 604": 6
+      },
+      "level": "lower",
+      "description": "Six lecture hours a week for one semester, with optional laboratory available.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Swedish",
+      "departmentSlug": "swe",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/swe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SWE 612",
+      "codes": [
+        "SWE 612"
+      ],
+      "prefix": "SWE",
+      "number": "612",
+      "title": "Accelerated Second-Year Swedish",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SWE 612": 6
+      },
+      "level": "lower",
+      "description": "Six lecture hours a week for one semester, with optional laboratory available. Prerequisite: Swedish 604.",
+      "topics": [],
+      "prerequisites": "Swedish 604.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Swedish",
+      "departmentSlug": "swe",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/swe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-arts-plan-i",
+        "bachelor-of-arts-plan-ii",
+        "bs-behavioral-and-social-data-science"
+      ]
+    },
+    {
+      "code": "SWE 119S",
+      "codes": [
+        "SWE 119S",
+        "SWE 219S",
+        "SWE 319S",
+        "SWE 419S",
+        "SWE 519S",
+        "SWE 619S",
+        "SWE 719S",
+        "SWE 819S",
+        "SWE 919S"
+      ],
+      "prefix": "SWE",
+      "number": "119S",
+      "title": "Topics in Swedish",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SWE 119S": 1,
+        "SWE 219S": 2,
+        "SWE 319S": 3,
+        "SWE 419S": 4,
+        "SWE 519S": 5,
+        "SWE 619S": 6,
+        "SWE 719S": 7,
+        "SWE 819S": 8,
+        "SWE 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer work is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Swedish",
+      "departmentSlug": "swe",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/swe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SWE 327",
+      "codes": [
+        "SWE 327"
+      ],
+      "prefix": "SWE",
+      "number": "327",
+      "title": "Advanced Swedish I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SWE 327": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester. Prerequisite: Swedish 612 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Swedish 612 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Swedish",
+      "departmentSlug": "swe",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/swe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SWE 328",
+      "codes": [
+        "SWE 328"
+      ],
+      "prefix": "SWE",
+      "number": "328",
+      "title": "Advanced Swedish II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SWE 328": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester. Prerequisite: Swedish 327 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Swedish 327 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Swedish",
+      "departmentSlug": "swe",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/swe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SWE 129S",
+      "codes": [
+        "SWE 129S",
+        "SWE 229S",
+        "SWE 329S",
+        "SWE 429S",
+        "SWE 529S",
+        "SWE 629S",
+        "SWE 729S",
+        "SWE 829S",
+        "SWE 929S"
+      ],
+      "prefix": "SWE",
+      "number": "129S",
+      "title": "Topics in Swedish",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SWE 129S": 1,
+        "SWE 229S": 2,
+        "SWE 329S": 3,
+        "SWE 429S": 4,
+        "SWE 529S": 5,
+        "SWE 629S": 6,
+        "SWE 729S": 7,
+        "SWE 829S": 8,
+        "SWE 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Swedish",
+      "departmentSlug": "swe",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/swe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SWE 130D",
+      "codes": [
+        "SWE 130D"
+      ],
+      "prefix": "SWE",
+      "number": "130D",
+      "title": "Swedish across Disciplines",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SWE 130D": 1
+      },
+      "level": "upper",
+      "description": "Read and discuss Swedish language materials related to the subject matter of another designated course. One lecture hour a week for one semester. May be repeated for credit. Prerequisite: Three semester hours of upper-division coursework in Swedish with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in Swedish with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Swedish",
+      "departmentSlug": "swe",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/swe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SWE 379",
+      "codes": [
+        "SWE 379"
+      ],
+      "prefix": "SWE",
+      "number": "379",
+      "title": "Conference Course in Swedish Language or Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SWE 379": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual study of selected problems in Swedish language or literature. Conference course. May be repeated for credit. Prerequisite: Upper-division standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Swedish",
+      "departmentSlug": "swe",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/swe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

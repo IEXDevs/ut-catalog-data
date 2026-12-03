@@ -1,0 +1,722 @@
+{
+  "slug": "health-communication-minor",
+  "name": "Health Communication Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/health-communication-minor/",
+  "totalHours": 16,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "COM 102",
+                  "title": "Introduction to Health Communication",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COM 331",
+                  "title": "Health Communication: Theory, Practice, and Innovation",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Interpersonal Communication",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CMS 330",
+                      "title": "Interpersonal Health Communication",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CMS 330D",
+                      "title": "Health Decision Making",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CMS 332",
+                      "title": "Argumentation and Advocacy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CMS 332K",
+                      "title": "Theories of Persuasion",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CMS 344K",
+                      "title": "Lying and Deception",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CMS 358",
+                      "title": "Communication and Personal Relationships",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Courses below must be taken concurrently; only three hours of coursework will count towards the minor.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "HDF 266C",
+                  "title": "Guidance in Adult-Child Relationships",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "AND",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "HDF 266L",
+                  "title": "Guidance in Adult Child Relationships Lab",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Organizational Communication",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CMS 341",
+                      "title": "Digital Communications",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CMS 353S",
+                      "title": "Social Media and Organizations",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CMS 357",
+                      "title": "Family Communication",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 304",
+                      "title": "Family Relationships",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 313",
+                      "title": "Child Development",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "N 310",
+                      "title": "Communication in Health Care Settings",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 308J",
+                      "title": "Romantic Relationships and Family Formation",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "S W 360K.4",
+                      "title": "Social Work Practice with Abused and Neglected Children and Their Families",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Population/Mass Media",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ADV 319",
+                      "title": "Psychology of Advertising",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ADV 322",
+                      "title": "Health Communication: Messages, Campaigns, and the Media",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CMS 372T",
+                      "title": "Time Matters",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EDP 350G",
+                      "title": "Adolescent Development",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EDP 350L",
+                      "title": "Human Sexuality",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EDP 371",
+                      "title": "Introduction to Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GOV 370V",
+                      "title": "The Politics of Health Care",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 334E",
+                      "title": "Children's Environmental Health",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "H S 301",
+                      "title": "Introduction to Health and Society",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 313",
+                      "title": "Child Development",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HED 329K",
+                      "title": "Child and Adolescent Health",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HED 343",
+                      "title": "Foundations of Epidemiology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "N 309",
+                      "title": "Global Health",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NTR 331",
+                      "title": "International Nutrition: Social and Environmental Policies",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NTR 365.4",
+                      "title": "Obesity and Metabolic Health",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PBH 317",
+                      "title": "Introduction to Public Health",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHL 325M",
+                      "title": "Medicine, Ethics, and Society",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 319K",
+                      "title": "Social Psychology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 339",
+                      "title": "Behavior Problems of Children",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 352P",
+                      "title": "Psychopathology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 364M",
+                      "title": "Mental Illness and the Brain",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "S W 360K.9",
+                      "title": "Loss and Grief: Individual, Family, and Cultural Perspectives",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 321G",
+                      "title": "Global Health Issues and Health Systems",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SDS 302F",
+                      "title": "Foundations of Data Analysis",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "WGS 301.20",
+                      "title": "Fertility and Reproduction",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "WGS 322C",
+                      "title": "Sociology of Gender",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Upper-Division Coursework",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: the Interpersonal Communication, Organizational Communication and Population/Mass Media course lists",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Communication",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 16
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Nine hours of in residence coursework and nine hours of upper-division coursework are required.",
+    "All courses must be taken for a letter grade, unless the course is only offered on the pass/fail basis.",
+    "A minimum grade of C- (or CR for courses offered only on a pass/fail basis) is required for all minor coursework.",
+    "Courses that appear in multiple groupings may only be counted once."
+  ],
+  "reviewCount": 9,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Health Communication",
+  "option": null,
+  "honors": false,
+  "college": "Moody College of Communication",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "CMS",
+  "deptLong": "Communication Studies",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ADV 319",
+    "ADV 322",
+    "CMS 330",
+    "CMS 330D",
+    "CMS 332",
+    "CMS 332K",
+    "CMS 341",
+    "CMS 344K",
+    "CMS 353S",
+    "CMS 357",
+    "CMS 358",
+    "CMS 372T",
+    "COM 102",
+    "COM 331",
+    "EDP 350G",
+    "EDP 350L",
+    "EDP 371",
+    "GOV 370V",
+    "GRG 334E",
+    "H S 301",
+    "HDF 266C",
+    "HDF 266L",
+    "HDF 304",
+    "HDF 313",
+    "HED 329K",
+    "HED 343",
+    "N 309",
+    "N 310",
+    "NTR 331",
+    "NTR 365.4",
+    "PBH 317",
+    "PHL 325M",
+    "PSY 319K",
+    "PSY 339",
+    "PSY 352P",
+    "PSY 364M",
+    "S W 360K.4",
+    "S W 360K.9",
+    "SDS 302F",
+    "SOC 308J",
+    "SOC 321G",
+    "WGS 301.20",
+    "WGS 322C"
+  ],
+  "unknownCourseCodes": []
+}

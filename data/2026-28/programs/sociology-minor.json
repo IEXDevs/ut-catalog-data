@@ -1,0 +1,81 @@
+{
+  "slug": "sociology-minor",
+  "name": "Sociology Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/sociology-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "SOC 302",
+                  "title": "Introduction to the Study of Society",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Sociology",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "At least six hours must be upper-division coursework.",
+    "Nine of the required semester hours must be taken in residence."
+  ],
+  "reviewCount": 5,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Sociology",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "SOC",
+  "deptLong": "Sociology",
+  "deptSource": "major",
+  "courseCodes": [
+    "SOC 302"
+  ],
+  "unknownCourseCodes": []
+}

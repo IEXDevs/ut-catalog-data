@@ -1,0 +1,682 @@
+{
+  "slug": "analytics-business-sports-minor",
+  "name": "Analytics and Business of Sports Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/analytics-business-sports-minor/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Business Fundamentals",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "MAN 320F",
+                      "title": "Foundations of Management and Organizational Behavior",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 336",
+                      "title": "Organizational Behavior",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FIN 320F",
+                      "title": "Foundations of Finance",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FIN 357",
+                      "title": "Business Finance",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MKT 320F",
+                      "title": "Foundations of Marketing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MKT 337",
+                      "title": "Principles of Marketing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDO 301",
+                      "title": "Introduction to the Human Dimensions of Organizations",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MIS 302F",
+                      "title": "Foundations of Information Technology Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MIS 301",
+                      "title": "Introduction to Information Technology Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Analytical Foundations",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECO 329",
+                      "title": "Economic Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SDS 301",
+                      "title": "Elementary Statistical Methods",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SDS 302F",
+                      "title": "Foundations of Data Analysis",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SDS 320E",
+                      "title": "Elements of Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 317L",
+                      "title": "Introduction to Social Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 317",
+                      "title": "Statistical Methods in Psychology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STA 301",
+                      "title": "Introduction to Data Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Using Analytics to Manage People and Performance",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MAN 372T.18",
+                  "title": "People Analytics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Analytics, Business and Sports",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MAN 372T.6",
+                  "title": "Performance and Sports Analytics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Electives related to sports, managing people, and leading organizations",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ADV 305S",
+                      "title": "Introduction to Integrated Communication for Sports",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "P R 305S",
+                          "title": "Introduction to Integrated Communication for Sports",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ADV 348S",
+                      "title": "The Business of Sports Media",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "J 348G",
+                          "title": "The Business of Sports Media",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CMS 363C",
+                      "title": "Communication and Sports",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CMS 363P",
+                      "title": "Politics and Protest in Sports",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EDP 376T.12",
+                      "title": "Sport and Performance Psychology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "J 326F",
+                      "title": "Reporting Sports",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 312.5",
+                      "title": "Sport Industry in America",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 312M",
+                      "title": "Management of Physical Activity and Sport Programs",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 352K.6",
+                      "title": "Race and Sport in African American Life",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 352K.31",
+                      "title": "Sport, Society, and the International Olympic Movement",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 353",
+                      "title": "Sport Law",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 354",
+                      "title": "Sport and Event Marketing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 356",
+                      "title": "Revenue and Budgeting in Sport",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 357",
+                      "title": "Strategic Management of Sport Organizations",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "LEB 372T.2",
+                      "title": "Name, Image, and Likeness",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 325",
+                      "title": "Strategic Human Resources Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 327",
+                      "title": "Innovation and Entrepreneurship",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 328",
+                      "title": "Consulting and Change Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 372T.21",
+                      "title": "The Art and Science of Negotiation",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MKT 363",
+                      "title": "Professional Selling and Sales Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MKT 354.2",
+                      "title": "Sales Strategy and Steering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "RTF 365.9",
+                      "title": "Media Industries and Entrepreneurship",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "SOC 352E",
+                          "title": "Media Industries and Entrepreneurship",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Communication",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Other courses may be considered for substitution, as approved by the Business of Sports Minor Committee."
+  ],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Analytics and Business of Sports",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "KIN",
+  "deptLong": "Kinesiology",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ADV 305S",
+    "ADV 348S",
+    "CMS 363C",
+    "CMS 363P",
+    "ECO 329",
+    "EDP 376T.12",
+    "FIN 320F",
+    "FIN 357",
+    "HDO 301",
+    "J 326F",
+    "J 348G",
+    "KIN 312.5",
+    "KIN 312M",
+    "KIN 352K.31",
+    "KIN 352K.6",
+    "KIN 353",
+    "KIN 354",
+    "KIN 356",
+    "KIN 357",
+    "LEB 372T.2",
+    "MAN 320F",
+    "MAN 325",
+    "MAN 327",
+    "MAN 328",
+    "MAN 336",
+    "MAN 372T.18",
+    "MAN 372T.21",
+    "MAN 372T.6",
+    "MIS 301",
+    "MIS 302F",
+    "MKT 320F",
+    "MKT 337",
+    "MKT 354.2",
+    "MKT 363",
+    "P R 305S",
+    "PSY 317",
+    "RTF 365.9",
+    "SDS 301",
+    "SDS 302F",
+    "SDS 320E",
+    "SOC 317L",
+    "SOC 352E",
+    "STA 301"
+  ],
+  "unknownCourseCodes": []
+}

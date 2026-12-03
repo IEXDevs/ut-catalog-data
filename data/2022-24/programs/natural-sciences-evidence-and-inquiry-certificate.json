@@ -1,0 +1,122 @@
+{
+  "slug": "natural-sciences-evidence-and-inquiry-certificate",
+  "name": "Evidence and Inquiry Certificate",
+  "kind": "certificate",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/natural-sciences/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Evidence and Inquiry Certificate",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "UGS 303",
+                  "title": "First-Year Signature Course",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "NSC 109",
+                  "title": "Topics in Natural Science (Topic 4: Polymathic Capstone Field Invention)",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Four additional courses, including at least six semester hours of upper-division coursework, from the student's approved evidence and inquiry area of study",
+                  "hours": 12,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Senior Capstone Sequence",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "NSC 323",
+                  "title": "Natural Sciences Topics (Topic 1: Polymathic Capstone Thesis Preparation Seminar)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "NSC 371",
+                  "title": "Capstone Thesis Seminar",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "suggestedArrangement": null,
+  "archiveEdition": "2023-24",
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Evidence and Inquiry",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "NSC",
+  "deptLong": "Natural Sciences",
+  "deptSource": "courses",
+  "degreesSource": null,
+  "courseCodes": [
+    "NSC 109",
+    "NSC 323",
+    "NSC 371",
+    "UGS 303"
+  ],
+  "unknownCourseCodes": []
+}

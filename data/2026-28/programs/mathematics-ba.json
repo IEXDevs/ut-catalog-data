@@ -1,0 +1,1009 @@
+{
+  "slug": "mathematics-ba",
+  "name": "Mathematics, Standard (BA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/mathematics-ba/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Major",
+          "subtotal": 32,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408C",
+                          "title": "Differential and Integral Calculus (Mathematics 408N and Mathematics 408C, or Mathematics 408K and Mathematics 408L, may substitute for Mathematics 408C)",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408D",
+                          "title": "Sequences, Series, and Multivariable Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408N",
+                          "title": "Differential Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408S",
+                          "title": "Integral Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 3",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408K",
+                          "title": "Differential Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408L",
+                          "title": "Integral Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "M 340L",
+                  "title": "Matrices and Matrix Calculations",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "M 341",
+                      "title": "Linear Algebra and Matrix Theory",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 325K",
+                  "title": "Discrete Mathematics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "M 328K",
+                      "title": "Introduction to Number Theory",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "M 343K",
+                      "title": "Introduction to Algebraic Structures",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "M 373K",
+                      "title": "Algebraic Structures I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 361K",
+                  "title": "Introduction to Real Analysis",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "M 365C",
+                      "title": "Real Analysis I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 362K",
+                  "title": "Probability I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 333L",
+                      "title": "Structure of Modern Geometry",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 339J",
+                      "title": "Probability Models with Actuarial Applications",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 339U",
+                      "title": "Actuarial Contingent Payments I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 343L",
+                      "title": "Applied Number Theory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 343M",
+                      "title": "Error-Correcting Codes",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 344K",
+                      "title": "Intermediate Symbolic Logic",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 348",
+                      "title": "Scientific Computation in Numerical Analysis",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 358K",
+                      "title": "Applied Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 361",
+                      "title": "Theory of Functions of a Complex Variable",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 367K",
+                      "title": "Topology I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 368K",
+                      "title": "Numerical Methods for Applications",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 372K",
+                      "title": "Partial Differential Equations and Applications",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 374M",
+                      "title": "Mathematical Modeling in Science and Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 376C",
+                      "title": "Topics in Methods of Applied Mathematics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 378K",
+                      "title": "Introduction to Mathematical Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Additional upper-division mathematics",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 34,
+          "hours": 18,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 16,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 54,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": 12,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Arts (BA) - Natural Sciences",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Intermediate Proficiency",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Select one of the following:",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Certified proficiency on a placement or credit-by-exam test",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "A passing grade in a language course listed in the College of Liberal Arts section",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Students who wish to meet the requirement with proficiency in a language not listed in the table found in the College of Liberal Arts section above should contact the Texas Language Center.",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Social Science (may not also be counted toward Core Curriculum)",
+          "subtotal": null,
+          "hours": 3,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "The course(s) must be in a field of study taught in the College of Liberal Arts and must be in a different field of study from the course used to fulfill the social and behavioral sciences requirement of the core. Courses on the approved list are primarily in anthropology, economics, geography, linguistics, psychology, and sociology, but not every course in these fields is approved. Courses that are approved to count toward any core curriculum area other than social and behavioral sciences may not be counted toward this requirement.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mathematics",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Three semester hours in mathematics, excluding M 301, M 316K, and M 316L",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional natural sciences hours (may not also be counted toward core curriculum)",
+          "subtotal": null,
+          "hours": 6,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Courses used to fulfill this requirement must be chosen from the fields of study listed below; no more than three hours may be in either the history of science or the philosophy of science. To satisfy the mathematics and science and technology requirements of the core curriculum and the natural science requirement of the Bachelor of Arts, Plan I, a student may count (1) no more than 12 hours in mathematics, computer science, and statistics and data sciences combined; and (2) no more than nine hours in any single field of study.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Astronomy",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Biology",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Chemistry",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Geological Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Marine Science",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Nutrition",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Physical science",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Physics",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Matematics (excluding M 301), computer science, statistics and data sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Other alternative science courses approved by the dean",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved alternative courses in history of science and philosophy of science",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Cultural Expression, Human Experience, and Thought (may not also be counted toward Core Curriculum)",
+          "subtotal": null,
+          "hours": 3,
+          "groups": []
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 408N"
+                ],
+                "title": "Differential Calculus for Science",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 5,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 408S"
+                ],
+                "title": "Integral Calculus for Science",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 5,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 325K"
+                ],
+                "title": "Discrete Mathematics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "M 333L"
+                ],
+                "title": "Structure of Modern Geometry",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 341"
+                ],
+                "title": "Linear Algebra and Matrix Theory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "C S 349"
+                ],
+                "title": "Contemporary Issues in Computer Science",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 362K"
+                ],
+                "title": "Probability I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Cultural Expression, Human Experience, and Thought (may not also be counted toward Core Curriculum)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division Math",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Math",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 361K"
+                ],
+                "title": "Introduction to Real Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Additional Social Science course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division Math",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Math",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Thirty-six hours must be in upper-division courses. At least 60 hours, including 21 hours of upper-division coursework, must be completed in residence at the University; at least 24 of the last 30 hours must be completed in residence at the University. Provided residence rules are met, credit may be earned by examination, by extension, by correspondence (up to 30 percent of the hours required for the degree), or, with the approval of the dean, by work transferred from another institution. Up to 16 semester hours of classroom and/or correspondence coursework may be taken on the pass/fail basis; this coursework may be counted only as electives.",
+    "Courses in the major and additional coursework may also be used to fulfill prescribed work requirements unless expressly prohibited. A course in one prescribed work area may not also be used to fulfill the requirements of another prescribed work area.",
+    "Hours may include no more than 12 semester hours of bible courses; nine hours of designated coursework in air force science, military science, or naval science; 16 hours completed on the pass/fail basis; 39 hours in any one field of study offered in the College of Liberal Arts or the College of Natural Sciences, unless major requirements state otherwise; and 39 hours in any other single college or school of the University.",
+    "The Bachelor of Arts, Plan I, requires the completion of all requirements for one major.",
+    "The number of semester hours required in the major varies with the field selected. Unless the requirements of the major state otherwise, a major consists of at least 24 but no more than 39 semester hours, with at least 15 hours in upper-division courses. Of these 15 hours, six must be completed in residence. At least 18 hours of coursework in the major, including six hours of upper-division coursework, must be completed in residence at the University.",
+    "Students in most majors must also fulfill the requirements of additional coursework. The requirements of the additional coursework are established by the major department and are given with the major requirements. Additional restrictions may be imposed by the academic department(s) in which the student takes the courses used to fulfill the requirements of the additional coursework; before planning to use a course to fulfill the additional coursework requirement, the student should consult the department that offers the course."
+  ],
+  "reviewCount": 31,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BA",
+      "title": "Bachelor of Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Mathematics",
+  "option": "Standard",
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "Department of Mathematics",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "M",
+  "deptLong": "Mathematics",
+  "deptSource": "major",
+  "courseCodes": [
+    "M 325K",
+    "M 328K",
+    "M 333L",
+    "M 339J",
+    "M 339U",
+    "M 340L",
+    "M 341",
+    "M 343K",
+    "M 343L",
+    "M 343M",
+    "M 344K",
+    "M 348",
+    "M 358K",
+    "M 361",
+    "M 361K",
+    "M 362K",
+    "M 365C",
+    "M 367K",
+    "M 368K",
+    "M 372K",
+    "M 373K",
+    "M 374M",
+    "M 376C",
+    "M 378K",
+    "M 408C",
+    "M 408D",
+    "M 408K",
+    "M 408L",
+    "M 408N",
+    "M 408S"
+  ],
+  "unknownCourseCodes": []
+}

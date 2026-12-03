@@ -1,0 +1,104 @@
+{
+  "slug": "national-security-minor",
+  "name": "National Security Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/national-security-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "NSP 309",
+                  "title": "Introduction to National Security",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "P A 309.2",
+                      "title": "Introduction to National Security",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "NSP 331",
+                  "title": "National Security Institutions, Processes, and Politics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved upper-division electives",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Public Affairs",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Courses from the UT undergraduate catalog may on a case-by-case basis satisfy the elective requirements for this minor. All courses must be taken on a letter-grade basis and in residence at The University of Texas at Austin."
+  ],
+  "reviewCount": 4,
+  "credential": "minor",
+  "degrees": [],
+  "major": "National Security",
+  "option": null,
+  "honors": false,
+  "college": "LBJ School of Public Affairs",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "NSP",
+  "deptLong": "National Security Policy",
+  "deptSource": "major",
+  "courseCodes": [
+    "NSP 309",
+    "NSP 331",
+    "P A 309.2"
+  ],
+  "unknownCourseCodes": []
+}

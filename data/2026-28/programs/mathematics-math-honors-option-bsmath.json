@@ -1,0 +1,893 @@
+{
+  "slug": "mathematics-math-honors-option-bsmath",
+  "name": "Mathematics, Mathematics Honors (BSMath)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/mathematics-math-honors-option-bsmath/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": null,
+          "hours": null,
+          "groups": []
+        },
+        {
+          "title": "Honors Breadth Requirement (Credit earned by examination may not be counted toward this requirement)",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Honors Mathematics course",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from a single sequence below:",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 1",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 315H",
+                  "title": "Advanced Introduction to Genetics: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X15H"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 325H",
+                  "title": "Genetics: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X25H"
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301C",
+                  "title": "Foundations of Chemistry I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302C",
+                  "title": "Foundations of Chemistry II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 3",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 301",
+                  "title": "Mechanics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "&",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 101L",
+                  "title": "Laboratory for Physics 301",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 316",
+                  "title": "Electricity and Magnetism",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "&",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 116L",
+                  "title": "Laboratory for Physics 316",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Courses listed above (must differ from original sequence chosen)",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PHY 315",
+                      "title": "Wave Motion and Optics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 115L",
+                      "title": "Laboratory for Physics 315",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Honors courses in the college",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Requirements",
+          "subtotal": 7,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "M 427J",
+                  "title": "Differential Equations with Linear Algebra (must be a honor section)",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 365C",
+                      "title": "Real Analysis I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 367K",
+                      "title": "Topology I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 373K",
+                      "title": "Algebraic Structures I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division Mathematics (approved by the departmental faculty advisor)",
+                  "hours": 20,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: (approved by departmental honors advisor)",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "UGS 302",
+                      "title": "First-Year Signature Course",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "UGS 303",
+                      "title": "First-Year Signature Course",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.1",
+                      "title": "Planning Your Capstone Experience",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.2",
+                      "title": "Health Science Scholars Capstone Experience Preparation",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.4",
+                      "title": "Polymathic Capstone Field Invention",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 379H",
+                      "title": "Honors Tutorial Course",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NSC 123",
+                      "title": "Natural Sciences Topics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 9
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NSC 371",
+                      "title": "Capstone Thesis Seminar",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Additional coursework approved by the departmental honors advisor",
+                  "hours": 30,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from coursework from the College of Liberal Arts and/or the College of Fine Arts",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 7,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 23,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 23,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "M 408D",
+                  "M 427L"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus or Advanced Calculus for Applications II",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090) approved by departmental honor advisor",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 316"
+                ],
+                "title": "Electricity and Magnetism",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 116L"
+                ],
+                "title": "Laboratory for Physics 316",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "M 427J"
+                ],
+                "title": "Differential Equations with Linear Algebra ( honors section )",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 301"
+                ],
+                "title": "Mechanics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 101L"
+                ],
+                "title": "Laboratory for Physics 301",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division Math course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Math course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "BIO 315H"
+                ],
+                "title": "Advanced Introduction to Genetics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division Math course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Math course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "BIO 325H"
+                ],
+                "title": "Genetics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division Math course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "M 365C"
+                ],
+                "title": "Real Analysis I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "CH 301C"
+                ],
+                "title": "Foundations of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division Math course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "M 367K"
+                ],
+                "title": "Topology I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 309S"
+                ],
+                "title": "Critical Reading and Persuasive Writing ( Restricted to students in the Dean Scholars Honors Program )",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 302C"
+                ],
+                "title": "Foundations of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division Math course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Liberal Arts/Fine Arts course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 309S"
+                ],
+                "title": "Critical Reading and Persuasive Writing ( restricted to students in the Dean's Scholars Honors Program )",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 315"
+                ],
+                "title": "Wave Motion and Optics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 115L"
+                ],
+                "title": "Laboratory for Physics 315",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "M 379H"
+                ],
+                "title": "Honors Tutorial Course",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 1,
+                "inCatalog": null
+              },
+              {
+                "comment": "Liberal Arts/Fine Arts course",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [],
+  "reviewCount": 18,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSMath",
+      "title": "Bachelor of Science in Mathematics",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Mathematics",
+  "option": "Mathematics Honors",
+  "honors": true,
+  "college": "College of Natural Sciences",
+  "department": "Department of Mathematics",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "M",
+  "deptLong": "Mathematics",
+  "deptSource": "major",
+  "courseCodes": [
+    "BIO 315H",
+    "BIO 325H",
+    "CH 301C",
+    "CH 302C",
+    "M 365C",
+    "M 367K",
+    "M 373K",
+    "M 379H",
+    "M 427J",
+    "NSC 109.1",
+    "NSC 109.2",
+    "NSC 109.4",
+    "NSC 123",
+    "NSC 371",
+    "PHY 101L",
+    "PHY 115L",
+    "PHY 116L",
+    "PHY 301",
+    "PHY 315",
+    "PHY 316",
+    "UGS 302",
+    "UGS 303"
+  ],
+  "unknownCourseCodes": []
+}

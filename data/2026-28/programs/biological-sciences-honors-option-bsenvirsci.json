@@ -1,0 +1,2470 @@
+{
+  "slug": "biological-sciences-honors-option-bsenvirsci",
+  "name": "Biological Sciences, Honors (BSEnvirSci)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/biological-sciences-honors-option-bsenvirsci/",
+  "totalHours": 126,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": 43,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Honors Breadth Requirement (credit earned by examination may not be counted toward this requirement)",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Honors Mathematics or statistics course",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 315H",
+                  "title": "Advanced Introduction to Genetics: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X15H"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 325H",
+                  "title": "Genetics: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X25H"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301C",
+                  "title": "Foundations of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302C",
+                  "title": "Foundations of Chemistry II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Coursework from the College of Liberal Arts and/or the College of Fine Arts",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 2,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 204",
+                          "title": "Introduction to Chemical Practice",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 2,
+                            "max": 2
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 104M",
+                          "title": "Introduction to Chemical Practice I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 104N",
+                          "title": "Introduction to Chemical Practice II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "UGS 302",
+                  "title": "First-Year Signature Course",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "UGS 303",
+                      "title": "First-Year Signature Course",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 1,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.1",
+                      "title": "Planning Your Capstone Experience (for Health Science Scholars)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.2",
+                      "title": "Health Science Scholars Capstone Experience Preparation (for Dean's Scholars)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.4",
+                      "title": "Polymathic Capstone Field Invention (for Polymathic Scholars)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below: (can fulfill Capstone Research Experience with faculty advisor approval)",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "BIO 379H",
+                          "title": "Honors Tutorial Course (taken twice)",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X79H"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "NSC 323",
+                          "title": "Natural Sciences Topics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 9
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "NSC 371",
+                          "title": "Capstone Thesis Seminar",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 370",
+                  "title": "Evolution",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Conservation and environmental biology (may not also be counted toward other requirements)",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "INB 351",
+                      "title": "Economic Botany",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 375",
+                      "title": "Conservation Biology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MNS 352E",
+                      "title": "Marine Conservation Biology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MNS 355E",
+                      "title": "Marine Fisheries Ecology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MNS 356",
+                      "title": "Ecosystem Oceanography (may not satisfy other requirements listed)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Taxon/systems-based diversity",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "INB 321L",
+                      "title": "Aquatic Entomology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 324",
+                      "title": "Survey of the Plant Kingdom",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 124L",
+                      "title": "Survey of the Plant Kingdom Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 322",
+                      "title": "Structure, Physiology, and Reproduction of Seed Plants",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 122L",
+                      "title": "Structure, Physiology, and Reproduction of Seed Plants Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 440L",
+                      "title": "Biology of Birds",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 448L",
+                      "title": "Invertebrate Biology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 353F",
+                      "title": "Field Entomology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 453L",
+                      "title": "Entomology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 354L",
+                      "title": "Ichthyology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 455L",
+                      "title": "Vertebrate Natural History",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 463L",
+                      "title": "Plant Systematics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 364",
+                      "title": "Microbial Ecology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 369F",
+                      "title": "Field Herpetology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 369L",
+                      "title": "Herpetology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MNS 352C",
+                      "title": "Estuarine Ecology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MNS 352D",
+                      "title": "Marine Botany",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MNS 354",
+                      "title": "Marine Invertebrates",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MNS 354C",
+                      "title": "Biology of Fishes",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MNS 354E",
+                      "title": "Aquatic Microbiology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MNS 354U",
+                      "title": "Biology of Sharks, Skates, and Rays",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MNS 357",
+                      "title": "Marine Phytoplankton Diversity",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Additional upper-division laboratory (Taxon/systems-based diversity hours may also be counted)",
+                  "hours": 1,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 61,
+          "hours": 61,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 22,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 22,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 126
+    },
+    {
+      "heading": "Degree-Bachelor of Science in Environmental Science (BSEnvirSci)",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Introductory Coursework",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "EVS 301",
+                  "title": "Introduction to Environmental Science",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Field Experience and Research Methods",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "EVS 311",
+                  "title": "Field Seminar in Sustainability",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Environment and sustainability",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Environment and Sustainability",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "BGS 325",
+                      "title": "Social and Ethical Responsibility of Business",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BGS 372",
+                      "title": "Strategic Corporate Social Responsibility",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FIN 372T",
+                      "title": "Topics in Finance (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 309C",
+                      "title": "Creating the Sustainable Society",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 320J",
+                      "title": "Environmental Justice",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 342C",
+                      "title": "Sustainable Development",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 342N",
+                      "title": "Sustainable Landscapes and Seascapes",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 344G",
+                      "title": "Environmental Law",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Geographic information systems",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "GRG 460G",
+                      "title": "Environmental Geographic Information Systems",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 462K",
+                      "title": "Introduction to Remote Sensing of the Environment",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 327G",
+                      "title": "Geographic Information System and Global Positioning System Applications in Earth Sciences",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Earth Systems",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 416W",
+                  "title": "Climate, Water, and the Environment (Earth system course)",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Additional Earth system Hours chosen from:",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 330W",
+                  "title": "Water and Watersheds",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 301K",
+                  "title": "Weather and Climate",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 347D",
+                  "title": "Global Warming",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 370E",
+                  "title": "Ecohydrology and Biometeorology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 476K",
+                  "title": "Groundwater Hydrology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 476M",
+                  "title": "Aqueous Geochemistry",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 376S",
+                  "title": "Physical Hydrology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 377P",
+                  "title": "Physical Climatology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Computational Science Hours chosen from:",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Liberal Arts and Geosciences majors may select:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 462K",
+                  "title": "Introduction to Remote Sensing of the Environment",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 364K",
+                  "title": "Advanced Remote Sensing and Pattern Analysis",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": false,
+                  "catalogHours": null
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 368C",
+                  "title": "Spatial Analysis and Geographic Information Systems",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 369D",
+                  "title": "GIS Applications in Social and Environmental Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 370C",
+                  "title": "Advanced Geographic Information Systems",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": false,
+                  "catalogHours": null
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 370D",
+                  "title": "Spatial Reasoning with Geographic Information Systems",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 325G",
+                  "title": "Computational Applications in the Geosciences",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 352P",
+                  "title": "Python for Geoscience Research",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 455S",
+                  "title": "Introduction to Remote Sensing for Geoscientists",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 338",
+                  "title": "Geostatistics and Data Analysis",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Natural Sciences honors students must select:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320H",
+                  "title": "Elements of Statistics: Honors (required for honors; credit by exam may not be counted)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "All majors may select:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320E",
+                  "title": "Elements of Statistics (natural sciences majors must take SDS)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 321",
+                  "title": "Introduction to Probability and Statistics (natural sciences majors must take SDS)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Environmental Science Areas",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Geological Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 401",
+                  "title": "Physical Geology",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "GEO 403",
+                      "title": "Introduction to Geology",
+                      "inCatalog": false,
+                      "catalogHours": null
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Geography",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 412E",
+                  "title": "Digital Earth",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Ecology Hours chosen from:",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Liberal Arts and Geosciences majors:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 320",
+                  "title": "Marine Ecology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 120L",
+                  "title": "Laboratory Studies in Marine Ecology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "All majors:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 373",
+                  "title": "Ecology (required for natural sciences majors)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 373L",
+                  "title": "Ecology Laboratory (required for natural sciences majors)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Capstone Research Experience Hours chosen from: a single sequence below",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Sequence 1",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EVS 271",
+                  "title": "Topics in Research Experience",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EVS 371",
+                  "title": "Topics in Research Experience",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EVS 171",
+                  "title": "Topics in Research Experience",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EVS 471",
+                  "title": "Topics in Research Experience",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 3",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EVS 172C",
+                  "title": "Senior Research Proposal in Environmental Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EVS 472D",
+                  "title": "Senior Research in Environmental Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 4:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EVS 272C",
+                  "title": "Senior Research Proposal in Environmental Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EVS 372D",
+                  "title": "Senior Research in Environmental Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 5:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EVS 271",
+                  "title": "Topics in Research Experience",
+                  "hours": null,
+                  "alternatives": [
+                    {
+                      "code": "MNS 270",
+                      "title": "Special Studies in Marine Science",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "& Hours chosen from:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "All majors:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 320M",
+                  "title": "Organic Chemistry I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 460G",
+                  "title": "Environmental Geographic Information Systems",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 462K",
+                  "title": "Introduction to Remote Sensing of the Environment",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 368C",
+                  "title": "Spatial Analysis and Geographic Information Systems",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 327G",
+                  "title": "Geographic Information System and Global Positioning System Applications in Earth Sciences",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408D",
+                  "title": "Sequences, Series, and Multivariable Calculus",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408M",
+                  "title": "Multivariable Calculus",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Liberal Arts and Geosciences majors only:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320E",
+                  "title": "Elements of Statistics (may not be counted for natural sciences majors))",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320H",
+                  "title": "Elements of Statistics: Honors (may not be counted for natural sciences majors))",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 321",
+                  "title": "Introduction to Probability and Statistics (may not be counted for natural sciences majors))",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Mathematics",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 4,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 1",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408N",
+                  "title": "Differential Calculus for Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408S",
+                  "title": "Integral Calculus for Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 3",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408K",
+                  "title": "Differential Calculus",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408L",
+                  "title": "Integral Calculus",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 4: Honors (required for honors; credit by exam may not be counted)",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Honors mathematics",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Chemistry",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 301",
+                          "title": "Principles of Chemistry I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 302",
+                          "title": "Principles of Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 301C",
+                          "title": "Foundations of Chemistry I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 302C",
+                          "title": "Foundations of Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ],
+                      "note": "Honors (required for honors; credit by exam may not be counted)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Physics Hours chosen from: a single sequence below",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Sequence 1",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 317K",
+                  "title": "General Physics I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105M",
+                  "title": "Laboratory For Physics 302K, 303K, and 317K",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303K",
+                  "title": "Engineering Physics I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105M",
+                  "title": "Laboratory For Physics 302K, 303K, and 317K",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 3 Honors (required for honors; credit by exam may not be counted)",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 301",
+                  "title": "Mechanics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 101L",
+                  "title": "Laboratory for Physics 301",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Biological Sciences Hours chosen from: a single sequence below",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 1",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311C",
+                  "title": "Introductory Biology I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11C"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311D",
+                  "title": "Introductory Biology II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11D"
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2 Honors (required for honors; credit by exam may not be counted)",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 315H",
+                  "title": "Advanced Introduction to Genetics: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X15H"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 61
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "M 408K"
+                ],
+                "title": "Differential Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 315H"
+                ],
+                "title": "Advanced Introduction to Genetics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EVS 301"
+                ],
+                "title": "Introduction to Environmental Science",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301C"
+                ],
+                "title": "Foundations of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090) approved by departmental advisor",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "BIO 325H"
+                ],
+                "title": "Genetics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 302C"
+                ],
+                "title": "Foundations of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408L"
+                ],
+                "title": "Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EVS 311"
+                ],
+                "title": "Field Seminar in Sustainability",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "GEO 416W"
+                ],
+                "title": "Climate, Water, and the Environment",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GRG 412E"
+                ],
+                "title": "Digital Earth",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 301"
+                ],
+                "title": "Mechanics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 101L"
+                ],
+                "title": "Laboratory for Physics 301",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GEO 303"
+                ],
+                "title": "Introduction to Geology",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "PGE 338"
+                ],
+                "title": "Geostatistics and Data Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "SDS 320H"
+                ],
+                "title": "Elements of Statistics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "M 379H"
+                ],
+                "title": "Honors Tutorial Course",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BGS 325"
+                ],
+                "title": "Social and Ethical Responsibility of Business",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 379H"
+                ],
+                "title": "Honors Tutorial Course",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "INB 370"
+                ],
+                "title": "Evolution",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 309S"
+                ],
+                "title": "Critical Reading and Persuasive Writing ( restricted to students in the Dean's Scholars Honors Program )",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GRG 330W"
+                ],
+                "title": "Water and Watersheds",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 379H"
+                ],
+                "title": "Honors Tutorial Course",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MNS 352E"
+                ],
+                "title": "Marine Conservation Biology",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Coursework from the College of Liberal Arts and/or the College of Fine Arts",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 373"
+                ],
+                "title": "Ecology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 373L"
+                ],
+                "title": "Ecology Laboratory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 13,
+            "items": [
+              {
+                "comment": "Hours chosen from: Coursework from the College of Liberal Arts and/or the College of Fine Arts",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "EVS 271"
+                ],
+                "title": "Topics in Research Experience",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GEO 327G"
+                ],
+                "title": "Geographic Information System and Global Positioning System Applications in Earth Sciences",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 204"
+                ],
+                "title": "Introduction to Chemical Practice",
+                "hours": 2,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 12,
+            "items": [
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "EVS 371"
+                ],
+                "title": "Topics in Research Experience",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 322"
+                ],
+                "title": "Structure, Physiology, and Reproduction of Seed Plants",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 122L"
+                ],
+                "title": "Structure, Physiology, and Reproduction of Seed Plants Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division laboratory course",
+                "hours": 1,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "NSC 109.1"
+                ],
+                "title": "Planning Your Capstone Experience",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 126
+  },
+  "policies": [
+    "To graduate under the honors option, students must remain in good standing in the Dean's Scholars, Health Science Scholars, or Polymathic Scholars Honors Program, must submit an honors thesis, and present their research in an approved public forum, such as the college's annual Undergraduate Research Forum or CNS Honors Thesis Symposium. More information about the Undergraduate Research Forum is available at https://cns.utexas.edu ."
+  ],
+  "reviewCount": 40,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSEnvirSci",
+      "title": "Bachelor of Science in Environmental Science",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Biological Sciences",
+  "option": "Honors",
+  "honors": true,
+  "college": "College of Natural Sciences",
+  "department": "Department of Integrative Biology",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "INB",
+  "deptLong": "Integrative Biology",
+  "deptSource": "department",
+  "courseCodes": [
+    "BGS 325",
+    "BGS 372",
+    "BIO 311C",
+    "BIO 311D",
+    "BIO 315H",
+    "BIO 325H",
+    "BIO 379H",
+    "CH 104M",
+    "CH 104N",
+    "CH 204",
+    "CH 301",
+    "CH 301C",
+    "CH 302",
+    "CH 302C",
+    "CH 320M",
+    "EVS 171",
+    "EVS 172C",
+    "EVS 271",
+    "EVS 272C",
+    "EVS 301",
+    "EVS 311",
+    "EVS 371",
+    "EVS 372D",
+    "EVS 471",
+    "EVS 472D",
+    "FIN 372T",
+    "GEO 325G",
+    "GEO 327G",
+    "GEO 347D",
+    "GEO 352P",
+    "GEO 370E",
+    "GEO 376S",
+    "GEO 377P",
+    "GEO 401",
+    "GEO 403",
+    "GEO 416W",
+    "GEO 455S",
+    "GEO 476K",
+    "GEO 476M",
+    "GRG 301K",
+    "GRG 309C",
+    "GRG 320J",
+    "GRG 330W",
+    "GRG 342C",
+    "GRG 342N",
+    "GRG 344G",
+    "GRG 364K",
+    "GRG 368C",
+    "GRG 369D",
+    "GRG 370C",
+    "GRG 370D",
+    "GRG 412E",
+    "GRG 460G",
+    "GRG 462K",
+    "INB 122L",
+    "INB 124L",
+    "INB 321L",
+    "INB 322",
+    "INB 324",
+    "INB 351",
+    "INB 353F",
+    "INB 354L",
+    "INB 364",
+    "INB 369F",
+    "INB 369L",
+    "INB 370",
+    "INB 373",
+    "INB 373L",
+    "INB 375",
+    "INB 440L",
+    "INB 448L",
+    "INB 453L",
+    "INB 455L",
+    "INB 463L",
+    "M 408C",
+    "M 408D",
+    "M 408K",
+    "M 408L",
+    "M 408M",
+    "M 408N",
+    "M 408S",
+    "MNS 120L",
+    "MNS 270",
+    "MNS 320",
+    "MNS 352C",
+    "MNS 352D",
+    "MNS 352E",
+    "MNS 354",
+    "MNS 354C",
+    "MNS 354E",
+    "MNS 354U",
+    "MNS 355E",
+    "MNS 356",
+    "MNS 357",
+    "NSC 109.1",
+    "NSC 109.2",
+    "NSC 109.4",
+    "NSC 323",
+    "NSC 371",
+    "PGE 338",
+    "PHY 101L",
+    "PHY 105M",
+    "PHY 301",
+    "PHY 303K",
+    "PHY 317K",
+    "SDS 320E",
+    "SDS 320H",
+    "SDS 321",
+    "UGS 302",
+    "UGS 303"
+  ],
+  "unknownCourseCodes": [
+    "GEO 403",
+    "GRG 364K",
+    "GRG 370C"
+  ]
+}

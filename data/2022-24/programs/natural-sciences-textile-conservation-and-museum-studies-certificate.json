@@ -1,0 +1,192 @@
+{
+  "slug": "natural-sciences-textile-conservation-and-museum-studies-certificate",
+  "name": "Textile Conservation and Museum Studies Certificate",
+  "kind": "certificate",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/natural-sciences/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Textile Conservation and Museum Studies Certificate",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "I 301",
+                  "title": "Introduction to Informatics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "I 320",
+                  "title": "Topics in Informatics (any topic)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "TXA 205",
+                  "title": "Textiles and Textiles Laboratory",
+                  "hours": 3,
+                  "alternatives": [],
+                  "with": [
+                    "TXA 105L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 3
+                  },
+                  "withCourses": [
+                    {
+                      "code": "TXA 105L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      },
+                      "title": "Textiles Laboratory"
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "TXA 219C",
+                  "title": "Applied Art in Visual Presentation and Applied Art in Visual Presentation Laboratory",
+                  "hours": 3,
+                  "alternatives": [],
+                  "with": [
+                    "TXA 119L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 3
+                  },
+                  "withCourses": [
+                    {
+                      "code": "TXA 119L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      },
+                      "title": "Applied Art in Visual Presentation Laboratory"
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "TXA 325L",
+                  "title": "History of Dress and Cultural Change I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "TXA 325M",
+                  "title": "History of Dress and Cultural Change II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "TXA 352C",
+                  "title": "Field Experience in Textile Conservation Internship",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "TXA 355D",
+                  "title": "Textiles Artifact Management and Conservation",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 1,
+  "suggestedArrangement": null,
+  "archiveEdition": "2023-24",
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Textile Conservation and Museum Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "TXA",
+  "deptLong": "Textiles and Apparel",
+  "deptSource": "courses",
+  "degreesSource": null,
+  "courseCodes": [
+    "I 301",
+    "I 320",
+    "TXA 105L",
+    "TXA 119L",
+    "TXA 205",
+    "TXA 219C",
+    "TXA 325L",
+    "TXA 325M",
+    "TXA 352C",
+    "TXA 355D"
+  ],
+  "unknownCourseCodes": []
+}

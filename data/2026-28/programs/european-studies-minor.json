@@ -1,0 +1,148 @@
+{
+  "slug": "european-studies-minor",
+  "name": "European Studies Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/european-studies-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "EUS 305",
+                  "title": "Introduction to European Studies",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EUS 350",
+                  "title": "Governments and Politics of Western Europe",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "GOV 351D",
+                      "title": "The Theoretical Foundations of Modern Politics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "EUS 346",
+                      "title": "Topics in European Anthropology, Geography, History, and Sociology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EUS 347",
+                      "title": "Topics in European Culture, Literature, Art, Music, and Media",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EUS 348",
+                      "title": "Topics in European Economics, Government, Business, and Policy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division European Studies",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "European Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "EUS",
+  "deptLong": "European Studies",
+  "deptSource": "major",
+  "courseCodes": [
+    "EUS 305",
+    "EUS 346",
+    "EUS 347",
+    "EUS 348",
+    "EUS 350",
+    "GOV 351D"
+  ],
+  "unknownCourseCodes": []
+}

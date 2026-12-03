@@ -1,0 +1,120 @@
+{
+  "slug": "liberal-arts-urdu-minor",
+  "name": "Urdu Minor",
+  "kind": "minor",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Urdu Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "URD 506",
+                  "title": "First-Year Urdu I and First-Year Urdu II and Second-Year Urdu I and Second-Year Urdu II",
+                  "hours": 12,
+                  "alternatives": [],
+                  "with": [
+                    "URD 507",
+                    "URD 312K",
+                    "URD 312L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  },
+                  "withCourses": [
+                    {
+                      "code": "URD 507",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 5,
+                        "max": 5
+                      },
+                      "title": "First-Year Urdu II"
+                    },
+                    {
+                      "code": "URD 312K",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "title": "Second-Year Urdu I"
+                    },
+                    {
+                      "code": "URD 312L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "title": "Second-Year Urdu II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or URD 604 & URD 612",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Three semester credit hours upper-division Urdu",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "suggestedArrangement": null,
+  "archiveEdition": "2025-26",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Urdu",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "URD",
+  "deptLong": "Urdu",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "URD 312K",
+    "URD 312L",
+    "URD 506",
+    "URD 507"
+  ],
+  "unknownCourseCodes": []
+}

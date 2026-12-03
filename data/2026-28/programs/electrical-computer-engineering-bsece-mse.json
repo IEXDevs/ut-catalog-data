@@ -1,0 +1,2887 @@
+{
+  "slug": "electrical-computer-engineering-bsece-mse",
+  "name": "Electrical and Computer Engineering (BSECE/MSE)",
+  "kind": "integrated",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/electrical-computer-engineering-bsece-mse/",
+  "totalHours": 150,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Undergraduate",
+          "subtotal": null,
+          "hours": null,
+          "groups": []
+        },
+        {
+          "title": "Degree",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Electrical and Computer Engineering Courses",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECE 402",
+                  "title": "Introduction to Electrical Engineering",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 402H",
+                      "title": "Introduction to Electrical Engineering: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 406",
+                  "title": "Introduction to Computing",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 406H",
+                      "title": "Introduction to Computing: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 411",
+                  "title": "Circuit Theory",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 411H",
+                      "title": "Circuit Theory: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 412",
+                  "title": "Software Design and Implementation I",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 412H",
+                      "title": "Software Design and Implementation I: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 313",
+                  "title": "Linear Systems and Signals",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ECE 313H",
+                      "title": "Linear Systems and Signals: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 419K",
+                  "title": "Introduction to Embedded Systems",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 419H",
+                      "title": "Introduction to Embedded Systems: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 333T",
+                  "title": "Engineering Communication",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 351K",
+                  "title": "Probability and Random Processes",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ECE 351H",
+                      "title": "Probability and Random Processes: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 364D",
+                  "title": "Introduction to Engineering Design",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ECE 364E",
+                      "title": "Interdisciplinary Entrepreneurship",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: senior design project",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 464C",
+                      "title": "Corporate Senior Design Project",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 464G",
+                      "title": "Multidisciplinary Senior Design Project",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 464H",
+                      "title": "Honors Senior Design Project",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 464K",
+                      "title": "Senior Design Project",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 464R",
+                      "title": "Research Senior Design Project",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 464S",
+                      "title": "Start-Up Senior Design Project",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Advanced Technical Component Areas",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: (See Course List)",
+                  "hours": 20,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Advanced Technical Elective",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: within any component of electrical and computer engineering",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "One upper-division electrical and computer engineering course",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 316",
+                      "title": "Digital Logic Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mathematics",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408C",
+                          "title": "Differential and Integral Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408D",
+                          "title": "Sequences, Series, and Multivariable Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408K",
+                          "title": "Differential Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408L",
+                          "title": "Integral Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408M",
+                          "title": "Multivariable Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427J",
+                  "title": "Differential Equations with Linear Algebra",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 340L",
+                  "title": "Matrices and Matrix Calculations",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Physics",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "PHY 303K",
+                  "title": "Engineering Physics I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105M",
+                  "title": "Laboratory For Physics 302K, 303K, and 317K",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303E",
+                  "title": "Electromagnetic, Quantum, and Semiconductor Physics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Rhetoric and Writing",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "RHE 306",
+                  "title": "Rhetoric and Writing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 12,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 120,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 24,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Engineering",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Graduate",
+          "subtotal": null,
+          "hours": 30,
+          "groups": []
+        }
+      ],
+      "total": 150
+    },
+    {
+      "heading": "Electrical Engineering Advanced Technical Component Areas",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECE 325",
+                  "title": "Electromagnetic Engineering",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ECE 351M",
+                      "title": "Digital Signal Processing",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 362K",
+                      "title": "Introduction to Automatic Control",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 371Q",
+                      "title": "Digital Image Processing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 360K",
+                      "title": "Introduction to Digital Communications",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 372N",
+                      "title": "Telecommunication Networks",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 445S",
+                  "title": "Real-Time Digital Signal Processing Laboratory",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 471C",
+                      "title": "Wireless Communications Laboratory",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427L",
+                  "title": "Advanced Calculus for Applications II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 325",
+                      "title": "Electromagnetic Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 325K",
+                      "title": "Antennas and Wireless Propagation",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 445S",
+                      "title": "Real-Time Digital Signal Processing Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 351M",
+                      "title": "Digital Signal Processing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 360C",
+                      "title": "Algorithms",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 460J",
+                      "title": "Data Science Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 360K",
+                      "title": "Introduction to Digital Communications",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 461P",
+                      "title": "Data Science Principles",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 362K",
+                      "title": "Introduction to Automatic Control",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 363M",
+                      "title": "Microwave and Radio Frequency Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 471C",
+                      "title": "Wireless Communications Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 371Q",
+                      "title": "Digital Image Processing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 325K",
+                      "title": "Discrete Mathematics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 362M",
+                      "title": "Introduction to Stochastic Processes",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 365C",
+                      "title": "Real Analysis I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "The complete communications, signal processing, networks, and systems electives list can be found on the electrical and computer engineering department website: https://www.ece.utexas.edu /.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Electrical Engineering Advanced Technical Component Areas",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECE 325",
+                  "title": "Electromagnetic Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 339",
+                  "title": "Solid-State Electronic Devices",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 438",
+                  "title": "Fundamentals of Electronic Circuits I Laboratory",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427L",
+                  "title": "Advanced Calculus for Applications II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 316",
+                  "title": "Digital Logic Design",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 321K",
+                      "title": "Mixed Signal and Circuits Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 438K",
+                      "title": "Analog Electronics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 338L",
+                      "title": "Analog Integrated Circuit Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 440",
+                      "title": "Integrated Circuit Nanomanufacturing Techniques",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 445L",
+                      "title": "Embedded Systems Design Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 445S",
+                      "title": "Real-Time Digital Signal Processing Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 460M",
+                      "title": "Digital Systems Design Using Hardware Description Languages",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 460N",
+                      "title": "Computer Architecture",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 460R",
+                      "title": "Introduction to VLSI Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 360S",
+                      "title": "Digital Integrated Circuit Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 361R",
+                      "title": "Radio-Frequency Electronics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 363M",
+                      "title": "Microwave and Radio Frequency Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 374K",
+                      "title": "Biomedical Electronic Instrument Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 374L",
+                      "title": "Applications of Biomedical Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "The complete integrated circuits and systems electives list can be found on the electrical and computer engineering department website: https://www.ece.utexas.edu /.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Electrical Engineering Advanced Technical Component Areas",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECE 325",
+                  "title": "Electromagnetic Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 468L",
+                  "title": "Power Systems Apparatus and Laboratory",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "OR",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 369",
+                  "title": "Power Systems Engineering",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 462L",
+                  "title": "Power Electronics Laboratory",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 468L",
+                      "title": "Power Systems Apparatus and Laboratory",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427L",
+                  "title": "Advanced Calculus for Applications II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 362K",
+                  "title": "Introduction to Automatic Control",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 339",
+                      "title": "Solid-State Electronic Devices",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 339S",
+                      "title": "Solar Energy Conversion Devices",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 341",
+                      "title": "Electric Drives and Machines",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 362Q",
+                      "title": "Power Quality and Harmonics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 362R",
+                      "title": "Renewable Energy and Power Systems",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 362S",
+                      "title": "Development of a Solar-Powered Vehicle",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 368L",
+                      "title": "Power Systems Apparatus and Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 369",
+                      "title": "Power Systems Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M E 337C",
+                      "title": "Introduction to Nuclear Power Systems",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "The complete power electronics and power systems electives list can be found on the electrical and computer engineering department website: https://www.ece.utexas.edu /.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Electrical Engineering Advanced Technical Component Areas",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECE 325",
+                  "title": "Electromagnetic Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 339",
+                  "title": "Solid-State Electronic Devices",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 438",
+                      "title": "Fundamentals of Electronic Circuits I Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 462L",
+                      "title": "Power Electronics Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 468L",
+                      "title": "Power Systems Apparatus and Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427L",
+                  "title": "Advanced Calculus for Applications II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 325K",
+                  "title": "Antennas and Wireless Propagation",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ECE 363M",
+                      "title": "Microwave and Radio Frequency Engineering",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 321K",
+                      "title": "Mixed Signal and Circuits Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 325K",
+                      "title": "Antennas and Wireless Propagation",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 334K",
+                      "title": "Quantum Theory of Electronic Materials",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 341",
+                      "title": "Electric Drives and Machines",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 347",
+                      "title": "Modern Optics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 348",
+                      "title": "Laser and Optical Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 361R",
+                      "title": "Radio-Frequency Electronics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 363M",
+                      "title": "Microwave and Radio Frequency Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 363N",
+                      "title": "Engineering Acoustics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 369",
+                      "title": "Power Systems Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 374K",
+                      "title": "Biomedical Electronic Instrument Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 374L",
+                      "title": "Applications of Biomedical Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "The complete electromagnetics and acoustics electives list can be found on the electrical and computer engineering department website: https://www.ece.utexas.edu /.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Electrical Engineering Advanced Technical Component Areas",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECE 325",
+                  "title": "Electromagnetic Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 339",
+                  "title": "Solid-State Electronic Devices",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 440",
+                  "title": "Integrated Circuit Nanomanufacturing Techniques",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427L",
+                  "title": "Advanced Calculus for Applications II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 334K",
+                      "title": "Quantum Theory of Electronic Materials",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 438",
+                      "title": "Fundamentals of Electronic Circuits I Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 338L",
+                      "title": "Analog Integrated Circuit Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 339S",
+                      "title": "Solar Energy Conversion Devices",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 347",
+                      "title": "Modern Optics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 348",
+                      "title": "Laser and Optical Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 360S",
+                      "title": "Digital Integrated Circuit Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 438",
+                      "title": "Fundamentals of Electronic Circuits I Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 460R",
+                      "title": "Introduction to VLSI Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "The complete electronics, photonics and quantum systems electives list can be found on the electrical and computer engineering department website: https://www.ece.utexas.edu /.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Computer Engineering Advanced Technical Component Areas",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECE 316",
+                  "title": "Digital Logic Design",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 460N",
+                  "title": "Computer Architecture",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 445L",
+                  "title": "Embedded Systems Design Laboratory",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 325K",
+                  "title": "Discrete Mathematics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 360C",
+                  "title": "Algorithms",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 422C",
+                      "title": "Software Design and Implementation II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 445M",
+                      "title": "Embedded and Real-Time Systems Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 445S",
+                      "title": "Real-Time Digital Signal Processing Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 460M",
+                      "title": "Digital Systems Design Using Hardware Description Languages",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 360P",
+                      "title": "Concurrent and Distributed Systems",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 460R",
+                      "title": "Introduction to VLSI Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 362K",
+                      "title": "Introduction to Automatic Control",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 375",
+                      "title": "Compilers",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "The complete architecture, computer systems, and embedded systems electives list can be found on the electrical and computer engineering department website: https://www.ece.utexas.edu /.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Computer Engineering Advanced Technical Component Areas",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECE 422C",
+                  "title": "Software Design and Implementation II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 360C",
+                  "title": "Algorithms",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 461L",
+                  "title": "Software Engineering and Design Laboratory",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 325K",
+                  "title": "Discrete Mathematics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 316",
+                      "title": "Digital Logic Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 445L",
+                      "title": "Embedded Systems Design Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 316",
+                      "title": "Digital Logic Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 445L",
+                      "title": "Embedded Systems Design Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 445M",
+                      "title": "Embedded and Real-Time Systems Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 360F",
+                      "title": "Introduction to Software Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 460N",
+                      "title": "Computer Architecture",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 360P",
+                      "title": "Concurrent and Distributed Systems",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 361Q",
+                      "title": "Requirements Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 372N",
+                      "title": "Telecommunication Networks",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 360T",
+                      "title": "Software Testing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 461P",
+                      "title": "Data Science Principles",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "The complete software engineering and systems electives list can be found on the electrical and computer engineering department website: https://www.ece.utexas.edu /.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Computer Engineering Advanced Technical Component Areas",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECE 461P",
+                  "title": "Data Science Principles",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 360C",
+                  "title": "Algorithms",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 460J",
+                  "title": "Data Science Laboratory",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 325K",
+                  "title": "Discrete Mathematics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 351M",
+                  "title": "Digital Signal Processing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 316",
+                      "title": "Digital Logic Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 445S",
+                      "title": "Real-Time Digital Signal Processing Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 471C",
+                      "title": "Wireless Communications Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ECE 402",
+                  "ECE 402H"
+                ],
+                "title": "Introduction to Electrical Engineering or Introduction to Electrical Engineering: Honors",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 406",
+                  "ECE 406H"
+                ],
+                "title": "Introduction to Computing or Introduction to Computing: Honors",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "ECE 419K",
+                  "ECE 419H"
+                ],
+                "title": "Introduction to Embedded Systems or Introduction to Embedded Systems: Honors",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303K"
+                ],
+                "title": "Engineering Physics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105M"
+                ],
+                "title": "Laboratory For Physics 302K, 303K, and 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "ECE 411",
+                  "ECE 411H"
+                ],
+                "title": "Circuit Theory or Circuit Theory: Honors",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427J"
+                ],
+                "title": "Differential Equations with Linear Algebra",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303E"
+                ],
+                "title": "Electromagnetic, Quantum, and Semiconductor Physics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "ECE 412",
+                  "ECE 412H"
+                ],
+                "title": "Software Design and Implementation I or Software Design and Implementation I: Honors",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 313",
+                  "ECE 313H"
+                ],
+                "title": "Linear Systems and Signals or Linear Systems and Signals: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 340L"
+                ],
+                "title": "Matrices and Matrix Calculations",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "ECE 333T"
+                ],
+                "title": "Engineering Communication",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 351K",
+                  "ECE 351H"
+                ],
+                "title": "Probability and Random Processes or Probability and Random Processes: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Advanced technical component (math)",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "Advanced technical component (requirement)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Advanced technical component (laboratory)",
+                "hours": 4,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "comment": "Advanced technical elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective (mathematics or basic science)",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "Advanced technical component (requirement)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Advanced technical component (elective)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "ECE 364D",
+                  "ECE 364E"
+                ],
+                "title": "Introduction to Engineering Design or Interdisciplinary Entrepreneurship",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Advanced technical coursework (elective)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Graduate coursework",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "comment": "Hours chosen from:",
+                "hours": 4,
+                "options": [
+                  {
+                    "codes": [
+                      "ECE 464C"
+                    ],
+                    "title": "Corporate Senior Design Project"
+                  },
+                  {
+                    "codes": [
+                      "ECE 464G"
+                    ],
+                    "title": "Multidisciplinary Senior Design Project"
+                  },
+                  {
+                    "codes": [
+                      "ECE 464H"
+                    ],
+                    "title": "Honors Senior Design Project"
+                  },
+                  {
+                    "codes": [
+                      "ECE 464K"
+                    ],
+                    "title": "Senior Design Project"
+                  },
+                  {
+                    "codes": [
+                      "ECE 464R"
+                    ],
+                    "title": "Research Senior Design Project"
+                  },
+                  {
+                    "codes": [
+                      "ECE 464S"
+                    ],
+                    "title": "Start-Up Senior Design Project"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Graduate coursework",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 5",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 9,
+            "items": [
+              {
+                "comment": "Graduate coursework",
+                "hours": 9,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 9,
+            "items": [
+              {
+                "comment": "Graduate coursework",
+                "hours": 9,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 6,
+            "items": [
+              {
+                "comment": "Graduate coursework",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 150
+  },
+  "policies": [],
+  "reviewCount": 15,
+  "credential": "integrated",
+  "degrees": [
+    {
+      "abbreviation": "BSECE",
+      "title": "Bachelor of Science in Electrical and Computer Engineering",
+      "level": "bachelor"
+    },
+    {
+      "abbreviation": "MSE",
+      "title": null,
+      "level": "master"
+    }
+  ],
+  "major": "Electrical and Computer Engineering",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": "Chandra Family Department of Electrical and Computer Engineering",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "ECE",
+  "deptLong": "Electrical and Computer Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "C S 375",
+    "ECE 313",
+    "ECE 313H",
+    "ECE 316",
+    "ECE 321K",
+    "ECE 325",
+    "ECE 325K",
+    "ECE 333T",
+    "ECE 334K",
+    "ECE 338L",
+    "ECE 339",
+    "ECE 339S",
+    "ECE 341",
+    "ECE 347",
+    "ECE 348",
+    "ECE 351H",
+    "ECE 351K",
+    "ECE 351M",
+    "ECE 360C",
+    "ECE 360F",
+    "ECE 360K",
+    "ECE 360P",
+    "ECE 360S",
+    "ECE 360T",
+    "ECE 361Q",
+    "ECE 361R",
+    "ECE 362K",
+    "ECE 362Q",
+    "ECE 362R",
+    "ECE 362S",
+    "ECE 363M",
+    "ECE 363N",
+    "ECE 364D",
+    "ECE 364E",
+    "ECE 368L",
+    "ECE 369",
+    "ECE 371Q",
+    "ECE 372N",
+    "ECE 374K",
+    "ECE 374L",
+    "ECE 402",
+    "ECE 402H",
+    "ECE 406",
+    "ECE 406H",
+    "ECE 411",
+    "ECE 411H",
+    "ECE 412",
+    "ECE 412H",
+    "ECE 419H",
+    "ECE 419K",
+    "ECE 422C",
+    "ECE 438",
+    "ECE 438K",
+    "ECE 440",
+    "ECE 445L",
+    "ECE 445M",
+    "ECE 445S",
+    "ECE 460J",
+    "ECE 460M",
+    "ECE 460N",
+    "ECE 460R",
+    "ECE 461L",
+    "ECE 461P",
+    "ECE 462L",
+    "ECE 464C",
+    "ECE 464G",
+    "ECE 464H",
+    "ECE 464K",
+    "ECE 464R",
+    "ECE 464S",
+    "ECE 468L",
+    "ECE 471C",
+    "M 325K",
+    "M 340L",
+    "M 362M",
+    "M 365C",
+    "M 408C",
+    "M 408D",
+    "M 408K",
+    "M 408L",
+    "M 408M",
+    "M 427J",
+    "M 427L",
+    "M E 337C",
+    "PHY 105M",
+    "PHY 303E",
+    "PHY 303K",
+    "RHE 306"
+  ],
+  "unknownCourseCodes": []
+}

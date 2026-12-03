@@ -1,0 +1,553 @@
+{
+  "slug": "mse",
+  "prefix": "MSE",
+  "name": "Materials Science and Engineering",
+  "file": "mse.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+  "courseCount": 13,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "MSE 360M",
+      "codes": [
+        "MSE 360M"
+      ],
+      "prefix": "MSE",
+      "number": "360M",
+      "title": "Experiments in Materials Science and Engineering",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 360M": 3
+      },
+      "level": "upper",
+      "description": "Hands-on lab-based course designed to teach practical techniques in the synthesis and characterization of materials and their properties, and to use experiments to explore fundamental and potentially abstract materials concepts. Only one of the following may be counted: Engineering Studies 360M, 377 (Topic: Experiments in Materials Science and Engineering), Materials Science and Engineering 360M. Four-and-one-half laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Chemistry 301, Math 408C, 408D and 427J, and Physics 303K and 303L. For students in majors that offer an introductory materials science and engineering course, it is advised to take it prior to taking this course.",
+      "restrictions": null,
+      "crossListings": [
+        "E S 360M"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "materials-science-engineering-aerospace-engineering-majors-minor",
+        "materials-science-engineering-biomedical-engineering-majors-minor",
+        "materials-science-engineering-chemical-engineering-majors-minor",
+        "materials-science-engineering-chemistry-majors-minor",
+        "materials-science-engineering-electrical-computer-engineering-majors-minor",
+        "materials-science-engineering-mechanical-engineering-majors-minor",
+        "materials-science-engineering-physics-majors-minor"
+      ]
+    },
+    {
+      "code": "MSE 386P",
+      "codes": [
+        "MSE 386P"
+      ],
+      "prefix": "MSE",
+      "number": "386P",
+      "title": "Topics in Materials Science: Fundamentals",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 386P": 3
+      },
+      "level": "doctoral",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Introduction to Phase Transformations",
+          "description": "Basics of crystal structures and phase diagrams; diffusion; solidification; solid-state phase transformations. Mechanical Engineering 386P (Topic 1) and Materials Science and Engineering 386P (Topic 1) may not both be counted. Same as: M E 386P.1"
+        },
+        {
+          "number": 2,
+          "title": "Mechanical Behavior of Materials",
+          "description": "Elastic deformation; viscoelasticity; yielding, plastic flow, plastic instability; strengthening mechanisms; fracture, fatigue, creep; significance of mechanical properties tests. Microstructural mechanisms and macroscopic behavior of metals, polymers, ceramics, and composites. Mechanical Engineering 386P (Topic 2) and Materials Science and Engineering 386P (Topic 2) may not both be counted. Same as: M E 386P.2"
+        },
+        {
+          "number": 3,
+          "title": "Introduction to Thermodynamics of Materials",
+          "description": "Thermodynamic properties; reactions and chemical equilibrium in gases; solutions, phase equilibria, phase diagrams, reaction equilibria; surfaces and interfaces; point defects in crystals. Mechanical Engineering 386P (Topic 3) and Materials Science and Engineering 386P (Topic 3) may not both be counted. Same as: M E 386P.3"
+        },
+        {
+          "number": 4,
+          "title": "Introduction to Solid-State Properties of Materials",
+          "description": "Introduction to the electronic, magnetic, and optical properties of materials. Solid-state properties of metals, semiconductors, and ceramics; fundamental concepts needed for the description of these properties, using an introductory-level description of the electronic structure of solids. Only one of the following may be counted: Electrical Engineering 396V (Topic 5), Electrical and Computer Engineering 396V (Topic 5), Mechanical Engineering 386P (Topic 4), Materials Science and Engineering 386P (Topic 4). Same as: ECE 396V.5, M E 386P.4 Additional prerequisite: Graduate standing and consent of instructor."
+        },
+        {
+          "number": 5,
+          "title": "Structure of Materials",
+          "description": "Essential crystallography of lattices and structures; symmetry; elements of diffraction and reciprocal lattices; point, line, and surface defects in crystals; crystalline interfaces; noncrystalline materials; polymers; glasses. Mechanical Engineering 386P (Topic 5) and Materials Science and Engineering 386P (Topic 5) may not both be counted. Same as: M E 386P.5"
+        }
+      ],
+      "prerequisites": "Graduate standing and consent of instructor; additional prerequisites may vary with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 386P.1",
+      "codes": [
+        "MSE 386P.1"
+      ],
+      "prefix": "MSE",
+      "number": "386P.1",
+      "title": "Introduction to Phase Transformations",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 386P.1": 3
+      },
+      "level": "doctoral",
+      "description": "Basics of crystal structures and phase diagrams; diffusion; solidification; solid-state phase transformations. Mechanical Engineering 386P (Topic 1) and Materials Science and Engineering 386P (Topic 1) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [
+        "M E 386P.1"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 386P.2",
+      "codes": [
+        "MSE 386P.2"
+      ],
+      "prefix": "MSE",
+      "number": "386P.2",
+      "title": "Mechanical Behavior of Materials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 386P.2": 3
+      },
+      "level": "doctoral",
+      "description": "Elastic deformation; viscoelasticity; yielding, plastic flow, plastic instability; strengthening mechanisms; fracture, fatigue, creep; significance of mechanical properties tests. Microstructural mechanisms and macroscopic behavior of metals, polymers, ceramics, and composites. Mechanical Engineering 386P (Topic 2) and Materials Science and Engineering 386P (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [
+        "M E 386P.2"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 386P.3",
+      "codes": [
+        "MSE 386P.3"
+      ],
+      "prefix": "MSE",
+      "number": "386P.3",
+      "title": "Introduction to Thermodynamics of Materials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 386P.3": 3
+      },
+      "level": "doctoral",
+      "description": "Thermodynamic properties; reactions and chemical equilibrium in gases; solutions, phase equilibria, phase diagrams, reaction equilibria; surfaces and interfaces; point defects in crystals. Mechanical Engineering 386P (Topic 3) and Materials Science and Engineering 386P (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [
+        "M E 386P.3"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 386P.4",
+      "codes": [
+        "MSE 386P.4"
+      ],
+      "prefix": "MSE",
+      "number": "386P.4",
+      "title": "Introduction to Solid-State Properties of Materials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 386P.4": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction to the electronic, magnetic, and optical properties of materials. Solid-state properties of metals, semiconductors, and ceramics; fundamental concepts needed for the description of these properties, using an introductory-level description of the electronic structure of solids. Only one of the following may be counted: Electrical Engineering 396V (Topic 5), Electrical and Computer Engineering 396V (Topic 5), Mechanical Engineering 386P (Topic 4), Materials Science and Engineering 386P (Topic 4).",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [
+        "ECE 396V.5",
+        "M E 386P.4"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 386P.5",
+      "codes": [
+        "MSE 386P.5"
+      ],
+      "prefix": "MSE",
+      "number": "386P.5",
+      "title": "Structure of Materials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 386P.5": 3
+      },
+      "level": "doctoral",
+      "description": "Essential crystallography of lattices and structures; symmetry; elements of diffraction and reciprocal lattices; point, line, and surface defects in crystals; crystalline interfaces; noncrystalline materials; polymers; glasses. Mechanical Engineering 386P (Topic 5) and Materials Science and Engineering 386P (Topic 5) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [
+        "M E 386P.5"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 389",
+      "codes": [
+        "MSE 389"
+      ],
+      "prefix": "MSE",
+      "number": "389",
+      "title": "Topics in Materials Science and Engineering",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 389": 3
+      },
+      "level": "doctoral",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor; additional prerequisites may vary with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 397",
+      "codes": [
+        "MSE 397"
+      ],
+      "prefix": "MSE",
+      "number": "397",
+      "title": "Graduate Seminar",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 397": 3
+      },
+      "level": "doctoral",
+      "description": "Presentation of research topics by invited speakers, faculty, and students. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 197R",
+      "codes": [
+        "MSE 197R",
+        "MSE 297R",
+        "MSE 397R"
+      ],
+      "prefix": "MSE",
+      "number": "197R",
+      "title": "Research",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 197R": 1,
+        "MSE 297R": 2,
+        "MSE 397R": 3
+      },
+      "level": "graduate",
+      "description": "Individual research.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 698",
+      "codes": [
+        "MSE 698"
+      ],
+      "prefix": "MSE",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 698": 6
+      },
+      "level": "Master's",
+      "description": "The equivalent of three lecture hours a week for two semesters.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in materials science and engineering and consent of the graduate adviser; for 698B, Materials Science and Engineering 698A.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 398R",
+      "codes": [
+        "MSE 398R"
+      ],
+      "prefix": "MSE",
+      "number": "398R",
+      "title": "Master's Report",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 398R": 3
+      },
+      "level": "Master's",
+      "description": "Preparation of a report to fulfill the requirement for the master's degree under the report option. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing in materials science and engineering and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MSE 399W",
+      "codes": [
+        "MSE 399W",
+        "MSE 699W",
+        "MSE 999W"
+      ],
+      "prefix": "MSE",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MSE 399W": 3,
+        "MSE 699W": 6,
+        "MSE 999W": 9
+      },
+      "level": "doctoral",
+      "description": "Research leading to the Doctor of Philosophy in materials science and engineering.",
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Materials Science and Engineering",
+      "departmentSlug": "mse",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mse/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

@@ -1,0 +1,1118 @@
+{
+  "slug": "geosciences-teaching-bsgs",
+  "name": "Geosciences, Teaching (BSGS)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/geosciences-teaching-bsgs/",
+  "totalHours": 126,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": 30,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Professional Development Sequence (a grade of at least C- is required for the hours below)",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "EDC 651S",
+                  "title": "Topics in Secondary School Teaching Practicum",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 365C",
+                  "title": "Knowing and Learning in Math and Science",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "UTS 350",
+                      "title": "Knowing and Learning in Math and Science",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 365D",
+                  "title": "Classroom Interactions",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "UTS 355",
+                      "title": "Classroom Interactions",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 365E",
+                  "title": "Project-Based Instruction",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "UTS 360",
+                      "title": "Project-Based Instruction",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "UTS 101",
+                  "title": "Secondary Teacher Education Preparation: Step 1",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "UTS 110",
+                  "title": "Secondary Teacher Education Preparation: STEP 2",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "UTS 170",
+                  "title": "Student Teaching Seminar",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Supporting Courses (a grade of at least C- is required for the hours below)",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "BIO 337.2",
+                      "title": "Research Methods: UTeach (Topic 2: Research Methods: UTeach)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BIO X37.2"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 368.1",
+                      "title": "Research Methods: UTeach (Topic 1: Research Methods: UTeach)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 341.7",
+                      "title": "Research Methods: UTeach (Topic 7: Research Methods: UTeach)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "HIS 329U",
+                  "title": "Perspectives on Science and Mathematics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "PHL 329U",
+                      "title": "Perspectives on Science and Mathematics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "EDP 350G",
+                          "title": "Adolescent Development (required for middle grades certification)",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PSY 301",
+                          "title": "Introduction to Psychology (required for middle grades certification)",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PSY 304",
+                          "title": "Introduction to Child Psychology (required for middle grades certification)",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 339E",
+                  "title": "Secondary School Literacy across the Disciplines (required for middle grades certification)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Major",
+          "subtotal": 45,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "M 408L",
+                      "title": "Integral Calculus",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Composite certification",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "BIO 311C",
+                  "title": "Introductory Biology I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11C"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311D",
+                  "title": "Introductory Biology II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11D"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301",
+                  "title": "Principles of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302",
+                  "title": "Principles of Chemistry II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 303K",
+                          "title": "Engineering Physics I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 105M",
+                          "title": "Laboratory For Physics 302K, 303K, and 317K",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 303L",
+                          "title": "Engineering Physics II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 105N",
+                          "title": "Laboratory For Physics 302L, 303L, and 317L",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Enough additional approved coursework in biology, chemistry, or physics to provide the required 12 semester hours in a second field",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "AST 303",
+                      "title": "Introduction to Astronomy with Celestial Observations",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "AST 307",
+                      "title": "Introductory Astronomy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "AST 367M",
+                      "title": "Physical Science: Methods of Astronomy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 307",
+                  "title": "Introduction to Oceanography",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 303",
+                  "title": "Introduction to Geology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "OR",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 401",
+                  "title": "Physical Geology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 405",
+                  "title": "Life through Time",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 416E",
+                  "title": "Solid Earth Processes",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 416S",
+                  "title": "Earth and Planetary Processes Through Time",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 420K",
+                  "title": "Introduction to Field and Stratigraphic Methods",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Enough upper-division coursework to total at least 28 semester hours in geological sciences",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree",
+          "subtotal": 9,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 9,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Geosciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 126
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "GEO 401"
+                ],
+                "title": "Physical Geology",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "UTS 101"
+                ],
+                "title": "Secondary Teacher Education Preparation: Step 1",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "GEO 405"
+                ],
+                "title": "Life through Time",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 311C"
+                ],
+                "title": "Introductory Biology I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 302"
+                ],
+                "title": "Principles of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "UTS 110"
+                ],
+                "title": "Secondary Teacher Education Preparation: STEP 2",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "GEO 416E"
+                ],
+                "title": "Solid Earth Processes",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GEO 416S"
+                ],
+                "title": "Earth and Planetary Processes Through Time",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 311D"
+                ],
+                "title": "Introductory Biology II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Science elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "GEO 420K"
+                ],
+                "title": "Introduction to Field and Stratigraphic Methods",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HIS 329U",
+                  "PHL 329U"
+                ],
+                "title": "Perspectives on Science and Mathematics or Perspectives on Science and Mathematics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 365C",
+                  "UTS 350"
+                ],
+                "title": "Knowing and Learning in Math and Science or Knowing and Learning in Math and Science",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division GEO course",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "PHY 303L"
+                ],
+                "title": "Engineering Physics II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105N"
+                ],
+                "title": "Laboratory For Physics 302L, 303L, and 317L",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 365D",
+                  "UTS 355"
+                ],
+                "title": "Classroom Interactions or Classroom Interactions",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "BIO 337.2"
+                    ],
+                    "title": "Research Methods: UTeach"
+                  },
+                  {
+                    "codes": [
+                      "CH 368.1"
+                    ],
+                    "title": "Research Methods: UTeach"
+                  },
+                  {
+                    "codes": [
+                      "PHY 341.7"
+                    ],
+                    "title": "Research Methods: UTeach"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division GEO course",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "EDC 365E",
+                  "UTS 360"
+                ],
+                "title": "Project-Based Instruction or Project-Based Instruction",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303K"
+                ],
+                "title": "Engineering Physics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105M"
+                ],
+                "title": "Laboratory For Physics 302K, 303K, and 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division GEO course",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "MNS 307"
+                ],
+                "title": "Introduction to Oceanography",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "AST 303"
+                    ],
+                    "title": "Introduction to Astronomy with Celestial Observations"
+                  },
+                  {
+                    "codes": [
+                      "AST 307"
+                    ],
+                    "title": "Introductory Astronomy"
+                  },
+                  {
+                    "codes": [
+                      "AST 367M"
+                    ],
+                    "title": "Physical Science: Methods of Astronomy"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division Science elective",
+                "hours": 7,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 7,
+            "items": [
+              {
+                "codes": [
+                  "EDC 651S"
+                ],
+                "title": "Topics in Secondary School Teaching Practicum ( any topic )",
+                "hours": 6,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "UTS 170"
+                ],
+                "title": "Student Teaching Seminar",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 126
+  },
+  "policies": [
+    "At least 12 hours in geological sciences must be completed in residence.",
+    "This program is designed to fulfill the course requirements for composite science teacher certification for middle school or secondary with geological sciences as the primary teaching field.",
+    "Students must meet the following requirements to graduate and be recommended for certification.",
+    "University grade point average of at least 2.50",
+    "Earned a grade of at least C- in each of the professional development courses and supporting courses as well as all coursework required for the geological sciences degree.",
+    "Successful passing of final teaching portfolio review, conducted by the UTeach-Natural Sciences program. Information about the portfolio review and additional certification requirements is available from the UTeach-Natural Sciences academic advisor.",
+    "Composite certification requires 24 semester hours of coursework in the primary field, 12 hours in a second field, and six hours each in two additional fields.",
+    "Students must adhere to the current certification requirements, even if they differ from those listed in the University catalog.",
+    "A course in one prescribed work area may not also be used to fulfill the requirements of another prescribed work or major requirement.",
+    "A grade point average of at least 2.00 is required in geological sciences courses counted toward the major requirement.",
+    "Algebra courses at the level of Mathematics 301 or the equivalent may not be counted toward the total number of hours for the degree.",
+    "Course Grades: A grade of at least C- is required in each course used to fulfill any of the requirements for the degree. The official grade in a course is the last one made; however, if a student repeats a course and has two or more grades, all grades and all semester hours are used to calculate the University grade point average and to determine the student’s scholastic eligibility to remain in the University and the student's academic standing in the Jackson School of Geosciences.",
+    "Individual degree(s) or degree options may contain course residency requirements in addition to University requirements . BSGS majors must complete at least 36 semester hours of upper-division coursework in residence at the University."
+  ],
+  "reviewCount": 21,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSGS",
+      "title": "Bachelor of Science in Geosciences",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Geosciences",
+  "option": "Teaching",
+  "honors": false,
+  "college": "Jackson School of Geosciences",
+  "department": "Department of Earth and Planetary Sciences",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "GEO",
+  "deptLong": "Geological Sciences",
+  "deptSource": "courses",
+  "courseCodes": [
+    "AST 303",
+    "AST 307",
+    "AST 367M",
+    "BIO 311C",
+    "BIO 311D",
+    "BIO 337.2",
+    "CH 301",
+    "CH 302",
+    "CH 368.1",
+    "EDC 339E",
+    "EDC 365C",
+    "EDC 365D",
+    "EDC 365E",
+    "EDC 651S",
+    "EDP 350G",
+    "GEO 303",
+    "GEO 401",
+    "GEO 405",
+    "GEO 416E",
+    "GEO 416S",
+    "GEO 420K",
+    "HIS 329U",
+    "M 408C",
+    "M 408L",
+    "MNS 307",
+    "PHL 329U",
+    "PHY 105M",
+    "PHY 105N",
+    "PHY 303K",
+    "PHY 303L",
+    "PHY 341.7",
+    "PSY 301",
+    "PSY 304",
+    "UTS 101",
+    "UTS 110",
+    "UTS 170",
+    "UTS 350",
+    "UTS 355",
+    "UTS 360"
+  ],
+  "unknownCourseCodes": []
+}

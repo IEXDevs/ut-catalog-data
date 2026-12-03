@@ -1,0 +1,116 @@
+{
+  "slug": "liberal-arts-sanskrit-minor",
+  "name": "Sanskrit Minor",
+  "kind": "minor",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Sanskrit Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SAN 506",
+                  "title": "First-Year Sanskrit I",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SAN 507",
+                  "title": "First-Year Sanskrit II",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SAN 312K",
+                  "title": "Second-Year Sanskrit I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SAN 312L",
+                  "title": "Second-Year Sanskrit II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Three semester credit hours upper-division Sanskrit",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 19
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 2,
+  "suggestedArrangement": null,
+  "archiveEdition": "2025-26",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Sanskrit",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "SAN",
+  "deptLong": "Sanskrit",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "SAN 312K",
+    "SAN 312L",
+    "SAN 506",
+    "SAN 507"
+  ],
+  "unknownCourseCodes": []
+}

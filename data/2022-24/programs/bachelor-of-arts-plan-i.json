@@ -1,0 +1,914 @@
+{
+  "slug": "bachelor-of-arts-plan-i",
+  "name": "Bachelor of Arts, Plan I",
+  "kind": "degree",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/",
+  "format": "prose",
+  "description": "The requirements for the Bachelor of Arts under Plan I are designed to give each student flexibility in the selection of courses to meet individual needs.",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": null,
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": 1,
+                  "text": "Writing: three flagged courses beyond Rhetoric and Writing 306 or its equivalent",
+                  "codes": [
+                    "RHE 306"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 2,
+                  "text": "Quantitative Reasoning: one flagged course",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 3,
+                  "text": "Global Cultures: one flagged course",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 4,
+                  "text": "Cultural Diversity in the United States: one flagged course",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 5,
+                  "text": "Ethics: one flagged course",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 6,
+                  "text": "Independent Inquiry: one flagged course",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Prescribed Work",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ASL 311D",
+                  "title": "American Sign Language III: Intermediate",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARA 611C",
+                  "title": "Intensive Arabic II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BEN 312L",
+                  "title": "Second-Year Bengali II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHI 612",
+                  "title": "Accelerated Second-Year Chinese",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHI 312L",
+                  "title": "Second-Year Chinese II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CZ 611C",
+                  "title": "Intensive Czech II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CZ 412L",
+                  "title": "Second-Year Czech II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "DAN 612",
+                  "title": "Accelerated Second-Year Danish",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "DCH 612",
+                  "title": "Accelerated Second-Year Dutch",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FR 611C",
+                  "title": "Intermediate French",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FR 412K",
+                  "title": "Intermediate French I",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GER 612",
+                  "title": "Accelerated Second-Year German: Readings in Modern German",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 312K",
+                  "title": "Intermediate Greek II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 312L",
+                  "title": "Intermediate Greek II: Biblical Greek",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 610C",
+                  "title": "Intermediate Modern Greek",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 310K",
+                  "title": "Second-Year Modern Greek II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HEB 612C",
+                  "title": "Intensive Biblical Hebrew II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HEB 611C",
+                  "title": "Intensive Hebrew II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HIN 312L",
+                  "title": "Second-Year Hindi II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HIN 612",
+                  "title": "Accelerated Second-Year Hindi",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ITL 611C",
+                  "title": "Intermediate Italian",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "JPN 611D",
+                  "title": "Intermediate Japanese",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KOR 312L",
+                  "title": "Second-Year Korean II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "LAL 611C",
+                  "title": "Intensive Indigenous Language of Latin America II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "LAT 511K",
+                  "title": "Accelerated Intermediate Latin",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAL 312L",
+                  "title": "Second-Year Malayalam II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "NOR 612",
+                  "title": "Accelerated Second-Year Norwegian",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PRS 611C",
+                  "title": "Intensive Persian II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PRS 612C",
+                  "title": "Intensive Persian for Heritage Speakers",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "POL 611C",
+                  "title": "Intensive Polish II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "POL 312L",
+                  "title": "Second-Year Polish II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "POR 611D",
+                  "title": "Second-Year Portuguese",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "RUS 611C",
+                  "title": "Intensive Russian II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "RUS 412K",
+                  "title": "Second-Year Russian I",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SAN 312L",
+                  "title": "Second-Year Sanskrit II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "S C 312L",
+                  "title": "Second-Year Bosnian/Croatian/Serbian II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SAL 312L",
+                  "title": "Second-Year South Asian Languages II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SEL 611C",
+                  "title": "Intensive Slavic and Eurasian Languages II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SEL 312L",
+                  "title": "Second-Year Slavic and Eurasian Languages II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SPN 311",
+                  "title": "Intermediate Spanish",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SPN 611D",
+                  "title": "Second-Year Spanish",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SPN 311J",
+                  "title": "Intermediate Spanish for Heritage Learners",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SWA 611C",
+                  "title": "Intensive Swahili II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SWE 612",
+                  "title": "Accelerated Second-Year Swedish",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "TAM 312L",
+                  "title": "Second-Year Tamil II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "TEL 312L",
+                  "title": "Second-Year Telugu II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "TUR 611C",
+                  "title": "Intensive Turkish II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "URD 312L",
+                  "title": "Second-Year Urdu II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "UKR 312L",
+                  "title": "Second-Year Ukrainian II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "YID 612",
+                  "title": "Accelerated Second-Year Yiddish",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "YOR 611C",
+                  "title": "Intermediate Yoruba",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Prescribed Work",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": 1,
+                  "text": "Writing and Literature: English 316L, 316M, or 316N and two courses beyond Rhetoric and Writing 306 or the equivalent that carry a writing flag. One of these courses must be upper-division. Courses that carry a writing flag are identified in the Course Schedule. They may be used simultaneously to fulfill other requirements, unless otherwise specified.",
+                  "codes": [
+                    "E 316L",
+                    "E 316M",
+                    "E 316N",
+                    "RHE 306"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 2,
+                  "text": "Foreign language: Proficiency in a language other than English is required. The study of a second language contributes in an important way to a broad education for today's students, who live in a world where the overwhelming majority of people do not speak or read English and where much of the knowledge that is disseminated may never appear in English. Knowledge of a second language is important for an appreciation of the culture of the people using that language, and it also helps students to understand the structure and complexities of their own native language. Students with sufficient preparation may be able to use the second language for study in their chosen discipline. An intermediate level of competency as determined by the completion of any one of the following options: a. Certified proficiency on a placement or credit-by-exam test. b. Students with previous experience in the language they plan to use to meet the language requirement must take a language placement test. A student may not select for credit a language course below this placement level without departmental permission. c. A passing grade in a language course listed below: d. Students who wish to meet the requirement with proficiency in a language not listed in the table above should contact the Texas Language Center.",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 3,
+                  "text": "Social science: three semester credit hours in a social science field, in addition to the course taken to satisfy the Social and Behavioral Science requirement of the Core Curriculum. Courses that are approved to count toward any core curriculum area other than social and behavioral sciences may not be counted toward this requirement. A list of approved courses is available each semester in the Student Division on the College of Liberal Arts website.",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 4,
+                  "text": "Mathematics: Three semester hours in mathematics, excluding Mathematics 301, 316K, and 316L. Some courses that fulfill this requirement may also be counted toward the mathematics requirement of the core curriculum.",
+                  "codes": [
+                    "M 301",
+                    "M 316K",
+                    "M 316L"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 5,
+                  "text": "Cultural expression, human experience, and thought: Three semester hours chosen from a list of approved courses. The course(s) must be in a field of study taught in the College of Liberal Arts. A course counted toward any requirement of the core curriculum may not also be counted toward this requirement A list of approved courses is available each semester in the Student Division and on the College of Liberal Arts website.",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Minors",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": 1,
+                  "text": "A minor offered by a department or center",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 2,
+                  "text": "A Liberal Arts multi-disciplinary minor in the Social and Behavioral Sciences",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 3,
+                  "text": "A Liberal Arts multi-disciplinary minor in Cultural Expression, Human Experience, and Thought",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 15,
+  "suggestedArrangement": null,
+  "archiveEdition": "2023-24",
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BA",
+      "title": "Bachelor of Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Bachelor of Arts",
+  "option": "Plan I",
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "GK",
+  "deptLong": "Greek",
+  "deptSource": "courses",
+  "degreesSource": "page-title",
+  "courseCodes": [
+    "ARA 611C",
+    "ASL 311D",
+    "BEN 312L",
+    "CHI 312L",
+    "CHI 612",
+    "CZ 412L",
+    "CZ 611C",
+    "DAN 612",
+    "DCH 612",
+    "E 316L",
+    "E 316M",
+    "E 316N",
+    "FR 412K",
+    "FR 611C",
+    "GER 612",
+    "GK 310K",
+    "GK 312K",
+    "GK 312L",
+    "GK 610C",
+    "HEB 611C",
+    "HEB 612C",
+    "HIN 312L",
+    "HIN 612",
+    "ITL 611C",
+    "JPN 611D",
+    "KOR 312L",
+    "LAL 611C",
+    "LAT 511K",
+    "M 301",
+    "M 316K",
+    "M 316L",
+    "MAL 312L",
+    "NOR 612",
+    "POL 312L",
+    "POL 611C",
+    "POR 611D",
+    "PRS 611C",
+    "PRS 612C",
+    "RHE 306",
+    "RUS 412K",
+    "RUS 611C",
+    "S C 312L",
+    "SAL 312L",
+    "SAN 312L",
+    "SEL 312L",
+    "SEL 611C",
+    "SPN 311",
+    "SPN 311J",
+    "SPN 611D",
+    "SWA 611C",
+    "SWE 612",
+    "TAM 312L",
+    "TEL 312L",
+    "TUR 611C",
+    "UKR 312L",
+    "URD 312L",
+    "YID 612",
+    "YOR 611C"
+  ],
+  "unknownCourseCodes": []
+}

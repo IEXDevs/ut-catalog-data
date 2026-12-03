@@ -1,0 +1,500 @@
+{
+  "slug": "mfg",
+  "prefix": "MFG",
+  "name": "Manufacturing Systems Engineering",
+  "file": "mfg.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+  "courseCount": 12,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "MFG 197",
+      "codes": [
+        "MFG 197",
+        "MFG 397",
+        "MFG 597",
+        "MFG 697"
+      ],
+      "prefix": "MFG",
+      "number": "197",
+      "title": "Research Problems",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "text": "1,3,5,6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 197": 1,
+        "MFG 397": 3,
+        "MFG 597": 5,
+        "MFG 697": 6
+      },
+      "level": "graduate",
+      "description": "Problem selected by the student with approval of the graduate adviser. For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing in manufacturing systems engineering and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 397K",
+      "codes": [
+        "MFG 397K"
+      ],
+      "prefix": "MFG",
+      "number": "397K",
+      "title": "Topics in Advanced Manufacturing Systems Engineering",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 397K": 3
+      },
+      "level": "Master's",
+      "description": "Selection of topics based on needs of an adequate number of students. The equivalent of three class hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Advanced Packaging Materials",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Signal Integrity in High-Speed Digital Systems",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Thermal Management in Packaging",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing in manufacturing systems engineering and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 397K.1",
+      "codes": [
+        "MFG 397K.1"
+      ],
+      "prefix": "MFG",
+      "number": "397K.1",
+      "title": "Advanced Packaging Materials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 397K.1": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 397K.2",
+      "codes": [
+        "MFG 397K.2"
+      ],
+      "prefix": "MFG",
+      "number": "397K.2",
+      "title": "Signal Integrity in High-Speed Digital Systems",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 397K.2": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 397K.3",
+      "codes": [
+        "MFG 397K.3"
+      ],
+      "prefix": "MFG",
+      "number": "397K.3",
+      "title": "Thermal Management in Packaging",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 397K.3": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 397M",
+      "codes": [
+        "MFG 397M"
+      ],
+      "prefix": "MFG",
+      "number": "397M",
+      "title": "Graduate Research Internship",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 397M": 3
+      },
+      "level": "Master's",
+      "description": "Research associated with enrollment in the Graduate Research Internship Program (GRIP).",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor and the dean of the Cockrell School of Engineering.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 197S",
+      "codes": [
+        "MFG 197S"
+      ],
+      "prefix": "MFG",
+      "number": "197S",
+      "title": "Topics in Technical Communication: Graduate Seminar",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 197S": 1
+      },
+      "level": "Master's",
+      "description": "The master's degree program in manufacturing systems engineering includes three semester hours in this course. Practice and application of technical communication skills in engineering. The equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Graduate Seminar in Technical Communication I",
+          "description": "Offered in the fall semester only."
+        },
+        {
+          "number": 2,
+          "title": "Graduate Seminar in Technical Communication II",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Individual Instruction in Technical Communication",
+          "description": "Additional prerequisite: Credit or registration for Manufacturing Systems Engineering 197S (Topic 1) and 197S (Topic 2)."
+        }
+      ],
+      "prerequisites": "Graduate standing and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 197S.1",
+      "codes": [
+        "MFG 197S.1"
+      ],
+      "prefix": "MFG",
+      "number": "197S.1",
+      "title": "Graduate Seminar in Technical Communication I",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 197S.1": 1
+      },
+      "level": "Master's",
+      "description": "Offered in the fall semester only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 197S.2",
+      "codes": [
+        "MFG 197S.2"
+      ],
+      "prefix": "MFG",
+      "number": "197S.2",
+      "title": "Graduate Seminar in Technical Communication II",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 197S.2": 1
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 197S.3",
+      "codes": [
+        "MFG 197S.3"
+      ],
+      "prefix": "MFG",
+      "number": "197S.3",
+      "title": "Individual Instruction in Technical Communication",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 197S.3": 1
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Credit or registration for Manufacturing Systems Engineering 197S (Topic 1) and 197S (Topic 2).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 698",
+      "codes": [
+        "MFG 698"
+      ],
+      "prefix": "MFG",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 698": 6
+      },
+      "level": "Master's",
+      "description": "The equivalent of three lecture hours a week for two semesters.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in manufacturing systems engineering and consent of the graduate adviser; for 698B, Manufacturing Systems Engineering 698A.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MFG 398R",
+      "codes": [
+        "MFG 398R"
+      ],
+      "prefix": "MFG",
+      "number": "398R",
+      "title": "Master's Report",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MFG 398R": 3
+      },
+      "level": "Master's",
+      "description": "Preparation of a report to fulfill the requirement for the master's degree under the report option. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing in manufacturing systems engineering and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Manufacturing Systems Engineering",
+      "departmentSlug": "mfg",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mfg/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

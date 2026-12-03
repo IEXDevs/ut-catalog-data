@@ -1,0 +1,756 @@
+{
+  "slug": "theatre-education-bfa",
+  "name": "Theatre Education (BFA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/theatre-education-bfa/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 105,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Theatre and Dance (May also be counted toward Core Curriculum.)",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "T D 311C",
+                  "title": "Performance as Public Practice",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 313C",
+                  "title": "Acting I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 314M",
+                  "title": "Technical Theatre",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 314Q",
+                  "title": "Production Shop",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 317C",
+                  "title": "Theatre History through the Eighteenth Century",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 317D",
+                  "title": "Theatre History since the Eighteenth Century",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Theatre Education",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Acting and Directing:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 313D",
+                  "title": "Acting II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 316D",
+                  "title": "Directing I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 323D",
+                  "title": "Directing II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Design and Technical Production:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Two of the following areas-costume, lighting, and scenery",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "T D 324",
+                      "title": "Design and Technology for Performance",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "T D 354T",
+                      "title": "Topics in Design and Technology (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Theatre Education",
+                      "hours": null,
+                      "courses": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 326C",
+                  "title": "Theatre Studies: Creative Drama",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 326D",
+                  "title": "Theatre Studies: Theatre for Young Audiences",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 326F",
+                  "title": "Creative Drama II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 326Q",
+                  "title": "Directing Project in Theatre Studies",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 326E",
+                  "title": "Theatre Studies: Directing the Young Performer",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division theatre and dance",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved electives",
+                  "hours": 24,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Professional Development in Education",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 27,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [],
+                      "note": "Teacher Certification"
+                    },
+                    {
+                      "kind": "note",
+                      "text": "UTeach-Fine Arts Professional Development Sequence",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [],
+                      "note": "No Teacher Certification"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Free electives",
+                      "hours": null,
+                      "courses": [],
+                      "note": "Additional coursework to reach total hours required."
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 15,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 15,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language - Fine Arts (Note: this requirement may already be fulfilled by high school coursework)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Fine Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 314M"
+                ],
+                "title": "Technical Theatre",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 313C"
+                ],
+                "title": "Acting I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 311C"
+                ],
+                "title": "Performance as Public Practice",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 314Q"
+                ],
+                "title": "Production Shop",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 313D"
+                ],
+                "title": "Acting II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PSY 301"
+                ],
+                "title": "Introduction to Psychology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Mathematics (020)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 317C"
+                ],
+                "title": "Theatre History through the Eighteenth Century",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 354T"
+                ],
+                "title": "Topics in Design and Technology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "T D 317D"
+                ],
+                "title": "Theatre History since the Eighteenth Century",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division T D",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 6,
+            "items": [
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 316D"
+                ],
+                "title": "Directing I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 326C"
+                ],
+                "title": "Theatre Studies: Creative Drama",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 326D"
+                ],
+                "title": "Theatre Studies: Theatre for Young Audiences",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 354T"
+                ],
+                "title": "Topics in Design and Technology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "SED 322C"
+                ],
+                "title": "Individual Differences",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 323D"
+                ],
+                "title": "Directing II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 326F"
+                ],
+                "title": "Creative Drama II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division T D",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "EDC 370S"
+                ],
+                "title": "Topics in Secondary School Subjects",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "PSY 304"
+                    ],
+                    "title": "Introduction to Child Psychology"
+                  },
+                  {
+                    "codes": [
+                      "PSY 309"
+                    ],
+                    "title": "Personality"
+                  },
+                  {
+                    "codes": [
+                      "EDP 350G"
+                    ],
+                    "title": "Adolescent Development"
+                  },
+                  {
+                    "codes": [
+                      "HDF 313"
+                    ],
+                    "title": "Child Development"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "options": [
+                  {
+                    "codes": [
+                      "HDF 113L"
+                    ],
+                    "title": "Child Development Laboratory"
+                  }
+                ],
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 626E"
+                ],
+                "title": "Theatre Studies: Directing the Young Performer",
+                "hours": 6,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 331S"
+                ],
+                "title": "School Organization and Classroom Management in Secondary Schools",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 332S"
+                ],
+                "title": "Designs for Instruction",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "T D 326Q"
+                ],
+                "title": "Directing Project in Theatre Studies",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 951W"
+                ],
+                "title": "Topics in All Level Teaching Practicum",
+                "hours": 9,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [],
+  "reviewCount": 10,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BFA",
+      "title": "Bachelor of Fine Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Theatre Education",
+  "option": null,
+  "honors": false,
+  "college": "College of Fine Arts",
+  "department": "Department of Theatre and Dance",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "T D",
+  "deptLong": "Theatre and Dance",
+  "deptSource": "department",
+  "courseCodes": [
+    "T D 311C",
+    "T D 313C",
+    "T D 313D",
+    "T D 314M",
+    "T D 314Q",
+    "T D 316D",
+    "T D 317C",
+    "T D 317D",
+    "T D 323D",
+    "T D 324",
+    "T D 326C",
+    "T D 326D",
+    "T D 326E",
+    "T D 326F",
+    "T D 326Q",
+    "T D 354T"
+  ],
+  "unknownCourseCodes": []
+}

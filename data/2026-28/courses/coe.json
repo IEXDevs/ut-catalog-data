@@ -1,0 +1,1157 @@
+{
+  "slug": "coe",
+  "prefix": "COE",
+  "name": "Computational Engineering",
+  "file": "coe.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+  "courseCount": 26,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "COE 301",
+      "codes": [
+        "COE 301"
+      ],
+      "prefix": "COE",
+      "number": "301",
+      "title": "Introduction to Computer Programming",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 301": 3
+      },
+      "level": "lower",
+      "description": "Basic computer programming concepts applied to engineering computations. Development of structured solutions to engineering and mathematical problems and an understanding of coding practices. Programming in MATLAB and C++. Aerospace Engineering 301 and Computational Engineering 301 may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "aerospace-engineering-bsase",
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 311K",
+      "codes": [
+        "COE 311K"
+      ],
+      "prefix": "COE",
+      "number": "311K",
+      "title": "Engineering Computation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 311K": 3
+      },
+      "level": "lower",
+      "description": "Fundamental numerical methods and software tools used in engineering computation. Subjects include linear systems of equations, matrix computations, nonlinear equations, least squares approximations, interpolation, numerical integration and numerical solution of differential equations. Only one of the following may be counted: Aerospace Engineering 211K, 311, Biomedical Engineering 313L, Computational Engineering 211K, 311K. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 301 (or 201) or Computational Engineering 301 with a grade of at least C-; and credit with a grade of at least C- or registration for Mathematics 427J or 427K.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "aerospace-engineering-bsase",
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 119",
+      "codes": [
+        "COE 119",
+        "COE 219",
+        "COE 319",
+        "COE 419",
+        "COE 519",
+        "COE 619",
+        "COE 719",
+        "COE 819",
+        "COE 919"
+      ],
+      "prefix": "COE",
+      "number": "119",
+      "title": "Topics in Computational Engineering",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 119": 1,
+        "COE 219": 2,
+        "COE 319": 3,
+        "COE 419": 4,
+        "COE 519": 5,
+        "COE 619": 6,
+        "COE 719": 7,
+        "COE 819": 8,
+        "COE 919": 9
+      },
+      "level": "lower",
+      "description": "For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 119S",
+      "codes": [
+        "COE 119S",
+        "COE 219S",
+        "COE 319S",
+        "COE 419S",
+        "COE 519S",
+        "COE 619S",
+        "COE 719S",
+        "COE 819S",
+        "COE 919S"
+      ],
+      "prefix": "COE",
+      "number": "119S",
+      "title": "Topics in Computational Engineering",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 119S": 1,
+        "COE 219S": 2,
+        "COE 319S": 3,
+        "COE 419S": 4,
+        "COE 519S": 5,
+        "COE 619S": 6,
+        "COE 719S": 7,
+        "COE 819S": 8,
+        "COE 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Aerospace Engineering and Engineering Mechanics. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 321K",
+      "codes": [
+        "COE 321K"
+      ],
+      "prefix": "COE",
+      "number": "321K",
+      "title": "Computational Methods for Structural Analysis",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 321K": 3
+      },
+      "level": "upper",
+      "description": "Matrix structural analysis of systems that can be idealized as being comprised of axial bar elements, beam elements, and frame elements. Notion of element-by-element assembly of the governing system of algebraic equations. A systematic introduction to (and use of) the fundamental idea of a weak statement of a boundary value problem, particularly as concerns the numerical treatment/approximation of such problems. Interpretation of the weak-statement in terms of the principle of virtual work. Galerkin's method as applied to structural analysis. An introduction to the classical Galerkin finite element method with application to structures and plane elasticity. Energy principles and their utility in solving problems in solid mechanics, as well as their connection to the finite element method. Aerospace Engineering 321K and Computational Engineering 321K may not both be counted. Three lecture hours a week for one semester, with discussion hours to be arranged.",
+      "topics": [],
+      "prerequisites": "Computational Engineering 311K (or Aerospace Engineering 211K or Computational Engineering 211K); and Engineering Mechanics 319 with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "aerospace-engineering-bsase",
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 322",
+      "codes": [
+        "COE 322"
+      ],
+      "prefix": "COE",
+      "number": "322",
+      "title": "Scientific Computation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 322": 3
+      },
+      "level": "upper",
+      "description": "Explores the basic tools needed for developing scientific computing software. These include advanced programming languages (e.g. C, C++, python), object oriented programming and data structures. Subjects may include abstract data types; creation, initialization, and destruction of objects; class hierarchies; polymorphism, inheritance and dynamic binding; generic programming using templates, linked lists, queues, stacks, trees and algorithms such as searching, sorting, and hashing. Computational Engineering 322 and Statistics and Data Sciences 322 may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 301 (or 201) or Computational Engineering 301 with a grade of at least C-.",
+      "restrictions": "Restricted to Computational Engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 129S",
+      "codes": [
+        "COE 129S",
+        "COE 229S",
+        "COE 329S",
+        "COE 429S",
+        "COE 529S",
+        "COE 629S",
+        "COE 729S",
+        "COE 829S",
+        "COE 929S"
+      ],
+      "prefix": "COE",
+      "number": "129S",
+      "title": "Topics in Computational Engineering",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 129S": 1,
+        "COE 229S": 2,
+        "COE 329S": 3,
+        "COE 429S": 4,
+        "COE 529S": 5,
+        "COE 629S": 6,
+        "COE 729S": 7,
+        "COE 829S": 8,
+        "COE 929S": 9
+      },
+      "level": "upper",
+      "description": "Used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office or the school's International Engineering Education Programs. Credit is recorded as assigned by the study abroad adviser in the Department of Aerospace Engineering and Engineering Mechanics. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 332",
+      "codes": [
+        "COE 332"
+      ],
+      "prefix": "COE",
+      "number": "332",
+      "title": "Software Engineering and Design",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 332": 3
+      },
+      "level": "upper",
+      "description": "Covers methods and tools for planning, designing, implementing, validating and maintaining large software systems. May include project work to build a software system as a team, using appropriate software engineering tools and techniques. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Computational Engineering 322 with a grade of at least C-.",
+      "restrictions": "Restricted to computational engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 347",
+      "codes": [
+        "COE 347"
+      ],
+      "prefix": "COE",
+      "number": "347",
+      "title": "Introduction to Computational Fluid Dynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 347": 3
+      },
+      "level": "upper",
+      "description": "Development and implementation of finite-difference schemes for numerical solution of subsonic, transonic, and supersonic flows. Emphasis on convection and diffusion equations of fluid dynamics. Evaluation of accuracy, stability, and efficiency. Only one of the following may be counted: Aerospace Engineering 347, Computational Engineering 347, Mechanical Engineering 369L. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Computational Engineering 311K (or Aerospace Engineering 211K or Computational Engineering 211K), and Aerospace Engineering 320 with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 352",
+      "codes": [
+        "COE 352"
+      ],
+      "prefix": "COE",
+      "number": "352",
+      "title": "Topics in Advanced Scientific Computations",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 352": 3
+      },
+      "level": "upper",
+      "description": "Topics in advanced numerical methods and scientific computation. Subject matter may vary. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Mathematics 427J or 427K, and Computational Engineering 322 (or Statistics and Data Sciences 322) with a grade of at least C- in each; and Computational Engineering 311K (or Computational Engineering 211K) with a grade of at least C-.",
+      "restrictions": "Restricted to computational engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 362",
+      "codes": [
+        "COE 362"
+      ],
+      "prefix": "COE",
+      "number": "362",
+      "title": "Engineering Probability and Statistics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 362": 3
+      },
+      "level": "upper",
+      "description": "Introduction to mathematical representations and computations to qualitatively and quantitatively describe data, compare data, ascribe distributions to apparent patterns and structure in data via inference methods. Describe and model discrete and continuous random variables. Aerospace Engineering 379L (Topic: Engr Probability and Stats) and Computational Engineering 362 may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Mathematics 408D, 408L, or 408M and Computational Engineering 311K with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 371",
+      "codes": [
+        "COE 371"
+      ],
+      "prefix": "COE",
+      "number": "371",
+      "title": "Applied Mathematics I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 371": 3
+      },
+      "level": "upper",
+      "description": "Subjects include real analysis of functions of one variable, linear operator theory, and ordinary differential equations. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing; Mathematics 427J, 427L, and either Mathematics 362K or Computational Engineering 362 with a grade of at least C- in each.",
+      "restrictions": "Restricted to computational engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 372",
+      "codes": [
+        "COE 372"
+      ],
+      "prefix": "COE",
+      "number": "372",
+      "title": "Applied Mathematics II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 372": 3
+      },
+      "level": "upper",
+      "description": "Subjects include elements of complex analysis, Fourier and Laplace transforms, partial differential equations, perturbation methods, analysis of functions of several variables. Three lecture hours per week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and Computational Engineering 371 with a grade of at least C-.",
+      "restrictions": "Restricted to computational engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 374",
+      "codes": [
+        "COE 374"
+      ],
+      "prefix": "COE",
+      "number": "374",
+      "title": "Senior Design Project",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 374": 3
+      },
+      "level": "upper",
+      "description": "Design projects from multiple engineering disciplines done with teams of students, using computational methods for analysis and experimental data for validation; ethics of design for safety and reliability; emphasis on written and oral reporting of engineering projects. Computational Engineering 374 and 374E may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Computational Engineering 352 with a grade of at least C-; Computational Engineering 321K or Computational Engineering 347 with a grade of at least C-; and upper-division standing.",
+      "restrictions": "Restricted to computational engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 374D",
+      "codes": [
+        "COE 374D"
+      ],
+      "prefix": "COE",
+      "number": "374D",
+      "title": "Computational Systems Senior Design I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 374D": 3
+      },
+      "level": "upper",
+      "description": "Introduction to computational systems engineering: the systems engineering process, requirements, design fundamentals, trade studies, cost and risk analyses, integration, technical reviews, case studies, and ethics. Produce written reports and oral presentations. Computational Engineering 374D and 379L (Topic: Senior Design I) may not both be counted Three lecture hours and four laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Computational Engineering 352 with a grade of at least C-; and Computational Engineering 321K or 347 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 374E",
+      "codes": [
+        "COE 374E"
+      ],
+      "prefix": "COE",
+      "number": "374E",
+      "title": "Computational Systems Senior Design II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 374E": 3
+      },
+      "level": "upper",
+      "description": "Produce design projects from multiple engineering disciplines done in teams, using computational methods for analysis and experimental data for validation; ethics of design for safety and reliability; and with emphasis on written and oral reporting of engineering projects. Computational Engineering 374 and 374E may not both be counted. Three lecture and four laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Computational Engineering 374D with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 679H",
+      "codes": [
+        "COE 679H"
+      ],
+      "prefix": "COE",
+      "number": "679H",
+      "title": "Undergraduate Honors Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 679H": 6
+      },
+      "level": "upper",
+      "description": "Research performed during two consecutive semesters under the supervision of an engineering faculty member; topics are selected jointly by the student and the faculty member with approval by the director of the Engineering Honors Program. Entails an oral presentation and a written thesis. Individual instruction for two semesters.",
+      "topics": [],
+      "prerequisites": "For 679HA, enrollment in the Engineering Honors Program; for 679HB, Computational Engineering 679HA and enrollment in the Engineering Honors Program.",
+      "restrictions": "Restricted to computational engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 179K",
+      "codes": [
+        "COE 179K",
+        "COE 279K",
+        "COE 379K"
+      ],
+      "prefix": "COE",
+      "number": "179K",
+      "title": "Research in Computational Engineering",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 179K": 1,
+        "COE 279K": 2,
+        "COE 379K": 3
+      },
+      "level": "upper",
+      "description": "Directed study or research in a selected area of computational engineering. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, a University grade point average of at least 3.00, selection of project, and consent of the faculty member directing project and the undergraduate adviser.",
+      "restrictions": "Restricted to computational engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 179L",
+      "codes": [
+        "COE 179L",
+        "COE 279L",
+        "COE 379L",
+        "COE 479L"
+      ],
+      "prefix": "COE",
+      "number": "179L",
+      "title": "Topics in Computational Engineering",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": null,
+        "text": "1-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 179L": 1,
+        "COE 279L": 2,
+        "COE 379L": 3,
+        "COE 479L": 4
+      },
+      "level": "upper",
+      "description": "Current topics in computational engineering. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Introduction to Machine Learning and Data Sciences",
+          "description": "Focus on algorithms, mathematics, implementations (on Scikit-learn), and real-life applications of machine learning and data sciences including machine learning algorithms such as supervised learnings (linear models, support vector machines, kernel methods, tree-based algorithms), unsupervised learnings (Density estimation, clustering, dimensionality reduction, PCA), and deep neural networks. Explore the foundations of machine learning including optimization, probability, advanced linear algebra, statistics, and methods to evaluate machine learning methods. Computational Engineering 379L (Topic: Intro to Machine Learning) and 379L (Topic 1) may not both be counted. Additional prerequisite: Computational Engineering 322, and Mathematics 427J or 340L with a grade of at least C- in each."
+        },
+        {
+          "number": 2,
+          "title": "Simulation-based Aerodynamic Design and Analysis",
+          "description": "Computational Engineering 379L (Topic: Simulatn Aerodynmc Dsgn/Anlys) and 379L (Topic 2) may not both be counted."
+        },
+        {
+          "number": 3,
+          "title": "Computational Methods",
+          "description": "Examine basics of vectors and matrices, linear equations, regression and classification, similarity measures, the Discrete Fourier Transform (DFT), linear filters, and power spectrum estimates. Focus on applying matrix methods to practical applications, such as tomography, image processing, data fitting, time series prediction, optimal control, finance, and machine learning. Utilize MATLAB or Python to do computations with vectors and matrices and run numerical experiments with real-world data sets. Computational Engineering 379L (Topic: Computational Methods) and 379L (Topic 3) may not both be counted. Additional prerequisite: Mathematics 408D, 408L, or 408M and Computational Engineering 301 with a grade of at least C- in each."
+        },
+        {
+          "number": 4,
+          "title": "Fundamentals and Geophysical Applications of Imaging Radar Systems",
+          "description": "Explore how radar images are formed and manipulated, as well as applications of the systems to problems such as measurement of the Earth crustal deformation. Focus on radar as a signal processing problem, radar image formation and radar interferometry. Discuss system design, scattering from natural surfaces, range and azimuth processing algorithms, and processor design. Computational Engineering 379L (Topic: Fund/Geophy App Imag Radar Sys) and 379L (Topic 4) may not both be counted."
+        },
+        {
+          "number": 5,
+          "title": "Biomechanics of Tissues, Scaffolds, and Cells",
+          "description": "Computational Engineering 379L (Topic: Tissue/Scaffold/Cell Biomch) and 379L (Topic 5) may not both be counted."
+        },
+        {
+          "number": 6,
+          "title": "Software Design for Responsible Intelligent Systems",
+          "description": "Discuss the design, implementation, operation, and assurance of intelligent software systems based on data intensive computing and machine learning techniques. Utilize real-world datasets from engineering disciplines. Computational Engineering 379L (Topic: Sw Dsgn For Resp Intellgnt Sys) and 379L (Topic 6) may not both be counted. Additional prerequisite: Computational Engineering 332 with a grade of at least C-."
+        },
+        {
+          "number": 7,
+          "title": "Parallel Computing for Science and Engineering",
+          "description": "Explore fundamentals of parallel programming for scientific and engineering applications. Examine the study of general parallel computing principles, including asymptotics; current computer architectures and how parallelism manifests itself in them. Computational Engineering 379L (Topic: Parallel Computng For Sci/Engr) and 379L (Topic 7) may not both be counted. Additional prerequisite: Mathematics 408M or 408D and Computational Engineering 322 with a grade of at least C-."
+        }
+      ],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 179L.1",
+      "codes": [
+        "COE 179L.1",
+        "COE 279L.1",
+        "COE 379L.1",
+        "COE 479L.1"
+      ],
+      "prefix": "COE",
+      "number": "179L.1",
+      "title": "Introduction to Machine Learning and Data Sciences",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": null,
+        "text": "1-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 179L.1": 1,
+        "COE 279L.1": 2,
+        "COE 379L.1": 3,
+        "COE 479L.1": 4
+      },
+      "level": "upper",
+      "description": "Focus on algorithms, mathematics, implementations (on Scikit-learn), and real-life applications of machine learning and data sciences including machine learning algorithms such as supervised learnings (linear models, support vector machines, kernel methods, tree-based algorithms), unsupervised learnings (Density estimation, clustering, dimensionality reduction, PCA), and deep neural networks. Explore the foundations of machine learning including optimization, probability, advanced linear algebra, statistics, and methods to evaluate machine learning methods. Computational Engineering 379L (Topic: Intro to Machine Learning) and 379L (Topic 1) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Computational Engineering 322, and Mathematics 427J or 340L with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe",
+        "robotics-minor"
+      ]
+    },
+    {
+      "code": "COE 179L.2",
+      "codes": [
+        "COE 179L.2",
+        "COE 279L.2",
+        "COE 379L.2",
+        "COE 479L.2"
+      ],
+      "prefix": "COE",
+      "number": "179L.2",
+      "title": "Simulation-based Aerodynamic Design and Analysis",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": null,
+        "text": "1-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 179L.2": 1,
+        "COE 279L.2": 2,
+        "COE 379L.2": 3,
+        "COE 479L.2": 4
+      },
+      "level": "upper",
+      "description": "Computational Engineering 379L (Topic: Simulatn Aerodynmc Dsgn/Anlys) and 379L (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 179L.3",
+      "codes": [
+        "COE 179L.3",
+        "COE 279L.3",
+        "COE 379L.3",
+        "COE 479L.3"
+      ],
+      "prefix": "COE",
+      "number": "179L.3",
+      "title": "Computational Methods",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": null,
+        "text": "1-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 179L.3": 1,
+        "COE 279L.3": 2,
+        "COE 379L.3": 3,
+        "COE 479L.3": 4
+      },
+      "level": "upper",
+      "description": "Examine basics of vectors and matrices, linear equations, regression and classification, similarity measures, the Discrete Fourier Transform (DFT), linear filters, and power spectrum estimates. Focus on applying matrix methods to practical applications, such as tomography, image processing, data fitting, time series prediction, optimal control, finance, and machine learning. Utilize MATLAB or Python to do computations with vectors and matrices and run numerical experiments with real-world data sets. Computational Engineering 379L (Topic: Computational Methods) and 379L (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Mathematics 408D, 408L, or 408M and Computational Engineering 301 with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 179L.4",
+      "codes": [
+        "COE 179L.4",
+        "COE 279L.4",
+        "COE 379L.4",
+        "COE 479L.4"
+      ],
+      "prefix": "COE",
+      "number": "179L.4",
+      "title": "Fundamentals and Geophysical Applications of Imaging Radar Systems",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": null,
+        "text": "1-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 179L.4": 1,
+        "COE 279L.4": 2,
+        "COE 379L.4": 3,
+        "COE 479L.4": 4
+      },
+      "level": "upper",
+      "description": "Explore how radar images are formed and manipulated, as well as applications of the systems to problems such as measurement of the Earth crustal deformation. Focus on radar as a signal processing problem, radar image formation and radar interferometry. Discuss system design, scattering from natural surfaces, range and azimuth processing algorithms, and processor design. Computational Engineering 379L (Topic: Fund/Geophy App Imag Radar Sys) and 379L (Topic 4) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 179L.5",
+      "codes": [
+        "COE 179L.5",
+        "COE 279L.5",
+        "COE 379L.5",
+        "COE 479L.5"
+      ],
+      "prefix": "COE",
+      "number": "179L.5",
+      "title": "Biomechanics of Tissues, Scaffolds, and Cells",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": null,
+        "text": "1-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 179L.5": 1,
+        "COE 279L.5": 2,
+        "COE 379L.5": 3,
+        "COE 479L.5": 4
+      },
+      "level": "upper",
+      "description": "Computational Engineering 379L (Topic: Tissue/Scaffold/Cell Biomch) and 379L (Topic 5) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "COE 179L.6",
+      "codes": [
+        "COE 179L.6",
+        "COE 279L.6",
+        "COE 379L.6",
+        "COE 479L.6"
+      ],
+      "prefix": "COE",
+      "number": "179L.6",
+      "title": "Software Design for Responsible Intelligent Systems",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": null,
+        "text": "1-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 179L.6": 1,
+        "COE 279L.6": 2,
+        "COE 379L.6": 3,
+        "COE 479L.6": 4
+      },
+      "level": "upper",
+      "description": "Discuss the design, implementation, operation, and assurance of intelligent software systems based on data intensive computing and machine learning techniques. Utilize real-world datasets from engineering disciplines. Computational Engineering 379L (Topic: Sw Dsgn For Resp Intellgnt Sys) and 379L (Topic 6) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Computational Engineering 332 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "COE 179L.7",
+      "codes": [
+        "COE 179L.7",
+        "COE 279L.7",
+        "COE 379L.7",
+        "COE 479L.7"
+      ],
+      "prefix": "COE",
+      "number": "179L.7",
+      "title": "Parallel Computing for Science and Engineering",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": null,
+        "text": "1-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "COE 179L.7": 1,
+        "COE 279L.7": 2,
+        "COE 379L.7": 3,
+        "COE 479L.7": 4
+      },
+      "level": "upper",
+      "description": "Explore fundamentals of parallel programming for scientific and engineering applications. Examine the study of general parallel computing principles, including asymptotics; current computer architectures and how parallelism manifests itself in them. Computational Engineering 379L (Topic: Parallel Computng For Sci/Engr) and 379L (Topic 7) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Mathematics 408M or 408D and Computational Engineering 322 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Computational Engineering",
+      "departmentSlug": "coe",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/coe/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

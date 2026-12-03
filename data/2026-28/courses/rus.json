@@ -1,0 +1,1466 @@
+{
+  "slug": "rus",
+  "prefix": "RUS",
+  "name": "Russian",
+  "file": "rus.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+  "courseCount": 36,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "RUS 601C",
+      "codes": [
+        "RUS 601C"
+      ],
+      "prefix": "RUS",
+      "number": "601C",
+      "title": "Intensive Russian I",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 601C": 6
+      },
+      "level": "lower",
+      "description": "Emphasis on developing oral proficiency in Russian using intensive methods of instruction. May not be counted by students with credit for Russian 406, 506, 407, 507. Six lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Not open to native or heritage speakers of Russian.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "russian-minor"
+      ]
+    },
+    {
+      "code": "RUS 406",
+      "codes": [
+        "RUS 406",
+        "RUS 506"
+      ],
+      "prefix": "RUS",
+      "number": "406",
+      "title": "First-Year Russian I",
+      "hours": {
+        "min": 4,
+        "max": 5,
+        "values": null,
+        "text": "4-5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 406": 4,
+        "RUS 506": 5
+      },
+      "level": "lower",
+      "description": "Emphasis on four-skills proficiency: listening, speaking, reading, and writing. Only one of the following may be counted: Russian 601C, 406, 506. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "RUSS 1411"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "russian-minor"
+      ]
+    },
+    {
+      "code": "RUS 407",
+      "codes": [
+        "RUS 407",
+        "RUS 507"
+      ],
+      "prefix": "RUS",
+      "number": "407",
+      "title": "First-Year Russian II",
+      "hours": {
+        "min": 4,
+        "max": 5,
+        "values": null,
+        "text": "4-5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 407": 4,
+        "RUS 507": 5
+      },
+      "level": "lower",
+      "description": "Emphasis on four-skills proficiency: listening, speaking, reading, and writing. Only one of the following may be counted: Russian 601C, 407, 507. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 406 or 506.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "RUSS 1412"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "russian-minor"
+      ]
+    },
+    {
+      "code": "RUS 611C",
+      "codes": [
+        "RUS 611C"
+      ],
+      "prefix": "RUS",
+      "number": "611C",
+      "title": "Intensive Russian II",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 611C": 6
+      },
+      "level": "lower",
+      "description": "Continuing intensive development of proficiency in Russian, with a focus on speaking and the reading of authentic texts. Only one of the following may be counted: Russian 611C, 312K, 412K. Only one of the following may be counted: Russian 611C, 312L, 412L. Six lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 601C or 507.",
+      "restrictions": "Not open to native or heritage speakers of Russian.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "russian-minor"
+      ]
+    },
+    {
+      "code": "RUS 312K",
+      "codes": [
+        "RUS 312K",
+        "RUS 412K"
+      ],
+      "prefix": "RUS",
+      "number": "312K",
+      "title": "Second-Year Russian I",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": null,
+        "text": "3-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 312K": 3,
+        "RUS 412K": 4
+      },
+      "level": "lower",
+      "description": "Listening, speaking, reading, and writing at the second-year level. Only one of the following may be counted: Russian 611C, 312K, 412K. For every hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 407.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "RUSS 2311"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "russian-minor"
+      ]
+    },
+    {
+      "code": "RUS 312L",
+      "codes": [
+        "RUS 312L",
+        "RUS 412L"
+      ],
+      "prefix": "RUS",
+      "number": "312L",
+      "title": "Second-Year Russian II",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": null,
+        "text": "3-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 312L": 3,
+        "RUS 412L": 4
+      },
+      "level": "lower",
+      "description": "Listening, speaking, reading, and writing at the advanced, second-year level. Only one of the following may be counted: Russian 611C, 312L, 412L. For 312L, three lecture hours a week for one semester; for 412L, four lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 312K or 412K.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "RUSS 2312"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 119S",
+      "codes": [
+        "RUS 119S",
+        "RUS 219S",
+        "RUS 319S",
+        "RUS 419S",
+        "RUS 519S",
+        "RUS 619S",
+        "RUS 719S",
+        "RUS 819S",
+        "RUS 919S"
+      ],
+      "prefix": "RUS",
+      "number": "119S",
+      "title": "Topics in Russian",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 119S": 1,
+        "RUS 219S": 2,
+        "RUS 319S": 3,
+        "RUS 419S": 4,
+        "RUS 519S": 5,
+        "RUS 619S": 6,
+        "RUS 719S": 7,
+        "RUS 819S": 8,
+        "RUS 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Slavic and Eurasian Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 322C",
+      "codes": [
+        "RUS 322C"
+      ],
+      "prefix": "RUS",
+      "number": "322C",
+      "title": "Intermediate Russian Through Conversation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 322C": 3
+      },
+      "level": "upper",
+      "description": "Development of the basic skills of listening, speaking, reading, and writing, with special emphasis on oral communication. Russian 322C and 324 may not both be counted. Russian 322C and 325 may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 611C or 312K, 412K.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 322W",
+      "codes": [
+        "RUS 322W"
+      ],
+      "prefix": "RUS",
+      "number": "322W",
+      "title": "Intermediate Russian Through Writing",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 322W": 3
+      },
+      "level": "upper",
+      "description": "Development of the basic skills of listening, speaking, reading, and writing, with a special emphasis on written expression. Russian 322W and 324 may not both be counted. Russian 322W and 325 may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 611C or 312K, 412K.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 326",
+      "codes": [
+        "RUS 326"
+      ],
+      "prefix": "RUS",
+      "number": "326",
+      "title": "Topics in Advanced Russian",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 326": 3
+      },
+      "level": "upper",
+      "description": "Designed to enhance the student's skills in a variety of functional areas. Topics may include advanced oral communication, stylistics, Russian for business, literary translation of legal and business documents, scientific and technical translation. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Vysotsky: His Life and Works",
+          "description": "An overview of the songs, films, and stage performances of Russia's premiere singer/song writer, Vladimir Vysotsky. Focus on his use of language and the cultural context of the times. Russian 326 (Topic: Vysotsky: His Life and Works) and 326 (Topic 1) may not both be counted. Additional prerequisite: Upper-division standing and Russian 325."
+        },
+        {
+          "number": 2,
+          "title": "Russia at the Movies: 1936-1979",
+          "description": "Development of listening, speaking, and reading in Russian, while addressing stylistic shifts in the spoken language. Material will be drawn from a series of popular films from early to late Soviet cinema. Russian 326 (Topic: Russia at the Movies) and 326 (Topic 2) may not both be counted."
+        },
+        {
+          "number": 3,
+          "title": "Russian Media, Business, and Public Policy",
+          "description": "Advanced writing and oral communication skills in the Russian language based on both tradition approach to grammatical and lexical studies of the language and innovative use of current Russian media, including newspaper and magazine articles, news programs, DVD clips, and short films. Development of ability to master both formal and informal knowledge of contemporary Russian and to discuss the most important issues of the Russian society. Russian 326 (Topic: Advanced Russian Composition and Conversation I) and 326 (Topic 3) may not both be counted."
+        },
+        {
+          "number": 4,
+          "title": "Russia at the Movies since 1980",
+          "description": "Development of listening, speaking, and reading in Russian, while addressing stylistic shifts in the spoken language. Material will be drawn from a series of popular films from the late Soviet period to contemporary Russian cinema. Only one of the following may be counted: Russian 326 (Topic 4), 330 (Topic: Contemporary Russian Cinema), 330 (Topic 4), Russian, East European, and Eurasian Studies 325 (Topic 11)."
+        },
+        {
+          "number": 5,
+          "title": "The Russian Short Story",
+          "description": "Introduction to short works of Russian literature by Pushkin, Gogol, Turgenev, Leskov, Dostoevsky, Tolstoy, Chekhov, Babel, Bulgakov, Solzhenitsyn, Tolstaya, Pelevin, and others. All readings and discussions are in Russian. Only one of the following may be counted: Russian 326 (Topic 5), 329 (Topic: The Russian Short Story), and 329 (Topic 1)."
+        }
+      ],
+      "prerequisites": "Russian 325, or Russian 322C and 322W.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 326.1",
+      "codes": [
+        "RUS 326.1"
+      ],
+      "prefix": "RUS",
+      "number": "326.1",
+      "title": "Vysotsky: His Life and Works",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 326.1": 3
+      },
+      "level": "upper",
+      "description": "An overview of the songs, films, and stage performances of Russia's premiere singer/song writer, Vladimir Vysotsky. Focus on his use of language and the cultural context of the times. Russian 326 (Topic: Vysotsky: His Life and Works) and 326 (Topic 1) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and Russian 325.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 326.2",
+      "codes": [
+        "RUS 326.2"
+      ],
+      "prefix": "RUS",
+      "number": "326.2",
+      "title": "Russia at the Movies: 1936-1979",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 326.2": 3
+      },
+      "level": "upper",
+      "description": "Development of listening, speaking, and reading in Russian, while addressing stylistic shifts in the spoken language. Material will be drawn from a series of popular films from early to late Soviet cinema. Russian 326 (Topic: Russia at the Movies) and 326 (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 326.3",
+      "codes": [
+        "RUS 326.3"
+      ],
+      "prefix": "RUS",
+      "number": "326.3",
+      "title": "Russian Media, Business, and Public Policy",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 326.3": 3
+      },
+      "level": "upper",
+      "description": "Advanced writing and oral communication skills in the Russian language based on both tradition approach to grammatical and lexical studies of the language and innovative use of current Russian media, including newspaper and magazine articles, news programs, DVD clips, and short films. Development of ability to master both formal and informal knowledge of contemporary Russian and to discuss the most important issues of the Russian society. Russian 326 (Topic: Advanced Russian Composition and Conversation I) and 326 (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 326.4",
+      "codes": [
+        "RUS 326.4"
+      ],
+      "prefix": "RUS",
+      "number": "326.4",
+      "title": "Russia at the Movies since 1980",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 326.4": 3
+      },
+      "level": "upper",
+      "description": "Development of listening, speaking, and reading in Russian, while addressing stylistic shifts in the spoken language. Material will be drawn from a series of popular films from the late Soviet period to contemporary Russian cinema. Only one of the following may be counted: Russian 326 (Topic 4), 330 (Topic: Contemporary Russian Cinema), 330 (Topic 4), Russian, East European, and Eurasian Studies 325 (Topic 11).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 326.5",
+      "codes": [
+        "RUS 326.5"
+      ],
+      "prefix": "RUS",
+      "number": "326.5",
+      "title": "The Russian Short Story",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 326.5": 3
+      },
+      "level": "upper",
+      "description": "Introduction to short works of Russian literature by Pushkin, Gogol, Turgenev, Leskov, Dostoevsky, Tolstoy, Chekhov, Babel, Bulgakov, Solzhenitsyn, Tolstaya, Pelevin, and others. All readings and discussions are in Russian. Only one of the following may be counted: Russian 326 (Topic 5), 329 (Topic: The Russian Short Story), and 329 (Topic 1).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 326C",
+      "codes": [
+        "RUS 326C"
+      ],
+      "prefix": "RUS",
+      "number": "326C",
+      "title": "Russian through Drama",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 326C": 3
+      },
+      "level": "upper",
+      "description": "Focus on improving pronunciation, intonation, and public speaking skills in order to develop advanced proficiency in Russian. Explore an introduction to the life and works of Russian writer Anton Chekhov, and consider Chekhov's theater, the Stanislavsky method of acting, and the social context in which they developed. Russian 326 (Topic: Russian through Drama) and 326C may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 325, or Russian 322C and 322W.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 326D",
+      "codes": [
+        "RUS 326D"
+      ],
+      "prefix": "RUS",
+      "number": "326D",
+      "title": "Russian through Global Debate",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 326D": 3
+      },
+      "level": "upper",
+      "description": "Focus on developing an advanced level of spoken proficiency in Russian through the construction and delivery of arguments in a debate format. Explore the specialized lexicon and rhetoric of argumentation and debate discourse, while working within the subject frames of contemporary global issues: politics, economics, environment, social issues, and human rights. Russian 326 (Topic: Russian thru Global Debate) and 326D may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 325, or Russian 322C and 322W.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 326E",
+      "codes": [
+        "RUS 326E"
+      ],
+      "prefix": "RUS",
+      "number": "326E",
+      "title": "Advanced Russian Through History",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 326E": 3
+      },
+      "level": "upper",
+      "description": "Practice Russian language skills in all areas of cultural and linguistic proficiency (speaking, listening, reading, and writing) while introducing major events and figures in Russian history from Kyivan Rus to the early twentieth century. Russian 326 (Topic: Adv Russian Thru History) and 326E may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 325, or Russian 322C and 322W.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 326F",
+      "codes": [
+        "RUS 326F"
+      ],
+      "prefix": "RUS",
+      "number": "326F",
+      "title": "Russian through Mass Media",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 326F": 3
+      },
+      "level": "upper",
+      "description": "Examine societal, environmental, demographic and political issues in Russian-speaking countries. Russian 326 (Topic: Russian Thru Mass Media) and 326F may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 325, or Russian 322C and 322W.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 129S",
+      "codes": [
+        "RUS 129S",
+        "RUS 229S",
+        "RUS 329S",
+        "RUS 429S",
+        "RUS 529S",
+        "RUS 629S",
+        "RUS 729S",
+        "RUS 829S",
+        "RUS 929S"
+      ],
+      "prefix": "RUS",
+      "number": "129S",
+      "title": "Topics in Russian",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 129S": 1,
+        "RUS 229S": 2,
+        "RUS 329S": 3,
+        "RUS 429S": 4,
+        "RUS 529S": 5,
+        "RUS 629S": 6,
+        "RUS 729S": 7,
+        "RUS 829S": 8,
+        "RUS 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Slavic and Eurasian Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 130D",
+      "codes": [
+        "RUS 130D"
+      ],
+      "prefix": "RUS",
+      "number": "130D",
+      "title": "Russian across Disciplines",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 130D": 1
+      },
+      "level": "upper",
+      "description": "Read and discuss Russian language materials related to the subject matter of another designated course. One lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 611C or 412L and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 365T",
+      "codes": [
+        "RUS 365T"
+      ],
+      "prefix": "RUS",
+      "number": "365T",
+      "title": "The Art of Russian to English Translation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 365T": 3
+      },
+      "level": "upper",
+      "description": "Introduction to the art of translation from Russian to English and English to Russian. The focus is on translation of a variety of fiction and non-fiction texts, but instruction and practice in oral interpretation will also be available. Exposure to the variety of contemporary opportunities in the professional field of translation. Russian 365T and 369 (Topic: The Art of Russian-English Translation) may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Russian 325.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 379",
+      "codes": [
+        "RUS 379"
+      ],
+      "prefix": "RUS",
+      "number": "379",
+      "title": "Conference Course in Russian Language or Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 379": 3
+      },
+      "level": "upper",
+      "description": "Conference course.",
+      "topics": [],
+      "prerequisites": "Six semester hours of upper-division coursework in Russian or consent of instructor and the chair of the department.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 679H",
+      "codes": [
+        "RUS 679H"
+      ],
+      "prefix": "RUS",
+      "number": "679H",
+      "title": "Honors Tutorial Course",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 679H": 6
+      },
+      "level": "upper",
+      "description": "Supervised individual research on a literary or linguistic problem, which culminates in an honors paper of some length. Must be taken for special honors in addition to the major requirement. Conference course for two semesters.",
+      "topics": [],
+      "prerequisites": "For 679HA, upper-division standing, a University grade point average of at least 3.00, and a grade point average in Russian of at least 3.50; for 679HB, Russian 679HA.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 380E",
+      "codes": [
+        "RUS 380E"
+      ],
+      "prefix": "RUS",
+      "number": "380E",
+      "title": "Topics in Advanced Russian",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 380E": 3
+      },
+      "level": "Master's",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Cultural Geography of Russia",
+          "description": "Culture, history, and traditions of diverse people and ethnic groups of Russia from a geographical perspective. Only one of the following may be counted: Russian 380E (Topic 1), Russian, East European, and Eurasian Studies 385 (Topic: Cultural Geography of Russia), 385 (Topic 7)."
+        },
+        {
+          "number": 2,
+          "title": "Russian through Drama",
+          "description": "Focus on improving pronunciation, intonation, and public speaking skills in order to develop advanced proficiency in Russian. Explore an introduction to the life and works of Russian writer Anton Chekhov, and consider Chekhov's theater, the Stanislavsky method of acting, and the social context in which they developed. Russian 380E (Topic: Russian through Drama) and 380E (Topic 2) may not both be counted."
+        },
+        {
+          "number": 3,
+          "title": "Russian through Global Debate",
+          "description": "Focus on developing an advanced level of spoken proficiency in Russian through the construction and delivery of arguments in a debate format. Explore the specialized lexicon and rhetoric of argumentation and debate discourse, while working within the subject frames of contemporary global issues: politics, economics, environment, social issues, and human rights. Russian 380E (Topic: Russian thru Global Debate) and 380E (Topic 3) may not both be counted."
+        },
+        {
+          "number": 4,
+          "title": "Vysotsky: His Life and Works",
+          "description": "Explore the songs, films, and stage performances of Russia's premiere singer-songwriter, Vladimir Vysotsky. Focus on his use of language and the cultural context of the times. Russian 380E (Topic: Vysotsky: Life and Works) and 380E (Topic 4) may not both be counted."
+        },
+        {
+          "number": 5,
+          "title": "Russian Media, Business, and Public Policy",
+          "description": "Explore advanced writing and oral communication skills in the Russian language based on both a traditional approach to grammatical and lexical studies of the language and innovative use of current Russian media, including newspaper and magazine articles, news programs, DVD clips, and short films. Build both formal and informal knowledge of contemporary Russian and discuss the most important issues of Russian society. Russian 380E (Topic: Rus Media/Business/Policy) and 380E (Topic 5) may not both be counted."
+        },
+        {
+          "number": 6,
+          "title": "Advanced Russian Through History",
+          "description": "Practice Russian language skills in all areas of cultural and linguistic proficiency (speaking, listening, reading, and writing) while introducing major events and figures in Russian history from Kyivan Rus to the early twentieth century. Russian 380E (Topic: Adv Russian Thru History) and 380E (Topic 6) may not both be counted."
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 380E.1",
+      "codes": [
+        "RUS 380E.1"
+      ],
+      "prefix": "RUS",
+      "number": "380E.1",
+      "title": "Cultural Geography of Russia",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 380E.1": 3
+      },
+      "level": "Master's",
+      "description": "Culture, history, and traditions of diverse people and ethnic groups of Russia from a geographical perspective. Only one of the following may be counted: Russian 380E (Topic 1), Russian, East European, and Eurasian Studies 385 (Topic: Cultural Geography of Russia), 385 (Topic 7).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 380E.2",
+      "codes": [
+        "RUS 380E.2"
+      ],
+      "prefix": "RUS",
+      "number": "380E.2",
+      "title": "Russian through Drama",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 380E.2": 3
+      },
+      "level": "Master's",
+      "description": "Focus on improving pronunciation, intonation, and public speaking skills in order to develop advanced proficiency in Russian. Explore an introduction to the life and works of Russian writer Anton Chekhov, and consider Chekhov's theater, the Stanislavsky method of acting, and the social context in which they developed. Russian 380E (Topic: Russian through Drama) and 380E (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 380E.3",
+      "codes": [
+        "RUS 380E.3"
+      ],
+      "prefix": "RUS",
+      "number": "380E.3",
+      "title": "Russian through Global Debate",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 380E.3": 3
+      },
+      "level": "Master's",
+      "description": "Focus on developing an advanced level of spoken proficiency in Russian through the construction and delivery of arguments in a debate format. Explore the specialized lexicon and rhetoric of argumentation and debate discourse, while working within the subject frames of contemporary global issues: politics, economics, environment, social issues, and human rights. Russian 380E (Topic: Russian thru Global Debate) and 380E (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 380E.4",
+      "codes": [
+        "RUS 380E.4"
+      ],
+      "prefix": "RUS",
+      "number": "380E.4",
+      "title": "Vysotsky: His Life and Works",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 380E.4": 3
+      },
+      "level": "Master's",
+      "description": "Explore the songs, films, and stage performances of Russia's premiere singer-songwriter, Vladimir Vysotsky. Focus on his use of language and the cultural context of the times. Russian 380E (Topic: Vysotsky: Life and Works) and 380E (Topic 4) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 380E.5",
+      "codes": [
+        "RUS 380E.5"
+      ],
+      "prefix": "RUS",
+      "number": "380E.5",
+      "title": "Russian Media, Business, and Public Policy",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 380E.5": 3
+      },
+      "level": "Master's",
+      "description": "Explore advanced writing and oral communication skills in the Russian language based on both a traditional approach to grammatical and lexical studies of the language and innovative use of current Russian media, including newspaper and magazine articles, news programs, DVD clips, and short films. Build both formal and informal knowledge of contemporary Russian and discuss the most important issues of Russian society. Russian 380E (Topic: Rus Media/Business/Policy) and 380E (Topic 5) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 380E.6",
+      "codes": [
+        "RUS 380E.6"
+      ],
+      "prefix": "RUS",
+      "number": "380E.6",
+      "title": "Advanced Russian Through History",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 380E.6": 3
+      },
+      "level": "Master's",
+      "description": "Practice Russian language skills in all areas of cultural and linguistic proficiency (speaking, listening, reading, and writing) while introducing major events and figures in Russian history from Kyivan Rus to the early twentieth century. Russian 380E (Topic: Adv Russian Thru History) and 380E (Topic 6) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 385",
+      "codes": [
+        "RUS 385"
+      ],
+      "prefix": "RUS",
+      "number": "385",
+      "title": "Topics in Russian Linguistics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 385": 3
+      },
+      "level": "doctoral",
+      "description": "Sample topics include Old Russian and the history of the Russian literary language, as well as more specialized topics in synchronic, historical, or applied perspective. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 392",
+      "codes": [
+        "RUS 392"
+      ],
+      "prefix": "RUS",
+      "number": "392",
+      "title": "Topics in Slavic Languages and Literatures other than Russian",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 392": 3
+      },
+      "level": "doctoral",
+      "description": "Topics include Bulgarian, Macedonian, Serbian/Croatian, Slovenian, Czech, Sorbian, Polish, Slovak, Ukrainian, and Belorussian. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Turkic Cultures and Languages in Central Asia",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing in the Department of Slavic and Eurasian Studies, or graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 395",
+      "codes": [
+        "RUS 395"
+      ],
+      "prefix": "RUS",
+      "number": "395",
+      "title": "Conference Course",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 395": 3
+      },
+      "level": "doctoral",
+      "description": "Study of individual problems in Slavic languages. Conference course.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 397P",
+      "codes": [
+        "RUS 397P"
+      ],
+      "prefix": "RUS",
+      "number": "397P",
+      "title": "Topics in Applied Linguistics and Pedagogy",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 397P": 3
+      },
+      "level": "doctoral",
+      "description": "Study of topics in applied linguistics related to the teaching of Russian and other Slavic languages. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "RUS 398T",
+      "codes": [
+        "RUS 398T"
+      ],
+      "prefix": "RUS",
+      "number": "398T",
+      "title": "Supervised Teaching in Russian",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "RUS 398T": 3
+      },
+      "level": "doctoral",
+      "description": "Principles and methods of teaching Russian. Analysis of relevant foreign language teaching theories and methodologies, curriculum and curricular materials development for university and secondary school teachers of Russian. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and appointment as a teaching assistant.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Russian",
+      "departmentSlug": "rus",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/rus/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

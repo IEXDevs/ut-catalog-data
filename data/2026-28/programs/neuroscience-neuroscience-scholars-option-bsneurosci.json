@@ -1,0 +1,1815 @@
+{
+  "slug": "neuroscience-neuroscience-scholars-option-bsneurosci",
+  "name": "Neuroscience, Neuroscience Scholars (BSNeurosci)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/neuroscience-neuroscience-scholars-option-bsneurosci/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": 56,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 408C",
+                      "title": "Differential and Integral Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408N",
+                      "title": "Differential Calculus for Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408S",
+                      "title": "Integral Calculus for Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408R",
+                      "title": "Differential and Integral Calculus for the Sciences",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408S",
+                      "title": "Integral Calculus for Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320E",
+                  "title": "Elements of Statistics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301",
+                  "title": "Principles of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 204",
+                  "title": "Introduction to Chemical Practice",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302",
+                  "title": "Principles of Chemistry II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "BIO 311C",
+                      "title": "Introductory Biology I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BIO X11C"
+                      ]
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BIO 311D",
+                      "title": "Introductory Biology II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BIO X11D"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BIO 315H",
+                      "title": "Advanced Introduction to Genetics: Honors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BIO X15H"
+                      ]
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BIO 325H",
+                      "title": "Genetics: Honors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BIO X25H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 206L",
+                  "title": "Introductory Laboratory Experiments in Biology",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X06L"
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from one of the following sequences:",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Biology",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "BIO 325",
+                          "title": "Genetics",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "BIO 325H",
+                              "title": "Genetics: Honors",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": null,
+                                "max": null
+                              },
+                              "catalogMatch": "variable-hours",
+                              "catalogCodes": [
+                                "BIO X25H"
+                              ]
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X25"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "MBS 320",
+                          "title": "Cell Biology",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "MBS 344",
+                          "title": "Molecular Biology",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "MBS 350",
+                          "title": "Developmental, Stem Cell, and Regenerative Biology",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "INB 370",
+                          "title": "Evolution",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Chemistry",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 328M",
+                          "title": "Organic Chemistry I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 128K",
+                          "title": "Organic Chemistry Laboratory",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 328N",
+                          "title": "Organic Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 128L",
+                          "title": "Organic Chemistry Laboratory",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 353",
+                          "title": "Physical Chemistry I",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "CH 353M",
+                              "title": "Physical Chemistry I for Life Sciences",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BCH 369",
+                          "title": "Fundamentals of Biochemistry",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Computer Science",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "C S 312",
+                          "title": "Introduction to Programming",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 314",
+                          "title": "Data Structures",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "SDS 374E",
+                          "title": "Visualization and Data Analysis for Science and Engineering",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Mathematics",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 427J",
+                          "title": "Differential Equations with Linear Algebra",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 427K",
+                              "title": "Advanced Calculus for Applications I",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 4,
+                                "max": 4
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 427L",
+                          "title": "Advanced Calculus for Applications II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 340L",
+                          "title": "Matrices and Matrix Calculations",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 341",
+                              "title": "Linear Algebra and Matrix Theory",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 378K",
+                          "title": "Introduction to Mathematical Statistics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "SDS 321",
+                          "title": "Introduction to Probability and Statistics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 362K",
+                          "title": "Probability I",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "SDS 321",
+                              "title": "Introduction to Probability and Statistics",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Physics",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 345",
+                          "title": "Biophysics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 338K",
+                          "title": "Electronic Techniques",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 355",
+                          "title": "Modern Physics and Thermodynamics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Psychology",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PSY 301",
+                          "title": "Introduction to Psychology",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PSY 323",
+                          "title": "Perception",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PSY 353K",
+                          "title": "Psychopharmacology",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PSY 355",
+                          "title": "Cognition",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "NEU 365L",
+                      "title": "Neurobiology Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 366L",
+                      "title": "Neuroimaging Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 366S",
+                      "title": "Neuromolecular Genetics and Disease Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 377",
+                      "title": "Undergraduate Research (may only be taken once for credit)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 466G",
+                      "title": "Functional and Synaptic Neuroanatomy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "BIO 325",
+                      "title": "Genetics (may count toward above BIO requirement or this requirement)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BIO X25"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 353S",
+                      "title": "Sleep Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "INB 359K",
+                      "title": "Principles of Animal Behavior",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 270C",
+                      "title": "Topics in Neuroscience",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 337",
+                      "title": "Selected Topics in Neuroscience",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 361T",
+                      "title": "Comparative Animal Physiology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 365D",
+                      "title": "Principles of Drug Action",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 365E",
+                      "title": "Epigenetics of Neuroscience",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 365M",
+                      "title": "Advanced Experimental Neurobiology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 365N",
+                      "title": "Nerve Regeneration in Invertebrates and Vertebrates",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 365P",
+                      "title": "Programming and Data Analysis for Modern Neuroscience",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 365T",
+                      "title": "Neurobiology of Disease",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 365W",
+                      "title": "Neurobiology of Addiction",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 366C",
+                      "title": "Ion Channels and the Molecular Physiology of Neuronal Signaling",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 366D",
+                      "title": "Synaptic Physiology and Plasticity",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 366R",
+                      "title": "Rhythms in the Nervous System",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 367C",
+                      "title": "Cellular and Molecular Bases of Neural Development",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 367F",
+                      "title": "Foundations of Human Neuroimaging",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 367S",
+                      "title": "Analytical Skepticism",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NEU 367V",
+                      "title": "Evolutionary Neurobiology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "NEU 379H",
+                  "title": "Honors Tutorial Course (The research topic in NEU 379H must relate to neuroscience and be approved in advance by the faculty advisor)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 22,
+          "hours": 17,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 5,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Science in Neuroscience (BSNeurosci)",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "NEU 330",
+                  "title": "Neural Systems I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "NEU 335",
+                  "title": "Neural Systems II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "NEU 340",
+                  "title": "Neural Systems III: Quantitative Tools",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from one of the following sequences:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 317K",
+                          "title": "General Physics I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 105M",
+                          "title": "Laboratory For Physics 302K, 303K, and 317K",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 317L",
+                          "title": "General Physics II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 317L",
+                          "title": "General Physics II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 105N",
+                          "title": "Laboratory For Physics 302L, 303L, and 317L",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 303K",
+                          "title": "Engineering Physics I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 105M",
+                          "title": "Laboratory For Physics 302K, 303K, and 317K",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 317L",
+                          "title": "General Physics II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 105N",
+                          "title": "Laboratory For Physics 302L, 303L, and 317L",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 3",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 301",
+                          "title": "Mechanics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 101L",
+                          "title": "Laboratory for Physics 301",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 316",
+                          "title": "Electricity and Magnetism",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 116L",
+                          "title": "Laboratory for Physics 316",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 17
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 13,
+            "items": [
+              {
+                "comment": "Hours chosen from:",
+                "hours": 4,
+                "options": [
+                  {
+                    "codes": [
+                      "M 408C"
+                    ],
+                    "title": "Differential and Integral Calculus"
+                  },
+                  {
+                    "codes": [
+                      "M 408N"
+                    ],
+                    "title": "Differential Calculus for Science"
+                  },
+                  {
+                    "codes": [
+                      "M 408R"
+                    ],
+                    "title": "Differential and Integral Calculus for the Sciences"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 311C"
+                ],
+                "title": "Introductory Biology I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 408S"
+                ],
+                "title": "Integral Calculus for Science",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 302"
+                ],
+                "title": "Principles of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 311D"
+                ],
+                "title": "Introductory Biology II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 204"
+                ],
+                "title": "Introduction to Chemical Practice",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 3,
+            "items": [
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "CH 320M"
+                ],
+                "title": "Organic Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 325"
+                ],
+                "title": "Genetics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 204"
+                ],
+                "title": "Introduction to Chemical Practice",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "SDS 320E"
+                ],
+                "title": "Elements of Statistics",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "CH 320N"
+                ],
+                "title": "Organic Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 220C"
+                ],
+                "title": "Organic Chemistry Laboratory",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "NEU 330"
+                ],
+                "title": "Neural Systems I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 3,
+            "items": [
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "PHY 317K"
+                ],
+                "title": "General Physics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 105M"
+                ],
+                "title": "Laboratory For Physics 302K, 303K, and 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "NEU 335"
+                ],
+                "title": "Neural Systems II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "NEU 340"
+                ],
+                "title": "Neural Systems III: Quantitative Tools",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 2,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "PHY 317L"
+                ],
+                "title": "General Physics II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 105N"
+                ],
+                "title": "Laboratory For Physics 302L, 303L, and 317L",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division NEU",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "NEU 377"
+                ],
+                "title": "Undergraduate Research",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division NEU",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division NEU",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division NEU lab",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division NEU",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division NEU lab",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [],
+  "reviewCount": 11,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSNeurosci",
+      "title": "Bachelor of Science in Neuroscience",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Neuroscience",
+  "option": "Neuroscience Scholars",
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "Department of Neuroscience",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "NEU",
+  "deptLong": "Neuroscience",
+  "deptSource": "major",
+  "courseCodes": [
+    "BCH 369",
+    "BIO 206L",
+    "BIO 311C",
+    "BIO 311D",
+    "BIO 315H",
+    "BIO 325",
+    "BIO 325H",
+    "C S 312",
+    "C S 314",
+    "CH 128K",
+    "CH 128L",
+    "CH 204",
+    "CH 301",
+    "CH 302",
+    "CH 328M",
+    "CH 328N",
+    "CH 353",
+    "CH 353M",
+    "INB 353S",
+    "INB 359K",
+    "INB 370",
+    "M 340L",
+    "M 341",
+    "M 362K",
+    "M 378K",
+    "M 408C",
+    "M 408N",
+    "M 408R",
+    "M 408S",
+    "M 427J",
+    "M 427K",
+    "M 427L",
+    "MBS 320",
+    "MBS 344",
+    "MBS 350",
+    "NEU 270C",
+    "NEU 330",
+    "NEU 335",
+    "NEU 337",
+    "NEU 340",
+    "NEU 361T",
+    "NEU 365D",
+    "NEU 365E",
+    "NEU 365L",
+    "NEU 365M",
+    "NEU 365N",
+    "NEU 365P",
+    "NEU 365T",
+    "NEU 365W",
+    "NEU 366C",
+    "NEU 366D",
+    "NEU 366L",
+    "NEU 366R",
+    "NEU 366S",
+    "NEU 367C",
+    "NEU 367F",
+    "NEU 367S",
+    "NEU 367V",
+    "NEU 377",
+    "NEU 379H",
+    "NEU 466G",
+    "PHY 101L",
+    "PHY 105M",
+    "PHY 105N",
+    "PHY 116L",
+    "PHY 301",
+    "PHY 303K",
+    "PHY 316",
+    "PHY 317K",
+    "PHY 317L",
+    "PHY 338K",
+    "PHY 345",
+    "PHY 355",
+    "PSY 301",
+    "PSY 323",
+    "PSY 353K",
+    "PSY 355",
+    "SDS 320E",
+    "SDS 321",
+    "SDS 374E"
+  ],
+  "unknownCourseCodes": []
+}

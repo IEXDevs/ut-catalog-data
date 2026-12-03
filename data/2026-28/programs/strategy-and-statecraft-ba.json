@@ -1,0 +1,1415 @@
+{
+  "slug": "strategy-and-statecraft-ba",
+  "name": "Strategy and Statecraft (BA)*",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/strategy-and-statecraft-ba/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "College Requirement",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "CIV 303C",
+                  "title": "Foundations of American Civics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CIV 303J",
+                      "title": "Origins of American Institutions",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Major",
+          "subtotal": 60,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Intermediate Proficiency (LAT and GK may not be counted)",
+                  "hours": 12,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Classic Texts",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "STR 303",
+                  "title": "Classic Texts of Strategy and Statecraft I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STR 323",
+                  "title": "Classic Texts of Strategy and Statecraft II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Military and Diplomatic History",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "STR 314C",
+                  "title": "American Military and Diplomatic History I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STR 325C",
+                  "title": "American Military and Diplomatic History II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "STR 314D",
+                      "title": "European Military and Diplomatic History I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 325D",
+                      "title": "European Military and Diplomatic History II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 332",
+                      "title": "Topics in Military and Diplomatic History",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 341",
+                      "title": "Advanced Topics in Military and Diplomatic History",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 305K",
+                      "title": "History of East Asia to 1800",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 305L",
+                      "title": "History of East Asia since 1800",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 307C",
+                      "title": "Introduction to the History of India",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 311J",
+                      "title": "The History of Israel",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 317L",
+                      "title": "Topics in United States History",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 321",
+                      "title": "The History of Rome: The Empire",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 321J",
+                      "title": "Africa and Rome",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 321M",
+                      "title": "The History of Rome: The Republic",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 329P",
+                      "title": "History of the Atomic Bomb",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 331C",
+                      "title": "History of the Ottoman Empire",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 331E",
+                      "title": "The Arab-Israeli Conflict",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 333L",
+                      "title": "United States Foreign Relations, 1776-1914",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 333M",
+                      "title": "United States Foreign Relations, 1914 to the Present",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 340L",
+                      "title": "Post-Mao China: Change and Transformation",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 340M",
+                      "title": "Modern China",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 341F",
+                      "title": "The Two Koreas and the United States",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 341K",
+                      "title": "Origins of Modern Japan",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 341M",
+                      "title": "Imperial Japan",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 342C",
+                      "title": "Postwar Japan",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 343L",
+                      "title": "History of Russia to 1917",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 343M",
+                      "title": "History of Russia since 1917",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Practice of Statecraft",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Students applying for special honors in Strategy and Statecraft take STR X65H",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "STR 336",
+                  "title": "Topics in Practice of Statecraft",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STR 347",
+                  "title": "Advanced Topics in Practice of Statecraft",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "STR 365H",
+                      "title": "Honors Capstone in Strategic Analysis",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Strategic Analysis Capstone Sequence",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Students applying for special honors in Strategy and Statecraft take STR X64H",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "STR 362",
+                  "title": "Strategic Analysis",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "STR 364H",
+                      "title": "Honors Strategic Analysis",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STR 363",
+                  "title": "Capstone in Strategic Analysis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "STR 314D",
+                      "title": "European Military and Diplomatic History I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 325D",
+                      "title": "European Military and Diplomatic History II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 324",
+                      "title": "Strategy, Statecraft, and Justice",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 331C",
+                      "title": "Statecraft and War in Literature",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 331D",
+                      "title": "Grand Strategy in Theory and Practice",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 312",
+                      "title": "Topics in Strategy and Statecraft",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 343",
+                      "title": "Advanced Topics in Classic Texts in Strategy and Statecraft",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 332",
+                      "title": "Topics in Military and Diplomatic History",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 341",
+                      "title": "Advanced Topics in Military and Diplomatic History",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 336",
+                      "title": "Topics in Practice of Statecraft",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 366",
+                      "title": "Advanced Topics in Strategic Analysis",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR 347",
+                      "title": "Advanced Topics in Practice of Statecraft",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CIV 365",
+                      "title": "Advanced Topics in Strategy and Statecraft",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 305K",
+                      "title": "History of East Asia to 1800",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 305L",
+                      "title": "History of East Asia since 1800",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 307C",
+                      "title": "Introduction to the History of India",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 311J",
+                      "title": "The History of Israel",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 317L",
+                      "title": "Topics in United States History",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 321",
+                      "title": "The History of Rome: The Empire",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 321J",
+                      "title": "Africa and Rome",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 321M",
+                      "title": "The History of Rome: The Republic",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 329P",
+                      "title": "History of the Atomic Bomb",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 331C",
+                      "title": "History of the Ottoman Empire",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 331E",
+                      "title": "The Arab-Israeli Conflict",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 333L",
+                      "title": "United States Foreign Relations, 1776-1914",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 333M",
+                      "title": "United States Foreign Relations, 1914 to the Present",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 340L",
+                      "title": "Post-Mao China: Change and Transformation",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 340M",
+                      "title": "Modern China",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 341F",
+                      "title": "The Two Koreas and the United States",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 341K",
+                      "title": "Origins of Modern Japan",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 341M",
+                      "title": "Imperial Japan",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 342C",
+                      "title": "Postwar Japan",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 343L",
+                      "title": "History of Russia to 1917",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HIS 343M",
+                      "title": "History of Russia since 1917",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Internship",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "STR 177I",
+                      "title": "Internship in Strategy and Statecraft",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR X78I",
+                      "title": "Internship in Strategy and Statecraft",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "STR 278I"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "STR X78I",
+                      "title": "Internship in Strategy and Statecraft",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "STR 278I"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 18,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 18,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements - Undergraduate Studies",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "STR 314C"
+                ],
+                "title": "American Military and Diplomatic History I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CIV 303C"
+                ],
+                "title": "Foundations of American Civics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HIS 315K"
+                ],
+                "title": "The United States, 1492-1865",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "STR 303"
+                ],
+                "title": "Classic Texts of Strategy and Statecraft I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Communication (010)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "STR 323"
+                ],
+                "title": "Classic Texts of Strategy and Statecraft II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "STR 323"
+                ],
+                "title": "Classic Texts of Strategy and Statecraft II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Military and Diplomatic History elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "CIV 304"
+                ],
+                "title": "Foundations of Research Methods for Civics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Military and Diplomatic History elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Practice of Statecraft elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: STR Internship",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: STR elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Practice of Statecraft elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: STR elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "STR 362"
+                ],
+                "title": "Strategic Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: STR elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "STR 363"
+                ],
+                "title": "Capstone in Strategic Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: STR elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [],
+  "reviewCount": 8,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BA",
+      "title": "Bachelor of Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Strategy and Statecraft*",
+  "option": null,
+  "honors": false,
+  "college": "Undergraduate Studies",
+  "department": null,
+  "jointly": "the Clements Center for National Security in partnership with the School of Civic Leadership",
+  "collegeSource": "degree-programs",
+  "deptShort": "STR",
+  "deptLong": "Strategy and Statecraft",
+  "deptSource": "major",
+  "courseCodes": [
+    "CIV 303C",
+    "CIV 303J",
+    "CIV 365",
+    "HIS 305K",
+    "HIS 305L",
+    "HIS 307C",
+    "HIS 311J",
+    "HIS 317L",
+    "HIS 321",
+    "HIS 321J",
+    "HIS 321M",
+    "HIS 329P",
+    "HIS 331C",
+    "HIS 331E",
+    "HIS 333L",
+    "HIS 333M",
+    "HIS 340L",
+    "HIS 340M",
+    "HIS 341F",
+    "HIS 341K",
+    "HIS 341M",
+    "HIS 342C",
+    "HIS 343L",
+    "HIS 343M",
+    "STR 177I",
+    "STR 303",
+    "STR 312",
+    "STR 314C",
+    "STR 314D",
+    "STR 323",
+    "STR 324",
+    "STR 325C",
+    "STR 325D",
+    "STR 331C",
+    "STR 331D",
+    "STR 332",
+    "STR 336",
+    "STR 341",
+    "STR 343",
+    "STR 347",
+    "STR 362",
+    "STR 363",
+    "STR 364H",
+    "STR 365H",
+    "STR 366",
+    "STR X78I"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "sci",
+  "prefix": "SCI",
+  "name": "Science",
+  "file": "sci.json",
+  "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/sci/",
+  "courseCount": 2,
+  "format": "summary",
+  "catalog": "2023-24",
+  "courses": [
+    {
+      "code": "SCI 360",
+      "codes": [
+        "SCI 360"
+      ],
+      "prefix": "SCI",
+      "number": "360",
+      "title": "Seminar on Recent Advances in Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SCI 360": 3
+      },
+      "level": "upper",
+      "description": "Recent advances in the life, earth/space, and physical sciences. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: For certified teachers, a bachelor's degree or consent of instructor; for others, six semester hours of coursework in science, in the biological sciences, in one of the physical sciences, or in one of the earth/space sciences, or consent of instructor.",
+      "topics": [],
+      "prerequisites": "For certified teachers, a bachelor's degree or consent of instructor; for others, six semester hours of coursework in science, in the biological sciences, in one of the physical sciences, or in one of the earth/space sciences, or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Science",
+      "departmentSlug": "sci",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/sci/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SCI 365",
+      "codes": [
+        "SCI 365"
+      ],
+      "prefix": "SCI",
+      "number": "365",
+      "title": "Physics by Inquiry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SCI 365": 3
+      },
+      "level": "upper",
+      "description": "Investigates two areas of natural sciences and technology: electric circuits, an engineered phenomenon, and optics, the interaction of light and vision, physical and biological natural phenomena. Three lecture hours a week for one semester. Science 360 (Topic 4) and 365 may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Science",
+      "departmentSlug": "sci",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/sci/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology",
+        "bs-chemistry",
+        "bs-physics"
+      ]
+    }
+  ]
+}

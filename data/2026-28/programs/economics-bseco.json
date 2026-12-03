@@ -1,0 +1,2268 @@
+{
+  "slug": "economics-bseco",
+  "name": "Economics (BSEco)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/economics-bseco/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Major",
+          "subtotal": 32,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECO 304K",
+                  "title": "Introduction to Microeconomics (with a grade of at least C-)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304L",
+                  "title": "Introduction to Macroeconomics (with a grade of at least C-)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 420S",
+                  "title": "Mathematical Microeconomic Theory with Advanced Applications (with a grade of at least C-; must be completed in residence)",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 320L",
+                  "title": "Macroeconomic Theory (with a grade of at least C-; must be completed in residence)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 329",
+                  "title": "Economic Statistics (with a grade of at least C-; must be completed in residence)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 341K",
+                  "title": "Introduction to Econometrics (with a grade of at least C-; must be completed in residence)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 441K",
+                  "title": "Introduction to Econometrics (with a grade of at least C-; must be completed in residence)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 101S",
+                  "title": "Professional Development and Career Planning (with a grade of at least C-)",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "List A Electives (see course list tab)",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "List A or List B Electives (see course list tab)",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "List A, B or C Electives (see course list tab)",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree",
+          "subtotal": 61,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Literature and Writing",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "RHE 306",
+                  "title": "Rhetoric and Writing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Writing intensive coursework-see course list (may also be counted toward Core Curriculum; Plan II honors requires a minimum grade of C-)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division Writing intensive coursework-see course list (may also be counted toward Core Curriculum; Plan II honors requires a minimum grade of C-)",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "E 316L",
+                  "title": "British Literature",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "E 316M",
+                      "title": "American Literature",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "E 316N",
+                      "title": "World Literature",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "E 316P",
+                      "title": "Masterworks of Literature",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Foreign Language and Culture (may not also be counted toward Cultural Expression, Human Experience, and Thought)",
+              "rules": []
+            },
+            {
+              "title": "Additional Social Science (may not also be counted toward Core Curriculum)",
+              "rules": []
+            },
+            {
+              "title": "Cultural Expression, Human Experience, and Thought (may not also be counted toward Core Curriculum)",
+              "rules": []
+            },
+            {
+              "title": "Mathematics, Statistics, Computer Science, and Advanced Applications",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "M 403K and M 403L or their equivalent may not be counted.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below: (with a minimum grade of C- in each)",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408C",
+                          "title": "Differential and Integral Calculus",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 408K",
+                              "title": "Differential Calculus",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 4,
+                                "max": 4
+                              }
+                            },
+                            {
+                              "code": "M 408N",
+                              "title": "Differential Calculus for Science",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 4,
+                                "max": 4
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408L",
+                          "title": "Integral Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408C",
+                          "title": "Differential and Integral Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408D",
+                          "title": "Sequences, Series, and Multivariable Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 3",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408C",
+                          "title": "Differential and Integral Calculus",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 408K",
+                              "title": "Differential Calculus",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 4,
+                                "max": 4
+                              }
+                            },
+                            {
+                              "code": "M 408N",
+                              "title": "Differential Calculus for Science",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 4,
+                                "max": 4
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408S",
+                          "title": "Integral Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Additional Hours chosen from",
+                      "hours": 16,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "C S 303E",
+                          "title": "Elements of Computers and Programming",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "C S 312",
+                              "title": "Introduction to Programming",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            },
+                            {
+                              "code": "ECE 306",
+                              "title": "Introduction to Computing",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 4
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 313E",
+                          "title": "Elements of Software Design",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "C S 314",
+                              "title": "Data Structures",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            },
+                            {
+                              "code": "ECE 312",
+                              "title": "Software Design and Implementation I",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 4
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 323E",
+                          "title": "Elements of Scientific Computing",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 348",
+                              "title": "Scientific Computation in Numerical Analysis",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            },
+                            {
+                              "code": "M E 318M",
+                              "title": "Programming and Engineering Computational Methods",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 327E",
+                          "title": "Elements of Databases",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 330E",
+                          "title": "Elements of Software Engineering I",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "C S 373",
+                              "title": "Software Engineering",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 331E",
+                          "title": "Elements of Software Engineering II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 429",
+                          "title": "Computer Organization and Architecture",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 331",
+                          "title": "Algorithms and Complexity",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 363M",
+                          "title": "Principles of Machine Learning I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "ECE 461P",
+                          "title": "Data Science Principles",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 364M",
+                          "title": "Principles of Machine Learning II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "ECE 460J",
+                          "title": "Data Science Laboratory",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 371P",
+                          "title": "Object-Oriented Programming",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "ECE 422C",
+                          "title": "Software Design and Implementation II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "C S 311",
+                          "title": "Discrete Mathematics for Computer Science",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 325K",
+                              "title": "Discrete Mathematics",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 328K",
+                          "title": "Introduction to Number Theory",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 340L",
+                          "title": "Matrices and Matrix Calculations",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 341",
+                              "title": "Linear Algebra and Matrix Theory",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 346",
+                          "title": "Applied Linear Algebra",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 368K",
+                          "title": "Numerical Methods for Applications",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 427J",
+                          "title": "Differential Equations with Linear Algebra",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 427K",
+                              "title": "Advanced Calculus for Applications I",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 4,
+                                "max": 4
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 427L",
+                          "title": "Advanced Calculus for Applications II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 372K",
+                          "title": "Partial Differential Equations and Applications",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 374M",
+                              "title": "Mathematical Modeling in Science and Engineering",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 362K",
+                          "title": "Probability I",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "ECE 351K",
+                              "title": "Probability and Random Processes",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "SDS 431",
+                          "title": "Probability and Statistical Inference",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 378P",
+                          "title": "Decision Analytics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 362M",
+                          "title": "Introduction to Stochastic Processes",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 361K",
+                          "title": "Introduction to Real Analysis",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 365C",
+                              "title": "Real Analysis I",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 365D",
+                          "title": "Real Analysis II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 367K",
+                          "title": "Topology I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 358K",
+                          "title": "Applied Statistics",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 378K",
+                              "title": "Introduction to Mathematical Statistics",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            },
+                            {
+                              "code": "SDS 378",
+                              "title": "Introduction to Mathematical Statistics",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 378N",
+                          "title": "Generalized Linear Models",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 329F",
+                          "title": "Theory of Interest",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 339D",
+                          "title": "Introduction to Financial Mathematics for Actuaries",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 339G",
+                          "title": "Predictive Analytics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 339J",
+                          "title": "Probability Models with Actuarial Applications",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 339U",
+                          "title": "Actuarial Contingent Payments I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 339V",
+                          "title": "Actuarial Contingent Payments II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 349P",
+                          "title": "Actuarial Statistical Estimates",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "SDS 322E",
+                          "title": "Elements of Data Science",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "SDS 313",
+                              "title": "Introduction to Data Science",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "SDS 326E",
+                          "title": "Elements of Statistical Machine Learning",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "SDS 374E",
+                          "title": "Visualization and Data Analysis for Science and Engineering",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "ECO 342L",
+                          "title": "Advanced Econometrics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M E 366L",
+                          "title": "Operations Research Models",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M E 366Q",
+                          "title": "Deterministic Methods for Operations Research",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M E 366R",
+                          "title": "Stochastic Methods for Operations Research",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHL 313",
+                          "title": "Introductory Symbolic Logic",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "PHL 313K",
+                              "title": "Logic, Sets, and Functions",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            },
+                            {
+                              "code": "PHL 313Q",
+                              "title": "Logic and Scientific Reasoning",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHL 321K",
+                          "title": "Theory of Knowledge",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "note": "(may not also be counted toward major)"
+                    },
+                    {
+                      "kind": "note",
+                      "text": "or",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "or",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "or",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "or",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list (see advisor)",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Free electives",
+                      "hours": 10,
+                      "courses": [],
+                      "note": "Additional coursework to reach total hours required."
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 27,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 27,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "List A, Advanced Economics Electives",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECO 336M",
+                  "title": "Economics of Auctions",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 342L",
+                  "title": "Advanced Econometrics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 348K",
+                  "title": "Advanced Topics in Econometrics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 343K",
+                  "title": "Causal Inference",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 350K",
+                  "title": "Advanced Topics in Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 350L",
+                  "title": "Advanced Macroeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 351M",
+                  "title": "Managerial Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 353M",
+                  "title": "Empirical Public Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 354K",
+                  "title": "Introductory Game Theory",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 358R",
+                  "title": "Supervised Research",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 363C",
+                  "title": "Computational Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 369F",
+                  "title": "Financial Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "List B, Advanced or Intermediate Economics",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECO 321",
+                  "title": "Public Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 322",
+                  "title": "Money and Banking",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 324",
+                  "title": "Introduction to Labor Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 325K",
+                  "title": "Health Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 326L",
+                  "title": "Economics of Education",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 328",
+                  "title": "Industrial Organization",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 333K",
+                  "title": "Development Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 333L",
+                  "title": "Development and Population",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 334K",
+                  "title": "Urban Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 334L",
+                  "title": "Regional Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 334M",
+                  "title": "Migration Economics and Policy",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 335K",
+                  "title": "Energy Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 339K",
+                  "title": "International Trade and Investment",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 339L",
+                  "title": "International Finance",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 342M",
+                  "title": "Applied Econometrics and Data Analysis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 351K",
+                  "title": "Current Issues in Business Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 351N",
+                  "title": "Economic Principles of Managerial Decisions",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 352K",
+                  "title": "Business Strategy",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 352R",
+                  "title": "Economics of Entrepreneurship",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 353K",
+                  "title": "Antitrust Law and Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 359M",
+                  "title": "Environmental and Natural Resource Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 367R",
+                  "title": "Monetary Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 376N",
+                  "title": "Personnel Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "List C, Additional Economics Electives",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECO 323L",
+                  "title": "Political Economy",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 325L",
+                  "title": "Economics of Health",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 327",
+                  "title": "Comparative Economic Systems",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 330T",
+                  "title": "Topics in Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 354M",
+                  "title": "Experimental Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 355",
+                  "title": "Development Problems and Policies in Latin America",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 368",
+                  "title": "Survey of the History of Economic Thought",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 370E",
+                  "title": "Economics of Gender, Race, and Ethnicity",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 370M",
+                  "title": "Behavioral Economics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 371M",
+                  "title": "Social Economics: Outside the Market",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECO 304K"
+                ],
+                "title": "Introduction to Microeconomics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408K"
+                ],
+                "title": "Differential Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "ECO 304L"
+                ],
+                "title": "Introduction to Macroeconomics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408L"
+                ],
+                "title": "Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "ECO 329"
+                ],
+                "title": "Economic Statistics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Foreign Language other than English, Beginning Proficiency",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "ECO 101S"
+                ],
+                "title": "Professional Development and Career Planning",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "ECO 420S"
+                ],
+                "title": "Mathematical Microeconomic Theory with Advanced Applications",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Natural Sciences",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language other than English, Beginning Proficiency",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "ECO 441K"
+                ],
+                "title": "Introduction to Econometrics",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ECO",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Natural Sciences",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ECO 320L"
+                ],
+                "title": "Macroeconomic Theory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ECO",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Natural Sciences",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division ECO",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Cultural Expression, Human Experience, and Thought (may not also be counted toward Core Curriculum)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Natural Sciences",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division ECO",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Natural Sciences",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "At least:",
+    "39 upper-division hours are required.",
+    "36 lower- or upper-division hours must be completed in residence.",
+    "24 upper-division hours must be completed in residence.",
+    "a 2.00 grade point average in major hours taken in residence is required.",
+    "No student may register for more than 11 economics hours in any one semester without approval of a Department of Economics undergraduate advisor.",
+    "Students may not earn both the Bachelor of Arts with a major in economics and the Bachelor of Science in Economics.",
+    "Students in this program may pursue any Bachelor of Arts honors program in the college except for Plan II Honors.",
+    "Major hours may not also be counted toward the mathematics, statistics, computer science, and advanced applications degree requirements.",
+    "Hours may be counted toward more than one requirement only in the following cases:",
+    "Hours that fulfill Core Curriculum may also be counted toward specific degree requirements unless otherwise stated.",
+    "Major hours may also be counted toward Core Curriculum and College of Liberal Arts requirements unless otherwise stated.",
+    "Up to 3 hours counted toward the degree or Core Curriculum may also be counted toward a minor or certificate. Completion of a transcript-recognized minor or certificate is not a requirement of the degree, but may be earned."
+  ],
+  "reviewCount": 30,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSEco",
+      "title": "Bachelor of Science in Economics",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Economics",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": "Department of Economics",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "ECO",
+  "deptLong": "Economics",
+  "deptSource": "major",
+  "courseCodes": [
+    "C S 303E",
+    "C S 311",
+    "C S 312",
+    "C S 313E",
+    "C S 314",
+    "C S 323E",
+    "C S 327E",
+    "C S 330E",
+    "C S 331",
+    "C S 331E",
+    "C S 363M",
+    "C S 364M",
+    "C S 371P",
+    "C S 373",
+    "C S 429",
+    "E 316L",
+    "E 316M",
+    "E 316N",
+    "E 316P",
+    "ECE 306",
+    "ECE 312",
+    "ECE 351K",
+    "ECE 422C",
+    "ECE 460J",
+    "ECE 461P",
+    "ECO 101S",
+    "ECO 304K",
+    "ECO 304L",
+    "ECO 320L",
+    "ECO 321",
+    "ECO 322",
+    "ECO 323L",
+    "ECO 324",
+    "ECO 325K",
+    "ECO 325L",
+    "ECO 326L",
+    "ECO 327",
+    "ECO 328",
+    "ECO 329",
+    "ECO 330T",
+    "ECO 333K",
+    "ECO 333L",
+    "ECO 334K",
+    "ECO 334L",
+    "ECO 334M",
+    "ECO 335K",
+    "ECO 336M",
+    "ECO 339K",
+    "ECO 339L",
+    "ECO 341K",
+    "ECO 342L",
+    "ECO 342M",
+    "ECO 343K",
+    "ECO 348K",
+    "ECO 350K",
+    "ECO 350L",
+    "ECO 351K",
+    "ECO 351M",
+    "ECO 351N",
+    "ECO 352K",
+    "ECO 352R",
+    "ECO 353K",
+    "ECO 353M",
+    "ECO 354K",
+    "ECO 354M",
+    "ECO 355",
+    "ECO 358R",
+    "ECO 359M",
+    "ECO 363C",
+    "ECO 367R",
+    "ECO 368",
+    "ECO 369F",
+    "ECO 370E",
+    "ECO 370M",
+    "ECO 371M",
+    "ECO 376N",
+    "ECO 420S",
+    "ECO 441K",
+    "M 325K",
+    "M 328K",
+    "M 329F",
+    "M 339D",
+    "M 339G",
+    "M 339J",
+    "M 339U",
+    "M 339V",
+    "M 340L",
+    "M 341",
+    "M 346",
+    "M 348",
+    "M 349P",
+    "M 358K",
+    "M 361K",
+    "M 362K",
+    "M 362M",
+    "M 365C",
+    "M 365D",
+    "M 367K",
+    "M 368K",
+    "M 372K",
+    "M 374M",
+    "M 378K",
+    "M 378N",
+    "M 378P",
+    "M 408C",
+    "M 408D",
+    "M 408K",
+    "M 408L",
+    "M 408N",
+    "M 408S",
+    "M 427J",
+    "M 427K",
+    "M 427L",
+    "M E 318M",
+    "M E 366L",
+    "M E 366Q",
+    "M E 366R",
+    "PHL 313",
+    "PHL 313K",
+    "PHL 313Q",
+    "PHL 321K",
+    "RHE 306",
+    "SDS 313",
+    "SDS 322E",
+    "SDS 326E",
+    "SDS 374E",
+    "SDS 378",
+    "SDS 431"
+  ],
+  "unknownCourseCodes": []
+}

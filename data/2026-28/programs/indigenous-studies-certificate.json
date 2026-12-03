@@ -1,0 +1,119 @@
+{
+  "slug": "indigenous-studies-certificate",
+  "name": "Indigenous Studies Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/indigenous-studies-certificate/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Complete requirements of an undergraduate major",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "A lower-division introductory or foundational course with indigenous studies content, such as:",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "E 314V",
+                  "title": "Topics in Introduction to Literature and Culture",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HIS 317L",
+                  "title": "Topics in United States History",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Other courses from an approved list",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Complete an approved upper-division capstone course with 100% content related to Native American and indigenous studies",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Complete four courses with at least 30% content related to Native American and Indigenous Studies (at least nine hours must be from upper-division courses and at least six hours must be taken in a field of study outside the student’s major department)",
+                  "hours": 12,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "The certificate program requires 18 semester hours of coursework, including at least nine semester hours completed in residence.",
+    "Students will be given the opportunity to enroll in a 3-hour conference course that allows students to work with issues in Indigenous Texas or the Southwest. This course can count toward the above 12-hour requirement.",
+    "Each semester a list of approved courses that meet the requirements above is available on the website of the Native American and Indigenous Studies Program: https://liberalarts.utexas.edu/nais/ ."
+  ],
+  "reviewCount": 10,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Indigenous Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "E",
+  "deptLong": "English",
+  "deptSource": "courses",
+  "courseCodes": [
+    "E 314V",
+    "HIS 317L"
+  ],
+  "unknownCourseCodes": []
+}

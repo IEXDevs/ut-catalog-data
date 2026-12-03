@@ -1,0 +1,166 @@
+{
+  "slug": "geosciences-minor",
+  "name": "Geosciences Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/geosciences-minor/",
+  "totalHours": 16,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "GEO 303",
+                      "title": "Introduction to Geology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "OR",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 401",
+                      "title": "Physical Geology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "GEO 405",
+                      "title": "Life through Time",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 416E",
+                      "title": "Solid Earth Processes",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 416S",
+                      "title": "Earth and Planetary Processes Through Time",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 416W",
+                      "title": "Climate, Water, and the Environment",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division GEO coursework",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Geosciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 16
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Registration for any of these courses requires that existing prerequisite course requirements are adequately met.",
+    "Petitions to substitute another course to use toward any requirement must be submitted to the JSG Student Services Office."
+  ],
+  "reviewCount": 6,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Geosciences",
+  "option": null,
+  "honors": false,
+  "college": "Jackson School of Geosciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "GEO",
+  "deptLong": "Geological Sciences",
+  "deptSource": "courses",
+  "courseCodes": [
+    "GEO 303",
+    "GEO 401",
+    "GEO 405",
+    "GEO 416E",
+    "GEO 416S",
+    "GEO 416W"
+  ],
+  "unknownCourseCodes": []
+}

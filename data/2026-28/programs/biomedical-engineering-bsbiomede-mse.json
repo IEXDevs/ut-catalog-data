@@ -1,0 +1,1091 @@
+{
+  "slug": "biomedical-engineering-bsbiomede-mse",
+  "name": "Biomedical Engineering (BSBiomedE/MSE)",
+  "kind": "integrated",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/biomedical-engineering-bsbiomede-mse/",
+  "totalHours": 156,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Undergraduate",
+          "subtotal": null,
+          "hours": null,
+          "groups": []
+        },
+        {
+          "title": "Concentration",
+          "subtotal": 6,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Technical area engineering electives (see below)",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 96,
+          "hours": 96,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 0,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 24,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 24,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Engineering",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Graduate Degree",
+          "subtotal": 30,
+          "hours": 30,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Graduate Engineering Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Graduate University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 156
+    },
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 6,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Biomedical Engineering",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "BME 214L",
+                  "title": "Computational Fundamentals of Biomedical Engineering Design",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 245L",
+                  "title": "Experimental Principles of Biomedical Engineering Design",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 261L",
+                  "title": "Development and Analysis in Biomedical Engineering Design",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 303",
+                  "title": "Introduction to Computing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 303L",
+                  "title": "Introduction to Biomedical Engineering Design",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 311",
+                  "title": "Network Analysis in Biomedical Engineering (advisor approval required)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 313L",
+                  "title": "Introduction to Numerical Methods in Biomedical Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 335",
+                  "title": "Engineering Probability and Statistics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 343",
+                  "title": "Biomedical Engineering Signal and Systems Analysis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 344",
+                  "title": "Biomechanics (advisor approval required)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 349",
+                  "title": "Biomedical Instrumentation",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 352",
+                  "title": "Engineering Biomaterials",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 353",
+                  "title": "Transport Phenomena in Living Systems",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 355",
+                  "title": "Molecular Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 365R",
+                  "title": "Quantitative Engineering Physiology I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 365S",
+                  "title": "Quantitative Engineering Physiology II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 370",
+                  "title": "Biomedical Engineering Capstone Design I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 371",
+                  "title": "Biomedical Engineering Capstone Design II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Biochemistry and Biology",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "BCH 369",
+                  "title": "Fundamentals of Biochemistry",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 206L",
+                  "title": "Introductory Laboratory Experiments in Biology",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X06L"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311C",
+                  "title": "Introductory Biology I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11C"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Chemistry",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "CH 401",
+                  "title": "Principles of Chemistry I",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 402",
+                  "title": "Principles of Chemistry II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 320M",
+                  "title": "Organic Chemistry I",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CH 328M",
+                      "title": "Organic Chemistry I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Mathematics",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408D",
+                  "title": "Sequences, Series, and Multivariable Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427J",
+                  "title": "Differential Equations with Linear Algebra",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Physics",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "PHY 105M",
+                  "title": "Laboratory For Physics 302K, 303K, and 317K",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105N",
+                  "title": "Laboratory For Physics 302L, 303L, and 317L",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303K",
+                  "title": "Engineering Physics I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303L",
+                  "title": "Engineering Physics II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Rhetoric and Writing",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "RHE 306",
+                  "title": "Rhetoric and Writing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Additional Required Hours",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "E S 333T",
+                  "title": "Engineering Communication",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 96
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "BME 303L"
+                ],
+                "title": "Introduction to Biomedical Engineering Design",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 311C"
+                ],
+                "title": "Introductory Biology I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 206L"
+                ],
+                "title": "Introductory Laboratory Experiments in Biology",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 19,
+            "items": [
+              {
+                "codes": [
+                  "BME 303"
+                ],
+                "title": "Introduction to Computing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 302"
+                ],
+                "title": "Principles of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 204"
+                ],
+                "title": "Introduction to Chemical Practice",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303K"
+                ],
+                "title": "Engineering Physics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105M"
+                ],
+                "title": "Laboratory For Physics 302K, 303K, and 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "BME 214L"
+                ],
+                "title": "Computational Fundamentals of Biomedical Engineering Design",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 311"
+                ],
+                "title": "Network Analysis in Biomedical Engineering ( advisor approval required )",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 328M",
+                  "CH 320M"
+                ],
+                "title": "Organic Chemistry I or Organic Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427J"
+                ],
+                "title": "Differential Equations with Linear Algebra",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303L"
+                ],
+                "title": "Engineering Physics II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105N"
+                ],
+                "title": "Laboratory For Physics 302L, 303L, and 317L",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "E S 333T"
+                ],
+                "title": "Engineering Communication",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 313L"
+                ],
+                "title": "Introduction to Numerical Methods in Biomedical Engineering",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 335"
+                ],
+                "title": "Engineering Probability and Statistics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 344"
+                ],
+                "title": "Biomechanics ( advisor approval required )",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BCH 369"
+                ],
+                "title": "Fundamentals of Biochemistry",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "BME 245L"
+                ],
+                "title": "Experimental Principles of Biomedical Engineering Design",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 343"
+                ],
+                "title": "Biomedical Engineering Signal and Systems Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 365R"
+                ],
+                "title": "Quantitative Engineering Physiology I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 352"
+                ],
+                "title": "Engineering Biomaterials",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Technical Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "BME 261L"
+                ],
+                "title": "Development and Analysis in Biomedical Engineering Design",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 349"
+                ],
+                "title": "Biomedical Instrumentation",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 365S"
+                ],
+                "title": "Quantitative Engineering Physiology II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 353"
+                ],
+                "title": "Transport Phenomena in Living Systems",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BME 355"
+                ],
+                "title": "Molecular Engineering ( advisor approval required )",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Technical Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "BME 370"
+                ],
+                "title": "Biomedical Engineering Capstone Design I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "BME 371"
+                ],
+                "title": "Biomedical Engineering Capstone Design II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Graduate coursework",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 6,
+            "items": [
+              {
+                "comment": "Graduate Coursework",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 5",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 9,
+            "items": [
+              {
+                "comment": "Graduate Coursework",
+                "hours": 9,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 9,
+            "items": [
+              {
+                "comment": "Graduate Coursework",
+                "hours": 9,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 156
+  },
+  "policies": [
+    "Prior to registration, students must receive approval from the advising office for courses to be used to fulfill technical and nontechnical course requirements. The student must take all courses required for the degree on the letter-grade basis and must earn a grade of at least C - in each, except for those listed as remaining Core Curriculum.",
+    "Each student should choose a concentration by the end of the sophomore year and plan an academic program to meet the area requirements during the next two years.",
+    "Students enrolled in the Plan II Honors Program are encouraged to contact the Biomedical Engineering Academic Advising Office, in addition to the Plan II Office to ensure that requirements for both programs are met. Plan II courses may count toward biomedical engineering program requirements."
+  ],
+  "reviewCount": 11,
+  "credential": "integrated",
+  "degrees": [
+    {
+      "abbreviation": "BSBiomedE",
+      "title": "Bachelor of Science in Biomedical Engineering",
+      "level": "bachelor"
+    },
+    {
+      "abbreviation": "MSE",
+      "title": null,
+      "level": "master"
+    }
+  ],
+  "major": "Biomedical Engineering",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": "Department of Biomedical Engineering",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "BME",
+  "deptLong": "Biomedical Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "BCH 369",
+    "BIO 206L",
+    "BIO 311C",
+    "BME 214L",
+    "BME 245L",
+    "BME 261L",
+    "BME 303",
+    "BME 303L",
+    "BME 311",
+    "BME 313L",
+    "BME 335",
+    "BME 343",
+    "BME 344",
+    "BME 349",
+    "BME 352",
+    "BME 353",
+    "BME 355",
+    "BME 365R",
+    "BME 365S",
+    "BME 370",
+    "BME 371",
+    "CH 320M",
+    "CH 328M",
+    "CH 401",
+    "CH 402",
+    "E S 333T",
+    "M 408C",
+    "M 408D",
+    "M 427J",
+    "PHY 105M",
+    "PHY 105N",
+    "PHY 303K",
+    "PHY 303L",
+    "RHE 306"
+  ],
+  "unknownCourseCodes": []
+}

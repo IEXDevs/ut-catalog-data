@@ -1,0 +1,216 @@
+{
+  "slug": "sci",
+  "prefix": "SCI",
+  "name": "Science",
+  "file": "sci.json",
+  "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/sci/",
+  "courseCount": 4,
+  "format": "summary",
+  "catalog": "2025-26",
+  "courses": [
+    {
+      "code": "SCI 119S",
+      "codes": [
+        "SCI 119S",
+        "SCI 219S",
+        "SCI 319S",
+        "SCI 419S",
+        "SCI 519S",
+        "SCI 619S",
+        "SCI 719S",
+        "SCI 819S",
+        "SCI 919S"
+      ],
+      "prefix": "SCI",
+      "number": "119S",
+      "title": "Topics in Science",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SCI 119S": 1,
+        "SCI 219S": 2,
+        "SCI 319S": 3,
+        "SCI 419S": 4,
+        "SCI 519S": 5,
+        "SCI 619S": 6,
+        "SCI 719S": 7,
+        "SCI 819S": 8,
+        "SCI 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Science Education Center. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Science",
+      "departmentSlug": "sci",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/sci/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SCI 129S",
+      "codes": [
+        "SCI 129S",
+        "SCI 229S",
+        "SCI 329S",
+        "SCI 429S",
+        "SCI 529S",
+        "SCI 629S",
+        "SCI 729S",
+        "SCI 829S",
+        "SCI 929S"
+      ],
+      "prefix": "SCI",
+      "number": "129S",
+      "title": "Topics in Science",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SCI 129S": 1,
+        "SCI 229S": 2,
+        "SCI 329S": 3,
+        "SCI 429S": 4,
+        "SCI 529S": 5,
+        "SCI 629S": 6,
+        "SCI 729S": 7,
+        "SCI 829S": 8,
+        "SCI 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Science Education Center. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Science",
+      "departmentSlug": "sci",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/sci/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SCI 360",
+      "codes": [
+        "SCI 360"
+      ],
+      "prefix": "SCI",
+      "number": "360",
+      "title": "Topics in Recent Advances in Science: Seminar",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SCI 360": 3
+      },
+      "level": "upper",
+      "description": "Recent advances in the life, earth/space, and physical sciences. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: For certified teachers, a bachelor's degree or consent of instructor; for others, six semester hours of coursework in science, in the biological sciences, in one of the physical sciences, or in one of the earth/space sciences, or consent of instructor.",
+      "topics": [],
+      "prerequisites": "For certified teachers, a bachelor's degree or consent of instructor; for others, six semester hours of coursework in science, in the biological sciences, in one of the physical sciences, or in one of the earth/space sciences, or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Science",
+      "departmentSlug": "sci",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/sci/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SCI 365",
+      "codes": [
+        "SCI 365"
+      ],
+      "prefix": "SCI",
+      "number": "365",
+      "title": "Physics by Inquiry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SCI 365": 3
+      },
+      "level": "upper",
+      "description": "Investigates two areas of natural sciences and technology: electric circuits, an engineered phenomenon, and optics, the interaction of light and vision, physical and biological natural phenomena. Three lecture hours a week for one semester. Science 360 (Topic 4) and 365 may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Science",
+      "departmentSlug": "sci",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/sci/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology",
+        "bs-chemistry",
+        "bs-physics"
+      ]
+    }
+  ]
+}

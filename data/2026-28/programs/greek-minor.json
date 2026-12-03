@@ -1,0 +1,185 @@
+{
+  "slug": "greek-minor",
+  "name": "Greek Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/greek-minor/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from a single sequence below:",
+                  "hours": 15,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 1",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 804",
+                  "title": "Intensive Beginning Greek",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 8,
+                    "max": 8
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 412",
+                  "title": "Intensive Greek",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Upper-division Greek coursework",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 506",
+                  "title": "First-Year Greek I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 507",
+                  "title": "First-Year Greek II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 311",
+                  "title": "Intermediate Greek I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 312K",
+                  "title": "Intermediate Greek II",
+                  "hours": null,
+                  "alternatives": [
+                    {
+                      "code": "GK 312L",
+                      "title": "Intermediate Greek II: Biblical Greek",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 324",
+                  "title": "Topics in Advanced Greek",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 6,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Greek",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "GK",
+  "deptLong": "Greek",
+  "deptSource": "major",
+  "courseCodes": [
+    "GK 311",
+    "GK 312K",
+    "GK 312L",
+    "GK 324",
+    "GK 412",
+    "GK 506",
+    "GK 507",
+    "GK 804"
+  ],
+  "unknownCourseCodes": []
+}

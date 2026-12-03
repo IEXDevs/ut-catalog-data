@@ -1,0 +1,305 @@
+{
+  "slug": "semiconductor-science-engineering-circuits-systems-minor",
+  "name": "Semiconductor Science and Engineering: Circuits and Systems Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/semiconductor-science-engineering-circuits-systems-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "SSE 360",
+                      "title": "Introduction to Semiconductor Science and Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 302",
+                      "title": "Introduction to Electrical Engineering (Required only for students without credit for ECE 302 or M E 340 or PHY 338K)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 316",
+                      "title": "Digital Logic Design",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "SSE 309",
+                          "title": "Digital Logic Design",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 411",
+                      "title": "Circuit Theory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "OR",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SSE 310",
+                  "title": "Circuit Theory",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 325",
+                      "title": "Electromagnetic Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 438",
+                      "title": "Fundamentals of Electronic Circuits I Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 438K",
+                      "title": "Analog Electronics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 440",
+                      "title": "Integrated Circuit Nanomanufacturing Techniques",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 460R",
+                      "title": "Introduction to VLSI Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 361R",
+                      "title": "Radio-Frequency Electronics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 462L",
+                      "title": "Power Electronics Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 363M",
+                      "title": "Microwave and Radio Frequency Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 355",
+                      "title": "Modern Physics and Thermodynamics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 373",
+                      "title": "Quantum Physics I: Foundations",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SSE 360S",
+                      "title": "Advanced Packaging Manufacturing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SSE 385C",
+                      "title": "Microelectronics Packaging and Thermal Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "It is expected that students will start the minor in the second semester of their sophomore year.",
+    "Academic course requirements include a three-hour gateway course and 12 additional hours from one of four tracks, for a total of 15 semester credit hours. Students may select from one of four tracks: semiconductor manufacturing, circuits and systems, heterogeneous integration, or semiconductor devices.",
+    "All students must take Gateway class SSE 360 .",
+    "Students with credit for ECE 302 or M E 340 or PHY 338K will take 12 semester credit hours in their chosen track. Students who have not taken ECE 302 or M E 340 or PHY 338K are required to take ECE 302 as preparation for semiconductors-relevant courses in areas outside of their declared major and 9 semester credit hours in one of the four tracks.",
+    "At least nine of the hours required for the minor must include coursework not used to satisfy the requirements of the student’s major.",
+    "All courses must be taken on a letter-grade basis, with a combined grade point average of at least 2.00."
+  ],
+  "reviewCount": 7,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Semiconductor Science and Engineering: Circuits and Systems",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "SSE",
+  "deptLong": "Semiconductor Science and Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "ECE 302",
+    "ECE 316",
+    "ECE 325",
+    "ECE 361R",
+    "ECE 363M",
+    "ECE 411",
+    "ECE 438",
+    "ECE 438K",
+    "ECE 440",
+    "ECE 460R",
+    "ECE 462L",
+    "PHY 355",
+    "PHY 373",
+    "SSE 309",
+    "SSE 310",
+    "SSE 360",
+    "SSE 360S",
+    "SSE 385C"
+  ],
+  "unknownCourseCodes": []
+}

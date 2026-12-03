@@ -1,0 +1,148 @@
+{
+  "slug": "geography-minor",
+  "name": "Geography Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/geography-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "GRG 301K",
+                  "title": "Weather and Climate",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "GRG 301C",
+                      "title": "The Natural Environment",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 305",
+                  "title": "This Human World: An Introduction to Geography",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "GRG 310C",
+                      "title": "Spatial Data and Analysis",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 460G",
+                      "title": "Environmental Geographic Information Systems",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 462K",
+                      "title": "Introduction to Remote Sensing of the Environment",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division geography",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Geography",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "GRG",
+  "deptLong": "Geography",
+  "deptSource": "major",
+  "courseCodes": [
+    "GRG 301C",
+    "GRG 301K",
+    "GRG 305",
+    "GRG 310C",
+    "GRG 460G",
+    "GRG 462K"
+  ],
+  "unknownCourseCodes": []
+}

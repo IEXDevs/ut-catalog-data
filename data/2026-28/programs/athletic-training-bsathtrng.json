@@ -1,0 +1,1048 @@
+{
+  "slug": "athletic-training-bsathtrng",
+  "name": "Athletic Training (BSAthTrng)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/athletic-training-bsathtrng/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 87,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Social Science",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "PSY 301",
+                  "title": "Introduction to Psychology (may also be counted toward the social and behavioral sciences requirement of the core curriculum)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Mathematics",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 305G",
+                      "title": "Preparation for Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Calculus",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Natural Science (may also be counted toward Core Curriculum)",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "BIO 302F",
+                  "title": "Science Literacy and Numeracy: Human Health and Disease",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "BIO 311C",
+                      "title": "Introductory Biology I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BIO X11C"
+                      ]
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X02F"
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 301N",
+                          "title": "Chemistry in Our World I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 302N",
+                          "title": "Chemistry in Our World II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 301",
+                          "title": "Principles of Chemistry I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 302",
+                          "title": "Principles of Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 3",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 302K",
+                          "title": "General Physics Technical Course: Mechanics, Heat, and Sound",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 302L",
+                          "title": "General Physics Technical Course: Electricity and Magnetism, Light, Atomic and Nuclear Physics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 4",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 309K",
+                          "title": "Elementary Physics for Nontechnical Students",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 309L",
+                          "title": "Elementary Physics for Nontechnical Students",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 5",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 317K",
+                          "title": "General Physics I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 317L",
+                          "title": "General Physics II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 6",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "P S 303",
+                          "title": "Introductory Physical Science I: Mechanics and Heat",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "P S 304",
+                          "title": "Introductory Physical Science II: Electricity, Light, and Optics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "KIN 330E",
+                      "title": "Sport Nutrition",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 352K.33",
+                      "title": "Nutrition: Exercise, Health, and Sport",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NTR 306",
+                      "title": "Fundamentals of Nutrition",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NTR 312",
+                      "title": "Introduction to Nutritional Sciences",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "C C 306M",
+                  "title": "Introduction to Medical and Scientific Terminology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 312.2",
+                  "title": "Care and Prevention of Athletic Injuries",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 219K.3",
+                  "title": "Introduction to Athletic Training",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 424K",
+                  "title": "Applied Human Anatomy",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 425K",
+                  "title": "Physiology of Exercise",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 320",
+                  "title": "Applied Biomechanics of Human Movement",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "KIN 326K",
+                      "title": "Biomechanical Analysis of Movement",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 341",
+                  "title": "Therapeutic Modalities in Athletic Training",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 342",
+                  "title": "Clinical Evaluation of Athletic Injuries in the Lower Body",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 343",
+                  "title": "Clinical Evaluation of Athletic Injuries in the Upper Body",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 344",
+                  "title": "Therapeutic Exercise and Rehabilitation Techniques: Lower Body",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 344U",
+                  "title": "Therapeutic Exercise and Rehabilitation: Upper Body",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 345",
+                  "title": "General Medical Conditions in Athletic Training",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 346",
+                  "title": "Athletic Training Program Administration",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 363",
+                  "title": "Theory and Practice in Strength Coaching",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 140S",
+                  "title": "Senior Seminar in Athletic Training",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved practicum (required aach semester of clinical rotations)",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: kinesiology, health education, or allied health profession prerequisites",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Free electives",
+                      "hours": 16,
+                      "courses": [],
+                      "note": "Additional coursework to reach total hours required."
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 33,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 33,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Education",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "KIN 312"
+                ],
+                "title": "Topics in Kinesiology: Issues",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "C C 306M"
+                ],
+                "title": "Introduction to Medical and Scientific Terminology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "KIN 219K"
+                ],
+                "title": "Topics in Athletics",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 424K"
+                ],
+                "title": "Applied Human Anatomy",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 302"
+                ],
+                "title": "Principles of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 3,
+            "items": [
+              {
+                "codes": [
+                  "M 305G"
+                ],
+                "title": "Preparation for Calculus",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "KIN 341"
+                ],
+                "title": "Therapeutic Modalities in Athletic Training",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 140C"
+                ],
+                "title": "Practicum in Athletic Training: Level 1A",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 311C"
+                ],
+                "title": "Introductory Biology I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PSY 301"
+                ],
+                "title": "Introduction to Psychology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Communication (010)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "KIN 320"
+                ],
+                "title": "Applied Biomechanics of Human Movement",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 342"
+                ],
+                "title": "Clinical Evaluation of Athletic Injuries in the Lower Body",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 343"
+                ],
+                "title": "Clinical Evaluation of Athletic Injuries in the Upper Body",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 140D"
+                ],
+                "title": "Practicum in Athletic Training: Level 1B",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 3,
+            "items": [
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "KIN 344"
+                ],
+                "title": "Therapeutic Exercise and Rehabilitation Techniques: Lower Body",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 344U"
+                ],
+                "title": "Therapeutic Exercise and Rehabilitation: Upper Body",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 425K"
+                ],
+                "title": "Physiology of Exercise",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 363"
+                ],
+                "title": "Theory and Practice in Strength Coaching",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 140E"
+                ],
+                "title": "Practicum in Athletic Training: Level 2A",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "KIN 345"
+                ],
+                "title": "General Medical Conditions in Athletic Training",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 140F"
+                ],
+                "title": "Practicum in Athletic Training: Level 2B",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 330E"
+                ],
+                "title": "Sport Nutrition",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 332"
+                ],
+                "title": "Techniques of Fitness Leadership",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "KIN 346"
+                ],
+                "title": "Athletic Training Program Administration",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 140G"
+                ],
+                "title": "Practicum in Athletic Training: Level 3A",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "KIN/HED/Health Profession courses",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 1,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "KIN 140S"
+                ],
+                "title": "Senior Seminar in Athletic Training",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 140J"
+                ],
+                "title": "Practicum in Athletic Training: Level 3B",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "KIN/HED/Health Professions course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 9,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Up to six hours of fieldwork may be counted toward the degree as electives. Up to three hours in physical education activity coursework (PED) may be counted as electives."
+  ],
+  "reviewCount": 8,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSAthTrng",
+      "title": "Bachelor of Science in Athletic Training",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Athletic Training",
+  "option": null,
+  "honors": false,
+  "college": "College of Education",
+  "department": "Department of Kinesiology and Health Education",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "KIN",
+  "deptLong": "Kinesiology",
+  "deptSource": "courses",
+  "courseCodes": [
+    "BIO 302F",
+    "BIO 311C",
+    "C C 306M",
+    "CH 301",
+    "CH 301N",
+    "CH 302",
+    "CH 302N",
+    "KIN 140S",
+    "KIN 219K.3",
+    "KIN 312.2",
+    "KIN 320",
+    "KIN 326K",
+    "KIN 330E",
+    "KIN 341",
+    "KIN 342",
+    "KIN 343",
+    "KIN 344",
+    "KIN 344U",
+    "KIN 345",
+    "KIN 346",
+    "KIN 352K.33",
+    "KIN 363",
+    "KIN 424K",
+    "KIN 425K",
+    "M 305G",
+    "NTR 306",
+    "NTR 312",
+    "P S 303",
+    "P S 304",
+    "PHY 302K",
+    "PHY 302L",
+    "PHY 309K",
+    "PHY 309L",
+    "PHY 317K",
+    "PHY 317L",
+    "PSY 301"
+  ],
+  "unknownCourseCodes": []
+}

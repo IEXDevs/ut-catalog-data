@@ -1,0 +1,638 @@
+{
+  "slug": "theatre-dance-dance-batd",
+  "name": "Theatre and Dance, Dance (BATD)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/theatre-dance-dance-batd/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration: Dance",
+          "subtotal": 30,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "T D 312M",
+                  "title": "Movement Improvisation",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 317M",
+                  "title": "Dance History I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 317N",
+                  "title": "Dance History II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: T D (from faculty approved list)",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "T D 312N",
+                      "title": "Movement Composition",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "T D 312P",
+                      "title": "Fundamental Projects in Dance Performance and Repertory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: upper-division T D (from faculty approved list)",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "T D 352",
+                      "title": "Experiential Anatomy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Major (see details below)",
+          "subtotal": null,
+          "hours": 15,
+          "groups": []
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 48,
+          "hours": 16,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 17,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language - Fine Arts (Note: this requirement may already be fulfilled by high school coursework)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Fine Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Major - Theatre and Dance (BATD)",
+      "sections": [
+        {
+          "title": "Theatre and Dance",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "T D 311C",
+                  "title": "Performance as Public Practice",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 311D",
+                  "title": "Performance as a Collaborative Practice",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 314M",
+                  "title": "Technical Theatre",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 314P",
+                  "title": "Production Laboratory",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 324P",
+                  "title": "Advanced Production Laboratory",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    },
+    {
+      "heading": "Degree - Bachelor of Arts in Theatre and Dance (BATD)",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "F A 101F",
+                  "title": "Steer Your Future in the Arts",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language - Fine Arts",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Humanities Hours chosen from: AFR, AMS, AHC, AAS, ANS, C C, C L, E, EUS, HIS, J S, LAS, MAS, MES, PHL, R S, REE, RHE, WGS, or three hours of additional foreign language",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Social and Behavioral Sciences Hours chosen from: ANT, CIV, CMS, ECO, EDP, GRG, GOV, HDF, LIN, PSY, SOC",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Visual, Performing, and Applied Arts Hours chosen from: ADV, ARI, ARC, ARH, AET, CRW, DES, ENS, F A, ITD, LAR, MUS, RTF, ART",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Total Hours",
+          "subtotal": null,
+          "hours": 16,
+          "groups": []
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "T D 311C"
+                ],
+                "title": "Performance as Public Practice",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: T D Dance Concentration",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "F A 101F"
+                ],
+                "title": "Steer Your Future in the Arts",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 311D"
+                ],
+                "title": "Performance as a Collaborative Practice",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 314M"
+                ],
+                "title": "Technical Theatre",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Mathematics (020)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 312M"
+                ],
+                "title": "Movement Improvisation",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 317M"
+                ],
+                "title": "Dance History I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language - Fine Arts",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 314P"
+                ],
+                "title": "Production Laboratory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 317N"
+                ],
+                "title": "Dance History II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Additional Social Science",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 324P"
+                ],
+                "title": "Advanced Production Laboratory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: T D Dance Concentration",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Additional Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: T D Dance Concentration",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: T D Dance Concentration",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division T D Dance Concentration",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division T D Dance Concentration",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "comment": "Additional Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division T D Dance Concentration",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 11,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Registration with a member of the department faculty is required of majors and those enrolling in courses requiring permission.",
+    "All majors are required to participate in the production process in some form (performance, technical crew, creative teams, etc.)."
+  ],
+  "reviewCount": 11,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BATD",
+      "title": "Bachelor of Arts in Theatre and Dance",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Theatre and Dance",
+  "option": "Dance",
+  "honors": false,
+  "college": "College of Fine Arts",
+  "department": "Department of Theatre and Dance",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "T D",
+  "deptLong": "Theatre and Dance",
+  "deptSource": "major",
+  "courseCodes": [
+    "F A 101F",
+    "T D 311C",
+    "T D 311D",
+    "T D 312M",
+    "T D 312N",
+    "T D 312P",
+    "T D 314M",
+    "T D 314P",
+    "T D 317M",
+    "T D 317N",
+    "T D 324P",
+    "T D 352"
+  ],
+  "unknownCourseCodes": []
+}

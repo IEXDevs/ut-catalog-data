@@ -1,0 +1,212 @@
+{
+  "slug": "liberal-arts-french-studies-minor",
+  "name": "French Studies Minor",
+  "kind": "minor",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "French Studies Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "FR 601C",
+                  "title": "Beginning French",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FR 611C",
+                  "title": "Intermediate French",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FR 317C",
+                  "title": "Enhancing French Skills",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FR 320E",
+                  "title": "Advanced French I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Three additional semester credit hours of upper-division French",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "French Studies Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "FR 406",
+                  "title": "Introductory French I and Introductory French II",
+                  "hours": 8,
+                  "alternatives": [],
+                  "with": [
+                    "FR 407"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 5
+                  },
+                  "withCourses": [
+                    {
+                      "code": "FR 407",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 5
+                      },
+                      "title": "Introductory French II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "FR 412K",
+                  "title": "Intermediate French I",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FR 317C",
+                  "title": "Enhancing French Skills",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FR 320E",
+                  "title": "Advanced French I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Three additional semester credit hours of upper-division French",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 4,
+  "suggestedArrangement": null,
+  "archiveEdition": "2023-24",
+  "credential": "minor",
+  "degrees": [],
+  "major": "French Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "FR",
+  "deptLong": "French",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "FR 317C",
+    "FR 320E",
+    "FR 406",
+    "FR 407",
+    "FR 412K",
+    "FR 601C",
+    "FR 611C"
+  ],
+  "unknownCourseCodes": []
+}

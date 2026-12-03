@@ -1,0 +1,908 @@
+{
+  "slug": "exercise-science",
+  "name": "Exercise Science",
+  "kind": "degree",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/education/degrees-and-programs/bs-kinesiology-and-health/exercise-science/",
+  "format": "prose",
+  "description": null,
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Major Requirements",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Core Curriculum",
+          "subtotal": null,
+          "hours": 42,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "The following coursework is required and can also simultaneously satisfy some core curriculum requirements:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PSY 301",
+                  "title": "Introduction to Psychology (or three hours of Texas Core Code 080 chosen from the following fields: ANT, ECO, GRG, LIN, or SOC - required for major) 080",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus (required for major) 020",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or M 408K",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "or M 408N",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "PSY 301",
+                  "title": "Introduction to Psychology (or three additional hours of Social and Behavioral Sciences chosen from the following fields: ANT, ECO, GRG, LIN, or SOC*) 080",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "* Coursework used to satisfy the Social and Behavioral Sciences Core Curriculum requirement may not also be used to satisfy this requirement.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 119",
+                  "title": "Topics in Movement Competence (or three hours chosen from the following fields: PED)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Three courses chosen from:",
+                  "hours": 9,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "HED 311",
+                  "title": "Introduction to Health Promotion and Behavioral Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 310",
+                  "title": "Physiological Basis of Conditioning",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 312M",
+                  "title": "Management of Physical Activity and Sport Programs",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 335C",
+                  "title": "Motor Learning",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 347",
+                  "title": "Historical and Ethical Issues in Physical Culture and Sports",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduates are expected to have completed two years in a single foreign language in high school. Students without two years of high school foreign language coursework must earn credit for the beginning level proficiency in a foreign language; this credit does not count toward the student’s degree. Students should consult their advisors to determine whether additional foreign language requirements apply to them. A list of acceptable substitute courses is available in the Student Dean's Office, George I. Sánchez Building 2.110.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Major",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "KIN 424K",
+                  "title": "Applied Human Anatomy and Physiology of Exercise and Biomechanical Analysis of Movement",
+                  "hours": 11,
+                  "alternatives": [],
+                  "with": [
+                    "KIN 425K",
+                    "KIN 326K"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  },
+                  "withCourses": [
+                    {
+                      "code": "KIN 425K",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      },
+                      "title": "Physiology of Exercise"
+                    },
+                    {
+                      "code": "KIN 326K",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "title": "Biomechanical Analysis of Movement"
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 321M",
+                  "title": "Motor Development and Performance",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or KIN 335C",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "or KIN 336",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "9 hours chosen from exercise science electives",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Curricular Specialization",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Either a specialization in the Department of Kinesiology and Health Education, a minor outside of the department, a certificate, or a track in a second field of study which consists of a minimum of 15 hours of coursework, six of which must be upper-division. No more than six hours in the minor may also be counted toward other degree requirements.*",
+                  "hours": 15,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "* See the College of Education \"Degrees and Programs\" page for specialization and track requirements.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Free Electives",
+          "subtotal": null,
+          "hours": 25,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Additional coursework to fulfill all degree requirements and reach a total of 120 semester hours. No more than 12 semester hours of fieldwork and/or internship courses may be counted toward the degree.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Major Requirements",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": 1,
+                  "text": "University general education requirements †",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 2,
+                  "text": "degree requirements",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 3,
+                  "text": "major requirements",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 4,
+                  "text": "curricular specialization",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 5,
+                  "text": "free electives",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": null,
+                  "text": "Suggested Arrangement of Courses, Exercise Science (BSKin&Health)",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 19,
+  "suggestedArrangement": {
+    "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/education/degrees-and-programs/bs-kinesiology-and-health/exercise-science/suggested-exercise-sci-bskinhealth/",
+    "courseLists": [
+      {
+        "heading": "2025-26 Edition",
+        "sections": [
+          {
+            "title": null,
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "Requirements",
+                    "hours": null,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "1st Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "KIN 310",
+                    "title": "Physiological Basis of Conditioning (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "UGS 302",
+                    "title": "First-Year Signature Course (Major) 090",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or UGS 303",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "M 408K",
+                    "title": "Differential Calculus (Major)",
+                    "hours": 4,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or M 408C",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "RHE 306",
+                    "title": "Rhetoric and Writing (Core) 010",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "CH 301",
+                    "title": "Principles of Chemistry I (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "2nd Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "HED 311",
+                    "title": "Introduction to Health Promotion and Behavioral Science (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "PSY 301",
+                    "title": "Introduction to Psychology (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "GOV 310L",
+                    "title": "American and Texas Government (Core) 070",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "CH 302",
+                    "title": "Principles of Chemistry II (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "KIN 119",
+                    "title": "Topics in Movement Competence (or PED Course) (Major)",
+                    "hours": 1,
+                    "alternatives": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "3rd Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "RHE 309J",
+                    "title": "Topics in Writing 010",
+                    "hours": 3,
+                    "alternatives": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "4th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "KIN 312M",
+                    "title": "Management of Physical Activity and Sport Programs (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or KIN 335C",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or KIN 347",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Exercise Science Elective (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "E 316L",
+                    "title": "British Literature (Core) 040",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or E 316M",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or E 316N",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or E 316P",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "BIO 311C",
+                    "title": "Introductory Biology I (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "GOV 312L",
+                    "title": "Issues and Policies in American Government 070",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "KIN 119",
+                    "title": "Topics in Movement Competence (or PED Course) (Major)",
+                    "hours": 1,
+                    "alternatives": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "5th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "KIN 424K",
+                    "title": "Applied Human Anatomy (Major)",
+                    "hours": 4,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "U.S. History (Core) 060",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Visual and Performing Arts (Core) 050",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "KIN 119",
+                    "title": "Topics in Movement Competence (or PED Course) (Major)",
+                    "hours": 1,
+                    "alternatives": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "6th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "PHY 302K",
+                    "title": "General Physics Technical Course: Mechanics, Heat, and Sound and Laboratory For Physics 302K, 303K, and 317K (Major)",
+                    "hours": 4,
+                    "alternatives": [],
+                    "with": [
+                      "PHY 105M"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "7th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "KIN 326K",
+                    "title": "Biomechanical Analysis of Movement (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Upper-division Exercise Science Elective (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "U.S. History (Core) 060",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Free Elective (Elective)",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "8th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "KIN 425K",
+                    "title": "Physiology of Exercise (Major)",
+                    "hours": 4,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "KIN 321M",
+                    "title": "Motor Development and Performance (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or KIN 335C",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or KIN 336",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "KIN 349",
+                    "title": "History of Sport and Physical Activity (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Upper-division Elective course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "9th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "Upper-division Exercise Science Elective (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "KIN 336",
+                    "title": "Neuromuscular Control (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "KIN 346",
+                    "title": "Athletic Training Program Administration (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "10th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Free elective (Elective)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Free elective (Elective)",
+                    "hours": 2,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "total": 120
+      }
+    ]
+  },
+  "archiveEdition": "2025-26",
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSKin&Health",
+      "title": "Bachelor of Science in Kinesiology and Health",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Exercise Science",
+  "option": null,
+  "honors": false,
+  "college": "College of Education",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "KIN",
+  "deptLong": "Kinesiology",
+  "deptSource": "courses",
+  "degreesSource": "parent-page",
+  "courseCodes": [
+    "HED 311",
+    "KIN 119",
+    "KIN 310",
+    "KIN 312M",
+    "KIN 321M",
+    "KIN 326K",
+    "KIN 335C",
+    "KIN 347",
+    "KIN 424K",
+    "KIN 425K",
+    "M 408C",
+    "PSY 301"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,144 @@
+{
+  "slug": "liberal-arts-hebrew-minor",
+  "name": "Hebrew Minor",
+  "kind": "minor",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Hebrew Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "First-Year Hebrew Requirement",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "HEB 506",
+                  "title": "First-Year Hebrew I and First-Year Hebrew II",
+                  "hours": null,
+                  "alternatives": [],
+                  "with": [
+                    "HEB 507"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  },
+                  "withCourses": [
+                    {
+                      "code": "HEB 507",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 5,
+                        "max": 5
+                      },
+                      "title": "First-Year Hebrew II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or HEB 601C",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Second-Year Hebrew Requirement",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "HEB 412K",
+                  "title": "Second-Year Hebrew I and Second-Year Hebrew II",
+                  "hours": null,
+                  "alternatives": [],
+                  "with": [
+                    "HEB 412L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  },
+                  "withCourses": [
+                    {
+                      "code": "HEB 412L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      },
+                      "title": "Second-Year Hebrew II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or HEB 611C",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Three hours upper-division Hebrew",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 6,
+  "suggestedArrangement": null,
+  "archiveEdition": "2025-26",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Hebrew",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "HEB",
+  "deptLong": "Hebrew",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "HEB 412K",
+    "HEB 412L",
+    "HEB 506",
+    "HEB 507"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,662 @@
+{
+  "slug": "public-policy-bridging-disciplines-program",
+  "name": "Public Policy Bridging Disciplines Program Certificate",
+  "kind": "bridging-disciplines",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/public-policy-bridging-disciplines-program/",
+  "totalHours": 19,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Forum Seminars",
+                  "hours": 1,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "BDP 101.9",
+                      "title": "Introduction to Public Policy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BDP X01.9"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Public Policy Foundatio",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "GOV 358",
+                      "title": "Introduction to Public Policy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GOV 370P",
+                      "title": "Policy-Making Process",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "P A 301",
+                      "title": "Foundations of Public Affairs",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Additional hours chosen from",
+                      "hours": 9,
+                      "courses": [],
+                      "note": "(three hours maximum may come from a Contexts category)"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Communication Policy- Policy Emphasis",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "CMS 345G",
+                  "title": "Communicating to Government",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Communication Policy- Contexts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "J 301F",
+                  "title": "Fundamental Issues in Journalism",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Community and Urban Policy- Policy Emphasis",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "S W 323K",
+                  "title": "Social Welfare Programs, Policies, and Issues",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Community and Urban Policy- Contexts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GOV 370U",
+                  "title": "Urban Politics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Economic Policy- Policy Emphasis",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BGS 375",
+                  "title": "Business and Policy in the Age of Inequality",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Economic Policy- Contexts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 301",
+                  "title": "Introduction to Economics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Education Policy- Policy Emphasis",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 312",
+                  "title": "Foundations of United States Schooling",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Education Policy- Contexts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SOC 307J",
+                  "title": "Education and Society",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Policy and Global Development- Policy Emphasis",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GOV 355M",
+                  "title": "Topics in Political Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Policy and Global Development- Contexts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GOV 360F",
+                  "title": "Global Governance",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Health Policy- Policy Emphasis",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "H S 330",
+                  "title": "Health Care Policy in the United States",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Health Policy- Contexts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PBH 338",
+                  "title": "Environmental Health",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Political Institutions, Structures, and Processes- Policy Emphasis",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GOV 371I",
+                  "title": "The United States Congress",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Political Institutions, Structures, and Processes- Contexts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GOV 330K",
+                  "title": "The American President",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Race, Immigration, and Citizenship- Policy Emphasis",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "AFR 360L",
+                  "title": "Race and United States Social Policy",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Other courses from approved list on the BDP website",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Race, Immigration, and Citizenship- Contexts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "CMS 367I",
+                  "title": "Topics in Interpersonal Communication",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Science and Technology Policy- Policy Emphasis",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 349",
+                  "title": "Contemporary Issues in Computer Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Science and Technology Policy- Contexts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "HIS 350R.7",
+                  "title": "Environmental History of North America",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Approved Hours chosen from",
+                      "hours": 6,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "BDP 320K",
+                          "title": "Connecting Research Experience",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BDP X20K"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BDP 320L",
+                          "title": "Connecting Research Experience",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BDP X20L"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BDP 325K",
+                          "title": "Connecting Internship Experience",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BDP X25K"
+                          ]
+                        }
+                      ],
+                      "note": "Research or internship Connecting Experiences (see advisor)"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 19
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "A three to four page essay in which students reflect on what they have learned and accomplished through their experience is required. The essay is reviewed and must be approved by a member of the faculty panel in order to complete the certificate requirements",
+    "To create an interdisciplinary experience, students must choose courses from a variety of disciplines. Only one of the strand courses may come from the student's major department(s) or from same as with the student's major department(s). The certificate as a whole must represent a variety of disciplines; the advisor can help ensure that the coursework will meet the certificate requirements for interdisciplinarity.",
+    "In courses taken for a letter grade, the student must obtain a grade of at least C- .",
+    "A cumulative certificate GPA of at least 2.0 is required.",
+    "Only one BDP course, including connecting experience, may be taken pass/fail. Any exceptions will be considered by the faculty panel on an individual basis.",
+    "The student may be able to count courses toward the certificate that are not listed, if enough of the course content relates to the BDP topic. Consult with the advisor to petition a course to count towards the certificate."
+  ],
+  "reviewCount": 42,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Public Policy",
+  "option": null,
+  "honors": false,
+  "college": "Undergraduate Studies",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "GOV",
+  "deptLong": "Government",
+  "deptSource": "courses",
+  "courseCodes": [
+    "AFR 360L",
+    "BDP 101.9",
+    "BDP 320K",
+    "BDP 320L",
+    "BDP 325K",
+    "BGS 375",
+    "C S 349",
+    "CMS 345G",
+    "CMS 367I",
+    "ECO 301",
+    "EDC 312",
+    "GOV 330K",
+    "GOV 355M",
+    "GOV 358",
+    "GOV 360F",
+    "GOV 370P",
+    "GOV 370U",
+    "GOV 371I",
+    "H S 330",
+    "HIS 350R.7",
+    "J 301F",
+    "P A 301",
+    "PBH 338",
+    "S W 323K",
+    "SOC 307J"
+  ],
+  "unknownCourseCodes": []
+}

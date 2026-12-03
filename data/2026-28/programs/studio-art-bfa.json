@@ -1,0 +1,552 @@
+{
+  "slug": "studio-art-bfa",
+  "name": "Studio Art (BFA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/studio-art-bfa/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 78,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Studio Art",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ART 311C",
+                  "title": "Core Studio: Drawing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ART 312C",
+                  "title": "Core Studio: 2D",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ART 313C",
+                  "title": "Core Studio: 3D",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ART 314C",
+                  "title": "Core Studio: Time and Technology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: lower-division Studio Art, consisting of three hours from four of the following five areas",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Transmedia",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Photography",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Print",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Painting and drawing",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Sculpture",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: studio art",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: upper-division studio art",
+                  "hours": 21,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ART 350P",
+                  "title": "Professional Practices",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Art History",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ARH 302",
+                  "title": "Survey of Ancient through Medieval Art",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARH 303",
+                  "title": "Survey of Renaissance through Modern Art",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: upper-division art history",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Free electives",
+                      "hours": 6,
+                      "courses": [],
+                      "note": "Additional coursework to reach total hours required."
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language - Fine Arts (Note: this requirement may already be fulfilled by high school coursework)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Fine Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ART 311C"
+                ],
+                "title": "Core Studio: Drawing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ART 312C"
+                ],
+                "title": "Core Studio: 2D",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARH 302"
+                ],
+                "title": "Survey of Ancient through Medieval Art",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ART 313C"
+                ],
+                "title": "Core Studio: 3D",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ART 314C"
+                ],
+                "title": "Core Studio: Time and Technology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARH 303"
+                ],
+                "title": "Survey of Renaissance through Modern Art",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Mathematics (020)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Lower-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Lower-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Lower-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Lower-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ARH",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ARH",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "ART 350P"
+                ],
+                "title": "Professional Practices",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Communication (010)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [],
+  "reviewCount": 13,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BFA",
+      "title": "Bachelor of Fine Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Studio Art",
+  "option": null,
+  "honors": false,
+  "college": "College of Fine Arts",
+  "department": "Department of Art and Art History",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "ART",
+  "deptLong": "Studio Art",
+  "deptSource": "major",
+  "courseCodes": [
+    "ARH 302",
+    "ARH 303",
+    "ART 311C",
+    "ART 312C",
+    "ART 313C",
+    "ART 314C",
+    "ART 350P"
+  ],
+  "unknownCourseCodes": []
+}

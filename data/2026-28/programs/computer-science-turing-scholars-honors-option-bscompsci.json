@@ -1,0 +1,1229 @@
+{
+  "slug": "computer-science-turing-scholars-honors-option-bscompsci",
+  "name": "Computer Science, Turing Scholars Honors (BSCompSci)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/computer-science-turing-scholars-honors-option-bscompsci/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": 17,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Additional biology, chemistry, or physics sequence (see major requirements)",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 303",
+                      "title": "Introduction to Geology",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "GEO 301",
+                          "title": "Physical Geology",
+                          "inCatalog": false,
+                          "catalogHours": null
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Upper-division mathematics (excluding M X25K, M X40L , M X41 , and M X62K)",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division computer science",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 118H",
+                  "title": "Introduction to Computer Science Research: Honors",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 379H",
+                  "title": "Computer Science Honors Thesis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 1,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "C S 349",
+                      "title": "Contemporary Issues in Computer Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 103F",
+                      "title": "Ethical Foundations of Computer Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved course",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Major (see details below)",
+          "subtotal": 49,
+          "hours": 49,
+          "groups": []
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 21,
+          "hours": 6,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 15,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 33,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 33,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Major-Computer Science (BSCompSci)",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408C",
+                          "title": "Differential and Integral Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408D",
+                          "title": "Sequences, Series, and Multivariable Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408N",
+                          "title": "Differential Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408S",
+                          "title": "Integral Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408M",
+                          "title": "Multivariable Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "M 340L",
+                  "title": "Matrices and Matrix Calculations",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "M 341",
+                      "title": "Linear Algebra and Matrix Theory",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 362K",
+                  "title": "Probability I",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "SDS 321",
+                      "title": "Introduction to Probability and Statistics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "BIO 311C",
+                          "title": "Introductory Biology I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X11C"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BIO 311D",
+                          "title": "Introductory Biology II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X11D"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "BIO 315H",
+                          "title": "Advanced Introduction to Genetics: Honors",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X15H"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BIO 325H",
+                          "title": "Genetics: Honors",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X25H"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 3",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 301",
+                          "title": "Principles of Chemistry I",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "CH 301C",
+                              "title": "Foundations of Chemistry I",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 4
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 302",
+                          "title": "Principles of Chemistry II",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "CH 302C",
+                              "title": "Foundations of Chemistry II",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 4
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 4",
+                      "hours": null,
+                      "courses": [],
+                      "note": "Choose from of the following PART A and B"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "PART A",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 1:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303K",
+                  "title": "Engineering Physics I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105M",
+                  "title": "Laboratory For Physics 302K, 303K, and 317K",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 301",
+                  "title": "Mechanics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 101L",
+                  "title": "Laboratory for Physics 301",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 3:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 317K",
+                  "title": "General Physics I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105M",
+                  "title": "Laboratory For Physics 302K, 303K, and 317K",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "AND PART B",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 1:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303L",
+                  "title": "Engineering Physics II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105N",
+                  "title": "Laboratory For Physics 302L, 303L, and 317L",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 316",
+                  "title": "Electricity and Magnetism",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 116L",
+                  "title": "Laboratory for Physics 316",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 3:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 317L",
+                  "title": "General Physics II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105N",
+                  "title": "Laboratory For Physics 302L, 303L, and 317L",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 311",
+                  "title": "Discrete Mathematics for Computer Science (minimum grade of C- within two attempts)",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "C S 311H",
+                      "title": "Discrete Mathematics for Computer Science: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 331",
+                  "title": "Algorithms and Complexity (minimum grade of C- within two attempts)",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "C S 331H",
+                      "title": "Algorithms and Complexity: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 314",
+                  "title": "Data Structures (minimum grade of C- within one attempt)",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "C S 314H",
+                      "title": "Data Structures: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 429",
+                  "title": "Computer Organization and Architecture (minimum grade of C- within two attempts)",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "C S 429H",
+                      "title": "Computer Organization and Architecture: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 439",
+                  "title": "Principles of Computer Systems (minimum grade of C- within two attempts)",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "C S 439H",
+                      "title": "Principles of Computer Systems: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Additional upper-division C S",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 49
+    },
+    {
+      "heading": "Degree-Bachelor of Science in Computer Science (BSCompSci)",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Select one of the following: foreign language/culture choices (Students in Computer Science Honors, and Honors Computer Science and Business are exempt from this requirement)",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Foreign Language other than English, Beginning Proficiency",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "First course in a foreign language and a three-semester-hour course in the culture of the same language area",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Two three-semester-hour courses in one foreign culture area. The courses must be chosen from an approved list available in the dean’s office and the college advising centers. https://cns.utexas.edu/students/degrees-majors-advising/university-core-curriculum/foreign-culture-requirement",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 6
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "C S 311H"
+                ],
+                "title": "Discrete Mathematics for Computer Science: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "C S 314H"
+                ],
+                "title": "Data Structures: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C",
+                  "M 408N"
+                ],
+                "title": "Differential and Integral Calculus or Differential Calculus for Science",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "First-Year Signature Course (090) approved by departmental advisor",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "C S 429H"
+                ],
+                "title": "Computer Organization and Architecture: Honors",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "C S 118H"
+                ],
+                "title": "Introduction to Computer Science Research: Honors",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408D",
+                  "M 408S"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus or Integral Calculus for Science",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "C S 439H"
+                ],
+                "title": "Principles of Computer Systems: Honors",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "SDS 321",
+                  "M 362K"
+                ],
+                "title": "Introduction to Probability and Statistics or Probability I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "BIO 315H"
+                ],
+                "title": "Advanced Introduction to Genetics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "C S 331H"
+                ],
+                "title": "Algorithms and Complexity: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "M 340L"
+                ],
+                "title": "Matrices and Matrix Calculations",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 325H"
+                ],
+                "title": "Genetics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division C S Honors",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GEO 303"
+                ],
+                "title": "Introduction to Geology",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division C S Honors",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "C S 103F"
+                ],
+                "title": "Ethical Foundations of Computer Science",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division C S Honors",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Math or Science course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "C S 379H"
+                ],
+                "title": "Computer Science Honors Thesis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 9,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "The courses the student chooses to fulfill requirements above must be approved by the Turing Scholars program director. In addition to C S 429H , C S 118H , and C S 379H , at least five upper-division Computer Science courses must be honors courses. The honors thesis the student completes in C S 379H must be approved by the program director.",
+    "Students in the Turing Scholars program , must maintain a University grade point average of at least 3.25 and a grade point average in computer science of at least 3.25; in rare circumstances, this grade point average requirement will be waived for students whose honors thesis has been judged by the Department of Computer Science Undergraduate Thesis Committee to be truly outstanding. In addition to this grade point average requirement, students must know and abide by the academic and disciplinary policies given in this catalog and in the General Information Catalog . Those who fail to do so will be considered for academic dismissal from the Turing Scholars program. Under special circumstances and at the discretion of the director, a student will be allowed to continue in the program under academic review. A student who is academically dismissed from the program may enter another computer science program if he or she fulfills the scholastic standards for continuance in the University given in General Information. Students in scholastic difficulty should discuss their problems with a Turing Scholars program academic advisor and the director."
+  ],
+  "reviewCount": 24,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSCompSci",
+      "title": "Bachelor of Science in Computer Science",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Computer Science",
+  "option": "Turing Scholars Honors",
+  "honors": true,
+  "college": "College of Natural Sciences",
+  "department": "Department of Computer Science",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "C S",
+  "deptLong": "Computer Science",
+  "deptSource": "major",
+  "courseCodes": [
+    "BIO 311C",
+    "BIO 311D",
+    "BIO 315H",
+    "BIO 325H",
+    "C S 103F",
+    "C S 118H",
+    "C S 311",
+    "C S 311H",
+    "C S 314",
+    "C S 314H",
+    "C S 331",
+    "C S 331H",
+    "C S 349",
+    "C S 379H",
+    "C S 429",
+    "C S 429H",
+    "C S 439",
+    "C S 439H",
+    "CH 301",
+    "CH 301C",
+    "CH 302",
+    "CH 302C",
+    "GEO 301",
+    "GEO 303",
+    "M 340L",
+    "M 341",
+    "M 362K",
+    "M 408C",
+    "M 408D",
+    "M 408M",
+    "M 408N",
+    "M 408S",
+    "PHY 101L",
+    "PHY 105M",
+    "PHY 105N",
+    "PHY 116L",
+    "PHY 301",
+    "PHY 303K",
+    "PHY 303L",
+    "PHY 316",
+    "PHY 317K",
+    "PHY 317L",
+    "SDS 321"
+  ],
+  "unknownCourseCodes": [
+    "GEO 301"
+  ]
+}

@@ -1,0 +1,616 @@
+{
+  "slug": "cz",
+  "prefix": "CZ",
+  "name": "Czech",
+  "file": "cz.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+  "courseCount": 15,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "CZ 601C",
+      "codes": [
+        "CZ 601C"
+      ],
+      "prefix": "CZ",
+      "number": "601C",
+      "title": "Intensive Czech I",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 601C": 6
+      },
+      "level": "lower",
+      "description": "Emphasis on developing oral proficiency in Czech using intensive methods of instruction. Only one of the following may be counted: Czech 601C, 406, 506. Only one of the following may be counted: Czech 601C, 407, 507. Six lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Not open to native or heritage speakers of Czech.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CZ 406",
+      "codes": [
+        "CZ 406",
+        "CZ 506"
+      ],
+      "prefix": "CZ",
+      "number": "406",
+      "title": "First-Year Czech I",
+      "hours": {
+        "min": 4,
+        "max": 5,
+        "values": null,
+        "text": "4-5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 406": 4,
+        "CZ 506": 5
+      },
+      "level": "lower",
+      "description": "Emphasis on four-skills proficiency: listening, speaking, reading, and writing. Only one of the following may be counted: Czech 601C, 406, 506. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "slavic-eurasian-languages-minor"
+      ]
+    },
+    {
+      "code": "CZ 407",
+      "codes": [
+        "CZ 407",
+        "CZ 507"
+      ],
+      "prefix": "CZ",
+      "number": "407",
+      "title": "First-Year Czech II",
+      "hours": {
+        "min": 4,
+        "max": 5,
+        "values": null,
+        "text": "4-5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 407": 4,
+        "CZ 507": 5
+      },
+      "level": "lower",
+      "description": "Emphasis on four-skills proficiency: listening, speaking, reading, and writing. Only one of the following may be counted: Czech 601C, 407, 507. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Czech 406 or 506.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "slavic-eurasian-languages-minor"
+      ]
+    },
+    {
+      "code": "CZ 611C",
+      "codes": [
+        "CZ 611C"
+      ],
+      "prefix": "CZ",
+      "number": "611C",
+      "title": "Intensive Czech II",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 611C": 6
+      },
+      "level": "lower",
+      "description": "Continuing intensive development of proficiency in Czech, with a focus on speaking and the reading of authentic texts. Czech 611C and 312K, 412K may not both be counted. Czech 611C and 312L, 412L may not both be counted. Six lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Czech 601C or 507.",
+      "restrictions": "Not open to native or heritage speakers of Czech.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CZ 312K",
+      "codes": [
+        "CZ 312K",
+        "CZ 412K"
+      ],
+      "prefix": "CZ",
+      "number": "312K",
+      "title": "Second-Year Czech I",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": null,
+        "text": "3-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 312K": 3,
+        "CZ 412K": 4
+      },
+      "level": "lower",
+      "description": "Listening, speaking, reading, and writing at the second-year level. Czech 611C and 312K, 412K may not both be counted. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Czech 601C or 507.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "slavic-eurasian-languages-minor"
+      ]
+    },
+    {
+      "code": "CZ 312L",
+      "codes": [
+        "CZ 312L",
+        "CZ 412L"
+      ],
+      "prefix": "CZ",
+      "number": "312L",
+      "title": "Second-Year Czech II",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": null,
+        "text": "3-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 312L": 3,
+        "CZ 412L": 4
+      },
+      "level": "lower",
+      "description": "Listening, speaking, reading, and writing at the advanced, second-year level. Czech 611C and 312L, 412L may not both be counted. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Czech 312K or 412K.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "slavic-eurasian-languages-minor"
+      ]
+    },
+    {
+      "code": "CZ 119S",
+      "codes": [
+        "CZ 119S",
+        "CZ 219S",
+        "CZ 319S",
+        "CZ 419S",
+        "CZ 519S",
+        "CZ 619S",
+        "CZ 719S",
+        "CZ 819S",
+        "CZ 919S"
+      ],
+      "prefix": "CZ",
+      "number": "119S",
+      "title": "Topics in Czech",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 119S": 1,
+        "CZ 219S": 2,
+        "CZ 319S": 3,
+        "CZ 419S": 4,
+        "CZ 519S": 5,
+        "CZ 619S": 6,
+        "CZ 719S": 7,
+        "CZ 819S": 8,
+        "CZ 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Slavic and Eurasian Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "CZ 325",
+      "codes": [
+        "CZ 325"
+      ],
+      "prefix": "CZ",
+      "number": "325",
+      "title": "Third-Year Czech I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 325": 3
+      },
+      "level": "upper",
+      "description": "Oral expression, reading, and composition. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Czech 611C or 312L or 412L.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CZ 326",
+      "codes": [
+        "CZ 326"
+      ],
+      "prefix": "CZ",
+      "number": "326",
+      "title": "Third-Year Czech II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 326": 3
+      },
+      "level": "upper",
+      "description": "Continuation of Czech 325: Oral expression, reading, and composition. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Czech 325.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CZ 328",
+      "codes": [
+        "CZ 328"
+      ],
+      "prefix": "CZ",
+      "number": "328",
+      "title": "Topics in Advanced Czech",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 328": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Czech 326.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CZ 129S",
+      "codes": [
+        "CZ 129S",
+        "CZ 229S",
+        "CZ 329S",
+        "CZ 429S",
+        "CZ 529S",
+        "CZ 629S",
+        "CZ 729S",
+        "CZ 829S",
+        "CZ 929S"
+      ],
+      "prefix": "CZ",
+      "number": "129S",
+      "title": "Topics in Czech",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 129S": 1,
+        "CZ 229S": 2,
+        "CZ 329S": 3,
+        "CZ 429S": 4,
+        "CZ 529S": 5,
+        "CZ 629S": 6,
+        "CZ 729S": 7,
+        "CZ 829S": 8,
+        "CZ 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Slavic and Eurasian Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "CZ 379",
+      "codes": [
+        "CZ 379"
+      ],
+      "prefix": "CZ",
+      "number": "379",
+      "title": "Conference Course in Czech Language or Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 379": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Six semester hours of upper-division coursework in Czech, or upper-division standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CZ 679H",
+      "codes": [
+        "CZ 679H"
+      ],
+      "prefix": "CZ",
+      "number": "679H",
+      "title": "Honors Tutorial Course",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 679H": 6
+      },
+      "level": "upper",
+      "description": "Supervised individual research on a literary honors paper of some length. Must be taken for special honors in addition to the major requirement. Conference course for two semesters.",
+      "topics": [],
+      "prerequisites": "For 679HA, upper-division standing, a University grade point average of at least 3.00, and a grade point average in Czech of at least 3.50; for 679HB, Czech 679HA.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CZ 392",
+      "codes": [
+        "CZ 392"
+      ],
+      "prefix": "CZ",
+      "number": "392",
+      "title": "Topics in Czech Language",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 392": 3
+      },
+      "level": "Master's",
+      "description": "Topics may include Czech linguistics, pedagogy, and comparative language study. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CZ 395",
+      "codes": [
+        "CZ 395"
+      ],
+      "prefix": "CZ",
+      "number": "395",
+      "title": "Conference Course",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CZ 395": 3
+      },
+      "level": "Master's",
+      "description": "Survey of Czech literature, language, culture, linguistics, history, and politics. Individual instruction.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Czech",
+      "departmentSlug": "cz",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/cz/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

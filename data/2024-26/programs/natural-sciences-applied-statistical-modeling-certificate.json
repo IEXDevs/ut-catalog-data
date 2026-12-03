@@ -1,0 +1,874 @@
+{
+  "slug": "natural-sciences-applied-statistical-modeling-certificate",
+  "name": "Applied Statistical Modeling Certificate",
+  "kind": "certificate",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/natural-sciences/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Applied Statistical Modeling Certificate",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Mathematical foundation of statistics",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BME 335",
+                  "title": "Engineering Probability and Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 351K",
+                  "title": "Probability and Random Processes",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 362K",
+                  "title": "Probability I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 321",
+                  "title": "Introduction to Probability and Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence in applied statistics",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose one of the following:",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 329",
+                  "title": "Economic Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EDP 371",
+                  "title": "Introduction to Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GOV 350K",
+                  "title": "Statistical Analysis in Political Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 358K",
+                  "title": "Applied Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PSY 420M",
+                  "title": "Psychological Methods and Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SOC 317L",
+                  "title": "Introduction to Social Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 302F",
+                  "title": "Foundations of Data Analysis",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320E",
+                  "title": "Elements of Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320H",
+                  "title": "Elements of Statistics: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STA 301",
+                  "title": "Introduction to Data Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STA 301H",
+                  "title": "Introduction to Data Science: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "And one of the following:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 461P",
+                  "title": "Data Science Principles",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 441K",
+                  "title": "Introduction to Econometrics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 349R",
+                  "title": "Applied Regression and Time Series",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PSY 325K",
+                  "title": "Advanced Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 322E",
+                  "title": "Elements of Data Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 326E",
+                  "title": "Elements of Statistical Machine Learning",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 324E",
+                  "title": "Elements of Regression Analysis",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Electives: Choose Three: 1",
+                  "hours": 9,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ADV 344K",
+                  "title": "Advertising and Public Relations Research",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 342",
+                  "title": "Neural Networks",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 343",
+                  "title": "Artificial Intelligence",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 363M",
+                  "title": "Principles of Machine Learning I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 371R",
+                  "title": "Information Retrieval and Web Search",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CMS 348",
+                  "title": "Communication Research Methods",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 354K",
+                  "title": "Introductory Game Theory",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 348K",
+                  "title": "Advanced Topics in Econometrics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 342L",
+                  "title": "Advanced Econometrics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 353M",
+                  "title": "Empirical Public Economics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 325K",
+                  "title": "Computational Methods",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 365N",
+                  "title": "Seismic Data Processing",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HED 343",
+                  "title": "Foundations of Epidemiology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HED 373",
+                  "title": "Evaluation and Research Design",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 376",
+                  "title": "Measurement in Kinesiology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "LIN 350",
+                  "title": "Special Topics in the Study of Language (Topic 15: Computational Semantics)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 339J",
+                  "title": "Probability Models with Actuarial Applications",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 349P",
+                  "title": "Actuarial Statistical Estimates",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 362M",
+                  "title": "Introduction to Stochastic Processes",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 378K",
+                  "title": "Introduction to Mathematical Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or SDS 378",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "M 378P",
+                  "title": "Decision Analytics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or SDS 378P",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "MIS 372T",
+                  "title": "Topics in Management Information Systems (Topic 11: Advanced Analytics Programming)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MIS 372T",
+                  "title": "Topics in Management Information Systems (Topic 22: Predictive Analytics and Data Mining)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PBH 354",
+                  "title": "Epidemiology I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 378",
+                  "title": "Applied Reservoir Characterization",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 322E",
+                  "title": "Elements of Data Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 324E",
+                  "title": "Elements of Regression Analysis",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 326E",
+                  "title": "Elements of Statistical Machine Learning",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 375",
+                  "title": "Special Topics in Scientific Computation",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 379R",
+                  "title": "Undergraduate Research",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STA 372T",
+                  "title": "Topics in Statistics (Topic 21: Time Series Forecasting)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STA 235",
+                  "title": "Data Science for Business Applications",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STA 235H",
+                  "title": "Data Science for Business Applications: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Please Note:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "SDS 322E, 326E, and 324E may only be counted toward one requirement each.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "---",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "1. Students are encouraged to select courses within their own majors or colleges as appropriate. The Statistics and Data Sciences courses listed are available to students in all majors.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    },
+    {
+      "heading": "Applied Statistical Modeling Certificate",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": null,
+                  "text": "Admission to the certificate is by application only. Students may download an application from the Department of Statistics and Data Sciences webpage. Students seeking the certificate must also complete the prerequisite course Mathematics 408C, 408L, 408N, 408R, or 408S with a grade of at least C-.",
+                  "codes": [
+                    "M 408C",
+                    "M 408L",
+                    "M 408N",
+                    "M 408R",
+                    "M 408S"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 13,
+  "suggestedArrangement": null,
+  "archiveEdition": "2025-26",
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Applied Statistical Modeling",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "M",
+  "deptLong": "Mathematics",
+  "deptSource": "courses",
+  "degreesSource": null,
+  "courseCodes": [
+    "ADV 344K",
+    "BME 335",
+    "C S 342",
+    "C S 343",
+    "C S 363M",
+    "C S 371R",
+    "CMS 348",
+    "ECE 351K",
+    "ECE 461P",
+    "ECO 329",
+    "ECO 342L",
+    "ECO 348K",
+    "ECO 353M",
+    "ECO 354K",
+    "ECO 441K",
+    "EDP 371",
+    "GEO 325K",
+    "GEO 365N",
+    "GOV 350K",
+    "HED 343",
+    "HED 373",
+    "KIN 376",
+    "LIN 350",
+    "M 339J",
+    "M 349P",
+    "M 349R",
+    "M 358K",
+    "M 362K",
+    "M 362M",
+    "M 378K",
+    "M 378P",
+    "M 408C",
+    "M 408L",
+    "M 408N",
+    "M 408R",
+    "M 408S",
+    "MIS 372T",
+    "PBH 354",
+    "PGE 378",
+    "PSY 325K",
+    "PSY 420M",
+    "SDS 302F",
+    "SDS 320E",
+    "SDS 320H",
+    "SDS 321",
+    "SDS 322E",
+    "SDS 324E",
+    "SDS 326E",
+    "SDS 375",
+    "SDS 379R",
+    "SOC 317L",
+    "STA 235",
+    "STA 235H",
+    "STA 301",
+    "STA 301H",
+    "STA 372T"
+  ],
+  "unknownCourseCodes": []
+}

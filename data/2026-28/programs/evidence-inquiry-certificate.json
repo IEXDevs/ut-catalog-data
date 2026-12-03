@@ -1,0 +1,144 @@
+{
+  "slug": "evidence-inquiry-certificate",
+  "name": "Evidence and Inquiry Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/evidence-inquiry-certificate/",
+  "totalHours": 22,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Required Courses",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "UGS 303",
+                  "title": "First-Year Signature Course",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "NSC 109.4",
+                  "title": "Polymathic Capstone Field Invention (Topic 4: Polymathic Capstone Field Invention)",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Coursework",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Complete four additional courses, including at least six semester hours of upper-division coursework, from the student's approved evidence and inquiry area of study.",
+                  "hours": 12,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Senior Capstone Sequence",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "NSC 323.1",
+                  "title": "Polymathic Capstone Thesis Preparation Seminar",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "NSC 371",
+                  "title": "Capstone Thesis Seminar",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 22
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "At least 11 hours must be completed in residence.",
+    "In the College of Natural Sciences, the Evidence and Inquiry Certificate may be used to complement any major.",
+    "Some certificate courses will also fulfill degree requirements established by the student's major department and are given later in this section; however, some of the 22 hours required for the certificate may be in addition to the number of hours required for the degree."
+  ],
+  "reviewCount": 6,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Evidence and Inquiry",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "NSC",
+  "deptLong": "Natural Sciences",
+  "deptSource": "courses",
+  "courseCodes": [
+    "NSC 109.4",
+    "NSC 323.1",
+    "NSC 371",
+    "UGS 303"
+  ],
+  "unknownCourseCodes": []
+}

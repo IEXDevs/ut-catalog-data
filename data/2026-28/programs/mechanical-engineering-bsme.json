@@ -1,0 +1,934 @@
+{
+  "slug": "mechanical-engineering-bsme",
+  "name": "Mechanical Engineering (BSME)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/mechanical-engineering-bsme/",
+  "totalHours": 126,
+  "courseLists": [
+    {
+      "heading": "Degree-Bachelor of Science in Mechanical Engineering (BSME)",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 102,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "M E 130L",
+                  "title": "Experimental Fluid Mechanics",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 134L",
+                  "title": "Materials Engineering Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 139L",
+                  "title": "Experimental Heat Transfer",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 140L",
+                  "title": "Mechatronics Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 144L",
+                  "title": "Dynamic Systems and Controls Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 466E",
+                  "title": "Mechanical Engineering Capstone Design",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 302",
+                  "title": "Introduction to Engineering Design and Graphics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 314D",
+                  "title": "Dynamics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 316T",
+                  "title": "Thermodynamics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 318M",
+                  "title": "Programming and Engineering Computational Methods",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 330",
+                  "title": "Fluid Mechanics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 334",
+                  "title": "Materials Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 335",
+                  "title": "Engineering Statistics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 338",
+                  "title": "Machine Elements",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 339",
+                  "title": "Heat Transfer",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 340",
+                  "title": "Mechatronics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 344",
+                  "title": "Dynamic Systems and Controls",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 353",
+                  "title": "Engineering Finance",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 366J",
+                  "title": "Mechanical Engineering Design Methodology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301",
+                  "title": "Principles of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E M 306",
+                  "title": "Statics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E M 319",
+                  "title": "Mechanics of Solids",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408D",
+                  "title": "Sequences, Series, and Multivariable Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427J",
+                  "title": "Differential Equations with Linear Algebra",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427L",
+                  "title": "Advanced Calculus for Applications II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303K",
+                  "title": "Engineering Physics I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303L",
+                  "title": "Engineering Physics II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105M",
+                  "title": "Laboratory For Physics 302K, 303K, and 317K",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105N",
+                  "title": "Laboratory For Physics 302L, 303L, and 317L",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "RHE 306",
+                  "title": "Rhetoric and Writing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E S 333T",
+                  "title": "Engineering Communication",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved career gateway electives",
+                  "hours": 12,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved natural science/mathematics elective",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 0,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 24,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Subtotal",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Engineering",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 126
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 302"
+                ],
+                "title": "Introduction to Engineering Design and Graphics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303K"
+                ],
+                "title": "Engineering Physics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 105M"
+                ],
+                "title": "Laboratory For Physics 302K, 303K, and 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "E M 306"
+                ],
+                "title": "Statics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427J"
+                ],
+                "title": "Differential Equations with Linear Algebra",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 316T"
+                ],
+                "title": "Thermodynamics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303L"
+                ],
+                "title": "Engineering Physics II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 105M"
+                ],
+                "title": "Laboratory For Physics 302K, 303K, and 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "E M 319"
+                ],
+                "title": "Mechanics of Solids",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427L"
+                ],
+                "title": "Advanced Calculus for Applications II",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 318M"
+                ],
+                "title": "Programming and Engineering Computational Methods",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 314D"
+                ],
+                "title": "Dynamics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "E S 333T"
+                ],
+                "title": "Engineering Communication",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "M E 330"
+                ],
+                "title": "Fluid Mechanics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 130L"
+                ],
+                "title": "Experimental Fluid Mechanics",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 334"
+                ],
+                "title": "Materials Engineering",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 134L"
+                ],
+                "title": "Materials Engineering Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 335"
+                ],
+                "title": "Engineering Statistics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Career Gateway Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "M E 338"
+                ],
+                "title": "Machine Elements",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 339"
+                ],
+                "title": "Heat Transfer",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 139L"
+                ],
+                "title": "Experimental Heat Transfer",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 340"
+                ],
+                "title": "Mechatronics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 140L"
+                ],
+                "title": "Mechatronics Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Career Gateway Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "M E 344"
+                ],
+                "title": "Dynamic Systems and Controls",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 144L"
+                ],
+                "title": "Dynamic Systems and Controls Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 353"
+                ],
+                "title": "Engineering Finance",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 366J"
+                ],
+                "title": "Mechanical Engineering Design Methodology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Career Gateway Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "M E 466E"
+                ],
+                "title": "Mechanical Engineering Capstone Design",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Career Gateway Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Approved Mathematics/Natural Science Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 126
+  },
+  "policies": [
+    "The ME curriculum includes 12 credit hours of Career Gateway Electives (CGEs) which give students the flexibility to tailor their upper-division academic program to meet a variety of career goals, while ensuring that they graduate with a robust grounding in one or more selected technical or specialty areas. The CGEs are arranged into tracks, each of which has designated courses. Technical tracks are designed to provide more focus in a selected technical area than is provided in the core curriculum alone. Specialty tracks are designed for those students whose career interests extend beyond mechanical engineering. Detailed guidelines for choosing CGEs and for approval of CGE choices are published on the mechanical engineering website and may be subject to periodic change as needs arise. Exceptions can be considered on a case-by-case basis by petition to the undergraduate advisor.",
+    "Minors and transcript-recognized certificate programs offer interdisciplinary curricula that support and extend a student’s major. Minors that may be of particular interest to mechanical engineering students include the minor in Materials Science and Engineering and certificates in Computational Science and Engineering, the National Academy of Engineering Grand Challenges Scholars Program, Humanitarian Engineering, Applied Statistical Modeling, and Pre-Health Professions. Additional information about minors and transcript recognized certificates is available online ."
+  ],
+  "reviewCount": 10,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSME",
+      "title": "Bachelor of Science in Mechanical Engineering",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Mechanical Engineering",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": "J. Mike Walker Department of Mechanical Engineering",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "M E",
+  "deptLong": "Mechanical Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "CH 301",
+    "E M 306",
+    "E M 319",
+    "E S 333T",
+    "M 408C",
+    "M 408D",
+    "M 427J",
+    "M 427L",
+    "M E 130L",
+    "M E 134L",
+    "M E 139L",
+    "M E 140L",
+    "M E 144L",
+    "M E 302",
+    "M E 314D",
+    "M E 316T",
+    "M E 318M",
+    "M E 330",
+    "M E 334",
+    "M E 335",
+    "M E 338",
+    "M E 339",
+    "M E 340",
+    "M E 344",
+    "M E 353",
+    "M E 366J",
+    "M E 466E",
+    "PHY 105M",
+    "PHY 105N",
+    "PHY 303K",
+    "PHY 303L",
+    "RHE 306"
+  ],
+  "unknownCourseCodes": []
+}

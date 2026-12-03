@@ -1,0 +1,130 @@
+{
+  "slug": "american-studies-minor",
+  "name": "American Studies Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/american-studies-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "AMS 310",
+                  "title": "Introduction to American Studies",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "AMS 311S",
+                  "title": "Topics in Introductory Seminar in American Studies",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "AMS 355",
+                  "title": "Main Currents of American Culture to 1865",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "AMS 356",
+                      "title": "Main Currents of American Culture since 1865",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "AMS 370",
+                  "title": "Topics in Seminar in American Culture",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: American studies",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Must include nine upper-division hours"
+  ],
+  "reviewCount": 4,
+  "credential": "minor",
+  "degrees": [],
+  "major": "American Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "AMS",
+  "deptLong": "American Studies",
+  "deptSource": "major",
+  "courseCodes": [
+    "AMS 310",
+    "AMS 311S",
+    "AMS 355",
+    "AMS 356",
+    "AMS 370"
+  ],
+  "unknownCourseCodes": []
+}

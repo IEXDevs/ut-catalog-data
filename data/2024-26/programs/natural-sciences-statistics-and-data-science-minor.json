@@ -1,0 +1,352 @@
+{
+  "slug": "natural-sciences-statistics-and-data-science-minor",
+  "name": "Statistics and Data Science Minor",
+  "kind": "minor",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/natural-sciences/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Statistics and Data Science Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Three hours selected from each of the following foundational areas:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Statistics",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320E",
+                  "title": "Elements of Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320H",
+                  "title": "Elements of Statistics: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 315",
+                  "title": "Statistical Thinking",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Data Science",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 322E",
+                  "title": "Elements of Data Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 313",
+                  "title": "Introduction to Data Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Programming",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 303E",
+                  "title": "Elements of Computers and Programming",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 312",
+                  "title": "Introduction to Programming",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 312H",
+                  "title": "Introduction to Programming: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Six hours selected from any of the following supplementary courses and areas:",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Regression/Modeling",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 324E",
+                  "title": "Elements of Regression Analysis",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 334",
+                  "title": "Intermediate Statistical Methods",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Machine Learning",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 326E",
+                  "title": "Elements of Statistical Machine Learning",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 336",
+                  "title": "Practical Machine Learning",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Databases",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 327E",
+                  "title": "Elements of Databases",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Probability/Mathematical Statistics/Statistical Inference",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 321",
+                  "title": "Introduction to Probability and Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 431",
+                  "title": "Probability and Statistical Inference",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 362K",
+                  "title": "Probability I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 378K",
+                  "title": "Introduction to Mathematical Statistics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Data Visualization",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 366",
+                  "title": "Data Visualization",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 11,
+  "suggestedArrangement": null,
+  "archiveEdition": "2025-26",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Statistics and Data Science",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "SDS",
+  "deptLong": "Statistics and Data Sciences",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "C S 303E",
+    "C S 312",
+    "C S 312H",
+    "C S 327E",
+    "M 362K",
+    "M 378K",
+    "SDS 313",
+    "SDS 315",
+    "SDS 320E",
+    "SDS 320H",
+    "SDS 321",
+    "SDS 322E",
+    "SDS 324E",
+    "SDS 326E",
+    "SDS 334",
+    "SDS 336",
+    "SDS 366",
+    "SDS 431"
+  ],
+  "unknownCourseCodes": []
+}

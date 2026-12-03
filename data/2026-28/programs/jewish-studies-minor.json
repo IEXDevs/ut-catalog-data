@@ -1,0 +1,181 @@
+{
+  "slug": "jewish-studies-minor",
+  "name": "Jewish Studies Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/jewish-studies-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "J S 304M",
+                  "title": "Jewish Civilization: Beginnings to 1492",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "J S 304N",
+                      "title": "Jewish Civilization: 1492 to the Present",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Jewish studies",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division Jewish studies",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division Jewish studies",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "J S 363",
+                      "title": "Topics in the Humanities and Arts",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "J S 363D",
+                          "title": "Abraham and Abrahamic Religions",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "code": "J S 363E",
+                          "title": "Jewish Voices from Latin America",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "J S 364",
+                      "title": "Topics in History",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "J S 365",
+                          "title": "Topics in the Social Sciences",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "code": "J S 365C",
+                          "title": "Multicultural Israel",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "code": "J S 365D",
+                          "title": "Cultural Geographies of Israel",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 4,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Jewish Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "J S",
+  "deptLong": "Jewish Studies",
+  "deptSource": "major",
+  "courseCodes": [
+    "J S 304M",
+    "J S 304N",
+    "J S 363",
+    "J S 363D",
+    "J S 363E",
+    "J S 364",
+    "J S 365",
+    "J S 365C",
+    "J S 365D"
+  ],
+  "unknownCourseCodes": []
+}

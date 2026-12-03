@@ -1,0 +1,1607 @@
+{
+  "slug": "bch",
+  "prefix": "BCH",
+  "name": "Biochemistry",
+  "file": "bch.json",
+  "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+  "courseCount": 38,
+  "format": "summary",
+  "catalog": "2023-24",
+  "courses": [
+    {
+      "code": "BCH 206K",
+      "codes": [
+        "BCH 206K"
+      ],
+      "prefix": "BCH",
+      "number": "206K",
+      "title": "Undergraduate Research",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 206K": 2
+      },
+      "level": "lower",
+      "description": "Introduction to research practices; supervised individual undergraduate research in biochemistry. Six to ten laboratory hours a week for one semester. May be taken for a letter grade no more than twice. No more than six semester hours may be counted toward a degree in biochemistry. May be repeated for credit.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 115T",
+      "codes": [
+        "BCH 115T",
+        "BCH 215T",
+        "BCH 315T",
+        "BCH 415T",
+        "BCH 515T",
+        "BCH 615T",
+        "BCH 715T",
+        "BCH 815T",
+        "BCH 915T"
+      ],
+      "prefix": "BCH",
+      "number": "115T",
+      "title": "Special Topics in Biotechnology",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 115T": 1,
+        "BCH 215T": 2,
+        "BCH 315T": 3,
+        "BCH 415T": 4,
+        "BCH 515T": 5,
+        "BCH 615T": 6,
+        "BCH 715T": 7,
+        "BCH 815T": 8,
+        "BCH 915T": 9
+      },
+      "level": "lower",
+      "description": "Explore recent development and research methods in biotechnology and biomanufacturing. For each semester hour of credit earned, one lecture hour a week for one semester. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 219L",
+      "codes": [
+        "BCH 219L"
+      ],
+      "prefix": "BCH",
+      "number": "219L",
+      "title": "Introduction to Biochemical Laboratory Practices and Skills",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 219L": 2
+      },
+      "level": "lower",
+      "description": "Explore basic skills used by biochemists and an introduction to future career options. Examine basic biochemical concepts and laboratory, computational, and professional skills. Four laboratory hours and one lecture hour a week for one semester. Prerequisite: Biology 311D and Chemistry 302 with a grade of at least C- and credit or registration for Chemistry 204.",
+      "topics": [],
+      "prerequisites": "Biology 311D and Chemistry 302 with a grade of at least C- and credit or registration for Chemistry 204.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biochemistry"
+      ]
+    },
+    {
+      "code": "BCH 119S",
+      "codes": [
+        "BCH 119S",
+        "BCH 219S",
+        "BCH 319S",
+        "BCH 419S",
+        "BCH 519S",
+        "BCH 619S",
+        "BCH 719S",
+        "BCH 819S",
+        "BCH 919S"
+      ],
+      "prefix": "BCH",
+      "number": "119S",
+      "title": "Topics in Biochemistry",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 119S": 1,
+        "BCH 219S": 2,
+        "BCH 319S": 3,
+        "BCH 419S": 4,
+        "BCH 519S": 5,
+        "BCH 619S": 6,
+        "BCH 719S": 7,
+        "BCH 819S": 8,
+        "BCH 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Chemistry and Biochemistry. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 129S",
+      "codes": [
+        "BCH 129S",
+        "BCH 229S",
+        "BCH 329S",
+        "BCH 429S",
+        "BCH 529S",
+        "BCH 629S",
+        "BCH 729S",
+        "BCH 829S",
+        "BCH 929S"
+      ],
+      "prefix": "BCH",
+      "number": "129S",
+      "title": "Topics in Biochemistry",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 129S": 1,
+        "BCH 229S": 2,
+        "BCH 329S": 3,
+        "BCH 429S": 4,
+        "BCH 529S": 5,
+        "BCH 629S": 6,
+        "BCH 729S": 7,
+        "BCH 829S": 8,
+        "BCH 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Chemistry and Biochemistry. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 339F",
+      "codes": [
+        "BCH 339F"
+      ],
+      "prefix": "BCH",
+      "number": "339F",
+      "title": "Foundations of Biochemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 339F": 3
+      },
+      "level": "upper",
+      "description": "Restricted to biochemistry majors. Metabolism of carbohydrates, lipids, amino acids, and nucleotides; structure and function of proteins. Three lecture hours a week for one semester. Only one of the following may be counted: Biochemistry 339F, 369, Biology 337 (Topic: Foundations of Biochemistry), Chemistry 339K, 369. Prerequisite: One of the following with a grade of at least C-: Chemistry 310M, 318M, 320M, 328C, or 328M.",
+      "topics": [],
+      "prerequisites": "One of the following with a grade of at least C-: Chemistry 310M, 318M, 320M, 328C, or 328M.",
+      "restrictions": "Restricted to biochemistry majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "BCH 339J",
+      "codes": [
+        "BCH 339J"
+      ],
+      "prefix": "BCH",
+      "number": "339J",
+      "title": "Chemical and Synthetic Biology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 339J": 3
+      },
+      "level": "upper",
+      "description": "Topics include enzymatic reaction mechanisms and how they can be manipulated using tools from both chemistry and molecular biology. Designed for students pursuing pharmaceutical and biotechnology careers. Three lecture hours a week for one semester. Only one of the following may be counted: Biochemistry 339J, Chemistry 339J, Systems and Synthetic Biology 339J. Prerequisite: Biology 344 and Biochemistry 339F with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 344 and Biochemistry 339F with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "BCH 339M",
+      "codes": [
+        "BCH 339M"
+      ],
+      "prefix": "BCH",
+      "number": "339M",
+      "title": "Structure and Function of Molecular Machines",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 339M": 3
+      },
+      "level": "upper",
+      "description": "Function of proteins and protein complexes as machines in the cell, including the interaction of proteins with nucleic acids, synthesis of proteins, and degradation of proteins. Three lecture hours per week for one semester. Prerequisite: Biochemistry 339F, 370, and Biology 344 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biochemistry 339F, 370, and Biology 344 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biochemistry",
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "BCH 339N",
+      "codes": [
+        "BCH 339N"
+      ],
+      "prefix": "BCH",
+      "number": "339N",
+      "title": "Systems Biology and Bioinformatics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 339N": 3
+      },
+      "level": "upper",
+      "description": "Understanding how the cell works as a system with emphasis on the methods used to gather and analyze data and develop/test models of systems level data. Three lecture hours a week for one semester. Biochemistry 339N and 364C may not both be counted. Prerequisite: Biology 344, Biochemistry 339F, Statistics and Data Sciences 320E, and Computer Science 303E with a grade of at least C-; or equivalent programming experience with approval of instructor.",
+      "topics": [],
+      "prerequisites": "Biology 344, Biochemistry 339F, Statistics and Data Sciences 320E, and Computer Science 303E with a grade of at least C-; or equivalent programming experience with approval of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-chemistry",
+        "natural-sciences-scientific-computation-and-data-sciences-certificate"
+      ]
+    },
+    {
+      "code": "BCH 147",
+      "codes": [
+        "BCH 147",
+        "BCH 247",
+        "BCH 347",
+        "BCH 447"
+      ],
+      "prefix": "BCH",
+      "number": "147",
+      "title": "Topics in Biochemistry",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 147": 1,
+        "BCH 247": 2,
+        "BCH 347": 3,
+        "BCH 447": 4
+      },
+      "level": "upper",
+      "description": "Explore recent developments and research methods in biochemistry. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Biochemistry 339F with a grade of at least C; additional prerequisites vary with the topic.",
+      "topics": [],
+      "prerequisites": "Biochemistry 339F with a grade of at least C; additional prerequisites vary with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 364C",
+      "codes": [
+        "BCH 364C"
+      ],
+      "prefix": "BCH",
+      "number": "364C",
+      "title": "Bioinformatics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 364C": 3
+      },
+      "level": "upper",
+      "description": "Examine typical data, data analysis, and algorithms encountered in computational biology. Includes introductory probability and statistics, basics of programming, protein and nucleic acid sequence analysis, genome sequencing and assembly, synthetic biology, analysis of large-scale gene expression data, data clustering, biological pattern recognition, and biological networks. Three lecture hours a week for one semester. Biochemistry 339N and 364C may not both be counted. Prerequisite: Biochemistry 339F with a grade of at least B; Computer Science 303E or the equivalent; Statistics and Data Sciences 328M or 320E and 348 or 322E with a grade of at least B; and consent of the instructor.",
+      "topics": [],
+      "prerequisites": "Biochemistry 339F with a grade of at least B; Computer Science 303E or the equivalent; Statistics and Data Sciences 328M or 320E and 348 or 322E with a grade of at least B; and consent of the instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 364D",
+      "codes": [
+        "BCH 364D"
+      ],
+      "prefix": "BCH",
+      "number": "364D",
+      "title": "Macromolecular Structure Determination",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 364D": 3
+      },
+      "level": "upper",
+      "description": "Restricted to biochemistry majors. Theory of physical methods used in biochemistry and molecular biology, with a strong emphasis on macromolecular structure determination by X-ray crystallography and cryo-electron microscopy. Includes surface plasmon resonance, isothermal titration calorimetry, and biolayer interferometry. Three lecture hours a week for one semester. Biochemistry 364D and Chemistry 364D may not both be counted. Prerequisite: Biochemistry 339F and 370 with a grade of at least B and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Biochemistry 339F and 370 with a grade of at least B and consent of instructor.",
+      "restrictions": "Restricted to biochemistry majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "BCH 364E",
+      "codes": [
+        "BCH 364E"
+      ],
+      "prefix": "BCH",
+      "number": "364E",
+      "title": "Systems Biology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 364E": 3
+      },
+      "level": "upper",
+      "description": "Restricted to biochemistry majors. Survey of current high-throughput technologies and computational methods for generating data and integrating information at all levels of biological organization. Emphasis on how hypotheses can be generated and tested with these techniques to better understand how model organisms function and evolve. Three lecture hours a week for one semester. Biochemistry 364E and Chemistry 364E may not both be counted. Prerequisite: Biochemistry 339F with a grade of at least B and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Biochemistry 339F with a grade of at least B and consent of instructor.",
+      "restrictions": "Restricted to biochemistry majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 364F",
+      "codes": [
+        "BCH 364F"
+      ],
+      "prefix": "BCH",
+      "number": "364F",
+      "title": "Astrobiology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 364F": 3
+      },
+      "level": "upper",
+      "description": "Restricted to biochemistry majors. An overview of the science used in the search for extraterrestrial life, life origins, earth history, evolution, metabolism of extremophiles, biochemistry, and astronomy. Three lecture hours a week for one semester. Prerequisite: Biochemistry 339F with a grade of at least B.",
+      "topics": [],
+      "prerequisites": "Biochemistry 339F with a grade of at least B.",
+      "restrictions": "Restricted to biochemistry majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "BCH 365D",
+      "codes": [
+        "BCH 365D"
+      ],
+      "prefix": "BCH",
+      "number": "365D",
+      "title": "Structure and Function of Proteins and Nucleic Acids",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 365D": 3
+      },
+      "level": "upper",
+      "description": "Restricted to biochemistry majors. Exploration of the structures and functions of proteins and nucleic acids, utilizing quantitative methods to evaluate the roles of structural features in function, and developing new ways of thinking about the dynamics of macromolecules. Three lecture hours a week for one semester. Biochemistry 365D and Chemistry 365D may not both be counted. Prerequisite: Biochemistry 339F and 370 with a grade of at least B.",
+      "topics": [],
+      "prerequisites": "Biochemistry 339F and 370 with a grade of at least B.",
+      "restrictions": "Restricted to biochemistry majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 168C",
+      "codes": [
+        "BCH 168C",
+        "BCH 268C",
+        "BCH 368C",
+        "BCH 468C"
+      ],
+      "prefix": "BCH",
+      "number": "168C",
+      "title": "Topics in Biochemistry",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 168C": 1,
+        "BCH 268C": 2,
+        "BCH 368C": 3,
+        "BCH 468C": 4
+      },
+      "level": "upper",
+      "description": "Supervised study of selected topics in Biochemistry by individual arrangement with the instructor. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Biochemistry 339F with a grade of at least B and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Biochemistry 339F with a grade of at least B and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 368R",
+      "codes": [
+        "BCH 368R"
+      ],
+      "prefix": "BCH",
+      "number": "368R",
+      "title": "Supervised Capstone Research",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 368R": 3
+      },
+      "level": "upper",
+      "description": "Perform supervised independent research and write a capstone thesis on a selected subject in Biochemistry by individual arrangement with the instructor. Three lecture hours a week for one semester. Prerequisite: Biochemistry 370 with a grade of at least C, concurrent registration in Biochemistry 175C, consent of instructor, and consent of the capstone thesis advisor.",
+      "topics": [],
+      "prerequisites": "Biochemistry 370 with a grade of at least C, concurrent registration in Biochemistry 175C, consent of instructor, and consent of the capstone thesis advisor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 368W",
+      "codes": [
+        "BCH 368W"
+      ],
+      "prefix": "BCH",
+      "number": "368W",
+      "title": "Supervised Literature Review",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 368W": 3
+      },
+      "level": "upper",
+      "description": "Perform a supervised literature review and write a capstone thesis on a selected subject in Biochemistry by individual arrangement with the instructor. Three lecture hours a week for one semester. Prerequisite: Biochemistry 370 with a grade of at least C, concurrent registration in Biochemistry 175C, consent of instructor, and consent of the capstone thesis advisor.",
+      "topics": [],
+      "prerequisites": "Biochemistry 370 with a grade of at least C, concurrent registration in Biochemistry 175C, consent of instructor, and consent of the capstone thesis advisor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 369",
+      "codes": [
+        "BCH 369"
+      ],
+      "prefix": "BCH",
+      "number": "369",
+      "title": "Fundamentals of Biochemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 369": 3
+      },
+      "level": "upper",
+      "description": "The basics of protein structure and function, carbon and nitrogen metabolism, and molecular biology of macromolecules. Three lecture hours a week for one semester. Only one of the following may be counted: Biochemistry 339F, 369, Biology 337 (Topic: Foundations of Biochemistry), Chemistry 339K, 369. May not be counted toward a degree in biochemistry. Prerequisite: One of the following with a grade of at least C-: Chemistry 310M, 318M, 328C, 320M, or 328M.",
+      "topics": [],
+      "prerequisites": "One of the following with a grade of at least C-: Chemistry 310M, 318M, 328C, 320M, or 328M.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "biology",
+        "bs-biology",
+        "bs-biomedical-engineering",
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-medical-laboratory-science",
+        "bs-neuroscience",
+        "bs-nutrition",
+        "bs-physics",
+        "bs-public-health",
+        "natural-sciences-forensic-science-certificate",
+        "natural-sciences-pre-health-professions-certificate",
+        "nutrition"
+      ]
+    },
+    {
+      "code": "BCH 369K",
+      "codes": [
+        "BCH 369K"
+      ],
+      "prefix": "BCH",
+      "number": "369K",
+      "title": "Techniques of Research",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 369K": 3
+      },
+      "level": "upper",
+      "description": "Advanced laboratory practice and introduction to research. One lecture hour and six laboratory hours a week for one semester. May be taken for a letter grade no more than twice. No more than six semester hours may be counted toward a degree in biochemistry. May be repeated for credit. Prerequisite: Six semester hours of upper-division coursework in biochemistry or chemistry, or five semester hours of coursework in organic chemistry, or consent of the undergraduate faculty adviser in biochemistry.",
+      "topics": [],
+      "prerequisites": "Six semester hours of upper-division coursework in biochemistry or chemistry, or five semester hours of coursework in organic chemistry, or consent of the undergraduate faculty adviser in biochemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biochemistry"
+      ]
+    },
+    {
+      "code": "BCH 369L",
+      "codes": [
+        "BCH 369L"
+      ],
+      "prefix": "BCH",
+      "number": "369L",
+      "title": "Biochemistry Laboratory",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 369L": 3
+      },
+      "level": "upper",
+      "description": "An introduction to modern fundamental techniques of biochemistry. Two lecture hours and seven laboratory hours a week for one semester. Biochemistry 369L and Chemistry 369L may not both be counted. Prerequisite: Biochemistry 339F with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biochemistry 339F with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biochemistry",
+        "bs-chemistry",
+        "bs-nutrition"
+      ]
+    },
+    {
+      "code": "BCH 369T",
+      "codes": [
+        "BCH 369T"
+      ],
+      "prefix": "BCH",
+      "number": "369T",
+      "title": "Biotechnology Laboratory",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 369T": 3
+      },
+      "level": "upper",
+      "description": "Advanced techniques in biotechnology. Nine laboratory hours a week for one semester. Biochemistry 369T and Chemistry 369T may not both be counted. Prerequisite: Consent of instructor.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 370",
+      "codes": [
+        "BCH 370"
+      ],
+      "prefix": "BCH",
+      "number": "370",
+      "title": "Physical Methods of Biochemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 370": 3
+      },
+      "level": "upper",
+      "description": "Theory of electrophoresis, ultracentrifugation, spectroscopy, electron microscopy, and diffraction as applied to biological macromolecules. Three lecture hours a week for one semester. Biochemistry 370 and Chemistry 370 may not both be counted. Prerequisite: Biochemistry 339F with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biochemistry 339F with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biochemistry",
+        "bs-chemical-engineering",
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "BCH 175C",
+      "codes": [
+        "BCH 175C"
+      ],
+      "prefix": "BCH",
+      "number": "175C",
+      "title": "Biochemistry Capstone Seminar",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 175C": 1
+      },
+      "level": "upper",
+      "description": "Receive guidance during capstone experience. Document and reflect on the experience, present capstone work in a professional venue, and discuss plans for transitioning to post-graduation careers. The equivalent of one lecture hour a week for one semester. Prerequisite: Concurrent registration in Biochemistry 368R or 368W.",
+      "topics": [],
+      "prerequisites": "Concurrent registration in Biochemistry 368R or 368W.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biochemistry"
+      ]
+    },
+    {
+      "code": "BCH 379H",
+      "codes": [
+        "BCH 379H",
+        "BCH 679H"
+      ],
+      "prefix": "BCH",
+      "number": "379H",
+      "title": "Biochemistry Honors Tutorial Course",
+      "hours": {
+        "min": 3,
+        "max": 6,
+        "values": [
+          3,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 379H": 3,
+        "BCH 679H": 6
+      },
+      "level": "upper",
+      "description": "Laboratory research project in a specific field of biochemistry under the supervision of one or more faculty members. Conference course. May be repeated once for credit. Must be taken in addition to the required hours for a degree in biochemistry. Students must enroll no later than the first semester of the year of graduation. May be repeated for credit. Prerequisite: Consent of the research supervisor and the departmental honors adviser.",
+      "topics": [],
+      "prerequisites": "Consent of the research supervisor and the departmental honors adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biochemistry"
+      ]
+    },
+    {
+      "code": "BCH 080M",
+      "codes": [
+        "BCH 080M"
+      ],
+      "prefix": "BCH",
+      "number": "080M",
+      "title": "Dual MD/PhD Program with UT Medical Branch",
+      "hours": {
+        "min": 0,
+        "max": 0,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 080M": 0
+      },
+      "level": "graduate",
+      "description": "Preclinical medical study at the University of Texas Medical Branch at Galveston. May not be taken concurrently with another course at the University of Texas at Austin. Prerequisite: Graduate standing and admission to the MD/PhD dual degree program in biochemistry.",
+      "topics": [],
+      "prerequisites": "Graduate standing and admission to the MD/PhD dual degree program in biochemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 387D",
+      "codes": [
+        "BCH 387D"
+      ],
+      "prefix": "BCH",
+      "number": "387D",
+      "title": "Physical Methods in Biochemistry and Molecular Biology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 387D": 3
+      },
+      "level": "graduate",
+      "description": "Theory of physical methods used in biochemistry and molecular biology. Three lecture hours a week for one semester. Prerequisite: Graduate standing, an undergraduate course in physical chemistry, and an undergraduate course in biochemistry.",
+      "topics": [],
+      "prerequisites": "Graduate standing, an undergraduate course in physical chemistry, and an undergraduate course in biochemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 190C",
+      "codes": [
+        "BCH 190C",
+        "BCH 290C"
+      ],
+      "prefix": "BCH",
+      "number": "190C",
+      "title": "Topics in Biochemistry",
+      "hours": {
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          2
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 190C": 1,
+        "BCH 290C": 2
+      },
+      "level": "graduate",
+      "description": "Discuss current topics in biochemistry. For each semester hour of credit earned, one lecture hour a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 394",
+      "codes": [
+        "BCH 394"
+      ],
+      "prefix": "BCH",
+      "number": "394",
+      "title": "Structure and Function of Proteins and Nucleic Acids",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 394": 3
+      },
+      "level": "graduate",
+      "description": "Explores the structures and functions of proteins and nucleic acids. Emphasis is placed on quantitative methods used to evaluate the roles of structural features in function and in developing new ways of thinking about the dynamics of macromolecules. Three lecture hours a week for one semester. Biochemistry 394 and Chemistry 394 may not both be counted. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 394P",
+      "codes": [
+        "BCH 394P"
+      ],
+      "prefix": "BCH",
+      "number": "394P",
+      "title": "Bioinformatics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 394P": 3
+      },
+      "level": "graduate",
+      "description": "Examine typical data, data analysis, and algorithms encountered in computational biology. Includes introductory probability and statistics, basics of programming, protein and nucleic acid sequence analysis, genome sequencing and assembly, synthetic biology, analysis of large-scale gene expression data, data clustering, biological pattern recognition, and biological networks. Three lecture hours a week for one semester. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 395F",
+      "codes": [
+        "BCH 395F"
+      ],
+      "prefix": "BCH",
+      "number": "395F",
+      "title": "Advanced Biochemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 395F": 3
+      },
+      "level": "graduate",
+      "description": "Same as Biology 395I and Molecular Biology 395I. Explore advanced biochemistry concepts and the scientific process. Consider the structure and function of proteins, carbohydrates, lipids and nucleic acids, and discuss enzyme mechanisms and kinetics. Three lecture hours a week for one semester. Only one of the following may be counted: Biochemistry 395F, 395G, Biology 395I, 395G, Molecular Biology 395I, 395G. Prerequisite: Graduate standing; a one-year undergraduate sequence in biochemistry is strongly recommended.",
+      "topics": [],
+      "prerequisites": "Graduate standing; a one-year undergraduate sequence in biochemistry is strongly recommended.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 395G",
+      "codes": [
+        "BCH 395G"
+      ],
+      "prefix": "BCH",
+      "number": "395G",
+      "title": "Structure and Function of Proteins and Membranes",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 395G": 3
+      },
+      "level": "graduate",
+      "description": "Same as Biology 395G and Molecular Biology 395G. Explore advanced biochemistry concepts and the scientific process. Examine a detailed consideration of the structure and function of proteins, carbohydrates, lipids and nucleic acids, as well as discussion of enzyme mechanisms and kinetics. Three lecture hours a week for one semester. Only one of the following may be counted: Biochemistry 395F, 395G, Biology 395I, 395G, Molecular Biology 395I, 395G. Prerequisite: Graduate standing; a one-year undergraduate sequence in biochemistry is strongly recommended.",
+      "topics": [],
+      "prerequisites": "Graduate standing; a one-year undergraduate sequence in biochemistry is strongly recommended.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 395J",
+      "codes": [
+        "BCH 395J"
+      ],
+      "prefix": "BCH",
+      "number": "395J",
+      "title": "Genes, Genomes, and Gene Expression",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 395J": 3
+      },
+      "level": "graduate",
+      "description": "Same as Biology 395J and Molecular Biology 395J. Detailed consideration of prokaryotic and eukaryotic mechanisms of DNA replication and transcription; posttranscriptional processing of transcription products; and mechanism and regulation of the translation of messenger RNAs. Three lecture hours a week for one semester. Only one of the following may be counted: Biochemistry 395J, Biology 395J, Molecular Biology 395J. Prerequisite: Graduate standing; and Biology 395F and 395G, or Chemistry 395F and 395G, or Molecular Biology 395F and 395G, or consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing; and Biology 395F and 395G, or Chemistry 395F and 395G, or Molecular Biology 395F and 395G, or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 396S",
+      "codes": [
+        "BCH 396S"
+      ],
+      "prefix": "BCH",
+      "number": "396S",
+      "title": "Synthetic Biology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 396S": 3
+      },
+      "level": "graduate",
+      "description": "Survey of current high-throughput technologies and computational methods for generating data and integrating information at all levels of biological organization. Emphasis on how hypotheses can be generated and tested with these techniques to better understand how model organisms function and evolve. Three lecture hours a week for one semester. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 197C",
+      "codes": [
+        "BCH 197C",
+        "BCH 297C",
+        "BCH 397C",
+        "BCH 497C",
+        "BCH 597C",
+        "BCH 697C",
+        "BCH 997C"
+      ],
+      "prefix": "BCH",
+      "number": "197C",
+      "title": "Advanced Study and Research in Biochemistry",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 197C": 1,
+        "BCH 297C": 2,
+        "BCH 397C": 3,
+        "BCH 497C": 4,
+        "BCH 597C": 5,
+        "BCH 697C": 6,
+        "BCH 997C": 9
+      },
+      "level": "graduate",
+      "description": "For each semester hour of credit earned, the equivalent of one-and-one-half laboratory hours a week for one semester. May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Graduate standing and consent of graduate adviser.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 698",
+      "codes": [
+        "BCH 698"
+      ],
+      "prefix": "BCH",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 698": 6
+      },
+      "level": "graduate",
+      "description": "The equivalent of three lecture hours a week for two semesters. Offered on the credit/no credit basis only. Prerequisite: For 698A, graduate standing in biochemistry and consent of the graduate adviser; for 698B, Biochemistry 698A.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in biochemistry and consent of the graduate adviser; for 698B, Biochemistry 698A.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 398T",
+      "codes": [
+        "BCH 398T"
+      ],
+      "prefix": "BCH",
+      "number": "398T",
+      "title": "Professional Development for Graduate Students in Biochemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 398T": 3
+      },
+      "level": "graduate",
+      "description": "Restricted to graduate students in biochemistry. Provides professional development skills to graduate students in biochemistry. Subjects include excellence in teaching, scientific communication, grantsmanship, ethics, and career planning. Three lecture hours a week for one semester. Biochemistry 398T and Chemistry 398T may not both be counted. Offered on the credit/no credit basis only. Prerequisite: Graduate standing in biochemistry.",
+      "topics": [],
+      "prerequisites": "Graduate standing in biochemistry.",
+      "restrictions": "Restricted to graduate students in biochemistry.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BCH 399W",
+      "codes": [
+        "BCH 399W",
+        "BCH 699W",
+        "BCH 999W"
+      ],
+      "prefix": "BCH",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BCH 399W": 3,
+        "BCH 699W": 6,
+        "BCH 999W": 9
+      },
+      "level": "graduate",
+      "description": "May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Admission to candidacy for the doctoral degree.",
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Biochemistry",
+      "departmentSlug": "bch",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/bch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

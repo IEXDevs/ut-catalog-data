@@ -1,0 +1,854 @@
+{
+  "slug": "acting-bfa",
+  "name": "Acting (BFA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/acting-bfa/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 78,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Theatre and Dance Core",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "T D 311C",
+                  "title": "Performance as Public Practice",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 314M",
+                  "title": "Technical Theatre",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 314P",
+                  "title": "Production Laboratory",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 317C",
+                  "title": "Theatre History through the Eighteenth Century",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 317D",
+                  "title": "Theatre History since the Eighteenth Century",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "T D 324P",
+                  "title": "Advanced Production Laboratory",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Acting Emphasis",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 48,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Lower-division acting emphasis",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "T D 313C",
+                          "title": "Acting I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 313D",
+                          "title": "Acting II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 313E",
+                          "title": "Acting III",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 313F",
+                          "title": "Voice and Movement I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 313G",
+                          "title": "Voice and Movement II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 313K",
+                          "title": "Voice Laboratory I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 313L",
+                          "title": "Voice Laboratory II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 313M",
+                          "title": "Movement Laboratory I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 313N",
+                          "title": "Movement Laboratory II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Upper-division acting emphasis",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "T D 323F",
+                          "title": "Acting Shakespeare",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 320J",
+                          "title": "Introduction to Creating New Media",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 321P",
+                          "title": "Festival Project and Production",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "T D 323P",
+                              "title": "Advanced Projects in Acting and Directing",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 1,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 340D",
+                          "title": "Advanced Techniques in Acting",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 353D",
+                          "title": "Acting and the Camera I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 353Q",
+                          "title": "Portfolio Preparation",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "T D 353K",
+                          "title": "Voice-Over and Narration",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Approved Electives",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "T D 353E",
+                      "title": "Acting and the Camera II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "T D 353R",
+                      "title": "Business of Acting",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "T D 354F",
+                      "title": "Foundations of Acting",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "T D 353G",
+                      "title": "Application for Rehearsal",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "or additional upper-division semester hours in the Department of Theatre and Dance approved by the acting advisor",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Free electives",
+                      "hours": 0,
+                      "courses": [],
+                      "note": "Additional coursework to reach total hours required."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language - Fine Arts (Note: this requirement may already be fulfilled by high school coursework)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Fine Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 313C"
+                ],
+                "title": "Acting I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 313F"
+                ],
+                "title": "Voice and Movement I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 314P"
+                ],
+                "title": "Production Laboratory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 311C"
+                ],
+                "title": "Performance as Public Practice",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 313D"
+                ],
+                "title": "Acting II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 313G"
+                ],
+                "title": "Voice and Movement II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 314M"
+                ],
+                "title": "Technical Theatre",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Mathematics (020)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 3,
+            "items": [
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 313E"
+                ],
+                "title": "Acting III",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 313K"
+                ],
+                "title": "Voice Laboratory I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 313M"
+                ],
+                "title": "Movement Laboratory I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 317C"
+                ],
+                "title": "Theatre History through the Eighteenth Century",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 323F"
+                ],
+                "title": "Acting Shakespeare",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 313L"
+                ],
+                "title": "Voice Laboratory II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 313N"
+                ],
+                "title": "Movement Laboratory II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 317D"
+                ],
+                "title": "Theatre History since the Eighteenth Century",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Communication (010)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 320J"
+                ],
+                "title": "Introduction to Creating New Media",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 353K"
+                ],
+                "title": "Voice-Over and Narration",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 353C"
+                ],
+                "title": "Devised Work",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 324P"
+                ],
+                "title": "Advanced Production Laboratory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 321P",
+                  "T D 323P"
+                ],
+                "title": "Festival Project and Production or Advanced Projects in Acting and Directing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "T D 353D"
+                ],
+                "title": "Acting and the Camera I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 353Q"
+                ],
+                "title": "Portfolio Preparation",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "T D 353E"
+                ],
+                "title": "Acting and the Camera II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 353R"
+                ],
+                "title": "Business of Acting",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 353T"
+                ],
+                "title": "Topics in Acting and Directing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "T D 353T",
+                  "T D 372"
+                ],
+                "title": "Topics in Acting and Directing or Industry Internship",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [],
+  "reviewCount": 5,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BFA",
+      "title": "Bachelor of Fine Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Acting",
+  "option": null,
+  "honors": false,
+  "college": "College of Fine Arts",
+  "department": "Department of Theatre and Dance",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "T D",
+  "deptLong": "Theatre and Dance",
+  "deptSource": "department",
+  "courseCodes": [
+    "T D 311C",
+    "T D 313C",
+    "T D 313D",
+    "T D 313E",
+    "T D 313F",
+    "T D 313G",
+    "T D 313K",
+    "T D 313L",
+    "T D 313M",
+    "T D 313N",
+    "T D 314M",
+    "T D 314P",
+    "T D 317C",
+    "T D 317D",
+    "T D 320J",
+    "T D 321P",
+    "T D 323F",
+    "T D 323P",
+    "T D 324P",
+    "T D 340D",
+    "T D 353D",
+    "T D 353E",
+    "T D 353G",
+    "T D 353K",
+    "T D 353Q",
+    "T D 353R",
+    "T D 354F"
+  ],
+  "unknownCourseCodes": []
+}

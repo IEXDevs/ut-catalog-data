@@ -1,0 +1,2609 @@
+{
+  "slug": "lat",
+  "prefix": "LAT",
+  "name": "Latin",
+  "file": "lat.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+  "courseCount": 62,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "LAT 601C",
+      "codes": [
+        "LAT 601C"
+      ],
+      "prefix": "LAT",
+      "number": "601C",
+      "title": "Beginning Latin",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 601C": 6
+      },
+      "level": "lower",
+      "description": "Fundamentals of grammar and reading. Only one of the following may be counted: Latin 601C; 506 and 507 Six lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 506",
+      "codes": [
+        "LAT 506"
+      ],
+      "prefix": "LAT",
+      "number": "506",
+      "title": "First-Year Latin I",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": "5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 506": 5
+      },
+      "level": "lower",
+      "description": "Fundamentals of grammar and reading. Only one of the following may be counted: Latin 601C; or 506 and 507. Five lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "LATI 1411"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "classical-studies-minor",
+        "latin-minor"
+      ]
+    },
+    {
+      "code": "LAT 507",
+      "codes": [
+        "LAT 507"
+      ],
+      "prefix": "LAT",
+      "number": "507",
+      "title": "First-Year Latin II",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": "5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 507": 5
+      },
+      "level": "lower",
+      "description": "Continuation of Latin 506. Only one of the following may be counted: Latin 601C; or 506 and 507 Five lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Latin 506 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "LATI 1412"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "latin-minor"
+      ]
+    },
+    {
+      "code": "LAT 509L",
+      "codes": [
+        "LAT 509L"
+      ],
+      "prefix": "LAT",
+      "number": "509L",
+      "title": "Reading Beginning Latin",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": "5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 509L": 5
+      },
+      "level": "lower",
+      "description": "Continue exploring beginning-level Latin reading. Five lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Latin 507 with a grade of at least C.",
+      "restrictions": "Restricted to students outside the Department of Classics.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 311",
+      "codes": [
+        "LAT 311"
+      ],
+      "prefix": "LAT",
+      "number": "311",
+      "title": "Intermediate Latin I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 311": 3
+      },
+      "level": "lower",
+      "description": "Continuation of Latin 601C and 507. Introduction to reading classical authors in their cultural context. Includes grammar review. Latin 311 and 511K may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Latin 601C or 507 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "LATI 2311"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 511K",
+      "codes": [
+        "LAT 511K"
+      ],
+      "prefix": "LAT",
+      "number": "511K",
+      "title": "Accelerated Intermediate Latin",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": "5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 511K": 5
+      },
+      "level": "lower",
+      "description": "Only one of the following may be counted: Latin 511K, 312K, 316. Latin 311 and 511K may not both be counted. Five lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Latin 507 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "latin-minor"
+      ]
+    },
+    {
+      "code": "LAT 312K",
+      "codes": [
+        "LAT 312K"
+      ],
+      "prefix": "LAT",
+      "number": "312K",
+      "title": "Intermediate Latin II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 312K": 3
+      },
+      "level": "lower",
+      "description": "Continuation of Latin 311. Selected readings from classical authors. Only one of the following may be counted: Latin 511K, 312K, 316. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Latin 311 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "LATI 2312"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 316",
+      "codes": [
+        "LAT 316"
+      ],
+      "prefix": "LAT",
+      "number": "316",
+      "title": "Intermediate Latin II: Poetry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 316": 3
+      },
+      "level": "lower",
+      "description": "Continuation of Latin 311. Selected readings from classical and medieval poets. Only one of the following may be counted: Latin 511K, 312K, 316. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Latin 311 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 119S",
+      "codes": [
+        "LAT 119S",
+        "LAT 219S",
+        "LAT 319S",
+        "LAT 419S",
+        "LAT 519S",
+        "LAT 619S",
+        "LAT 719S",
+        "LAT 819S",
+        "LAT 919S"
+      ],
+      "prefix": "LAT",
+      "number": "119S",
+      "title": "Topics in Latin",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 119S": 1,
+        "LAT 219S": 2,
+        "LAT 319S": 3,
+        "LAT 419S": 4,
+        "LAT 519S": 5,
+        "LAT 619S": 6,
+        "LAT 719S": 7,
+        "LAT 819S": 8,
+        "LAT 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Classics. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 322",
+      "codes": [
+        "LAT 322"
+      ],
+      "prefix": "LAT",
+      "number": "322",
+      "title": "Advanced Latin I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 322": 3
+      },
+      "level": "upper",
+      "description": "Reading and analysis of selected classical authors. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Latin 511K, 312K, or 316 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323",
+      "codes": [
+        "LAT 323"
+      ],
+      "prefix": "LAT",
+      "number": "323",
+      "title": "Topics in Advanced Latin II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323": 3
+      },
+      "level": "upper",
+      "description": "Reading and interpretation of prose and poetry texts at an early advanced level. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Caesar",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Catullus",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Cicero",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Livy",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "Cicero and Catullus",
+          "description": "Latin 323 (Topic: Cicero and Catullus) and 323 (Topic 5) may not both be counted."
+        },
+        {
+          "number": 6,
+          "title": "Elegy",
+          "description": "Latin 323 (Topic: Elegy) and 323 (Topic 6) may not both be counted."
+        },
+        {
+          "number": 7,
+          "title": "Images of Augustus",
+          "description": "Latin 323 (Topic: Images of Augustus) and 323 (Topic 7) may not both be counted."
+        },
+        {
+          "number": 8,
+          "title": "Christian Martyrs in the Roman Empire",
+          "description": "Latin 323 (Topic: Christian Martyrs in the Roman Empire) and 323 (Topic 8) may not both be counted."
+        },
+        {
+          "number": 9,
+          "title": "Horace, Odes, and Satire",
+          "description": "Latin 323 (Topic: Horace's Odes) and 323 (Topic 9) may not both be counted."
+        },
+        {
+          "number": 10,
+          "title": "Sallust",
+          "description": "Latin 323 (Topic: Sallust) and 323 (Topic 10) may not both be counted. Three lecture hours a week for one semester."
+        },
+        {
+          "number": 11,
+          "title": "Battle Scenes in Roman Literature",
+          "description": "Latin 323 (Topic: Battle Scenes Roman Literature) and 323 (Topic 11) may not both be counted."
+        },
+        {
+          "number": 12,
+          "title": "Vergil's Aeneid",
+          "description": "Latin 323 (Topic: Jr Rdng: Vergil's Aeneid) and 323 (Topic 12) may not both be counted."
+        },
+        {
+          "number": 13,
+          "title": "Ovid",
+          "description": "Latin 323 (Topic: Ovid) and 323 (Topic 13) may not both be counted."
+        },
+        {
+          "number": 14,
+          "title": "Exemplarity in Roman Literature",
+          "description": "Explore aspects of the Roman fascination with exemplarity, using examples from the past to teach lessons and offer role-models for the present. Latin 323 (Topic: Exemplarity in Roman Lit) and 323 (Topic 14) may not both be counted."
+        },
+        {
+          "number": 15,
+          "title": "Seneca and Stoicism",
+          "description": "Latin 323 (Topic: Seneca and Stoicism) and 323 (Topic 15) may not both be counted."
+        },
+        {
+          "number": 16,
+          "title": "Women in Augustan Literature",
+          "description": "Focus on reading, translating, and interpreting Latin literary portrayals of mythological women during the Augustan period. Latin 323 (Topic: Women in Augustan Literature) and 323 (Topic 16) may not both be counted."
+        }
+      ],
+      "prerequisites": "Latin 511K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "latin-minor"
+      ]
+    },
+    {
+      "code": "LAT 323.10",
+      "codes": [
+        "LAT 323.10"
+      ],
+      "prefix": "LAT",
+      "number": "323.10",
+      "title": "Sallust",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.10": 3
+      },
+      "level": "upper",
+      "description": "Latin 323 (Topic: Sallust) and 323 (Topic 10) may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.11",
+      "codes": [
+        "LAT 323.11"
+      ],
+      "prefix": "LAT",
+      "number": "323.11",
+      "title": "Battle Scenes in Roman Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.11": 3
+      },
+      "level": "upper",
+      "description": "Latin 323 (Topic: Battle Scenes Roman Literature) and 323 (Topic 11) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.12",
+      "codes": [
+        "LAT 323.12"
+      ],
+      "prefix": "LAT",
+      "number": "323.12",
+      "title": "Vergil's Aeneid",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.12": 3
+      },
+      "level": "upper",
+      "description": "Latin 323 (Topic: Jr Rdng: Vergil's Aeneid) and 323 (Topic 12) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.13",
+      "codes": [
+        "LAT 323.13"
+      ],
+      "prefix": "LAT",
+      "number": "323.13",
+      "title": "Ovid",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.13": 3
+      },
+      "level": "upper",
+      "description": "Latin 323 (Topic: Ovid) and 323 (Topic 13) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.14",
+      "codes": [
+        "LAT 323.14"
+      ],
+      "prefix": "LAT",
+      "number": "323.14",
+      "title": "Exemplarity in Roman Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.14": 3
+      },
+      "level": "upper",
+      "description": "Explore aspects of the Roman fascination with exemplarity, using examples from the past to teach lessons and offer role-models for the present. Latin 323 (Topic: Exemplarity in Roman Lit) and 323 (Topic 14) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.15",
+      "codes": [
+        "LAT 323.15"
+      ],
+      "prefix": "LAT",
+      "number": "323.15",
+      "title": "Seneca and Stoicism",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.15": 3
+      },
+      "level": "upper",
+      "description": "Latin 323 (Topic: Seneca and Stoicism) and 323 (Topic 15) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.16",
+      "codes": [
+        "LAT 323.16"
+      ],
+      "prefix": "LAT",
+      "number": "323.16",
+      "title": "Women in Augustan Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.16": 3
+      },
+      "level": "upper",
+      "description": "Focus on reading, translating, and interpreting Latin literary portrayals of mythological women during the Augustan period. Latin 323 (Topic: Women in Augustan Literature) and 323 (Topic 16) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.5",
+      "codes": [
+        "LAT 323.5"
+      ],
+      "prefix": "LAT",
+      "number": "323.5",
+      "title": "Cicero and Catullus",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.5": 3
+      },
+      "level": "upper",
+      "description": "Latin 323 (Topic: Cicero and Catullus) and 323 (Topic 5) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.6",
+      "codes": [
+        "LAT 323.6"
+      ],
+      "prefix": "LAT",
+      "number": "323.6",
+      "title": "Elegy",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.6": 3
+      },
+      "level": "upper",
+      "description": "Latin 323 (Topic: Elegy) and 323 (Topic 6) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.7",
+      "codes": [
+        "LAT 323.7"
+      ],
+      "prefix": "LAT",
+      "number": "323.7",
+      "title": "Images of Augustus",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.7": 3
+      },
+      "level": "upper",
+      "description": "Latin 323 (Topic: Images of Augustus) and 323 (Topic 7) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.8",
+      "codes": [
+        "LAT 323.8"
+      ],
+      "prefix": "LAT",
+      "number": "323.8",
+      "title": "Christian Martyrs in the Roman Empire",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.8": 3
+      },
+      "level": "upper",
+      "description": "Latin 323 (Topic: Christian Martyrs in the Roman Empire) and 323 (Topic 8) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 323.9",
+      "codes": [
+        "LAT 323.9"
+      ],
+      "prefix": "LAT",
+      "number": "323.9",
+      "title": "Horace, Odes, and Satire",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 323.9": 3
+      },
+      "level": "upper",
+      "description": "Latin 323 (Topic: Horace's Odes) and 323 (Topic 9) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 324",
+      "codes": [
+        "LAT 324"
+      ],
+      "prefix": "LAT",
+      "number": "324",
+      "title": "Advanced Latin Grammar and Composition",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 324": 3
+      },
+      "level": "upper",
+      "description": "Study of syntax, style, and principles of written composition. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Latin 511K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "latin-minor"
+      ]
+    },
+    {
+      "code": "LAT 129S",
+      "codes": [
+        "LAT 129S",
+        "LAT 229S",
+        "LAT 329S",
+        "LAT 429S",
+        "LAT 529S",
+        "LAT 629S",
+        "LAT 729S",
+        "LAT 829S",
+        "LAT 929S"
+      ],
+      "prefix": "LAT",
+      "number": "129S",
+      "title": "Topics in Latin",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 129S": 1,
+        "LAT 229S": 2,
+        "LAT 329S": 3,
+        "LAT 429S": 4,
+        "LAT 529S": 5,
+        "LAT 629S": 6,
+        "LAT 729S": 7,
+        "LAT 829S": 8,
+        "LAT 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Classics. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365",
+      "codes": [
+        "LAT 365"
+      ],
+      "prefix": "LAT",
+      "number": "365",
+      "title": "Topics in Seminar in Latin",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365": 3
+      },
+      "level": "upper",
+      "description": "Critical study of authors such as Horace, Livy, Lucretius, and Tacitus. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Horace",
+          "description": "Core Curriculum: 010"
+        },
+        {
+          "number": 2,
+          "title": "Lucretius",
+          "description": "Core Curriculum: 010"
+        },
+        {
+          "number": 3,
+          "title": "Ovid's Metamorphoses",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Tacitus",
+          "description": "Core Curriculum: 010"
+        },
+        {
+          "number": 5,
+          "title": "Vergil's Aeneid, Books VII-XII",
+          "description": null
+        },
+        {
+          "number": 6,
+          "title": "Catullus",
+          "description": "Latin 365 (Topic 6) and 365 (Topic: The World of Catullus) may not both be counted."
+        },
+        {
+          "number": 7,
+          "title": "Vergil's Eclogues",
+          "description": null
+        },
+        {
+          "number": 8,
+          "title": "Plautus and Early Latin",
+          "description": "Latin 365 (Topic: Plautus and Early Latin) and 365 (Topic 8) may not both be counted. Core Curriculum: 010"
+        },
+        {
+          "number": 9,
+          "title": "Nero",
+          "description": "Introduction to our most important extant sources in Latin for Nero's life and reign: the biographer Suetonius, the historian Tacitus, and the philosopher Seneca. Latin 365 (Topic: Nero) and 365 (Topic 9) may not both be counted. Core Curriculum: 010"
+        },
+        {
+          "number": 10,
+          "title": "Seneca",
+          "description": "Latin 365 (Topic: Seneca) and 365 (Topic 10) may not both be counted. Core Curriculum: 010"
+        },
+        {
+          "number": 11,
+          "title": "Intertextuality",
+          "description": "Discusses the development, problems, and limitations of intertextuality in Roman Literature through a core group of texts, modern and ancient, which define our approach to and practice of intertextual reading. Latin 365 (Topic: Seminar: Intertextuality) and 365 (Topic 11) may not both be counted. Core Curriculum: 010"
+        },
+        {
+          "number": 12,
+          "title": "Epyllion and Epos",
+          "description": "The development of Latin epic from Catullus to Lucan. Latin 365 (Topic: Epyllion and Epos) and 365 (Topic 12) may not both be counted. Core Curriculum: 010"
+        },
+        {
+          "number": 13,
+          "title": "Vergil's Aeneid: Research and Writing",
+          "description": "Core Curriculum: 010"
+        },
+        {
+          "number": 14,
+          "title": "Livy: Research and Writing",
+          "description": "Core Curriculum: 010"
+        },
+        {
+          "number": 15,
+          "title": "Augustine's Confessions",
+          "description": "Latin 365 (Topic: Augustine's Confessions) and 365 (Topic 15) may not both be counted. Core Curriculum: 010"
+        },
+        {
+          "number": 16,
+          "title": "Portraits of Tyranny: Suetonius",
+          "description": "Examine two of Suetonius's most entertaining \"Lives\": Caligula and Nero. Latin 365 (Topic: Portraits of Tyranny: Suetonius) and 365 (Topic 16) may not both be counted. Core Curriculum: 010"
+        },
+        {
+          "number": 17,
+          "title": "Roman Historiography",
+          "description": "Latin 365 (Topic: Historiography) and 365 (Topic 17) may not both be counted. Core Curriculum: 010"
+        },
+        {
+          "number": 18,
+          "title": "History and Epic",
+          "description": "Read and analyze parallel narratives in epic poetry and historiographical prose. Latin 365 (Topic: History and Epic) and 365 (Topic 18) may not both be counted. Core Curriculum: 010"
+        },
+        {
+          "number": 19,
+          "title": "Ovid and Vergil in the Renaissance",
+          "description": "Latin 365 (Topic: Ovid/Vergil in Renaissance) and 365 (Topic 19) may not both be counted. Core Curriculum: 010"
+        },
+        {
+          "number": 20,
+          "title": "Latin Canon in Context",
+          "description": "Latin 365 (Topic: Latin Canon in Context) and 365 (Topic 20) may not both be counted. Core Curriculum: 010"
+        }
+      ],
+      "prerequisites": "Latin 323 and 324 with a grade of at least C in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "classical-languages-classics-specialization-ba",
+        "classical-languages-latin-specialization-ba"
+      ]
+    },
+    {
+      "code": "LAT 365.1",
+      "codes": [
+        "LAT 365.1"
+      ],
+      "prefix": "LAT",
+      "number": "365.1",
+      "title": "Horace",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.1": 3
+      },
+      "level": "upper",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.10",
+      "codes": [
+        "LAT 365.10"
+      ],
+      "prefix": "LAT",
+      "number": "365.10",
+      "title": "Seneca",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.10": 3
+      },
+      "level": "upper",
+      "description": "Latin 365 (Topic: Seneca) and 365 (Topic 10) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.11",
+      "codes": [
+        "LAT 365.11"
+      ],
+      "prefix": "LAT",
+      "number": "365.11",
+      "title": "Intertextuality",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.11": 3
+      },
+      "level": "upper",
+      "description": "Discusses the development, problems, and limitations of intertextuality in Roman Literature through a core group of texts, modern and ancient, which define our approach to and practice of intertextual reading. Latin 365 (Topic: Seminar: Intertextuality) and 365 (Topic 11) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.12",
+      "codes": [
+        "LAT 365.12"
+      ],
+      "prefix": "LAT",
+      "number": "365.12",
+      "title": "Epyllion and Epos",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.12": 3
+      },
+      "level": "upper",
+      "description": "The development of Latin epic from Catullus to Lucan. Latin 365 (Topic: Epyllion and Epos) and 365 (Topic 12) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.13",
+      "codes": [
+        "LAT 365.13"
+      ],
+      "prefix": "LAT",
+      "number": "365.13",
+      "title": "Vergil's Aeneid: Research and Writing",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.13": 3
+      },
+      "level": "upper",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.14",
+      "codes": [
+        "LAT 365.14"
+      ],
+      "prefix": "LAT",
+      "number": "365.14",
+      "title": "Livy: Research and Writing",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.14": 3
+      },
+      "level": "upper",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.15",
+      "codes": [
+        "LAT 365.15"
+      ],
+      "prefix": "LAT",
+      "number": "365.15",
+      "title": "Augustine's Confessions",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.15": 3
+      },
+      "level": "upper",
+      "description": "Latin 365 (Topic: Augustine's Confessions) and 365 (Topic 15) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.16",
+      "codes": [
+        "LAT 365.16"
+      ],
+      "prefix": "LAT",
+      "number": "365.16",
+      "title": "Portraits of Tyranny: Suetonius",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.16": 3
+      },
+      "level": "upper",
+      "description": "Examine two of Suetonius's most entertaining \"Lives\": Caligula and Nero. Latin 365 (Topic: Portraits of Tyranny: Suetonius) and 365 (Topic 16) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.17",
+      "codes": [
+        "LAT 365.17"
+      ],
+      "prefix": "LAT",
+      "number": "365.17",
+      "title": "Roman Historiography",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.17": 3
+      },
+      "level": "upper",
+      "description": "Latin 365 (Topic: Historiography) and 365 (Topic 17) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.18",
+      "codes": [
+        "LAT 365.18"
+      ],
+      "prefix": "LAT",
+      "number": "365.18",
+      "title": "History and Epic",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.18": 3
+      },
+      "level": "upper",
+      "description": "Read and analyze parallel narratives in epic poetry and historiographical prose. Latin 365 (Topic: History and Epic) and 365 (Topic 18) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.19",
+      "codes": [
+        "LAT 365.19"
+      ],
+      "prefix": "LAT",
+      "number": "365.19",
+      "title": "Ovid and Vergil in the Renaissance",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.19": 3
+      },
+      "level": "upper",
+      "description": "Latin 365 (Topic: Ovid/Vergil in Renaissance) and 365 (Topic 19) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.2",
+      "codes": [
+        "LAT 365.2"
+      ],
+      "prefix": "LAT",
+      "number": "365.2",
+      "title": "Lucretius",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.2": 3
+      },
+      "level": "upper",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.20",
+      "codes": [
+        "LAT 365.20"
+      ],
+      "prefix": "LAT",
+      "number": "365.20",
+      "title": "Latin Canon in Context",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.20": 3
+      },
+      "level": "upper",
+      "description": "Latin 365 (Topic: Latin Canon in Context) and 365 (Topic 20) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.4",
+      "codes": [
+        "LAT 365.4"
+      ],
+      "prefix": "LAT",
+      "number": "365.4",
+      "title": "Tacitus",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.4": 3
+      },
+      "level": "upper",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.8",
+      "codes": [
+        "LAT 365.8"
+      ],
+      "prefix": "LAT",
+      "number": "365.8",
+      "title": "Plautus and Early Latin",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.8": 3
+      },
+      "level": "upper",
+      "description": "Latin 365 (Topic: Plautus and Early Latin) and 365 (Topic 8) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 365.9",
+      "codes": [
+        "LAT 365.9"
+      ],
+      "prefix": "LAT",
+      "number": "365.9",
+      "title": "Nero",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 365.9": 3
+      },
+      "level": "upper",
+      "description": "Introduction to our most important extant sources in Latin for Nero's life and reign: the biographer Suetonius, the historian Tacitus, and the philosopher Seneca. Latin 365 (Topic: Nero) and 365 (Topic 9) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 370",
+      "codes": [
+        "LAT 370"
+      ],
+      "prefix": "LAT",
+      "number": "370",
+      "title": "Advanced Conference Course",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 370": 3
+      },
+      "level": "upper",
+      "description": "Supervised reading. Conference course.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 380J",
+      "codes": [
+        "LAT 380J"
+      ],
+      "prefix": "LAT",
+      "number": "380J",
+      "title": "Proseminar in Classical Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 380J": 3
+      },
+      "level": "doctoral",
+      "description": "Brief survey of the history of classical literature; orientation to the major periods and genres. Designed for first-year graduate students. Three hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 180K",
+      "codes": [
+        "LAT 180K"
+      ],
+      "prefix": "LAT",
+      "number": "180K",
+      "title": "Topics in Proseminar",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 180K": 1
+      },
+      "level": "doctoral",
+      "description": "An introduction to the research methodology and the ancillary disciplines used in current classical studies, or to certain disciplines such as meter, textual criticism. Topics other than those listed below may also be taught. One hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Research Methods in Classical Studies",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Sight Translations",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 180K.1",
+      "codes": [
+        "LAT 180K.1"
+      ],
+      "prefix": "LAT",
+      "number": "180K.1",
+      "title": "Research Methods in Classical Studies",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 180K.1": 1
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 383",
+      "codes": [
+        "LAT 383"
+      ],
+      "prefix": "LAT",
+      "number": "383",
+      "title": "Topics in Graduate Reading",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 383": 3
+      },
+      "level": "doctoral",
+      "description": "Topics given in recent years include Latin literature survey, Latin prose, Seneca, and Augustine's Confessions. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 383K",
+      "codes": [
+        "LAT 383K"
+      ],
+      "prefix": "LAT",
+      "number": "383K",
+      "title": "Current Concepts and Research in Latin",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 383K": 3
+      },
+      "level": "doctoral",
+      "description": "An overview of important theories, issues, and research in classics. Three hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 385",
+      "codes": [
+        "LAT 385"
+      ],
+      "prefix": "LAT",
+      "number": "385",
+      "title": "Topics in Classical Latin Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 385": 3
+      },
+      "level": "doctoral",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Caesar",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Lucretius",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Ovid's Metamorphoses",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Tacitus",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "Vergil's Aeneid, Books VII-XII",
+          "description": null
+        },
+        {
+          "number": 6,
+          "title": "Catullus",
+          "description": "Latin 385 (Topic 6) and 385 (Topic: The World of Catullus) may not both be counted."
+        },
+        {
+          "number": 7,
+          "title": "Vergil's Eclogues",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 385.1",
+      "codes": [
+        "LAT 385.1"
+      ],
+      "prefix": "LAT",
+      "number": "385.1",
+      "title": "Caesar",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 385.1": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 385.2",
+      "codes": [
+        "LAT 385.2"
+      ],
+      "prefix": "LAT",
+      "number": "385.2",
+      "title": "Lucretius",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 385.2": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 385.3",
+      "codes": [
+        "LAT 385.3"
+      ],
+      "prefix": "LAT",
+      "number": "385.3",
+      "title": "Ovid's Metamorphoses",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 385.3": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 385.4",
+      "codes": [
+        "LAT 385.4"
+      ],
+      "prefix": "LAT",
+      "number": "385.4",
+      "title": "Tacitus",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 385.4": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 385.5",
+      "codes": [
+        "LAT 385.5"
+      ],
+      "prefix": "LAT",
+      "number": "385.5",
+      "title": "Vergil's Aeneid, Books VII-XII",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 385.5": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 385.6",
+      "codes": [
+        "LAT 385.6"
+      ],
+      "prefix": "LAT",
+      "number": "385.6",
+      "title": "Catullus",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 385.6": 3
+      },
+      "level": "doctoral",
+      "description": "Latin 385 (Topic 6) and 385 (Topic: The World of Catullus) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 385.7",
+      "codes": [
+        "LAT 385.7"
+      ],
+      "prefix": "LAT",
+      "number": "385.7",
+      "title": "Vergil's Eclogues",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 385.7": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 186",
+      "codes": [
+        "LAT 186",
+        "LAT 386"
+      ],
+      "prefix": "LAT",
+      "number": "186",
+      "title": "Conference Course in Latin Literature",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          3
+        ],
+        "text": "1,3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 186": 1,
+        "LAT 386": 3
+      },
+      "level": "0",
+      "description": "Conference course.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 386L",
+      "codes": [
+        "LAT 386L"
+      ],
+      "prefix": "LAT",
+      "number": "386L",
+      "title": "Conference Course in Latin Language",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 386L": 3
+      },
+      "level": "doctoral",
+      "description": "Directed reading. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "Restricted to students pursuing degrees other than in classics.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 390",
+      "codes": [
+        "LAT 390"
+      ],
+      "prefix": "LAT",
+      "number": "390",
+      "title": "Topics in Seminar in Classical Studies",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 390": 3
+      },
+      "level": "doctoral",
+      "description": "Selected topics in Roman studies. Topics given in recent years include Roman comedy, Pliny, and Roman fragmentary historians. Topics other than those listed below may also be taught. The equivalent of three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Cicero: Readings",
+          "description": "Close reading of selected works, with emphasis on grammar and style."
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 398R",
+      "codes": [
+        "LAT 398R"
+      ],
+      "prefix": "LAT",
+      "number": "398R",
+      "title": "Master's Report",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 398R": 3
+      },
+      "level": "Master's",
+      "description": "Preparation of a research report to fulfill the requirement for the master's degree. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing in Latin and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 398T",
+      "codes": [
+        "LAT 398T"
+      ],
+      "prefix": "LAT",
+      "number": "398T",
+      "title": "Supervised Teaching in Latin",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 398T": 3
+      },
+      "level": "doctoral",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "LAT 399W",
+      "codes": [
+        "LAT 399W",
+        "LAT 699W",
+        "LAT 999W"
+      ],
+      "prefix": "LAT",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "LAT 399W": 3,
+        "LAT 699W": 6,
+        "LAT 999W": 9
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Latin",
+      "departmentSlug": "lat",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/lat/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

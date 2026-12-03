@@ -1,0 +1,905 @@
+{
+  "slug": "physics-ba",
+  "name": "Physics (BA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/physics-ba/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Major",
+          "subtotal": 56,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "PHY 301",
+                  "title": "Mechanics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 101L",
+                  "title": "Laboratory for Physics 301",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 316",
+                  "title": "Electricity and Magnetism",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 116L",
+                  "title": "Laboratory for Physics 316",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 315",
+                  "title": "Wave Motion and Optics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 115L",
+                  "title": "Laboratory for Physics 315",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 355",
+                  "title": "Modern Physics and Thermodynamics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 336K",
+                  "title": "Classical Dynamics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 352K",
+                  "title": "Classical Electrodynamics I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 353L",
+                  "title": "Modern Physics Laboratory",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division physics",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301",
+                  "title": "Principles of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CH 301C",
+                      "title": "Foundations of Chemistry I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302",
+                  "title": "Principles of Chemistry II",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CH 302C",
+                      "title": "Foundations of Chemistry II",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 204",
+                  "title": "Introduction to Chemical Practice",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Differential equations",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 427K",
+                      "title": "Advanced Calculus for Applications I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 427J",
+                      "title": "Differential Equations with Linear Algebra",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 372K",
+                      "title": "Partial Differential Equations and Applications",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: mathematics",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division mathematics",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Additional upper-division physics (may not be counted toward other requirements)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Additional upper-division biology, chemistry, philosophy, psychology, College of Education, or the School of Engineering (may not be counted toward other requirements)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 22,
+          "hours": 18,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 4,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Arts (BA) - Natural Sciences",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Intermediate Proficiency",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Select one of the following:",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Certified proficiency on a placement or credit-by-exam test",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "A passing grade in a language course listed in the College of Liberal Arts section",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Students who wish to meet the requirement with proficiency in a language not listed in the table found in the College of Liberal Arts section above should contact the Texas Language Center.",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Social Science (may not also be counted toward Core Curriculum)",
+          "subtotal": null,
+          "hours": 3,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "The course(s) must be in a field of study taught in the College of Liberal Arts and must be in a different field of study from the course used to fulfill the social and behavioral sciences requirement of the core. Courses on the approved list are primarily in anthropology, economics, geography, linguistics, psychology, and sociology, but not every course in these fields is approved. Courses that are approved to count toward any core curriculum area other than social and behavioral sciences may not be counted toward this requirement.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mathematics",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Three semester hours in mathematics, excluding M 301, M 316K, and M 316L",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional natural sciences hours (may not also be counted toward core curriculum)",
+          "subtotal": null,
+          "hours": 6,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Courses used to fulfill this requirement must be chosen from the fields of study listed below; no more than three hours may be in either the history of science or the philosophy of science. To satisfy the mathematics and science and technology requirements of the core curriculum and the natural science requirement of the Bachelor of Arts, Plan I, a student may count (1) no more than 12 hours in mathematics, computer science, and statistics and data sciences combined; and (2) no more than nine hours in any single field of study.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Astronomy",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Biology",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Chemistry",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Geological Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Marine Science",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Nutrition",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Physical science",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Physics",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Matematics (excluding M 301), computer science, statistics and data sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Other alternative science courses approved by the dean",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved alternative courses in history of science and philosophy of science",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Cultural Expression, Human Experience, and Thought (may not also be counted toward Core Curriculum)",
+          "subtotal": null,
+          "hours": 3,
+          "groups": []
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Foreign Language other than English, Beginning Proficiency",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 301"
+                ],
+                "title": "Mechanics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 101L"
+                ],
+                "title": "Laboratory for Physics 301",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language other than English, Beginning Proficiency",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "M 427J"
+                ],
+                "title": "Differential Equations with Linear Algebra",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 316"
+                ],
+                "title": "Electricity and Magnetism",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 116L"
+                ],
+                "title": "Laboratory for Physics 316",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language other than English, Intermediate Proficiency",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "M 427L"
+                ],
+                "title": "Advanced Calculus for Applications II",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 315"
+                ],
+                "title": "Wave Motion and Optics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 115L"
+                ],
+                "title": "Laboratory for Physics 315",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language other than English, Intermediate Proficiency",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "PHY 355"
+                ],
+                "title": "Modern Physics and Thermodynamics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 104M"
+                ],
+                "title": "Introduction to Chemical Practice I",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Cultural Expression, Human Experience, and Thought (may not also be counted toward Core Curriculum)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "PHY 336K"
+                ],
+                "title": "Classical Dynamics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 302"
+                ],
+                "title": "Principles of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 104N"
+                ],
+                "title": "Introduction to Chemical Practice II",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: upper-division",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: upper-division",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "PHY 353L"
+                ],
+                "title": "Modern Physics Laboratory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: upper-division PHY",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "PHY 352K"
+                ],
+                "title": "Classical Electrodynamics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: upper-division",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Additional Social Science (may not also be counted toward Core Curriculum)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: upper-division",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: upper-division",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Students must earn a grade of at least C- and at least a 2.00 grade point average in each required mathematics and science course."
+  ],
+  "reviewCount": 30,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BA",
+      "title": "Bachelor of Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Physics",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "Department of Physics",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "PHY",
+  "deptLong": "Physics",
+  "deptSource": "major",
+  "courseCodes": [
+    "CH 204",
+    "CH 301",
+    "CH 301C",
+    "CH 302",
+    "CH 302C",
+    "M 372K",
+    "M 427J",
+    "M 427K",
+    "PHY 101L",
+    "PHY 115L",
+    "PHY 116L",
+    "PHY 301",
+    "PHY 315",
+    "PHY 316",
+    "PHY 336K",
+    "PHY 352K",
+    "PHY 353L",
+    "PHY 355"
+  ],
+  "unknownCourseCodes": []
+}

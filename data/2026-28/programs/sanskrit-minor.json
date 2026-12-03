@@ -1,0 +1,117 @@
+{
+  "slug": "sanskrit-minor",
+  "name": "Sanskrit Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/sanskrit-minor/",
+  "totalHours": 19,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "SAN 506",
+                  "title": "First-Year Sanskrit I",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SAN 507",
+                  "title": "First-Year Sanskrit II",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SAN 312K",
+                  "title": "Second-Year Sanskrit I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SAN 312L",
+                  "title": "Second-Year Sanskrit II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division Sanskrit",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 19
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Sanskrit",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "SAN",
+  "deptLong": "Sanskrit",
+  "deptSource": "major",
+  "courseCodes": [
+    "SAN 312K",
+    "SAN 312L",
+    "SAN 506",
+    "SAN 507"
+  ],
+  "unknownCourseCodes": []
+}

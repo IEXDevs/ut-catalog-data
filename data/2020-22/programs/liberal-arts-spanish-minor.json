@@ -1,0 +1,129 @@
+{
+  "slug": "liberal-arts-spanish-minor",
+  "name": "Spanish Minor",
+  "kind": "minor",
+  "catalog": "2020-22",
+  "source": "https://catalog.utexas.edu/archive/2020-21/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Spanish Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SPC 320C",
+                  "title": "Topics in Iberian or Latin American Studies",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "One of the following:",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SPN 327C",
+                  "title": "Advanced Grammar and Writing in Context",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or SPN 327N",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "One of the following:",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SPN 328C",
+                  "title": "Introduction to Literatures and Cultures",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or SPN 330L",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Nine additional semester credit hours of upper-division coursework in Spanish",
+                  "hours": 9,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 6,
+  "suggestedArrangement": null,
+  "archiveEdition": "2020-21",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Spanish",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "SPN",
+  "deptLong": "Spanish",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "SPC 320C",
+    "SPN 327C",
+    "SPN 328C"
+  ],
+  "unknownCourseCodes": []
+}

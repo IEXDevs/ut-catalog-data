@@ -1,0 +1,200 @@
+{
+  "slug": "programming-computation-certificate",
+  "name": "Programming and Computation Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/programming-computation-certificate/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "C S 303E",
+                  "title": "Elements of Computers and Programming (or the equivalent)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 313E",
+                  "title": "Elements of Software Design (or the equivalent)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "C S 323E",
+                      "title": "Elements of Scientific Computing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 324E",
+                      "title": "Elements of Graphics and Visualization",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 326E",
+                      "title": "Elements of Networking",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 327E",
+                      "title": "Elements of Databases",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 328E",
+                      "title": "Topics in Elements of Computing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 329E",
+                      "title": "Advanced Topics in Elements of Computing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 330E",
+                      "title": "Elements of Software Engineering I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 331E",
+                      "title": "Elements of Software Engineering II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "To earn the Programming and Computation Certificate, students must complete 18 semester hours of coursework with a grade of at least C- in each course.",
+    "With the approval of the certificate program faculty committee, up to two appropriate substitute courses may be counted toward the elective requirement. This includes courses that are transferred in from other universities and/or study abroad.",
+    "Students will be allowed a maximum of two attempts at C S 303E and C S 313E . Symbols of CR, Q, and W count as course attempts, as do grades below C-.",
+    "Undergraduate students will be allowed to enroll in a maximum of two upper division courses in a semester and four upper division courses in total."
+  ],
+  "reviewCount": 6,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Programming and Computation",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "C S",
+  "deptLong": "Computer Science",
+  "deptSource": "courses",
+  "courseCodes": [
+    "C S 303E",
+    "C S 313E",
+    "C S 323E",
+    "C S 324E",
+    "C S 326E",
+    "C S 327E",
+    "C S 328E",
+    "C S 329E",
+    "C S 330E",
+    "C S 331E"
+  ],
+  "unknownCourseCodes": []
+}

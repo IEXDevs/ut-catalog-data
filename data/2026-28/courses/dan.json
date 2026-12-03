@@ -1,0 +1,341 @@
+{
+  "slug": "dan",
+  "prefix": "DAN",
+  "name": "Danish",
+  "file": "dan.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/dan/",
+  "courseCount": 8,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "DAN 604",
+      "codes": [
+        "DAN 604"
+      ],
+      "prefix": "DAN",
+      "number": "604",
+      "title": "Accelerated First-Year Danish",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DAN 604": 6
+      },
+      "level": "lower",
+      "description": "Six lecture hours a week for one semester, with optional laboratory available.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Danish",
+      "departmentSlug": "dan",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dan/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DAN 612",
+      "codes": [
+        "DAN 612"
+      ],
+      "prefix": "DAN",
+      "number": "612",
+      "title": "Accelerated Second-Year Danish",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DAN 612": 6
+      },
+      "level": "lower",
+      "description": "Six lecture hours a week for one semester, with optional laboratory available.",
+      "topics": [],
+      "prerequisites": "Danish 604.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Danish",
+      "departmentSlug": "dan",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dan/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DAN 119S",
+      "codes": [
+        "DAN 119S",
+        "DAN 219S",
+        "DAN 319S",
+        "DAN 419S",
+        "DAN 519S",
+        "DAN 619S",
+        "DAN 719S",
+        "DAN 819S",
+        "DAN 919S"
+      ],
+      "prefix": "DAN",
+      "number": "119S",
+      "title": "Topics in Danish",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DAN 119S": 1,
+        "DAN 219S": 2,
+        "DAN 319S": 3,
+        "DAN 419S": 4,
+        "DAN 519S": 5,
+        "DAN 619S": 6,
+        "DAN 719S": 7,
+        "DAN 819S": 8,
+        "DAN 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Danish",
+      "departmentSlug": "dan",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dan/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "DAN 327",
+      "codes": [
+        "DAN 327"
+      ],
+      "prefix": "DAN",
+      "number": "327",
+      "title": "Advanced Danish I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DAN 327": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Danish 612 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Danish",
+      "departmentSlug": "dan",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dan/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DAN 328",
+      "codes": [
+        "DAN 328"
+      ],
+      "prefix": "DAN",
+      "number": "328",
+      "title": "Advanced Danish II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DAN 328": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Danish 327 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Danish",
+      "departmentSlug": "dan",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dan/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DAN 129S",
+      "codes": [
+        "DAN 129S",
+        "DAN 229S",
+        "DAN 329S",
+        "DAN 429S",
+        "DAN 529S",
+        "DAN 629S",
+        "DAN 729S",
+        "DAN 829S",
+        "DAN 929S"
+      ],
+      "prefix": "DAN",
+      "number": "129S",
+      "title": "Topics in Danish",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DAN 129S": 1,
+        "DAN 229S": 2,
+        "DAN 329S": 3,
+        "DAN 429S": 4,
+        "DAN 529S": 5,
+        "DAN 629S": 6,
+        "DAN 729S": 7,
+        "DAN 829S": 8,
+        "DAN 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Danish",
+      "departmentSlug": "dan",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dan/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "DAN 130D",
+      "codes": [
+        "DAN 130D"
+      ],
+      "prefix": "DAN",
+      "number": "130D",
+      "title": "Danish across Disciplines",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DAN 130D": 1
+      },
+      "level": "upper",
+      "description": "Read and discuss Danish language materials related to the subject matter of another designated course. One lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in Danish with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Danish",
+      "departmentSlug": "dan",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dan/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DAN 379",
+      "codes": [
+        "DAN 379"
+      ],
+      "prefix": "DAN",
+      "number": "379",
+      "title": "Conference Course in Danish Language or Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DAN 379": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual study of selected problems in Danish language or literature. Conference course.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Danish",
+      "departmentSlug": "dan",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dan/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

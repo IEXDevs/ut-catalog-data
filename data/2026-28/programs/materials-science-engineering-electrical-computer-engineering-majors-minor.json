@@ -1,0 +1,126 @@
+{
+  "slug": "materials-science-engineering-electrical-computer-engineering-majors-minor",
+  "name": "Materials Science and Engineering for Electrical and Computer Engineering Majors Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/materials-science-engineering-electrical-computer-engineering-majors-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MSE 360M",
+                  "title": "Experiments in Materials Science and Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 369",
+                  "title": "Thermodynamics and Statistical Mechanics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 325",
+                  "title": "Electromagnetic Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 354S",
+                  "title": "Elements of Spectroscopy",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CH 367C",
+                      "title": "Materials Chemistry",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 334K",
+                  "title": "Quantum Theory of Electronic Materials",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "All students who are pursuing a minor in Materials Science and Engineering will be required to take a three-credit hour, laboratory-based bridge course ( MSE 360M ). The remainder of the required courses will be specific to the major degree.",
+    "If students are interested in additional coursework, they can see http://tmi.utexas.edu/academics/undergraduate-minor-materials-science-engineering/ for a complete list of courses that would serve as optional electives. Courses beyond 15 hours are not required for the completion of the minor.",
+    "All classes must be taken on the letter-grade basis. The student must earn a combined grade point average of at least 2.00 in these courses."
+  ],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Materials Science and Engineering for Electrical and Computer Engineering Majors",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "MSE",
+  "deptLong": "Materials Science and Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "CH 354S",
+    "CH 367C",
+    "ECE 325",
+    "ECE 334K",
+    "MSE 360M",
+    "PHY 369"
+  ],
+  "unknownCourseCodes": []
+}

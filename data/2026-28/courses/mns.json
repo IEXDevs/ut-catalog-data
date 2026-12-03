@@ -1,0 +1,4185 @@
+{
+  "slug": "mns",
+  "prefix": "MNS",
+  "name": "Marine Science",
+  "file": "mns.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+  "courseCount": 94,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "MNS 101",
+      "codes": [
+        "MNS 101"
+      ],
+      "prefix": "MNS",
+      "number": "101",
+      "title": "Seminar in Marine Science",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 101": 1
+      },
+      "level": "lower",
+      "description": "Overview of the depth and breadth of marine and freshwater science. Introduction to research opportunities at the university. Biology 101C (Topic: Seminar in Marine Science) and Marine Science 101 may not both be counted. One lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "None",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology-marine-science-bsbio"
+      ]
+    },
+    {
+      "code": "MNS 307",
+      "codes": [
+        "MNS 307"
+      ],
+      "prefix": "MNS",
+      "number": "307",
+      "title": "Introduction to Oceanography",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 307": 3
+      },
+      "level": "lower",
+      "description": "Introduction to the sciences of oceanography: geological, physical, and biological. Two lecture hours and two laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "030",
+      "coreCurriculumText": "Natural Science and Technology, Part I",
+      "tccn": [
+        "GEOL 1345"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "geosciences-teaching-bsgs",
+        "leadership-global-sustainability-minor",
+        "sustainability-studies-ba"
+      ]
+    },
+    {
+      "code": "MNS 308",
+      "codes": [
+        "MNS 308"
+      ],
+      "prefix": "MNS",
+      "number": "308",
+      "title": "Humans and a Changing Ocean",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 308": 3
+      },
+      "level": "lower",
+      "description": "The consequences of human-induced alteration of the marine environment including the impact on fisheries, marine mammals, food-web changes, and changes in species composition and ecological function will be explored. Designed for non-science majors. Marine Science 309 (Topic: Humans and a Changing Ocean) and 308 may not both be counted. Two lecture hours and two laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "030",
+      "coreCurriculumText": "Natural Science and Technology, Part I",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "community-resilience-and-the-environment-bridging-disciplines-program-certificate",
+        "food-society-certificate",
+        "leadership-global-sustainability-minor",
+        "sustainability-studies-ba"
+      ]
+    },
+    {
+      "code": "MNS 309",
+      "codes": [
+        "MNS 309"
+      ],
+      "prefix": "MNS",
+      "number": "309",
+      "title": "Topics in Marine Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 309": 3
+      },
+      "level": "lower",
+      "description": "Selected topics in marine science, including marine biology, marine chemistry, and physical oceanography. May not be counted toward a degree in marine science. Two lecture hours and one and one-half laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Marine Science 307.",
+      "restrictions": "Designed for nonscience majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 310",
+      "codes": [
+        "MNS 310"
+      ],
+      "prefix": "MNS",
+      "number": "310",
+      "title": "Fundamentals of Marine Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 310": 3
+      },
+      "level": "lower",
+      "description": "Designed for students pursuing a degree option in Marine and Freshwater Science. In-depth introduction to physical, chemical, geological, and biological processes in marine systems. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least a C- in each: Biology 311D or 315H; and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology-marine-science-bsbio",
+        "marine-science-certificate",
+        "sustainability-studies-ba"
+      ]
+    },
+    {
+      "code": "MNS 119S",
+      "codes": [
+        "MNS 119S",
+        "MNS 219S",
+        "MNS 319S",
+        "MNS 419S",
+        "MNS 519S",
+        "MNS 619S",
+        "MNS 719S",
+        "MNS 819S",
+        "MNS 919S"
+      ],
+      "prefix": "MNS",
+      "number": "119S",
+      "title": "Topics in Marine Science",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 119S": 1,
+        "MNS 219S": 2,
+        "MNS 319S": 3,
+        "MNS 419S": 4,
+        "MNS 519S": 5,
+        "MNS 619S": 6,
+        "MNS 719S": 7,
+        "MNS 819S": 8,
+        "MNS 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Marine Science. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 320",
+      "codes": [
+        "MNS 320"
+      ],
+      "prefix": "MNS",
+      "number": "320",
+      "title": "Marine Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 320": 3
+      },
+      "level": "upper",
+      "description": "Study of ecological processes at different levels of integration in marine ecosystems. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "biology-ecology-evolution-behavior-bsbio",
+        "biology-ecology-evolution-biodiversity-bsa",
+        "biology-marine-science-bsbio",
+        "geographical-sciences-bsenvirsci",
+        "geosciences-bsenvirsci",
+        "leadership-global-sustainability-minor",
+        "marine-science-certificate",
+        "sustainability-studies-ba"
+      ]
+    },
+    {
+      "code": "MNS 120L",
+      "codes": [
+        "MNS 120L"
+      ],
+      "prefix": "MNS",
+      "number": "120L",
+      "title": "Laboratory Studies in Marine Ecology",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 120L": 1
+      },
+      "level": "upper",
+      "description": "A laboratory course with two weekend field trips to the Marine Science Institute at Port Aransas to perform ecological studies in the Texas coastal zone. Two weekend field trips, with pre- and post-field trip laboratory hours required.",
+      "topics": [],
+      "prerequisites": "Credit or registration for Marine Science 320.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-computational-biology-bsbio",
+        "biology-ecology-evolution-behavior-bsbio",
+        "biology-human-biology-bsbio",
+        "biology-marine-science-bsbio",
+        "geographical-sciences-bsenvirsci",
+        "geosciences-bsenvirsci",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 129S",
+      "codes": [
+        "MNS 129S",
+        "MNS 229S",
+        "MNS 329S",
+        "MNS 429S",
+        "MNS 529S",
+        "MNS 629S",
+        "MNS 729S",
+        "MNS 829S",
+        "MNS 929S"
+      ],
+      "prefix": "MNS",
+      "number": "129S",
+      "title": "Topics in Marine Science",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 129S": 1,
+        "MNS 229S": 2,
+        "MNS 329S": 3,
+        "MNS 429S": 4,
+        "MNS 529S": 5,
+        "MNS 629S": 6,
+        "MNS 729S": 7,
+        "MNS 829S": 8,
+        "MNS 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Marine Science. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 440",
+      "codes": [
+        "MNS 440"
+      ],
+      "prefix": "MNS",
+      "number": "440",
+      "title": "Limnology and Oceanography",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": "4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 440": 4
+      },
+      "level": "upper",
+      "description": "An introduction to the study of the interactions between aquatic organisms and their environments. Two lecture hours and six laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Chemistry 302, 302C, or 302H; and the following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, 208L, 226L, or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [
+        "BIO 456L"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 344K",
+      "codes": [
+        "MNS 344K"
+      ],
+      "prefix": "MNS",
+      "number": "344K",
+      "title": "Marine Mining and Minerals",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 344K": 3
+      },
+      "level": "upper",
+      "description": "Overview of seafloor mineral deposits, their exploration, and mining. May not be counted toward the Bachelor of Science in Geological Sciences or the Bachelor of Science in Environmental Sciences degrees. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Geological Sciences 401 or 303, 416K, and 416M.",
+      "restrictions": null,
+      "crossListings": [
+        "GEO 344K"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 148",
+      "codes": [
+        "MNS 148",
+        "MNS 348"
+      ],
+      "prefix": "MNS",
+      "number": "148",
+      "title": "Topics in Training Cruise(s)",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          3
+        ],
+        "text": "1,3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 148": 1,
+        "MNS 348": 3
+      },
+      "level": "upper",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour and one laboratory hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Training Cruise(s): Research in Biological Oceanography",
+          "description": "One or more cruises of one to several days each to collect physical, chemical, oceanographic, and biological data relevant to biological processes in the sea. Preparatory instruction and post-cruise sample processing and analysis. Marine Science 148, 348 (Topic 1) and 152R may not both be counted. Additional prerequisite: The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C."
+        },
+        {
+          "number": 2,
+          "title": "Marine Geology and Geophysics Field Course",
+          "description": "Hands-on, team-based instruction in the collection and processing of marine geological and geophysical data along the Gulf of Mexico coast. Geological Sciences 348K and Marine Science 348 (Topic 2) may not both be counted. For Marine Science 148, one lecture hour and one laboratory hour a week for one semester. For Geological Sciences 348K and Marine Science 348, one lecture hour and four laboratory hours a week for one semester with additional hours to be arranged. Additional prerequisite: For geological sciences majors, Geological Sciences 420K or 320L with a grade of at least C-, and consent of instructor; Geological Sciences 416M and 465K are recommended; for others, Marine Science 307 and 354F with a grade of at least C- in each, and consent of instructor."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 148.1",
+      "codes": [
+        "MNS 148.1",
+        "MNS 348.1"
+      ],
+      "prefix": "MNS",
+      "number": "148.1",
+      "title": "Training Cruise(s): Research in Biological Oceanography",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          3
+        ],
+        "text": "1,3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 148.1": 1,
+        "MNS 348.1": 3
+      },
+      "level": "upper",
+      "description": "One or more cruises of one to several days each to collect physical, chemical, oceanographic, and biological data relevant to biological processes in the sea. Preparatory instruction and post-cruise sample processing and analysis. Marine Science 148, 348 (Topic 1) and 152R may not both be counted.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 148.2",
+      "codes": [
+        "MNS 148.2",
+        "MNS 348.2"
+      ],
+      "prefix": "MNS",
+      "number": "148.2",
+      "title": "Marine Geology and Geophysics Field Course",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          3
+        ],
+        "text": "1,3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 148.2": 1,
+        "MNS 348.2": 3
+      },
+      "level": "upper",
+      "description": "Hands-on, team-based instruction in the collection and processing of marine geological and geophysical data along the Gulf of Mexico coast. Geological Sciences 348K and Marine Science 348 (Topic 2) may not both be counted. For Marine Science 148, one lecture hour and one laboratory hour a week for one semester. For Geological Sciences 348K and Marine Science 348, one lecture hour and four laboratory hours a week for one semester with additional hours to be arranged.",
+      "topics": [],
+      "prerequisites": "For geological sciences majors, Geological Sciences 420K or 320L with a grade of at least C-, and consent of instructor; Geological Sciences 416M and 465K are recommended; for others, Marine Science 307 and 354F with a grade of at least C- in each, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 352",
+      "codes": [
+        "MNS 352"
+      ],
+      "prefix": "MNS",
+      "number": "352",
+      "title": "Topics in Principles of Marine Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352": 3
+      },
+      "level": "upper",
+      "description": "Lectures, laboratory, and fieldwork. The equivalent of three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 9,
+          "title": "Endocrinology",
+          "description": "Endocrinology, with special reference to lower vertebrates and evolution of control systems. Marine Science 352 (Topic 9) and 382 (Topic 9: Endocrinology) may not both be counted. May count as zoology. Additional prerequisite: Previous courses in physiology and consent of instructor."
+        },
+        {
+          "number": 12,
+          "title": "Adaptive Physiology of Marine Organisms",
+          "description": "Selected topics in the comparative physiology of marine organisms and their environmental adaptations. Additional prerequisite: Previous course in cell physiology or consent of instructor."
+        },
+        {
+          "number": 13,
+          "title": "Microclimatology",
+          "description": "Physical and thermal characteristics of the atmospheric surface layer, with particular reference to coastal environments."
+        },
+        {
+          "number": 16,
+          "title": "Ocean Engineering",
+          "description": "Description of ocean waves and tides, methods of wave forecasting, classroom and field exercises. Additional prerequisite: Consent of instructor."
+        },
+        {
+          "number": 18,
+          "title": "Marine Atmospheric Chemistry",
+          "description": "Atmospheric particle chemistry; sea-surface films, atmospheric organic matter; air-sea chemical fractionation; carbon, nitrogen, sulfur cycles. Additional prerequisite: Consent of instructor."
+        },
+        {
+          "number": 20,
+          "title": "General Marine Phycology",
+          "description": "Survey of benthic algae and phytoplankton of the Texas coast; systematics, morphology, life history and culturing techniques."
+        },
+        {
+          "number": 21,
+          "title": "Ecology of Marine Fungi",
+          "description": "Biology of the fungi with emphasis on ecological, morphological, and developmental aspects and culturing techniques."
+        },
+        {
+          "number": 22,
+          "title": "Oceanography",
+          "description": "Consideration of current understanding of the chemistry and biology of the oceans."
+        }
+      ],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 352.12",
+      "codes": [
+        "MNS 352.12"
+      ],
+      "prefix": "MNS",
+      "number": "352.12",
+      "title": "Adaptive Physiology of Marine Organisms",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352.12": 3
+      },
+      "level": "upper",
+      "description": "Selected topics in the comparative physiology of marine organisms and their environmental adaptations.",
+      "topics": [],
+      "prerequisites": "Previous course in cell physiology or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 352.13",
+      "codes": [
+        "MNS 352.13"
+      ],
+      "prefix": "MNS",
+      "number": "352.13",
+      "title": "Microclimatology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352.13": 3
+      },
+      "level": "upper",
+      "description": "Physical and thermal characteristics of the atmospheric surface layer, with particular reference to coastal environments.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 352.16",
+      "codes": [
+        "MNS 352.16"
+      ],
+      "prefix": "MNS",
+      "number": "352.16",
+      "title": "Ocean Engineering",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352.16": 3
+      },
+      "level": "upper",
+      "description": "Description of ocean waves and tides, methods of wave forecasting, classroom and field exercises.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 352.18",
+      "codes": [
+        "MNS 352.18"
+      ],
+      "prefix": "MNS",
+      "number": "352.18",
+      "title": "Marine Atmospheric Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352.18": 3
+      },
+      "level": "upper",
+      "description": "Atmospheric particle chemistry; sea-surface films, atmospheric organic matter; air-sea chemical fractionation; carbon, nitrogen, sulfur cycles.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 352.20",
+      "codes": [
+        "MNS 352.20"
+      ],
+      "prefix": "MNS",
+      "number": "352.20",
+      "title": "General Marine Phycology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352.20": 3
+      },
+      "level": "upper",
+      "description": "Survey of benthic algae and phytoplankton of the Texas coast; systematics, morphology, life history and culturing techniques.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 352.21",
+      "codes": [
+        "MNS 352.21"
+      ],
+      "prefix": "MNS",
+      "number": "352.21",
+      "title": "Ecology of Marine Fungi",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352.21": 3
+      },
+      "level": "upper",
+      "description": "Biology of the fungi with emphasis on ecological, morphological, and developmental aspects and culturing techniques.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 352.22",
+      "codes": [
+        "MNS 352.22"
+      ],
+      "prefix": "MNS",
+      "number": "352.22",
+      "title": "Oceanography",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352.22": 3
+      },
+      "level": "upper",
+      "description": "Consideration of current understanding of the chemistry and biology of the oceans.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 352.9",
+      "codes": [
+        "MNS 352.9"
+      ],
+      "prefix": "MNS",
+      "number": "352.9",
+      "title": "Endocrinology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352.9": 3
+      },
+      "level": "upper",
+      "description": "Endocrinology, with special reference to lower vertebrates and evolution of control systems. Marine Science 352 (Topic 9) and 382 (Topic 9: Endocrinology) may not both be counted. May count as zoology.",
+      "topics": [],
+      "prerequisites": "Previous courses in physiology and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 352C",
+      "codes": [
+        "MNS 352C"
+      ],
+      "prefix": "MNS",
+      "number": "352C",
+      "title": "Estuarine Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352C": 3
+      },
+      "level": "upper",
+      "description": "Explores general ecological principles of estuarine environments in Texas including physiography, hydrography, and plant and animal community structure and productivity. Marine Science 352 (Topic 8) and 352C may not both be counted. The equivalent of three lecture hours a week for one semester; additional lecture and field/lab hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "biology-ecology-evolution-behavior-bsbio",
+        "biology-ecology-evolution-biodiversity-bsa",
+        "marine-science-certificate",
+        "sustainability-studies-ba"
+      ]
+    },
+    {
+      "code": "MNS 352D",
+      "codes": [
+        "MNS 352D"
+      ],
+      "prefix": "MNS",
+      "number": "352D",
+      "title": "Marine Botany",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352D": 3
+      },
+      "level": "upper",
+      "description": "Exploration of the marine algae and seagrasses of the south Texas coast, with emphasis on their taxonomy, physiology, and ecology; may include field trips to representative coastal habitats. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "biology-ecology-evolution-behavior-bsbio",
+        "biology-organismal-biology-and-physiology-bsa-",
+        "biology-teaching-bsbio",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 352E",
+      "codes": [
+        "MNS 352E"
+      ],
+      "prefix": "MNS",
+      "number": "352E",
+      "title": "Marine Conservation Biology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352E": 3
+      },
+      "level": "upper",
+      "description": "Explores how human activities influence the natural functioning and diversity of marine ecosystems and examines conservation efforts aimed to promote the sustainability of coastal habitats; may include several field excursions to local/regional marine ecosystems including sensitive coastal marshes and seagrass communities. Encourages the development of creative and critical thinking skills through numerous classroom activities focused on developing holistic understandings of marine ecosystems and the complexities of conservation science. Marine Science 353 (Topic: Marine Conservation Biology) and 352E may not both be counted. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H; and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "biology-ecology-evolution-biodiversity-bsa",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 152L",
+      "codes": [
+        "MNS 152L",
+        "MNS 252L"
+      ],
+      "prefix": "MNS",
+      "number": "152L",
+      "title": "Topics in Principles of Marine Science: Laboratory Studies",
+      "hours": {
+        "min": 1,
+        "max": 2,
+        "values": null,
+        "text": "1-2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 152L": 1,
+        "MNS 252L": 2
+      },
+      "level": "upper",
+      "description": "A laboratory course with one-day field trips (which may include weekends) to local estuarine and coastal habitats. Includes pre- and post-field trip laboratory hours. May be counted toward the Bachelor of Science in Biology (Option III: Marine and Freshwater Biology) and toward other undergraduate degrees in biology. For each semester hour of credit earned, the equivalent of one lecture hour and one laboratory hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Credit or registration for Marine Science 352.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology-computational-biology-bsbio",
+        "biology-human-biology-bsbio",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 352M",
+      "codes": [
+        "MNS 352M"
+      ],
+      "prefix": "MNS",
+      "number": "352M",
+      "title": "Marine Community Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 352M": 3
+      },
+      "level": "upper",
+      "description": "Explore the assembly and functioning of marine communities. Examine both traditional and newly-emerging techniques to study marine communities, from visual censuses to molecular approaches. Marine Science 353 (Topic: Marine Community Ecology) and 352M may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 152R",
+      "codes": [
+        "MNS 152R",
+        "MNS 352R"
+      ],
+      "prefix": "MNS",
+      "number": "152R",
+      "title": "Marine Science Research and Reporting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          3
+        ],
+        "text": "1,3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 152R": 1,
+        "MNS 352R": 3
+      },
+      "level": "upper",
+      "description": "Reviews the planning, conduct, and communication of marine science research, including hypothesis generation, experimental design, data analysis, and scientific writing and presentation. Marine Science 148, 348 (Topic 1) and 152R, 352R may not both be counted. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and concurrent enrollment in Marine Science 170, 270, or 370.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 152S",
+      "codes": [
+        "MNS 152S",
+        "MNS 252S"
+      ],
+      "prefix": "MNS",
+      "number": "152S",
+      "title": "Topics in Principles of Marine Science: Undergraduate Seminar",
+      "hours": {
+        "min": 1,
+        "max": 2,
+        "values": null,
+        "text": "1-2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 152S": 1,
+        "MNS 252S": 2
+      },
+      "level": "upper",
+      "description": "Guest lectures by local and visiting research scientists on a variety of topics in marine and environmental science. Each seminar is followed by a separate one-hour discussion to give students an opportunity to meet directly with the scientist. May be counted toward the Bachelor of Science in Biology (Option III: Marine and Freshwater Biology) and toward other undergraduate degrees in biology. For each semester hour of credit earned, one lecture/discussion a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 152T",
+      "codes": [
+        "MNS 152T",
+        "MNS 252T"
+      ],
+      "prefix": "MNS",
+      "number": "152T",
+      "title": "Principles of Marine Science: Special Topics",
+      "hours": {
+        "min": 1,
+        "max": 2,
+        "values": null,
+        "text": "1-2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 152T": 1,
+        "MNS 252T": 2
+      },
+      "level": "upper",
+      "description": "Advanced research topics in marine science relevant to critical habitats, organisms, or processes. May be counted toward the Bachelor of Science in Biology (Option III: Marine and Freshwater Biology) and toward other undergraduate degrees in biology. The equivalent of one or two lecture hours a week for one semester; additional lecture and field/lab hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 353",
+      "codes": [
+        "MNS 353"
+      ],
+      "prefix": "MNS",
+      "number": "353",
+      "title": "Topics in Marine Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 353": 3
+      },
+      "level": "upper",
+      "description": "The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [
+        {
+          "number": 2,
+          "title": "Fish Adaptations to Coastal Ecosystems",
+          "description": "Quantitative ecological comparisons of zoogeographical abundance and distribution with population, metabolic, and growth parameters. Additional prerequisite: Fifteen semester hours of coursework in biology and/or zoology."
+        },
+        {
+          "number": 4,
+          "title": "Current Research",
+          "description": "Research instruction/participation in marine science. Laboratory and field activity with emphasis on faculty contact."
+        },
+        {
+          "number": 5,
+          "title": "Seafloor Mining",
+          "description": "Study of seafloor mineral resources, including problems and policies related to exploration, mining, environmental concerns, assessment, and industrial development."
+        },
+        {
+          "number": 6,
+          "title": "Marine Ecology",
+          "description": "Independent study in marine ecology, literature research, and comprehensive writing. Report required. Additional prerequisite: Upper-division standing in a natural science, engineering, or education."
+        },
+        {
+          "number": 7,
+          "title": "Marine Sedimentology",
+          "description": "Selected topics and problems concerning the depositional processes, controls, and distribution of marine sediments."
+        },
+        {
+          "number": 8,
+          "title": "Marine Chemistry",
+          "description": "Study of the processes controlling the chemistry of natural waters, the oceans as a chemical system, and the impact of human activities on these systems."
+        },
+        {
+          "number": 14,
+          "title": "Marine Isotope Geochemistry",
+          "description": "The use of isotopes (stable, radiogenic, uranium series, and anthropogenic) in the study of marine science."
+        },
+        {
+          "number": 15,
+          "title": "Interdisciplinary Classroom Field Methods",
+          "description": "Uses the interdisciplinary nature of marine science to focus on inquiry-based instruction, constructivist-oriented teaching strategies, and field explorations."
+        },
+        {
+          "number": 16,
+          "title": "Biology of Sharks, Skates, and Rays",
+          "description": "Ecology, morphology, anatomy, and physiology of elasmobranch fishes."
+        },
+        {
+          "number": 17,
+          "title": "Marine Fish Physiology",
+          "description": "Physiology of major organ systems of marine fishes, with emphasis on adaptations to marine environments. Includes osmoregulation, nutrition, circulation, excretion, reproduction, sensory physiology, and endocrine control."
+        }
+      ],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 353.14",
+      "codes": [
+        "MNS 353.14"
+      ],
+      "prefix": "MNS",
+      "number": "353.14",
+      "title": "Marine Isotope Geochemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 353.14": 3
+      },
+      "level": "upper",
+      "description": "The use of isotopes (stable, radiogenic, uranium series, and anthropogenic) in the study of marine science.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 353.15",
+      "codes": [
+        "MNS 353.15"
+      ],
+      "prefix": "MNS",
+      "number": "353.15",
+      "title": "Interdisciplinary Classroom Field Methods",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 353.15": 3
+      },
+      "level": "upper",
+      "description": "Uses the interdisciplinary nature of marine science to focus on inquiry-based instruction, constructivist-oriented teaching strategies, and field explorations.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 353.17",
+      "codes": [
+        "MNS 353.17"
+      ],
+      "prefix": "MNS",
+      "number": "353.17",
+      "title": "Marine Fish Physiology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 353.17": 3
+      },
+      "level": "upper",
+      "description": "Physiology of major organ systems of marine fishes, with emphasis on adaptations to marine environments. Includes osmoregulation, nutrition, circulation, excretion, reproduction, sensory physiology, and endocrine control.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 353.2",
+      "codes": [
+        "MNS 353.2"
+      ],
+      "prefix": "MNS",
+      "number": "353.2",
+      "title": "Fish Adaptations to Coastal Ecosystems",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 353.2": 3
+      },
+      "level": "upper",
+      "description": "Quantitative ecological comparisons of zoogeographical abundance and distribution with population, metabolic, and growth parameters.",
+      "topics": [],
+      "prerequisites": "Fifteen semester hours of coursework in biology and/or zoology.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 353.4",
+      "codes": [
+        "MNS 353.4"
+      ],
+      "prefix": "MNS",
+      "number": "353.4",
+      "title": "Current Research",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 353.4": 3
+      },
+      "level": "upper",
+      "description": "Research instruction/participation in marine science. Laboratory and field activity with emphasis on faculty contact.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 353.5",
+      "codes": [
+        "MNS 353.5"
+      ],
+      "prefix": "MNS",
+      "number": "353.5",
+      "title": "Seafloor Mining",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 353.5": 3
+      },
+      "level": "upper",
+      "description": "Study of seafloor mineral resources, including problems and policies related to exploration, mining, environmental concerns, assessment, and industrial development.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 353.6",
+      "codes": [
+        "MNS 353.6"
+      ],
+      "prefix": "MNS",
+      "number": "353.6",
+      "title": "Marine Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 353.6": 3
+      },
+      "level": "upper",
+      "description": "Independent study in marine ecology, literature research, and comprehensive writing. Report required.",
+      "topics": [],
+      "prerequisites": "Upper-division standing in a natural science, engineering, or education.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 353.7",
+      "codes": [
+        "MNS 353.7"
+      ],
+      "prefix": "MNS",
+      "number": "353.7",
+      "title": "Marine Sedimentology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 353.7": 3
+      },
+      "level": "upper",
+      "description": "Selected topics and problems concerning the depositional processes, controls, and distribution of marine sediments.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 353.8",
+      "codes": [
+        "MNS 353.8"
+      ],
+      "prefix": "MNS",
+      "number": "353.8",
+      "title": "Marine Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 353.8": 3
+      },
+      "level": "upper",
+      "description": "Study of the processes controlling the chemistry of natural waters, the oceans as a chemical system, and the impact of human activities on these systems.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 354",
+      "codes": [
+        "MNS 354"
+      ],
+      "prefix": "MNS",
+      "number": "354",
+      "title": "Marine Invertebrates",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 354": 3
+      },
+      "level": "upper",
+      "description": "Study of invertebrate taxonomy, structure, behavior, and ecology; may include field sampling and laboratory studies of invertebrate habitats of the Texas coast. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "biology-ecology-evolution-behavior-bsbio",
+        "biology-organismal-biology-and-physiology-bsa-",
+        "biology-teaching-bsbio",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 354C",
+      "codes": [
+        "MNS 354C"
+      ],
+      "prefix": "MNS",
+      "number": "354C",
+      "title": "Biology of Fishes",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 354C": 3
+      },
+      "level": "upper",
+      "description": "Anatomy, physiology, behavior, life history, taxonomy, and distribution of fishes; may include field sampling and laboratory studies of the coastal biota. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-biology-honors-bsbio",
+        "biology-ecology-evolution-behavior-bsbio",
+        "biology-organismal-biology-and-physiology-bsa-",
+        "biology-teaching-bsbio",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 354E",
+      "codes": [
+        "MNS 354E"
+      ],
+      "prefix": "MNS",
+      "number": "354E",
+      "title": "Aquatic Microbiology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 354E": 3
+      },
+      "level": "upper",
+      "description": "Ecology, physiology, distribution, and growth of heterotrophic and autotrophic bacteria and fungi in waters and sediments. Marine Science 354E and 384E may not both be counted. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "biology-ecology-evolution-behavior-bsbio",
+        "biology-ecology-evolution-biodiversity-bsa",
+        "biology-genetics-genomics-and-computational-biology-bsa-",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 354F",
+      "codes": [
+        "MNS 354F"
+      ],
+      "prefix": "MNS",
+      "number": "354F",
+      "title": "Marine Geology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 354F": 3
+      },
+      "level": "upper",
+      "description": "Survey of the origin, structure, stratigraphy, and sedimentology of marine basins and continental margins. Marine Science 354F and 384F may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing; and six semester hours of coursework in chemistry, marine science, or geological sciences, or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 354J",
+      "codes": [
+        "MNS 354J"
+      ],
+      "prefix": "MNS",
+      "number": "354J",
+      "title": "Marine Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 354J": 3
+      },
+      "level": "upper",
+      "description": "Introduction to marine and environmental chemistry, including the distribution of elements in seawater, the geochemical and oceanographic processes controlling and affected by these distributions, and the effects of human activities on marine chemical processes. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 354Q",
+      "codes": [
+        "MNS 354Q"
+      ],
+      "prefix": "MNS",
+      "number": "354Q",
+      "title": "Marine Environmental Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 354Q": 3
+      },
+      "level": "upper",
+      "description": "Application of the principles of marine science to the study of environmental issues: toxicology, biogeochemical cycles, and the biological and ecological impacts of zenobiotic materials in the coastal zone. The equivalent of two lecture hours and one laboratory hour a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "biology-ecology-evolution-behavior-bsbio",
+        "marine-science-certificate",
+        "sustainability-studies-ba"
+      ]
+    },
+    {
+      "code": "MNS 354T",
+      "codes": [
+        "MNS 354T"
+      ],
+      "prefix": "MNS",
+      "number": "354T",
+      "title": "Biological Oceanography",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 354T": 3
+      },
+      "level": "upper",
+      "description": "Introduction to the organisms in the sea, their adaptations to the environment, and the factors that control their distribution and abundance; may include laboratory and field work with organisms found in the coastal waters of Texas. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 354U",
+      "codes": [
+        "MNS 354U"
+      ],
+      "prefix": "MNS",
+      "number": "354U",
+      "title": "Biology of Sharks, Skates, and Rays",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 354U": 3
+      },
+      "level": "upper",
+      "description": "Ecology, anatomy, and physiology of elasmobranch fishes. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-organismal-biology-and-physiology-bsa-",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 355",
+      "codes": [
+        "MNS 355"
+      ],
+      "prefix": "MNS",
+      "number": "355",
+      "title": "Microplastics in Coastal Environments",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 355": 3
+      },
+      "level": "upper",
+      "description": "Examine microplastics in coastal environments. Discuss plastics, including composition and production of plastic polymers and additives, as well as environmental processes that affect the fate of plastics in waters, such as biodegradation and photooxidation. Marine Science 355 and 353 (Topic: Microplastics in Coastal Environments) may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 355C",
+      "codes": [
+        "MNS 355C"
+      ],
+      "prefix": "MNS",
+      "number": "355C",
+      "title": "Physiology of Fishes",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 355C": 3
+      },
+      "level": "upper",
+      "description": "Physiology of major organ systems of both marine and freshwater fishes. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "biology-organismal-biology-and-physiology-bsa-",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 355E",
+      "codes": [
+        "MNS 355E"
+      ],
+      "prefix": "MNS",
+      "number": "355E",
+      "title": "Marine Fisheries Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 355E": 3
+      },
+      "level": "upper",
+      "description": "Explore a broad understanding of fish and fisheries science. Examine fundamental information on fish biology and ecology pertaining to diet, growth, and reproduction with fisheries' specific information that includes historical perspectives, methodology, and overall management strategies. Marine Science 353 (Topic: Fisheries Ecology) and 355E may not both be counted. Three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci"
+      ]
+    },
+    {
+      "code": "MNS 356",
+      "codes": [
+        "MNS 356"
+      ],
+      "prefix": "MNS",
+      "number": "356",
+      "title": "Ecosystem Oceanography",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 356": 3
+      },
+      "level": "upper",
+      "description": "An exploration of interconnections within and among marine ecosystems, as well as their linkages to climate, human activity, and adjacent freshwater and terrestrial environments. Emphasis will be placed on Gulf of Mexico ecosystems; may include hands-on field and laboratory activities. Marine Science 352 (Topic: Ecosystem Oceanography) and 356 may not both be counted. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 357",
+      "codes": [
+        "MNS 357"
+      ],
+      "prefix": "MNS",
+      "number": "357",
+      "title": "Marine Phytoplankton Diversity",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 357": 3
+      },
+      "level": "upper",
+      "description": "The taxonomy of the major phytoplankton groups, their physiology, and their role in marine ecosystem; may include field and/or laboratory hours. Marine Science 353 (Topic: Diversity Marine Phytoplankton) and 357 may not both be counted. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "biology-biology-honors-bsbio",
+        "biology-computational-biology-bsbio",
+        "biology-ecology-evolution-biodiversity-bsa",
+        "biology-organismal-biology-and-physiology-bsa-",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 358",
+      "codes": [
+        "MNS 358"
+      ],
+      "prefix": "MNS",
+      "number": "358",
+      "title": "Marine Geoecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 358": 3
+      },
+      "level": "upper",
+      "description": "Discuss how life has become a primary driver of conditions in the Earth's geosphere, hydrosphere, and atmosphere, and explore the biological inventions with the most revolutionary impact on the planet as we know it today. Examine concepts from the fields of geology, chemistry, microbiology, and macroecology. Marine Science 352 (Topic: Marine Geoecology) and 358 may not both be counted. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 367K",
+      "codes": [
+        "MNS 367K"
+      ],
+      "prefix": "MNS",
+      "number": "367K",
+      "title": "Human Exploration and Exploitation of the Sea",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 367K": 3
+      },
+      "level": "upper",
+      "description": "Review of the history of ocean exploration including major oceanographic expeditions. Discussion of current topics in ocean exploration and exploitation of marine resources, the impact of resource exploitation on biological systems, and the development of marine policy. An oral presentation is required. The equivalent of three lecture hours a week for one semester; additional lecture and field/laboratory hours may be required.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C- in each: Biology 311D or 315H, and Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "food-society-certificate",
+        "marine-science-certificate",
+        "sustainability-studies-ba"
+      ]
+    },
+    {
+      "code": "MNS 170",
+      "codes": [
+        "MNS 170",
+        "MNS 270",
+        "MNS 370"
+      ],
+      "prefix": "MNS",
+      "number": "170",
+      "title": "Special Studies in Marine Science",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 170": 1,
+        "MNS 270": 2,
+        "MNS 370": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual instruction and research in marine science field and laboratory techniques. The equivalent of one, two, or three class hours a week for one semester, at the Marine Science Institute at Port Aransas.",
+      "topics": [],
+      "prerequisites": "Six semester hours of upper-division coursework in science, and a University grade point average of at least 2.50.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biological-sciences-bsenvirsci",
+        "biological-sciences-honors-option-bsenvirsci",
+        "geographical-sciences-bsenvirsci",
+        "geosciences-bsenvirsci",
+        "marine-science-certificate"
+      ]
+    },
+    {
+      "code": "MNS 180",
+      "codes": [
+        "MNS 180",
+        "MNS 380",
+        "MNS 680"
+      ],
+      "prefix": "MNS",
+      "number": "180",
+      "title": "Research in Marine Science",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": [
+          1,
+          3,
+          6
+        ],
+        "text": "1,3,6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 180": 1,
+        "MNS 380": 3,
+        "MNS 680": 6
+      },
+      "level": "graduate",
+      "description": "For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Marine Ecology",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "General Marine Microbiology",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Marine Geology",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Biology of the Microalgae",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "Ecology of Fishes",
+          "description": null
+        },
+        {
+          "number": 6,
+          "title": "Marine Chemistry",
+          "description": "May count as chemistry."
+        },
+        {
+          "number": 7,
+          "title": "Structure and Function of Marine Animals",
+          "description": "May count as zoology."
+        },
+        {
+          "number": 8,
+          "title": "Quantitative Ecology of Marine Populations",
+          "description": null
+        },
+        {
+          "number": 9,
+          "title": "Endocrinology",
+          "description": null
+        },
+        {
+          "number": 10,
+          "title": "Comparative Physiology",
+          "description": null
+        },
+        {
+          "number": 11,
+          "title": "Biological Oceanography",
+          "description": null
+        },
+        {
+          "number": 12,
+          "title": "Marine Microbial Ecology",
+          "description": null
+        },
+        {
+          "number": 13,
+          "title": "Phytoplankton Ecology",
+          "description": null
+        },
+        {
+          "number": 14,
+          "title": "Marine Mining",
+          "description": null
+        },
+        {
+          "number": 15,
+          "title": "Planetary Geophysics",
+          "description": null
+        },
+        {
+          "number": 16,
+          "title": "Earthquake Seismology",
+          "description": null
+        },
+        {
+          "number": 17,
+          "title": "Regional Geophysics",
+          "description": null
+        },
+        {
+          "number": 18,
+          "title": "Benthic Ecology",
+          "description": null
+        },
+        {
+          "number": 19,
+          "title": "Nutrient Chemistry",
+          "description": null
+        },
+        {
+          "number": 20,
+          "title": "Zooplankton Ecology",
+          "description": null
+        },
+        {
+          "number": 22,
+          "title": "Marine Botany",
+          "description": null
+        },
+        {
+          "number": 23,
+          "title": "Fisheries and Mariculture",
+          "description": null
+        },
+        {
+          "number": 24,
+          "title": "Fish: Early Life-History Studies",
+          "description": null
+        },
+        {
+          "number": 25,
+          "title": "Marine Geochemistry",
+          "description": null
+        },
+        {
+          "number": 26,
+          "title": "Nutrient Dynamics",
+          "description": null
+        },
+        {
+          "number": 27,
+          "title": "Phytoplankton Ecology",
+          "description": null
+        },
+        {
+          "number": 28,
+          "title": "Biogeochemistry",
+          "description": null
+        },
+        {
+          "number": 29,
+          "title": "Marine Isotope Geochemistry",
+          "description": null
+        },
+        {
+          "number": 30,
+          "title": "Fish Physiology",
+          "description": null
+        },
+        {
+          "number": 31,
+          "title": "Organic Geochemistry",
+          "description": null
+        },
+        {
+          "number": 32,
+          "title": "Chemical Oceanography",
+          "description": null
+        },
+        {
+          "number": 33,
+          "title": "Aquatic Biogeochemistry",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing and consent of instructor and the graduate adviser.",
+      "restrictions": "Restricted to students in marine science.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 481C",
+      "codes": [
+        "MNS 481C"
+      ],
+      "prefix": "MNS",
+      "number": "481C",
+      "title": "Marine Ecosystem Dynamics",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": "4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 481C": 4
+      },
+      "level": "doctoral",
+      "description": "Interactions between organisms and the physical processes that regulate productivity and distribution of marine life in oceanic and coastal ecosystems. Four lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing; and either consent of instructor or the following: six semester hours of coursework in biological sciences chosen from Biology 311C, 311D, and the equivalent; and Chemistry 301 and 302, or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 382",
+      "codes": [
+        "MNS 382"
+      ],
+      "prefix": "MNS",
+      "number": "382",
+      "title": "Topics in Principles of Marine Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 382": 3
+      },
+      "level": "doctoral",
+      "description": "The equivalent of three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 5,
+          "title": "Marine Vertebrates",
+          "description": "Biology of marine vertebrates, with emphasis on those of the Gulf of Mexico and with particular attention to comparative physiology and ecology. May count as zoology. Additional prerequisite: Six semester hours of general biology and six semester hours of chemistry."
+        },
+        {
+          "number": 6,
+          "title": "Marine Ichthyology",
+          "description": "Systematics of fishes, including major classifications, comparative anatomy, embryology, and general distribution. Additional prerequisite: Comparative vertebrate anatomy or consent of instructor."
+        },
+        {
+          "number": 8,
+          "title": "Estuarine Ecology",
+          "description": "General ecological principles of the estuarine environment: productivity, community structure, environmental chemistry, and effects of environmental stress. Only one of the following may be counted: Marine Science 352 (Topic 8: Estuarine Ecology), 352C, 382 (Topic 8). May count as zoology. Additional prerequisite: Consent of instructor."
+        },
+        {
+          "number": 9,
+          "title": "Endocrinology",
+          "description": "Endocrinology, with special reference to lower vertebrates and the evolution of control systems. Marine Science 352 (Topic 9) and 382 (Topic 9) may not both be counted. Additional prerequisite: Courses in physiology and consent of instructor."
+        },
+        {
+          "number": 12,
+          "title": "Adaptive Physiology of Marine Organisms",
+          "description": "Selected topics in the comparative physiology of marine organisms and their environmental adaptations. Marine Science 352 (Topic 12: Adaptive Physiology of Marine Organisms) and 382 (Topic 12) may not both be counted. Additional prerequisite: A previous course in cell biology or cellular physiology or consent of instructor."
+        },
+        {
+          "number": 13,
+          "title": "Microclimatology",
+          "description": "Physical and thermal characteristics of the atmospheric surface layer, with particular reference to coastal environments. Marine Science 352 (Topic 13: Microclimatology) and 382 (Topic 13) may not both be counted."
+        },
+        {
+          "number": 14,
+          "title": "Biology of Seagrasses",
+          "description": "Analyses of plant and animal characteristics of seagrass ecosystems, including biomass, reciprocal salinity transplants, productivity."
+        },
+        {
+          "number": 16,
+          "title": "Ocean Engineering",
+          "description": "Description of ocean waves and tides, methods of wave forecasting, classroom and field exercises. Marine Science 352 (Topic 16: Ocean Engineering) and 382 (Topic 16) may not both be counted. Additional prerequisite: Consent of instructor."
+        },
+        {
+          "number": 17,
+          "title": "Microbial Geochemistry",
+          "description": "The role of microorganisms in the geochemical cycling of elements such as carbon, phosphorous, iron, manganese, and sulfur in marine environments. Marine Science 352 (Topic 17: Microbial Geochemistry) and 382 (Topic 17) may not both be counted. Additional prerequisite: Consent of instructor."
+        },
+        {
+          "number": 18,
+          "title": "Marine Atmospheric Chemistry",
+          "description": "Atmospheric particle chemistry; sea-surface films, atmospheric organic matter; air-sea chemical fractionation; carbon, nitrogen, sulfur cycles. Marine Science 352 (Topic 18: Marine Atmospheric Chemistry) and 382 (Topic 18) may not both be counted. Additional prerequisite: Consent of instructor."
+        },
+        {
+          "number": 20,
+          "title": "General Marine Phycology",
+          "description": "Survey of benthic algae and phytoplankton of the Texas coast; systematics, morphology, life history and culturing techniques. Marine Science 352 (Topic 20: General Marine Phycology) and 382 (Topic 20) may not both be counted."
+        },
+        {
+          "number": 21,
+          "title": "Ecology of Marine Fungi",
+          "description": "Biology of the fungi with emphasis on ecological, morphological, and developmental aspects and culturing techniques. Marine Science 352 (Topic 21: Ecology of Marine Fungi) and 382 (Topic 21) may not both be counted."
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 382.14",
+      "codes": [
+        "MNS 382.14"
+      ],
+      "prefix": "MNS",
+      "number": "382.14",
+      "title": "Biology of Seagrasses",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 382.14": 3
+      },
+      "level": "doctoral",
+      "description": "Analyses of plant and animal characteristics of seagrass ecosystems, including biomass, reciprocal salinity transplants, productivity.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 382.6",
+      "codes": [
+        "MNS 382.6"
+      ],
+      "prefix": "MNS",
+      "number": "382.6",
+      "title": "Marine Ichthyology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 382.6": 3
+      },
+      "level": "doctoral",
+      "description": "Systematics of fishes, including major classifications, comparative anatomy, embryology, and general distribution.",
+      "topics": [],
+      "prerequisites": "Comparative vertebrate anatomy or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 382.9",
+      "codes": [
+        "MNS 382.9"
+      ],
+      "prefix": "MNS",
+      "number": "382.9",
+      "title": "Endocrinology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 382.9": 3
+      },
+      "level": "doctoral",
+      "description": "Endocrinology, with special reference to lower vertebrates and the evolution of control systems. Marine Science 352 (Topic 9) and 382 (Topic 9) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Courses in physiology and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 482C",
+      "codes": [
+        "MNS 482C"
+      ],
+      "prefix": "MNS",
+      "number": "482C",
+      "title": "Marine Biogeochemistry",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": "4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 482C": 4
+      },
+      "level": "doctoral",
+      "description": "Study of chemical, biological, geological, and physical processes that influence cycling of bioactive elements in marine waters and sediments. Four lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing; and either consent of instructor or the following: Physical Science 303 and 304, or the equivalent; Chemistry 301, and 302 or the equivalent; and six semester hours of coursework in biological sciences chosen from Biology 311C, 311D, and the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 483C",
+      "codes": [
+        "MNS 483C"
+      ],
+      "prefix": "MNS",
+      "number": "483C",
+      "title": "Adaptations to the Marine Environment",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": "4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 483C": 4
+      },
+      "level": "doctoral",
+      "description": "The physiological basis for organismal and population-level responses to marine environments. Four lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing; and either consent of instructor or the following: six semester hours of coursework in biological sciences chosen from Biology 311C, 311D, and the equivalent; and Chemistry 301 and 302, or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 384C",
+      "codes": [
+        "MNS 384C"
+      ],
+      "prefix": "MNS",
+      "number": "384C",
+      "title": "Benthic Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 384C": 3
+      },
+      "level": "doctoral",
+      "description": "Interactions among organisms, sediments, and physical processes of estuarine and oceanic bottoms. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, Marine Science 354 or the equivalent, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 384E",
+      "codes": [
+        "MNS 384E"
+      ],
+      "prefix": "MNS",
+      "number": "384E",
+      "title": "Marine Microbial Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 384E": 3
+      },
+      "level": "doctoral",
+      "description": "Metabolism of photosynthetic and chemosynthetic microorganisms in the sea. Marine Science 354E and 384E may not both be counted. Three lecture hours and eight laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing; six semester hours of coursework in biological science chosen from Biology 311C, 311D, or the equivalent; Chemistry 301 and 302, or the equivalent; and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 384F",
+      "codes": [
+        "MNS 384F"
+      ],
+      "prefix": "MNS",
+      "number": "384F",
+      "title": "Marine Geology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 384F": 3
+      },
+      "level": "doctoral",
+      "description": "Development of ocean basins; marine and coastal depositional environments, processes, and sedimentary parameters; marine field techniques. Marine Science 354F and 384F may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing; six semester hours of coursework in general chemistry or mineralogy; six semester hours of coursework in biology or paleontology; and six semester hours of upper-division coursework in geological sciences or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 384J",
+      "codes": [
+        "MNS 384J"
+      ],
+      "prefix": "MNS",
+      "number": "384J",
+      "title": "Marine Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 384J": 3
+      },
+      "level": "doctoral",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, a basic course in biological science, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 384K",
+      "codes": [
+        "MNS 384K"
+      ],
+      "prefix": "MNS",
+      "number": "384K",
+      "title": "Ecology of Fishes",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 384K": 3
+      },
+      "level": "doctoral",
+      "description": "Organismal, population, and community ecology of marine and freshwater fishes. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing in marine science or biological sciences; and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 384L",
+      "codes": [
+        "MNS 384L"
+      ],
+      "prefix": "MNS",
+      "number": "384L",
+      "title": "Marine Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 384L": 3
+      },
+      "level": "doctoral",
+      "description": "Chemical processes in the sea. Three lecture hours and eight laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, general physics, and six semester hours of upper-division coursework in chemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 384T",
+      "codes": [
+        "MNS 384T"
+      ],
+      "prefix": "MNS",
+      "number": "384T",
+      "title": "Biological Oceanographic Processes",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 384T": 3
+      },
+      "level": "doctoral",
+      "description": "An advanced course in biological processes in oceanic and coastal waters, with emphasis on empirical and theoretical concepts of marine ecosystem dynamics, primary and secondary production, and detrital cycling. Three lecture hours and eight laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing; and either consent of instructor or the following: six semester hours of coursework in biological sciences chosen from Biology 311C, 311D, and the equivalent; and Chemistry 301 and 302, or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 384U",
+      "codes": [
+        "MNS 384U"
+      ],
+      "prefix": "MNS",
+      "number": "384U",
+      "title": "Reproductive Physiology of Fishes",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 384U": 3
+      },
+      "level": "doctoral",
+      "description": "Endocrine and environmental control of reproductive cycles in teleost fishes. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, a beginning course in physiology, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 385E",
+      "codes": [
+        "MNS 385E"
+      ],
+      "prefix": "MNS",
+      "number": "385E",
+      "title": "Marine Macrophytes",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 385E": 3
+      },
+      "level": "doctoral",
+      "description": "A lecture, laboratory, and field course that examines the systematics, ecology, and productivity of marine macroalgae and seagrasses, strategies and seasonal patterns of growth, photosynthesis, and carbon metabolism in relation to in situ light environments. Three lecture hours a week for one semester, with forty hours of laboratory and fieldwork.",
+      "topics": [],
+      "prerequisites": "Graduate standing, six semester hours of upper-division coursework in biology, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 385F",
+      "codes": [
+        "MNS 385F"
+      ],
+      "prefix": "MNS",
+      "number": "385F",
+      "title": "Environmental Modeling",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 385F": 3
+      },
+      "level": "doctoral",
+      "description": "Introductory course in modeling, with emphasis on the models used in ecology, oceanography, and earth sciences. Two lecture hours and one and one-half laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing in marine science and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 386",
+      "codes": [
+        "MNS 386"
+      ],
+      "prefix": "MNS",
+      "number": "386",
+      "title": "Phytoplankton Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 386": 3
+      },
+      "level": "doctoral",
+      "description": "The interactions of physiology, morphology, and behavior of microalgae with physical, chemical, and biological features of the environment as related to the distribution of marine phytoplankton. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor. Biology 478L; 448L or 455L; and 456L or 373.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 387",
+      "codes": [
+        "MNS 387"
+      ],
+      "prefix": "MNS",
+      "number": "387",
+      "title": "Pelagic Ecosystems",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 387": 3
+      },
+      "level": "doctoral",
+      "description": "Advanced study of processes affecting the distribution and abundance of marine planktonic and nektonic organisms, primary and secondary production in marine pelagic environments, and food web interactions in the pelagia. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 188",
+      "codes": [
+        "MNS 188",
+        "MNS 388"
+      ],
+      "prefix": "MNS",
+      "number": "188",
+      "title": "Marine Research Training Cruise",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          3
+        ],
+        "text": "1,3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 188": 1,
+        "MNS 388": 3
+      },
+      "level": "graduate",
+      "description": "Shipboard training in marine research through participation in research projects and completion of report. One five- to seven-day cruise; additional laboratory work is required for 388.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 191",
+      "codes": [
+        "MNS 191"
+      ],
+      "prefix": "MNS",
+      "number": "191",
+      "title": "Topics in Marine Science: Seminar",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 191": 1
+      },
+      "level": "doctoral",
+      "description": "Recent advances in the marine sciences, discussed by students, faculty and staff members, and guest lecturers. Topics to be announced. One lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 2,
+          "title": "Gravity and Geodesy",
+          "description": "Theory of the geoid, tidal theory, classical and satellite measurements. Fieldwork on first-order horizontal and vertical control surveys. Additional prerequisite: Consent of instructor, knowledge of mathematical physics, and a graduate course in geophysics."
+        },
+        {
+          "number": 3,
+          "title": "Seismology",
+          "description": "Student presentations and discussion on advanced topics in wave- and ray-theoretical seismology; relation between earth structure and seismic waves. Additional prerequisite: Consent of instructor, knowledge of mathematical physics, and a graduate course in seismology or geophysics."
+        },
+        {
+          "number": 4,
+          "title": "Seminar in Tectonics",
+          "description": "Student representations and discussions of advanced topics in tectonic theory; orogenesis, plate spreading, plate convergence, strength of materials faulting, geophysical and geological evidence of tectonic activity. Additional prerequisite: Consent of instructor, knowledge of mathematical physics, and a graduate course in geophysics."
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193",
+      "codes": [
+        "MNS 193",
+        "MNS 293",
+        "MNS 393"
+      ],
+      "prefix": "MNS",
+      "number": "193",
+      "title": "Topics in Marine Science",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193": 1,
+        "MNS 293": 2,
+        "MNS 393": 3
+      },
+      "level": "doctoral",
+      "description": "Lecture, laboratory, and fieldwork. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester, with additional hours to be arranged.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Biogeochemistry of Carbon",
+          "description": "Production, distribution, composition, and preservation of organic matter in the sea. Marine Science 183, 283, 383 (Topic 1) and Marine Science 193, 293, 393 (Topic 1) may not both be counted."
+        },
+        {
+          "number": 2,
+          "title": "Isotope Ecology",
+          "description": "Consideration of the stable hydrogen, carbon, nitrogen, and sulfur stable isotope ratio variations in ecological settings, including chemical fundamentals; current literature on food-webs and source studies. Marine Science 183, 283, 383 (Topic 7) and Marine Science 193, 293, 393 (Topic 2) may not both be counted. Additional prerequisite: Graduate standing in one of the natural sciences."
+        },
+        {
+          "number": 3,
+          "title": "Benthic Plants and Animals",
+          "description": "Interactions among organisms, sediments, and physical processes of estuarine systems, including the factors that regulate primary and secondary productivity. Marine Science 183, 283, 383 (Topic 8) and Marine Science 193, 293, 393 (Topic 3) may not both be counted."
+        },
+        {
+          "number": 4,
+          "title": "Methods in Marine Science",
+          "description": "Introduction through laboratory and field work to the methods of marine science and oceanographic research. Topics include small boat handling and safety; field collection of physical, chemical, and biological data; and laboratory analysis of seawater chemistry and marine organisms. Marine Science 183, 283, 383 (Topic 10) and Marine Science 193, 293, 393 (Topic 4) may not both be counted."
+        },
+        {
+          "number": 5,
+          "title": "Global Change",
+          "description": "Study of natural and anthropogenically mediated changes in the earth's climate and biogeochemical cycles. Marine Science 183, 283, 383 (Topic 11) and Marine Science 193, 293, 393 (Topic 5) may not both be counted."
+        },
+        {
+          "number": 6,
+          "title": "Larval Fish Ecology",
+          "description": "The ecology of marine fish larvae in relation to fisheries oceanography and aquaculture. Marine Science 183, 283, 383 (Topic 12) and 193, 293, 393 (Topic 6) may not both be counted."
+        },
+        {
+          "number": 7,
+          "title": "Marine Botany",
+          "description": "Introduction through lectures and field work to the diversity and importance of marine vegetation of the South Texas coast. Includes the evolution, taxonomy, ecology, physiology, and trophic importance of marine vegetation. Marine Science 183, 283, 383 (Topic 13) and 193, 293, 393 (Topic 7) may not both be counted."
+        },
+        {
+          "number": 8,
+          "title": "Marine Isotope Geochemistry",
+          "description": "The use of isotopes (stable, radiogenic, uranium series, and anthropogenic) in the study of marine science. Marine Science 183, 283, 383 (Topic 14) and 193, 293, 393 (Topic 8) may not both be counted."
+        },
+        {
+          "number": 9,
+          "title": "Molecular Methods in Marine Science",
+          "description": "Introduction to the principles and methods of molecular biology and the application of molecular techniques to research in marine science. Marine Science 183, 283, 383 (Topic 15) and 193, 293, 393 (Topic 9) may not both be counted."
+        },
+        {
+          "number": 10,
+          "title": "Zooplankton Ecology",
+          "description": "Advanced study of the morphological, physiological, and behavioral adaptations of zooplankton to their environment. Marine Science 183, 283, 383 (Topic 16) and 193, 293, 393 (Topic 10) may not both be counted."
+        },
+        {
+          "number": 11,
+          "title": "Coastal Watersheds",
+          "description": "Covers water use, land use and land cover change, and climate change as they relate to biological, physical, and geochemical processes in watersheds. Includes the impact of changing watershed export on coastal ocean ecosystems. Emphasizes case studies on different regions of the United States. Marine Science 183, 283, 383 (Topic 17) and 193, 293, 393 (Topic 11) may not both be counted. Only one of the following may be counted: Law 179M, 279M, 379M, 479M, 579M, 679M (Topic: Coastal Watersheds), Law 291E, 391E, 491E (Topic 5), or Marine Science 393 (Topic 11)."
+        }
+      ],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.1",
+      "codes": [
+        "MNS 193.1",
+        "MNS 293.1",
+        "MNS 393.1"
+      ],
+      "prefix": "MNS",
+      "number": "193.1",
+      "title": "Biogeochemistry of Carbon",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.1": 1,
+        "MNS 293.1": 2,
+        "MNS 393.1": 3
+      },
+      "level": "doctoral",
+      "description": "Production, distribution, composition, and preservation of organic matter in the sea. Marine Science 183, 283, 383 (Topic 1) and Marine Science 193, 293, 393 (Topic 1) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.10",
+      "codes": [
+        "MNS 193.10",
+        "MNS 293.10",
+        "MNS 393.10"
+      ],
+      "prefix": "MNS",
+      "number": "193.10",
+      "title": "Zooplankton Ecology",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.10": 1,
+        "MNS 293.10": 2,
+        "MNS 393.10": 3
+      },
+      "level": "doctoral",
+      "description": "Advanced study of the morphological, physiological, and behavioral adaptations of zooplankton to their environment. Marine Science 183, 283, 383 (Topic 16) and 193, 293, 393 (Topic 10) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.11",
+      "codes": [
+        "MNS 193.11",
+        "MNS 293.11",
+        "MNS 393.11"
+      ],
+      "prefix": "MNS",
+      "number": "193.11",
+      "title": "Coastal Watersheds",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.11": 1,
+        "MNS 293.11": 2,
+        "MNS 393.11": 3
+      },
+      "level": "doctoral",
+      "description": "Covers water use, land use and land cover change, and climate change as they relate to biological, physical, and geochemical processes in watersheds. Includes the impact of changing watershed export on coastal ocean ecosystems. Emphasizes case studies on different regions of the United States. Marine Science 183, 283, 383 (Topic 17) and 193, 293, 393 (Topic 11) may not both be counted. Only one of the following may be counted: Law 179M, 279M, 379M, 479M, 579M, 679M (Topic: Coastal Watersheds), Law 291E, 391E, 491E (Topic 5), or Marine Science 393 (Topic 11).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.2",
+      "codes": [
+        "MNS 193.2",
+        "MNS 293.2",
+        "MNS 393.2"
+      ],
+      "prefix": "MNS",
+      "number": "193.2",
+      "title": "Isotope Ecology",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.2": 1,
+        "MNS 293.2": 2,
+        "MNS 393.2": 3
+      },
+      "level": "doctoral",
+      "description": "Consideration of the stable hydrogen, carbon, nitrogen, and sulfur stable isotope ratio variations in ecological settings, including chemical fundamentals; current literature on food-webs and source studies. Marine Science 183, 283, 383 (Topic 7) and Marine Science 193, 293, 393 (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Graduate standing in one of the natural sciences.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.3",
+      "codes": [
+        "MNS 193.3",
+        "MNS 293.3",
+        "MNS 393.3"
+      ],
+      "prefix": "MNS",
+      "number": "193.3",
+      "title": "Benthic Plants and Animals",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.3": 1,
+        "MNS 293.3": 2,
+        "MNS 393.3": 3
+      },
+      "level": "doctoral",
+      "description": "Interactions among organisms, sediments, and physical processes of estuarine systems, including the factors that regulate primary and secondary productivity. Marine Science 183, 283, 383 (Topic 8) and Marine Science 193, 293, 393 (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.4",
+      "codes": [
+        "MNS 193.4",
+        "MNS 293.4",
+        "MNS 393.4"
+      ],
+      "prefix": "MNS",
+      "number": "193.4",
+      "title": "Methods in Marine Science",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.4": 1,
+        "MNS 293.4": 2,
+        "MNS 393.4": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction through laboratory and field work to the methods of marine science and oceanographic research. Topics include small boat handling and safety; field collection of physical, chemical, and biological data; and laboratory analysis of seawater chemistry and marine organisms. Marine Science 183, 283, 383 (Topic 10) and Marine Science 193, 293, 393 (Topic 4) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.5",
+      "codes": [
+        "MNS 193.5",
+        "MNS 293.5",
+        "MNS 393.5"
+      ],
+      "prefix": "MNS",
+      "number": "193.5",
+      "title": "Global Change",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.5": 1,
+        "MNS 293.5": 2,
+        "MNS 393.5": 3
+      },
+      "level": "doctoral",
+      "description": "Study of natural and anthropogenically mediated changes in the earth's climate and biogeochemical cycles. Marine Science 183, 283, 383 (Topic 11) and Marine Science 193, 293, 393 (Topic 5) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.6",
+      "codes": [
+        "MNS 193.6",
+        "MNS 293.6",
+        "MNS 393.6"
+      ],
+      "prefix": "MNS",
+      "number": "193.6",
+      "title": "Larval Fish Ecology",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.6": 1,
+        "MNS 293.6": 2,
+        "MNS 393.6": 3
+      },
+      "level": "doctoral",
+      "description": "The ecology of marine fish larvae in relation to fisheries oceanography and aquaculture. Marine Science 183, 283, 383 (Topic 12) and 193, 293, 393 (Topic 6) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.7",
+      "codes": [
+        "MNS 193.7",
+        "MNS 293.7",
+        "MNS 393.7"
+      ],
+      "prefix": "MNS",
+      "number": "193.7",
+      "title": "Marine Botany",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.7": 1,
+        "MNS 293.7": 2,
+        "MNS 393.7": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction through lectures and field work to the diversity and importance of marine vegetation of the South Texas coast. Includes the evolution, taxonomy, ecology, physiology, and trophic importance of marine vegetation. Marine Science 183, 283, 383 (Topic 13) and 193, 293, 393 (Topic 7) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.8",
+      "codes": [
+        "MNS 193.8",
+        "MNS 293.8",
+        "MNS 393.8"
+      ],
+      "prefix": "MNS",
+      "number": "193.8",
+      "title": "Marine Isotope Geochemistry",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.8": 1,
+        "MNS 293.8": 2,
+        "MNS 393.8": 3
+      },
+      "level": "doctoral",
+      "description": "The use of isotopes (stable, radiogenic, uranium series, and anthropogenic) in the study of marine science. Marine Science 183, 283, 383 (Topic 14) and 193, 293, 393 (Topic 8) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 193.9",
+      "codes": [
+        "MNS 193.9",
+        "MNS 293.9",
+        "MNS 393.9"
+      ],
+      "prefix": "MNS",
+      "number": "193.9",
+      "title": "Molecular Methods in Marine Science",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 193.9": 1,
+        "MNS 293.9": 2,
+        "MNS 393.9": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction to the principles and methods of molecular biology and the application of molecular techniques to research in marine science. Marine Science 183, 283, 383 (Topic 15) and 193, 293, 393 (Topic 9) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 698",
+      "codes": [
+        "MNS 698"
+      ],
+      "prefix": "MNS",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 698": 6
+      },
+      "level": "Master's",
+      "description": "The equivalent of three lecture hours a week for two semesters.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in marine science and consent of the graduate adviser; for 698B, Marine Science 698A.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 398T",
+      "codes": [
+        "MNS 398T"
+      ],
+      "prefix": "MNS",
+      "number": "398T",
+      "title": "Supervised Teaching in Marine Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 398T": 3
+      },
+      "level": "doctoral",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MNS 399W",
+      "codes": [
+        "MNS 399W",
+        "MNS 699W",
+        "MNS 999W"
+      ],
+      "prefix": "MNS",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MNS 399W": 3,
+        "MNS 699W": 6,
+        "MNS 999W": 9
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Marine Science",
+      "departmentSlug": "mns",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mns/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

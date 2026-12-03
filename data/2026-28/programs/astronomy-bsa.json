@@ -1,0 +1,1068 @@
+{
+  "slug": "astronomy-bsa",
+  "name": "Astronomy (BSA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/astronomy-bsa/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Major",
+          "subtotal": 48,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Mathematics",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408D",
+                  "title": "Sequences, Series, and Multivariable Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427K",
+                  "title": "Advanced Calculus for Applications I",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "M 427J",
+                      "title": "Differential Equations with Linear Algebra",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Primary Science",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "PHY 301",
+                  "title": "Mechanics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 101L",
+                  "title": "Laboratory for Physics 301",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 315",
+                  "title": "Wave Motion and Optics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 115L",
+                  "title": "Laboratory for Physics 315",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 316",
+                  "title": "Electricity and Magnetism",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 116L",
+                  "title": "Laboratory for Physics 316",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "AST 307",
+                  "title": "Introductory Astronomy",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "AST 351",
+                      "title": "Astronomical Instrumentation",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "AST 352K",
+                      "title": "Stellar Astronomy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "AST 353",
+                      "title": "Astrophysics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "AST 358",
+                      "title": "Galaxies and the Universe",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "AST 364P",
+                      "title": "Planetary Systems",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "AST 376",
+                      "title": "Special Topics in Advanced Astronomy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "AST 376C",
+                      "title": "Cosmology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "AST 376R",
+                      "title": "A Practical Introduction to Research Methods",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Secondary Science",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Additional hours of upper-division coursework chosen from one or more of the following areas:",
+                  "hours": 12,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Biology",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Chemistry",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Computer Science",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Geological Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Mathematics",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Statistics and Data Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Physics",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Astronomy",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 30,
+          "hours": 27,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Science and Arts (BSA)",
+      "sections": [
+        {
+          "title": "Language, Arts, and Culture",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours selected from at least two of the following four areas:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Fine arts",
+                      "hours": null,
+                      "courses": [],
+                      "note": "courses chosen from design, ensemble, fine arts, music, studio art, performance, visual art studies, art history, and theatre and dance"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Humanities",
+                      "hours": null,
+                      "courses": [],
+                      "note": "courses chosen from American studies, ancient history and classical civilization, classical civilization, comparative literature, creative writing, English, humanities, philosophy, religious studies, and rhetoric and writing"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Social and behavioral sciences",
+                      "hours": null,
+                      "courses": [],
+                      "note": "courses chosen from anthropology, economics, geography, government, history, linguistics, psychology, and sociology"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Foreign language and culture",
+                      "hours": null,
+                      "courses": [],
+                      "note": "foreign language courses or culture courses chosen from an approved list available in the college advising centers. Students who elect to pursue a foreign language must complete a beginning level competency. Students who complete intermediate or advanced level foreign language courses rather than courses equivalent to beginning level competency may count only one intermediate or advanced course toward the language, arts, and culture requirement (a maximum of six hours earned through credit by examination may count toward the language arts and culture requirment)"
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Requirements",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Completion of one of the following:",
+                  "hours": 15,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Transcript-recognized minor or certificate (minor outside the College of Pharmacy, Cockrell School of Engineering, Jackson School of Geosciences, and School of Nursing)",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Fifteen hours in a single field of study (outside the College of Natural Sciences, College of Pharmacy, Cockrell School of Engineering, Jackson School of Geosciences, and School of Nursing)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 27
+    },
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Good standing in the Health Science Scholars Program or the Polymathic Scholars Program",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "First-Year Signature Course (090) ( approved by the departmental honors advisor)",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Major Hours chosen from: Honors-level",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "NSC 371",
+                  "title": "Capstone Thesis Seminar",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "3.50 minimum university grade point average",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 12
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "AST 307"
+                ],
+                "title": "Introductory Astronomy",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 301"
+                ],
+                "title": "Mechanics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 101L"
+                ],
+                "title": "Laboratory for Physics 301",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Language, Arts, and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "M 427J"
+                ],
+                "title": "Differential Equations with Linear Algebra",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 316"
+                ],
+                "title": "Electricity and Magnetism",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 116L"
+                ],
+                "title": "Laboratory for Physics 316",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "PHY 315"
+                ],
+                "title": "Wave Motion and Optics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 115L"
+                ],
+                "title": "Laboratory for Physics 315",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division Secondary Science course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Language, Arts, and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "AST 351"
+                    ],
+                    "title": "Astronomical Instrumentation"
+                  },
+                  {
+                    "codes": [
+                      "AST 352K"
+                    ],
+                    "title": "Stellar Astronomy"
+                  },
+                  {
+                    "codes": [
+                      "AST 353"
+                    ],
+                    "title": "Astrophysics"
+                  },
+                  {
+                    "codes": [
+                      "AST 358"
+                    ],
+                    "title": "Galaxies and the Universe"
+                  },
+                  {
+                    "codes": [
+                      "AST 364P"
+                    ],
+                    "title": "Planetary Systems"
+                  },
+                  {
+                    "codes": [
+                      "AST 376"
+                    ],
+                    "title": "Special Topics in Advanced Astronomy"
+                  },
+                  {
+                    "codes": [
+                      "AST 376C"
+                    ],
+                    "title": "Cosmology"
+                  },
+                  {
+                    "codes": [
+                      "AST 376R"
+                    ],
+                    "title": "A Practical Introduction to Research Methods"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division Secondary Science course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Language, Arts, and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "AST 351"
+                    ],
+                    "title": "Astronomical Instrumentation"
+                  },
+                  {
+                    "codes": [
+                      "AST 352K"
+                    ],
+                    "title": "Stellar Astronomy"
+                  },
+                  {
+                    "codes": [
+                      "AST 353"
+                    ],
+                    "title": "Astrophysics"
+                  },
+                  {
+                    "codes": [
+                      "AST 358"
+                    ],
+                    "title": "Galaxies and the Universe"
+                  },
+                  {
+                    "codes": [
+                      "AST 364P"
+                    ],
+                    "title": "Planetary Systems"
+                  },
+                  {
+                    "codes": [
+                      "AST 376"
+                    ],
+                    "title": "Special Topics in Advanced Astronomy"
+                  },
+                  {
+                    "codes": [
+                      "AST 376C"
+                    ],
+                    "title": "Cosmology"
+                  },
+                  {
+                    "codes": [
+                      "AST 376R"
+                    ],
+                    "title": "A Practical Introduction to Research Methods"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division Secondary Science course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Language, Arts, and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "AST 351"
+                    ],
+                    "title": "Astronomical Instrumentation"
+                  },
+                  {
+                    "codes": [
+                      "AST 352K"
+                    ],
+                    "title": "Stellar Astronomy"
+                  },
+                  {
+                    "codes": [
+                      "AST 353"
+                    ],
+                    "title": "Astrophysics"
+                  },
+                  {
+                    "codes": [
+                      "AST 358"
+                    ],
+                    "title": "Galaxies and the Universe"
+                  },
+                  {
+                    "codes": [
+                      "AST 364P"
+                    ],
+                    "title": "Planetary Systems"
+                  },
+                  {
+                    "codes": [
+                      "AST 376"
+                    ],
+                    "title": "Special Topics in Advanced Astronomy"
+                  },
+                  {
+                    "codes": [
+                      "AST 376C"
+                    ],
+                    "title": "Cosmology"
+                  },
+                  {
+                    "codes": [
+                      "AST 376R"
+                    ],
+                    "title": "A Practical Introduction to Research Methods"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Upper-division Secondary Science course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "E 316L"
+                    ],
+                    "title": "British Literature"
+                  },
+                  {
+                    "codes": [
+                      "E 316M"
+                    ],
+                    "title": "American Literature"
+                  },
+                  {
+                    "codes": [
+                      "E 316N"
+                    ],
+                    "title": "World Literature"
+                  },
+                  {
+                    "codes": [
+                      "E 316P"
+                    ],
+                    "title": "Masterworks of Literature"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Students may not use a course counting toward one area of prescribed work to fulfill the requirements of another area of prescribed work unless expressly permitted as follows: Courses counting toward the university core curriculum may also count toward the major requirements, the additional requirement, and electives.",
+    "Per university policy, a minimum of nine hours of the transcript-recognized minor may not be also used to satisfy the major.",
+    "Per university policy, a minimum of one course taken in a transcript-recognized certificate to satisfy the additional requirement may not also count toward the major.",
+    "Students who seek a transcript-recognized minor or transcript-recognized certificate must meet the minimum grade requirements and grade point average requirements of the program.",
+    "Students must earn a University grade point average of at least 2.00 in all courses taken at the University (including credit by examination, correspondence, and extension), a grade of at least C- in each mathematics and science course counted toward the major, and a grade point average of at least 2.00 in the courses fulfilling the major.",
+    "Students must complete a minimum of 60 hours in residence at the University, including at least 18 hours of the major. The 18 hours of the major in residence must include at least nine hours of advanced coursework."
+  ],
+  "reviewCount": 28,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSA",
+      "title": "Bachelor of Science and Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Astronomy",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "Department of Astronomy",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "AST",
+  "deptLong": "Astronomy",
+  "deptSource": "major",
+  "courseCodes": [
+    "AST 307",
+    "AST 351",
+    "AST 352K",
+    "AST 353",
+    "AST 358",
+    "AST 364P",
+    "AST 376",
+    "AST 376C",
+    "AST 376R",
+    "M 408C",
+    "M 408D",
+    "M 427J",
+    "M 427K",
+    "NSC 371",
+    "PHY 101L",
+    "PHY 115L",
+    "PHY 116L",
+    "PHY 301",
+    "PHY 315",
+    "PHY 316"
+  ],
+  "unknownCourseCodes": []
+}

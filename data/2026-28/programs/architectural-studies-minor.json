@@ -1,0 +1,177 @@
+{
+  "slug": "architectural-studies-minor",
+  "name": "Architectural Studies Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/architectural-studies-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ARC 308",
+                  "title": "Architecture and Society",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARC 318K",
+                  "title": "World Architecture: Origins to 1750",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARC 318L",
+                  "title": "World Architecture: The Industrial Revolution to the Present",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Architecture 327C through 327W",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Architecture 342C through 342W",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ARC 350R.1",
+                  "title": "The Modern American City",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ARC 350R.3",
+                      "title": "Urban Design Practice",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "ARC 350R.4",
+                      "title": "Economy/Value/Quality of Life",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARC 369J",
+                  "title": "City Architecture",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CRP 369K",
+                      "title": "Principles of Physical Planning",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Architecture",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "At least half of the total hours required must be completed in residence.",
+    "All coursework must be taken on the letter-grade basis, and completed in conjunction with the students’ major requirements.",
+    "Registration for upper-division hours requires successful completion of 60 hours of coursework.",
+    "Six hours must be upper-division.",
+    "Please see the Course Schedule to determine if instructor permission is required.",
+    "Former architecture majors may use architecture hours completed while in the School of Architecture toward this minor.",
+    "ARC 350R (any topic) and ARC 368R (any topic) completed prior to Fall 2016 also may be counted."
+  ],
+  "reviewCount": 11,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Architectural Studies",
+  "option": null,
+  "honors": false,
+  "college": "School of Architecture",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "ARC",
+  "deptLong": "Architecture",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ARC 308",
+    "ARC 318K",
+    "ARC 318L",
+    "ARC 350R.1",
+    "ARC 350R.3",
+    "ARC 350R.4",
+    "ARC 369J",
+    "CRP 369K"
+  ],
+  "unknownCourseCodes": []
+}

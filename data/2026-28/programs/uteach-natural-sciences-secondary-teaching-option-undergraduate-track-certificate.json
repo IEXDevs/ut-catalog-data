@@ -1,0 +1,305 @@
+{
+  "slug": "uteach-natural-sciences-secondary-teaching-option-undergraduate-track-certificate",
+  "name": "UTeach-Natural Sciences Secondary Teaching, Undergraduate Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/uteach-natural-sciences-secondary-teaching-option-undergraduate-track-certificate/",
+  "totalHours": 24,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "BIO 337.2",
+                      "title": "Research Methods: UTeach (Topic 2: Research Methods: UTeach)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BIO X37.2"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 368.1",
+                      "title": "Research Methods: UTeach (Topic 1: Research Methods: UTeach)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 341.7",
+                      "title": "Research Methods: UTeach (Topic 7: Research Methods: UTeach)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "HIS 329U",
+                  "title": "Perspectives on Science and Mathematics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "PHL 329U",
+                      "title": "Perspectives on Science and Mathematics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Professional Development Coursework",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 18,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "EDC 651S.3",
+                      "title": "Secondary School Teaching Practicum: Math (Topic 3: Secondary School Teaching Practicum: Math or Topic 4: Secondary School Teaching Practicum: Science)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 9
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EDC 365C",
+                      "title": "Knowing and Learning in Math and Science",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "UTS 350",
+                          "title": "Knowing and Learning in Math and Science",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EDC 365D",
+                      "title": "Classroom Interactions",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "UTS 355",
+                          "title": "Classroom Interactions",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EDC 365E",
+                      "title": "Project-Based Instruction",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "UTS 360",
+                          "title": "Project-Based Instruction",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "UTS 101",
+                      "title": "Secondary Teacher Education Preparation: Step 1",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "UTS 110",
+                      "title": "Secondary Teacher Education Preparation: STEP 2",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "UTS 170",
+                      "title": "Student Teaching Seminar",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 24
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "In addition, students must meet the following requirements to graduate and be recommended for certification:",
+    "University grade point average of at least 2.50, with grades of at least C-.",
+    "Successful completion of secondary teacher certification and identified discipline specific content courses with a grade of at least C -. Lists of the required content courses and additional certification requirements are available in the UTeach-Natural Sciences office and online.",
+    "Science teacher certification: All courses must be majors level.",
+    "Biology: At least 24 hours in biology (some biochemistry and neuroscience courses may count), and six hours in each from chemistry, geology, and physics.",
+    "Chemistry: At least 24 hours in chemistry, and six hours in each from biology, geology, and physics.",
+    "Geology: At least 24 hours in geology, and six hours in each from biology, chemistry, and physics.",
+    "Physics: At least 24 hours in physics, and six hours in each from biology, chemistry, and geology.",
+    "Mathematics teacher certification: All courses, except M 315C , must count toward a math degree.",
+    "Mathematics: At least 24 hours in math, including M 315C , M 333L , and M 375D .",
+    "Life Sciences teacher certification: All courses must be majors level.",
+    "Life sciences: At least 24 hours in biology, including INB 370 ; CH 301 .",
+    "Physics and Mathematics and Physical Science (Physics and Chemistry) teacher certification: All courses must be majors level and/or count towards a physics, chemistry and/or mathematics degree.",
+    "Physics and Mathematics: At least 24 hours in physics, and M 315C , M 333L and M 375D .",
+    "Physical Science (Physics and Chemistry): At least 24 hours in physics, and CH 301 , CH 302 , CH 204 , CH 353 and CH 455 .",
+    "Computer Science and Computer Science and Math teacher certification: All courses must count toward a computer science and/or math degree.",
+    "Computer Science: At least 24 hours of computer science.",
+    "Computer Science and Mathematics: At least 24 hours of computer science and M 315C , M 333L , and M 375D .",
+    "Mathematics, Physical Science, and Engineering certification: All courses must be majors level.",
+    "For Engineering majors: M 315C , M 333L , and M 375D , PHY 303K and PHY 105M , PHY 303L and PHY 105N , and CH 301 .",
+    "For Mathematics majors: PHY 301 and PHY 101L , PHY 316 and PHY 116L , PHY 315 and PHY 115L , CH 301 , CH 302 , and CH 204 , E S 301 , M E 377K .",
+    "For Chemistry majors: M 315C , M 427J or M 427K , M 333L , and M 375D , PHY 301 and PHY 101L , PHY 316 and PHY 116L PHY 315 and PHY 115L , E S 301 , and M E 377K .",
+    "Successful passing of final teaching portfolio review, conducted by the UTeach Program in Natural Sciences",
+    "Students who successfully complete this certificate may be eligible for recommendation for state teaching certification if they have met all professional development and discipline specific content courses. Students seeking middle grades certification must also complete the following courses with grades of at least C- :",
+    "EDP 350G Adolescent Development or PSY 301 Introduction to Psychology and PSY 304 Introduction to Child Psychology",
+    "EDC 339E Secondary School Literacy across the Disciplines",
+    "The courses required for all teacher certifications include a minimum of 30 field-based experience (FBE) hours prior to the clinical teaching experience. All students in the field experience courses ( UTS 101 , UTS 110 , UTS 211 , EDC 365C , EDC 365D , EDC 365E , EDC 665 and EDC 651S ) are observed by and received feedback from highly-qualified Professors of Practice and select in-service educators throughout each semester. Students must pass the field experience in order to pass these courses. During clinical teaching ( UTS 170 , EDC 651S ), supervision and feedback are provided by Professors of Practice, field supervisors, and the cooperating teacher.",
+    "Information about additional certification requirements is available from the UTeach-Natural Sciences academic advisor.",
+    "State of Texas teacher certification requirements are governed by the Texas Education Agency and are subject to change. Students must adhere to current teacher certification requirements, even if they differ from those listed in the University catalogs."
+  ],
+  "reviewCount": 31,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "UTeach-Natural Sciences Secondary Teaching",
+  "option": "Undergraduate",
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "UTS",
+  "deptLong": "UTeach-Natural Sciences",
+  "deptSource": "courses",
+  "courseCodes": [
+    "BIO 337.2",
+    "CH 368.1",
+    "EDC 365C",
+    "EDC 365D",
+    "EDC 365E",
+    "EDC 651S.3",
+    "HIS 329U",
+    "PHL 329U",
+    "PHY 341.7",
+    "UTS 101",
+    "UTS 110",
+    "UTS 170",
+    "UTS 350",
+    "UTS 355",
+    "UTS 360"
+  ],
+  "unknownCourseCodes": []
+}

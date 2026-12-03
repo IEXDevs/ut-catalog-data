@@ -1,0 +1,353 @@
+{
+  "slug": "eer",
+  "prefix": "EER",
+  "name": "Energy and Earth Resources",
+  "file": "eer.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/eer/",
+  "courseCount": 8,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "EER 194",
+      "codes": [
+        "EER 194",
+        "EER 294",
+        "EER 394"
+      ],
+      "prefix": "EER",
+      "number": "194",
+      "title": "Topics in Directed Readings in Energy and Earth Resources",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EER 194": 1,
+        "EER 294": 2,
+        "EER 394": 3
+      },
+      "level": "doctoral",
+      "description": "Energy, water, and environmental issues related to the exploration, production, and consumption of energy in society. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "Restricted to students in the energy and earth resources program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Energy and Earth Resources",
+      "departmentSlug": "eer",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eer/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EER 396",
+      "codes": [
+        "EER 396"
+      ],
+      "prefix": "EER",
+      "number": "396",
+      "title": "Topics in Energy and Earth Resources: Seminar",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EER 396": 3
+      },
+      "level": "Master's",
+      "description": "Graduate seminar covering a wide range of issues in energy and earth resources. Three lecture hours a week for one semester, with additional hours for some topics.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Energy and Earth Resource Economics",
+          "description": "Theoretical and applied topics in natural resource economics, including project analysis, production theory, industrial organization, markets and regulation, and environmental economics. Same as: PGE 383.60 Additional prerequisite: Graduate standing in computational and applied mathematics, engineering, or geological sciences. Students seeking to enroll in this course must present technical prerequisites satisfactory to the instructor."
+        },
+        {
+          "number": 2,
+          "title": "Business, Finance, and Management",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Policy and Law",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Resource Economics and Econometrics",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "Geology of Earth Resources",
+          "description": "Study of geologic, economic, societal, and environmental issues related to the production and consumption of energy, metal, industrial mineral, and water resources. Emphasizes the descriptive geology and origin of earth resources within the context of their overall geologic settings. Only one of the following may be counted: Energy and Earth Resources 396 (Topic: Geology of Earth Resources), 396 (Topic 5), Geological Sciences 386R, 391 (Topic: Geology of Earth Resources). May not be counted toward a graduate degree in geological sciences or petroleum engineering. Three lecture hours and one laboratory hour a week for one semester. Same as: GEO 386R Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 6,
+          "title": "",
+          "description": null
+        },
+        {
+          "number": 7,
+          "title": "",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate Standing.",
+      "restrictions": "Restricted to students in the Energy and Earth Resources program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Energy and Earth Resources",
+      "departmentSlug": "eer",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eer/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EER 396.1",
+      "codes": [
+        "EER 396.1"
+      ],
+      "prefix": "EER",
+      "number": "396.1",
+      "title": "Energy and Earth Resource Economics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EER 396.1": 3
+      },
+      "level": "Master's",
+      "description": "Theoretical and applied topics in natural resource economics, including project analysis, production theory, industrial organization, markets and regulation, and environmental economics.",
+      "topics": [],
+      "prerequisites": "Graduate standing in computational and applied mathematics, engineering, or geological sciences. Students seeking to enroll in this course must present technical prerequisites satisfactory to the instructor.",
+      "restrictions": null,
+      "crossListings": [
+        "PGE 383.60"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy and Earth Resources",
+      "departmentSlug": "eer",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eer/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EER 396.2",
+      "codes": [
+        "EER 396.2"
+      ],
+      "prefix": "EER",
+      "number": "396.2",
+      "title": "Business, Finance, and Management",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EER 396.2": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy and Earth Resources",
+      "departmentSlug": "eer",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eer/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EER 396.3",
+      "codes": [
+        "EER 396.3"
+      ],
+      "prefix": "EER",
+      "number": "396.3",
+      "title": "Policy and Law",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EER 396.3": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy and Earth Resources",
+      "departmentSlug": "eer",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eer/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EER 396.4",
+      "codes": [
+        "EER 396.4"
+      ],
+      "prefix": "EER",
+      "number": "396.4",
+      "title": "Resource Economics and Econometrics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EER 396.4": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy and Earth Resources",
+      "departmentSlug": "eer",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eer/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EER 396.5",
+      "codes": [
+        "EER 396.5"
+      ],
+      "prefix": "EER",
+      "number": "396.5",
+      "title": "Geology of Earth Resources",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EER 396.5": 3
+      },
+      "level": "Master's",
+      "description": "Study of geologic, economic, societal, and environmental issues related to the production and consumption of energy, metal, industrial mineral, and water resources. Emphasizes the descriptive geology and origin of earth resources within the context of their overall geologic settings. Only one of the following may be counted: Energy and Earth Resources 396 (Topic: Geology of Earth Resources), 396 (Topic 5), Geological Sciences 386R, 391 (Topic: Geology of Earth Resources). May not be counted toward a graduate degree in geological sciences or petroleum engineering. Three lecture hours and one laboratory hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [
+        "GEO 386R"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy and Earth Resources",
+      "departmentSlug": "eer",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eer/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EER 698",
+      "codes": [
+        "EER 698"
+      ],
+      "prefix": "EER",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EER 698": 6
+      },
+      "level": "Master's",
+      "description": "The equivalent of three lecture hours a week for two semesters.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in energy and earth resources, at least nine semester hours of coursework in the energy and earth resources program, and consent of the graduate adviser; for 698B, Energy and Earth Resources 698A.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy and Earth Resources",
+      "departmentSlug": "eer",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eer/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "accounting-minor-business-majors",
+  "name": "Accounting for Business Majors Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/accounting-minor-business-majors/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "B A 324",
+                  "title": "Business Communication: Oral and Written",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "B A 324H",
+                      "title": "Business Communication: Oral and Written: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ACC 312",
+                  "title": "Fundamentals of Managerial Accounting",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ACC 312H",
+                      "title": "Fundamentals of Managerial Accounting: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ACC 326",
+                  "title": "Financial Accounting--Intermediate",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: upper-division accounting",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Business",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Accounting for Business Majors",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "ACC",
+  "deptLong": "Accounting",
+  "deptSource": "major",
+  "courseCodes": [
+    "ACC 312",
+    "ACC 312H",
+    "ACC 326",
+    "B A 324",
+    "B A 324H"
+  ],
+  "unknownCourseCodes": []
+}

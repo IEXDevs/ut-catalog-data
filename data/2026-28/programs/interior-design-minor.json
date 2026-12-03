@@ -1,0 +1,180 @@
+{
+  "slug": "interior-design-minor",
+  "name": "Interior Design Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/interior-design-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ARI 318K",
+                      "title": "Interiors and Society",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ARI 318M",
+                      "title": "Interior Design History",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ARC 308",
+                      "title": "Architecture and Society",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ARC 318K",
+                      "title": "World Architecture: Origins to 1750",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ARC 318L",
+                      "title": "World Architecture: The Industrial Revolution to the Present",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ARI 338",
+                      "title": "Designing for Human Behavior",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ARI 368R",
+                      "title": "Interior Design History II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Architectural Interior Design 342C through 342W courses",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Architecture 342C through 342W courses",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Architecture",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "In addition to the above courses, former interior design majors may use other interior design and architecture courses completed while in the School of Architecture toward their coursework for the Interior Design Minor. Unnumbered interior design or architecture topics courses ( ARI 350R or ARC 350R ) completed prior to Fall 2016 also may count.",
+    "At least half of the coursework must be completed in residence.",
+    "All coursework must be taken on the letter-grade basis, and completed in conjunction with the students’ major requirements.",
+    "Registration for upper-division courses will require successful completion of 60 semester hours of coursework. Six hours must be upper-division."
+  ],
+  "reviewCount": 8,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Interior Design",
+  "option": null,
+  "honors": false,
+  "college": "School of Architecture",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "ARI",
+  "deptLong": "Architectural Interior Design",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ARC 308",
+    "ARC 318K",
+    "ARC 318L",
+    "ARI 318K",
+    "ARI 318M",
+    "ARI 338",
+    "ARI 368R"
+  ],
+  "unknownCourseCodes": []
+}

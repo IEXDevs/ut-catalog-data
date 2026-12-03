@@ -1,0 +1,431 @@
+{
+  "slug": "bhd",
+  "prefix": "BHD",
+  "name": "Behavioral and Humanities Data Science",
+  "file": "bhd.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+  "courseCount": 10,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "BHD 301",
+      "codes": [
+        "BHD 301"
+      ],
+      "prefix": "BHD",
+      "number": "301",
+      "title": "Introduction to Humanities Data Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "BHD 301": 3
+      },
+      "level": "lower",
+      "description": "Introduction to core concepts, methods, and tools in data science from a liberal arts perspective with an emphasis on both technical skill-building and critical reflection. Discuss data ethics, machine learning, archival processing, and the cultural contexts of computational research. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Behavioral and Humanities Data Science",
+      "departmentSlug": "bhd",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "behavioral-social-data-science-humanities-bsbsds",
+        "behavioral-social-data-science-psychology-bsbsds"
+      ]
+    },
+    {
+      "code": "BHD 315",
+      "codes": [
+        "BHD 315"
+      ],
+      "prefix": "BHD",
+      "number": "315",
+      "title": "Programming for Humanities Data Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "BHD 315": 3
+      },
+      "level": "lower",
+      "description": "Introduction to computer programming for the humanities and to digital humanities as a research area. Examine basic programming concepts, data types, functions, and Application Programming Interfaces (API). Learn the first steps in building data pipelines and explore introductory natural language processing (NLP) techniques through humanities-centered applications. Only one of the following may be counted: Behavioral and Humanities Data Science 315, Liberal Arts 301L (Topic: Intro Dig Methods Humanities), Rhetoric and Writing 314. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Behavioral and Humanities Data Science",
+      "departmentSlug": "bhd",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BHD 319",
+      "codes": [
+        "BHD 319"
+      ],
+      "prefix": "BHD",
+      "number": "319",
+      "title": "Gateway to Humanities Data Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "BHD 319": 3
+      },
+      "level": "lower",
+      "description": "Introduction to digital humanities research. Examine how data, algorithms, Machine Learning/Artificial Intelligence, and interpretation shape cultural inquiry in the humanities through hands-on experimentation and critical tinkering using computer programming. Utilize exercises in artifact, text, image, and metadata analysis. Behavioral and Humanities Data Science 319 and English 310D may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Behavioral and Humanities Data Science",
+      "departmentSlug": "bhd",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "behavioral-social-data-science-humanities-bsbsds"
+      ]
+    },
+    {
+      "code": "BHD 119S",
+      "codes": [
+        "BHD 119S",
+        "BHD 219S",
+        "BHD 319S",
+        "BHD 419S",
+        "BHD 519S",
+        "BHD 619S",
+        "BHD 719S",
+        "BHD 819S",
+        "BHD 919S"
+      ],
+      "prefix": "BHD",
+      "number": "119S",
+      "title": "Topics in Behavioral and Humanities Data Science",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "BHD 119S": 1,
+        "BHD 219S": 2,
+        "BHD 319S": 3,
+        "BHD 419S": 4,
+        "BHD 519S": 5,
+        "BHD 619S": 6,
+        "BHD 719S": 7,
+        "BHD 819S": 8,
+        "BHD 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the College of Liberal Arts. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Behavioral and Humanities Data Science",
+      "departmentSlug": "bhd",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BHD 321",
+      "codes": [
+        "BHD 321"
+      ],
+      "prefix": "BHD",
+      "number": "321",
+      "title": "Research Methods for Humanities Data Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "BHD 321": 3
+      },
+      "level": "upper",
+      "description": "Explore approaches to research design in humanities data science with an emphasis on mixed methods, critical and theoretical connections between data science and humanities research programs, ethical frameworks, and the formulation of research questions within specific cultural, disciplinary, and cross-sectoral professional contexts. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Behavioral and Humanities Data Science 319.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Behavioral and Humanities Data Science",
+      "departmentSlug": "bhd",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BHD 129S",
+      "codes": [
+        "BHD 129S",
+        "BHD 229S",
+        "BHD 329S",
+        "BHD 429S",
+        "BHD 529S",
+        "BHD 629S",
+        "BHD 729S",
+        "BHD 829S",
+        "BHD 929S"
+      ],
+      "prefix": "BHD",
+      "number": "129S",
+      "title": "Topics in Behavioral and Humanities Data Science",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "BHD 129S": 1,
+        "BHD 229S": 2,
+        "BHD 329S": 3,
+        "BHD 429S": 4,
+        "BHD 529S": 5,
+        "BHD 629S": 6,
+        "BHD 729S": 7,
+        "BHD 829S": 8,
+        "BHD 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the College of Liberal Arts. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Behavioral and Humanities Data Science",
+      "departmentSlug": "bhd",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BHD 340",
+      "codes": [
+        "BHD 340"
+      ],
+      "prefix": "BHD",
+      "number": "340",
+      "title": "Advanced Programming for Humanities Data Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "BHD 340": 3
+      },
+      "level": "upper",
+      "description": "Focus on building and refining custom data pipelines and applications in a self-guided research project. Discuss research and data flow planning, critical evaluation, Natural Language Processing (NLP) and computational cultural artifact analysis, including archive processing. Explore modular programming, adapting tools for humanities-specific use cases, and interface design. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Behavioral and Humanities Data Science 315.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Behavioral and Humanities Data Science",
+      "departmentSlug": "bhd",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BHD 145",
+      "codes": [
+        "BHD 145",
+        "BHD 345",
+        "BHD 445"
+      ],
+      "prefix": "BHD",
+      "number": "145",
+      "title": "Topics in Behavioral and Humanities Data Science",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": [
+          1,
+          3,
+          4
+        ],
+        "text": "1,3,4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "BHD 145": 1,
+        "BHD 345": 3,
+        "BHD 445": 4
+      },
+      "level": "upper",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Behavioral and Humanities Data Science",
+      "departmentSlug": "bhd",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BHD 350",
+      "codes": [
+        "BHD 350"
+      ],
+      "prefix": "BHD",
+      "number": "350",
+      "title": "Project Management for Humanities Data Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "BHD 350": 3
+      },
+      "level": "upper",
+      "description": "Introduction to strategies for managing digital humanities projects from research design and planning to deployment. Discuss team collaboration, corpus and artifact curation, Institutional Review Board (IRB) protocols and legal questions, documentation practices, and navigating the institutional, ethical, and technical dimensions of humanities data science research. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Behavioral and Humanities Data Science",
+      "departmentSlug": "bhd",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "behavioral-social-data-science-humanities-bsbsds",
+        "behavioral-social-data-science-psychology-bsbsds"
+      ]
+    },
+    {
+      "code": "BHD 360",
+      "codes": [
+        "BHD 360"
+      ],
+      "prefix": "BHD",
+      "number": "360",
+      "title": "Conference Course",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "BHD 360": 3
+      },
+      "level": "upper",
+      "description": "The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": true,
+      "repeatableNote": "Yes (02 times)",
+      "format": "full",
+      "department": "Behavioral and Humanities Data Science",
+      "departmentSlug": "bhd",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/bhd/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

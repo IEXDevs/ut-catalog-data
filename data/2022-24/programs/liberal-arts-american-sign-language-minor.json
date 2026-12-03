@@ -1,0 +1,146 @@
+{
+  "slug": "liberal-arts-american-sign-language-minor",
+  "name": "American Sign Language Minor",
+  "kind": "minor",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "American Sign Language Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ASL 601D",
+                  "title": "American Sign Language I: Beginning and American Sign Language II: Beginning",
+                  "hours": 12,
+                  "alternatives": [],
+                  "with": [
+                    "ASL 610D"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  },
+                  "withCourses": [
+                    {
+                      "code": "ASL 610D",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 6,
+                        "max": 6
+                      },
+                      "title": "American Sign Language II: Beginning"
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "ASL 311D",
+                  "title": "American Sign Language III: Intermediate",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Six hours upper-division American Sign Language",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Please Note:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Candidates must apply for the ASL minor, and certification of completion of the requirements for the minor will be made by the ASL program director.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "American Sign Language Minor",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": null,
+                  "text": "Student must have completed American Sign Language 610D and demonstrate Intermediate-Low to Intermediate-Mid proficiency following ACTFL speaking guidelines before applying to the minor.",
+                  "codes": [
+                    "ASL 610D"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 5,
+  "suggestedArrangement": null,
+  "archiveEdition": "2023-24",
+  "credential": "minor",
+  "degrees": [],
+  "major": "American Sign Language",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "ASL",
+  "deptLong": "American Sign Language",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "ASL 311D",
+    "ASL 601D",
+    "ASL 610D"
+  ],
+  "unknownCourseCodes": []
+}

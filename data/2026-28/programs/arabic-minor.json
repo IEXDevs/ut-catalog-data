@@ -1,0 +1,91 @@
+{
+  "slug": "arabic-minor",
+  "name": "Arabic Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/arabic-minor/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ARA 601C",
+                  "title": "Intensive Arabic I",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARA 611C",
+                  "title": "Intensive Arabic II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division Arabic",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Arabic",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "ARA",
+  "deptLong": "Arabic",
+  "deptSource": "major",
+  "courseCodes": [
+    "ARA 601C",
+    "ARA 611C"
+  ],
+  "unknownCourseCodes": []
+}

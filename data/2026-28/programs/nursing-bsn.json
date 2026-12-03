@@ -1,0 +1,1156 @@
+{
+  "slug": "nursing-bsn",
+  "name": "Nursing (BSN)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/nursing-bsn/",
+  "totalHours": 126,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 102,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "CH 301",
+                  "title": "Principles of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 302F",
+                  "title": "Foundations of Data Analysis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311C",
+                  "title": "Introductory Biology I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11C"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "NTR 306",
+                  "title": "Fundamentals of Nutrition",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PSY 301",
+                  "title": "Introduction to Psychology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 309",
+                  "title": "Global Health",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 326M",
+                  "title": "Introductory Medical Microbiology and Immunology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 446L",
+                  "title": "Human Microscopic and Gross Anatomy",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HDF 313",
+                  "title": "Child Development",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "&",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "HDF 113L",
+                  "title": "Child Development Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 310",
+                  "title": "Communication in Health Care Settings",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 320",
+                  "title": "Introduction into Patient-Centered Nursing Care",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 224",
+                  "title": "Health Assessment Skills",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 127P",
+                  "title": "Clinical Nursing Skills I (Practicum)",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 321",
+                  "title": "Ethics of Health Care",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "N 321H",
+                      "title": "Ethics of Health Care: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 365S",
+                  "title": "Human Systems Physiology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 165U",
+                  "title": "Human Systems Physiology Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 356",
+                  "title": "Mental Health Nursing across the Life Span",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 256P",
+                  "title": "Problems in Mental Health Nursing (Practicum)",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 325",
+                  "title": "Adult Health Nursing I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 325P",
+                  "title": "Adult Health Nursing I (Practicum)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 264",
+                  "title": "Nursing Research",
+                  "hours": 2,
+                  "alternatives": [
+                    {
+                      "code": "N 264H",
+                      "title": "Nursing Research: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 244",
+                  "title": "Perinatal Nursing Care",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 344P",
+                  "title": "Perinatal Nursing Care Practicum",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 255C",
+                  "title": "Adult Health Nursing IIA",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 157P",
+                  "title": "Clinical Nursing Skills II Practicum",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 223",
+                  "title": "Genetics in Health Care",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 250",
+                  "title": "Interprofessional Collaborative Practice",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHM 338",
+                  "title": "Introduction to Pharmacology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 266",
+                  "title": "Nursing Care of Children and Their Families",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 366P",
+                  "title": "Nursing Care of Children and Their Families Practicum",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 255D",
+                  "title": "Adult Health Nursing IIB",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 355P",
+                  "title": "Adult Health Nursing II (Practicum)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 354",
+                  "title": "Spanish for Health Care Professionals",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 273",
+                  "title": "Quality and Safety for Nursing Practice",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 275",
+                  "title": "Public Health Nursing",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 375P",
+                  "title": "Public Health Nursing Practicum",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 274",
+                  "title": "Complex Nursing Care",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 377",
+                  "title": "Leadership and Management of Nursing Care",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "N 377H",
+                      "title": "Leadership and Management of Nursing Care: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 277P",
+                  "title": "Clinical Care Management Practicum",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "N 279P",
+                  "title": "Capstone Preceptorship",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 0,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 24,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 24,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Spanish is recommended for fulfillment via college-level coursework.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Nursing 354 may not be counted toward the foreign language requirement.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Fulfillment via transfer credit, credit by examination, or extension or correspondence must be completed prior to the first semester of the student's senior year.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Nursing",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 126
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "SDS 302F"
+                ],
+                "title": "Foundations of Data Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "UGS 302"
+                ],
+                "title": "First-Year Signature Course",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "BIO 311C"
+                ],
+                "title": "Introductory Biology I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "NTR 306"
+                ],
+                "title": "Fundamentals of Nutrition",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PSY 301"
+                ],
+                "title": "Introduction to Psychology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 309"
+                ],
+                "title": "Global Health",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 6,
+            "items": [
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "MBS 326M"
+                ],
+                "title": "Introductory Medical Microbiology and Immunology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 446L"
+                ],
+                "title": "Human Microscopic and Gross Anatomy",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HDF 313"
+                ],
+                "title": "Child Development",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "HDF 113L"
+                ],
+                "title": "Child Development Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "N 310"
+                ],
+                "title": "Communication in Health Care Settings",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "N 320"
+                ],
+                "title": "Introduction into Patient-Centered Nursing Care",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 224"
+                ],
+                "title": "Health Assessment Skills",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 127P"
+                ],
+                "title": "Clinical Nursing Skills I (Practicum)",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 321"
+                ],
+                "title": "Ethics of Health Care",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 365S"
+                ],
+                "title": "Human Systems Physiology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 165U"
+                ],
+                "title": "Human Systems Physiology Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "N 356"
+                ],
+                "title": "Mental Health Nursing across the Life Span",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 256P"
+                ],
+                "title": "Problems in Mental Health Nursing (Practicum) ( Practicum )",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 325"
+                ],
+                "title": "Adult Health Nursing I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 325P"
+                ],
+                "title": "Adult Health Nursing I (Practicum) ( Practicum )",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 264"
+                ],
+                "title": "Nursing Research",
+                "hours": 2,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "N 244"
+                ],
+                "title": "Perinatal Nursing Care",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 344P"
+                ],
+                "title": "Perinatal Nursing Care Practicum",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 255C"
+                ],
+                "title": "Adult Health Nursing IIA",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 157P"
+                ],
+                "title": "Clinical Nursing Skills II Practicum",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 223"
+                ],
+                "title": "Genetics in Health Care",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 250"
+                ],
+                "title": "Interprofessional Collaborative Practice",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHM 338"
+                ],
+                "title": "Introduction to Pharmacology",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "N 266"
+                ],
+                "title": "Nursing Care of Children and Their Families",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 366P"
+                ],
+                "title": "Nursing Care of Children and Their Families Practicum",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 255D"
+                ],
+                "title": "Adult Health Nursing IIB",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 355P"
+                ],
+                "title": "Adult Health Nursing II (Practicum)",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 354"
+                ],
+                "title": "Spanish for Health Care Professionals",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 273"
+                ],
+                "title": "Quality and Safety for Nursing Practice",
+                "hours": 2,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "N 275"
+                ],
+                "title": "Public Health Nursing",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 375P"
+                ],
+                "title": "Public Health Nursing Practicum",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 274"
+                ],
+                "title": "Complex Nursing Care",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 377"
+                ],
+                "title": "Leadership and Management of Nursing Care",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 277P"
+                ],
+                "title": "Clinical Care Management Practicum",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "N 279P"
+                ],
+                "title": "Capstone Preceptorship",
+                "hours": 2,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 126
+  },
+  "policies": [
+    "In order to meet prerequisites, students must take most of the nursing courses in a specific sequence.",
+    "Students in the School of Nursing must also fulfill the following requirements:",
+    "All University students must have a grade point average of at least 2.00 to graduate. In the School of Nursing, students must also have a grade point average of at least 2.00 in the coursework used to fulfill the upper-division requirement.",
+    "A candidate must complete the prescribed curriculum and must meet all other requirements of the School of Nursing.",
+    "A student must supply the School of Nursing with transcripts of courses taken outside the school as the courses are completed."
+  ],
+  "reviewCount": 14,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSN",
+      "title": "Bachelor of Science in Nursing",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Nursing",
+  "option": null,
+  "honors": false,
+  "college": "School of Nursing",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "N",
+  "deptLong": "Nursing",
+  "deptSource": "major",
+  "courseCodes": [
+    "BIO 311C",
+    "CH 301",
+    "HDF 113L",
+    "HDF 313",
+    "INB 165U",
+    "INB 365S",
+    "INB 446L",
+    "MBS 326M",
+    "N 127P",
+    "N 157P",
+    "N 223",
+    "N 224",
+    "N 244",
+    "N 250",
+    "N 255C",
+    "N 255D",
+    "N 256P",
+    "N 264",
+    "N 264H",
+    "N 266",
+    "N 273",
+    "N 274",
+    "N 275",
+    "N 277P",
+    "N 279P",
+    "N 309",
+    "N 310",
+    "N 320",
+    "N 321",
+    "N 321H",
+    "N 325",
+    "N 325P",
+    "N 344P",
+    "N 354",
+    "N 355P",
+    "N 356",
+    "N 366P",
+    "N 375P",
+    "N 377",
+    "N 377H",
+    "NTR 306",
+    "PHM 338",
+    "PSY 301",
+    "SDS 302F"
+  ],
+  "unknownCourseCodes": []
+}

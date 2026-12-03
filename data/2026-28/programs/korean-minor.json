@@ -1,0 +1,191 @@
+{
+  "slug": "korean-minor",
+  "name": "Korean Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/korean-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "First-Year Korean Requirement",
+          "subtotal": null,
+          "hours": 6,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "KOR 606",
+                  "title": "First-Year Korean I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "&",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "KOR 607",
+                  "title": "First-Year Korean II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "OR",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "KOR 604",
+                  "title": "Accelerated First-Year Korean",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Second-Year Korean Requirement",
+          "subtotal": null,
+          "hours": 6,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "KOR 312K",
+                  "title": "Second-Year Korean I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "&",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "KOR 312L",
+                  "title": "Second-Year Korean II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "OR",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "KOR 612",
+                  "title": "Accelerated Second-Year Korean",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Coursework",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division Korean",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 7,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Korean",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "KOR",
+  "deptLong": "Korean",
+  "deptSource": "major",
+  "courseCodes": [
+    "KOR 312K",
+    "KOR 312L",
+    "KOR 604",
+    "KOR 606",
+    "KOR 607",
+    "KOR 612"
+  ],
+  "unknownCourseCodes": []
+}

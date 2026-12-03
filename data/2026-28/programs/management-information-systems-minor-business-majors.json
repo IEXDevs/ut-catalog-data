@@ -1,0 +1,150 @@
+{
+  "slug": "management-information-systems-minor-business-majors",
+  "name": "Management Information Systems for Business Majors Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/management-information-systems-minor-business-majors/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "B A 324",
+                  "title": "Business Communication: Oral and Written",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "B A 324H",
+                      "title": "Business Communication: Oral and Written: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MIS 301",
+                  "title": "Introduction to Information Technology Management",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "MIS 301H",
+                      "title": "Introduction to Information Technology Management: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from a single sequence below:",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Sequence 1",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Upper-division management information systems",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Sequence 2",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MIS 304",
+                      "title": "Introduction to Problem Solving and Programming",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "And six hours of upper-division management information systems",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Business",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 6,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Management Information Systems for Business Majors",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "MIS",
+  "deptLong": "Management Information Systems",
+  "deptSource": "major",
+  "courseCodes": [
+    "B A 324",
+    "B A 324H",
+    "MIS 301",
+    "MIS 301H",
+    "MIS 304"
+  ],
+  "unknownCourseCodes": []
+}

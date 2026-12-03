@@ -1,0 +1,1389 @@
+{
+  "slug": "business-administration-honors-bba-computer-science-bscompsci",
+  "name": "Computer Science, Honors/Business Administration, Honors (BSCompSci/BBA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/business-administration-honors-bba-computer-science-bscompsci/",
+  "totalHours": 124,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Bachelor of Science in Computer Science",
+          "subtotal": 52,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408C",
+                          "title": "Differential and Integral Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408D",
+                          "title": "Sequences, Series, and Multivariable Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408N",
+                          "title": "Differential Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408S",
+                          "title": "Integral Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408M",
+                          "title": "Multivariable Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 3",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 340L",
+                          "title": "Matrices and Matrix Calculations",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 341",
+                              "title": "Linear Algebra and Matrix Theory",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 321",
+                  "title": "Introduction to Probability and Statistics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "BIO 311C",
+                          "title": "Introductory Biology I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X11C"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BIO 311D",
+                          "title": "Introductory Biology II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X11D"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "BIO 315H",
+                          "title": "Advanced Introduction to Genetics: Honors",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X15H"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BIO 325H",
+                          "title": "Genetics: Honors",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X25H"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 3",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 301",
+                          "title": "Principles of Chemistry I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 301C",
+                          "title": "Foundations of Chemistry I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 4",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 302",
+                          "title": "Principles of Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 302C",
+                          "title": "Foundations of Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 5",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 303K",
+                          "title": "Engineering Physics I",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "PHY 317K",
+                              "title": "General Physics I",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 105M",
+                          "title": "Laboratory For Physics 302K, 303K, and 317K",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 301",
+                          "title": "Mechanics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 101L",
+                          "title": "Laboratory for Physics 301",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 6",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 303L",
+                          "title": "Engineering Physics II",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "PHY 317L",
+                              "title": "General Physics II",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 105N",
+                          "title": "Laboratory For Physics 302L, 303L, and 317L",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 316",
+                          "title": "Electricity and Magnetism",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 116L",
+                          "title": "Laboratory for Physics 316",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304K",
+                  "title": "Introduction to Microeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304L",
+                  "title": "Introduction to Macroeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 311H",
+                  "title": "Discrete Mathematics for Computer Science: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 331H",
+                  "title": "Algorithms and Complexity: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 314H",
+                  "title": "Data Structures: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 429H",
+                  "title": "Computer Organization and Architecture: Honors",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 439H",
+                  "title": "Principles of Computer Systems: Honors",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from upper-division courses in computer science (six of which must carry the honors designation)",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bachelor of Business Administration",
+          "subtotal": 48,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Coursework in anthropology, psychology, educational psychology, or sociology with a primary focus other than statistics or data processing (courses dealing primarily with statistics or data processing may not be used to fulfill this requirement. S S 302C, S S 302D, S S 302E, and S S 302F (for Plan II dual majors only) are also accepted)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ACC 311H",
+                  "title": "Fundamentals of Financial Accounting: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ACC 312H",
+                  "title": "Fundamentals of Managerial Accounting: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BAH 110G",
+                  "title": "Topics in Professional Growth I",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BAH 111G",
+                  "title": "Topics in Professional Growth II",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 120G",
+                  "title": "Topics in Professional Growth III",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 130G",
+                  "title": "Topics in Professional Growth IV",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 140G",
+                  "title": "Topics in Professional Growth V",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BAH 151H",
+                  "title": "Lyceum",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from professional, business-related experiential learning course:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ACC 366P",
+                      "title": "Accounting Practicum",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "B A 353",
+                      "title": "Internship in Business Administration",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 6
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "B A 653",
+                      "title": "Internship in Business Administration",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 6
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FIN 366P",
+                      "title": "Finance Practicum",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 347P",
+                      "title": "Entrepreneurship Practicum",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 366P",
+                      "title": "Management Practicum: Social Entrepreneurship I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 367P",
+                      "title": "Social Entrepreneurship II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 369P",
+                      "title": "Social Innovation Practicum",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MIS 366P",
+                      "title": "Management Information Systems Practicum",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MKT 366P",
+                      "title": "Marketing Practicum",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "O M 366P",
+                      "title": "Operations Management Practicum",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "B A 353",
+                      "title": "Internship in Business Administration",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 6
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 324",
+                  "title": "Business Communication: Oral and Written",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "COM 324H",
+                      "title": "Introduction to Business Communication: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "D S 235H",
+                  "title": "Introduction to Decision Science: Honors",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FIN 357H",
+                  "title": "Business Finance: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "LEB 323H",
+                  "title": "Business Law and Ethics: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 336H",
+                  "title": "Organizational Behavior: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 327H",
+                  "title": "Innovation and Entrepreneurship: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 374H",
+                  "title": "General Management and Strategy: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MIS 301H",
+                  "title": "Introduction to Information Technology Management: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MKT 337H",
+                  "title": "Principles of Marketing: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "O M 235H",
+                  "title": "Operations Management: Honors",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STA 235H",
+                  "title": "Data Science for Business Applications: Honors",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Shared Requirements",
+          "subtotal": 0,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 0,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 24,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 24,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Business",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 124
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "C S 312"
+                ],
+                "title": "Introduction to Programming",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "C S 311"
+                ],
+                "title": "Discrete Mathematics for Computer Science",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "C S 314"
+                ],
+                "title": "Data Structures",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Communication (010)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "C S 429"
+                ],
+                "title": "Computer Organization and Architecture",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "SDS 321",
+                  "M 362K"
+                ],
+                "title": "Introduction to Probability and Statistics or Probability I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 2,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "C S 439"
+                ],
+                "title": "Principles of Computer Systems",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 340L"
+                ],
+                "title": "Matrices and Matrix Calculations",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 4,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "C S 331"
+                ],
+                "title": "Algorithms and Complexity",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Math or Science Course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 9,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 124
+  },
+  "policies": [
+    "Students who enter Computer Science and Business Honors (CSB Honors) as freshmen must have a minimum grade point average of 3.25 in courses taken in residence during the fall and spring semesters of their first year to remain in the program. They must also complete at least 12 letter‑graded semester hours in residence in each of those semesters.",
+    "After their freshman year, students are dismissed from the program if their overall, computer science, or business grade point average falls below 3.25. Additionally, students must know and follow the academic and disciplinary policies in this catalog and in the General Information Catalog . Failure to do so may result in academic dismissal from the program.",
+    "Under special circumstances, the CSB Program Committee may permit students to continue in the program under academic review. Students experiencing scholastic difficulty should consult the CSB Honors Program directors and their academic advisors.",
+    "To graduate under the CSB Honors Program, students must earn a University grade point average of at least 3.25 and a grade point average of at least 3.25 in both business and computer science courses. Students must be enrolled at The University of Texas at Austin during the semester in which they receive their degree.",
+    "CSB students must satisfy the University’s Core Curriculum and the degree requirements for both the B.S. in Computer Science and the B.B.A. (combined degree requirements below). Students who later choose to complete only one degree must consult with their academic advisors and fulfill all requirements for that degree."
+  ],
+  "reviewCount": 13,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSCompSci",
+      "title": "Bachelor of Science in Computer Science",
+      "level": "bachelor"
+    },
+    {
+      "abbreviation": "BBA",
+      "title": "Bachelor of Business Administration",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Computer Science",
+  "option": "Honors/Business Administration, Honors",
+  "honors": true,
+  "college": "College of Natural Sciences",
+  "department": "Department of Computer Science",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "C S",
+  "deptLong": "Computer Science",
+  "deptSource": "major",
+  "courseCodes": [
+    "ACC 311H",
+    "ACC 312H",
+    "ACC 366P",
+    "B A 120G",
+    "B A 130G",
+    "B A 140G",
+    "B A 324",
+    "B A 353",
+    "B A 653",
+    "BAH 110G",
+    "BAH 111G",
+    "BAH 151H",
+    "BIO 311C",
+    "BIO 311D",
+    "BIO 315H",
+    "BIO 325H",
+    "C S 311H",
+    "C S 314H",
+    "C S 331H",
+    "C S 429H",
+    "C S 439H",
+    "CH 301",
+    "CH 301C",
+    "CH 302",
+    "CH 302C",
+    "COM 324H",
+    "D S 235H",
+    "ECO 304K",
+    "ECO 304L",
+    "FIN 357H",
+    "FIN 366P",
+    "LEB 323H",
+    "M 340L",
+    "M 341",
+    "M 408C",
+    "M 408D",
+    "M 408M",
+    "M 408N",
+    "M 408S",
+    "MAN 327H",
+    "MAN 336H",
+    "MAN 347P",
+    "MAN 366P",
+    "MAN 367P",
+    "MAN 369P",
+    "MAN 374H",
+    "MIS 301H",
+    "MIS 366P",
+    "MKT 337H",
+    "MKT 366P",
+    "O M 235H",
+    "O M 366P",
+    "PHY 101L",
+    "PHY 105M",
+    "PHY 105N",
+    "PHY 116L",
+    "PHY 301",
+    "PHY 303K",
+    "PHY 303L",
+    "PHY 316",
+    "PHY 317K",
+    "PHY 317L",
+    "SDS 321",
+    "STA 235H"
+  ],
+  "unknownCourseCodes": []
+}

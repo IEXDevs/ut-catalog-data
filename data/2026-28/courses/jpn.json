@@ -1,0 +1,1151 @@
+{
+  "slug": "jpn",
+  "prefix": "JPN",
+  "name": "Japanese",
+  "file": "jpn.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+  "courseCount": 28,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "JPN 601D",
+      "codes": [
+        "JPN 601D"
+      ],
+      "prefix": "JPN",
+      "number": "601D",
+      "title": "Japanese I",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 601D": 6
+      },
+      "level": "lower",
+      "description": "Designed for students with no previous coursework in Japanese. Emphasis on basic skills in listening and speaking Japanese and in reading and writing hiragana, katakana, and kanji. Introduction to Japanese culture. Includes computer-assisted instruction. Japanese 601D and 506 may not both be counted. Japanese 601D and 507 may not both be counted. Six lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "japanese-certificate"
+      ]
+    },
+    {
+      "code": "JPN 506",
+      "codes": [
+        "JPN 506"
+      ],
+      "prefix": "JPN",
+      "number": "506",
+      "title": "First-Year Japanese I",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": "5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 506": 5
+      },
+      "level": "lower",
+      "description": "Japanese 601D and 506 may not both be counted. Six class hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "JAPN 1411"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 507",
+      "codes": [
+        "JPN 507"
+      ],
+      "prefix": "JPN",
+      "number": "507",
+      "title": "First-Year Japanese II",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": "5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 507": 5
+      },
+      "level": "lower",
+      "description": "Japanese 507 and 601D may not both be counted. Six class hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 506 with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "JAPN 1412"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 610D",
+      "codes": [
+        "JPN 610D"
+      ],
+      "prefix": "JPN",
+      "number": "610D",
+      "title": "Japanese II",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 610D": 6
+      },
+      "level": "lower",
+      "description": "Expand on skills in listening and speaking Japanese and in reading and writing hiragana, katakana, and kanji. Japanese 610D and 412K may not both be counted. Japanese 610D and 412L may not both be counted. Six lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 601D with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "japanese-certificate"
+      ]
+    },
+    {
+      "code": "JPN 611D",
+      "codes": [
+        "JPN 611D"
+      ],
+      "prefix": "JPN",
+      "number": "611D",
+      "title": "Intermediate Japanese",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 611D": 6
+      },
+      "level": "lower",
+      "description": "Intermediate level of competency in Japanese to enable students to function in a variety of real-life contexts. Six lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 610D or 412L with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "japanese-certificate"
+      ]
+    },
+    {
+      "code": "JPN 412K",
+      "codes": [
+        "JPN 412K"
+      ],
+      "prefix": "JPN",
+      "number": "412K",
+      "title": "Second-Year Japanese I",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": "4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 412K": 4
+      },
+      "level": "lower",
+      "description": "Japanese 610D and 412K may not both be counted. Five class hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 507 or the equivalent with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "JAPN 2311"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 412L",
+      "codes": [
+        "JPN 412L"
+      ],
+      "prefix": "JPN",
+      "number": "412L",
+      "title": "Second-Year Japanese II",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": "4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 412L": 4
+      },
+      "level": "lower",
+      "description": "Japanese 610D and 412L may not both be counted. Five class hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 412K or the equivalent with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "JAPN 2312"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 317C",
+      "codes": [
+        "JPN 317C"
+      ],
+      "prefix": "JPN",
+      "number": "317C",
+      "title": "Japanese Grammar, Composition, and Conversation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 317C": 3
+      },
+      "level": "lower",
+      "description": "Designed to prepare students for specialized advanced Japanese language courses. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 611D or 412L with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "asian-cultures-languages-japanese-specialization-ba",
+        "japanese-certificate"
+      ]
+    },
+    {
+      "code": "JPN 119S",
+      "codes": [
+        "JPN 119S",
+        "JPN 219S",
+        "JPN 319S",
+        "JPN 419S",
+        "JPN 519S",
+        "JPN 619S",
+        "JPN 719S",
+        "JPN 819S",
+        "JPN 919S"
+      ],
+      "prefix": "JPN",
+      "number": "119S",
+      "title": "Topics in Japanese",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 119S": 1,
+        "JPN 219S": 2,
+        "JPN 319S": 3,
+        "JPN 419S": 4,
+        "JPN 519S": 5,
+        "JPN 619S": 6,
+        "JPN 719S": 7,
+        "JPN 819S": 8,
+        "JPN 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Asian Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 320K",
+      "codes": [
+        "JPN 320K"
+      ],
+      "prefix": "JPN",
+      "number": "320K",
+      "title": "Readings in Modern Japanese I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 320K": 3
+      },
+      "level": "upper",
+      "description": "Exploration of different types of texts written in a variety of grammar structures with rich vocabulary. Examination of similarities and differences between various aspects of Japanese culture and the student's own culture. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 317C with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "asian-cultures-languages-japanese-specialization-ba"
+      ]
+    },
+    {
+      "code": "JPN 320L",
+      "codes": [
+        "JPN 320L"
+      ],
+      "prefix": "JPN",
+      "number": "320L",
+      "title": "Readings in Modern Japanese II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 320L": 3
+      },
+      "level": "upper",
+      "description": "Continued development of Japanese reading and comprehension skills using authentic print and web-based resources. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 320K with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "asian-cultures-languages-japanese-specialization-ba"
+      ]
+    },
+    {
+      "code": "JPN 322",
+      "codes": [
+        "JPN 322"
+      ],
+      "prefix": "JPN",
+      "number": "322",
+      "title": "Classical Japanese",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 322": 3
+      },
+      "level": "upper",
+      "description": "An introduction to the principal elements of premodern literary or classical\" Japanese (bungo), the standard form of the written language. A survey of the principal linguistic features, close reading, and translation of a variety of prose and poetry texts. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 320L with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 325K",
+      "codes": [
+        "JPN 325K"
+      ],
+      "prefix": "JPN",
+      "number": "325K",
+      "title": "Advanced Conversation I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 325K": 3
+      },
+      "level": "upper",
+      "description": "Participate in conversations on more complex situations and subjects, including formal and informal contexts. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 317C with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 325L",
+      "codes": [
+        "JPN 325L"
+      ],
+      "prefix": "JPN",
+      "number": "325L",
+      "title": "Advanced Conversation II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 325L": 3
+      },
+      "level": "upper",
+      "description": "Continued development of conversation skills taught in Japanese 325K. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 325K with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 326",
+      "codes": [
+        "JPN 326"
+      ],
+      "prefix": "JPN",
+      "number": "326",
+      "title": "Business Japanese",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 326": 3
+      },
+      "level": "upper",
+      "description": "Development of basic business manners and business-related vocabulary and conversation skills appropriate in an office environment. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 317C with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 327",
+      "codes": [
+        "JPN 327"
+      ],
+      "prefix": "JPN",
+      "number": "327",
+      "title": "Advanced Reading and Writing of Kanji Characters",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 327": 3
+      },
+      "level": "upper",
+      "description": "Building more advanced vocabulary and kanji knowledge through systematic study (recognition, reading, and writing) of kanji. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Japanese 317C with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 129S",
+      "codes": [
+        "JPN 129S",
+        "JPN 229S",
+        "JPN 329S",
+        "JPN 429S",
+        "JPN 529S",
+        "JPN 629S",
+        "JPN 729S",
+        "JPN 829S",
+        "JPN 929S"
+      ],
+      "prefix": "JPN",
+      "number": "129S",
+      "title": "Topics in Japanese",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 129S": 1,
+        "JPN 229S": 2,
+        "JPN 329S": 3,
+        "JPN 429S": 4,
+        "JPN 529S": 5,
+        "JPN 629S": 6,
+        "JPN 729S": 7,
+        "JPN 829S": 8,
+        "JPN 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Asian Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 330",
+      "codes": [
+        "JPN 330"
+      ],
+      "prefix": "JPN",
+      "number": "330",
+      "title": "Topics in Advanced Japanese",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 330": 3
+      },
+      "level": "upper",
+      "description": "Fourth-year Japanese readings on special topics. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Intensive Advanced Japanese Language: Japan",
+          "description": "Taught in Japan in Japanese. Emphasizes reading skills and conversation."
+        },
+        {
+          "number": 2,
+          "title": "Advanced Readings in Newspaper Articles",
+          "description": "For students with an advanced level of proficiency in Japanese. Conducted in Japanese. Readings from newspaper articles and other authentic materials, including short stories and websites, selected to expand linguistic and social knowledge, vocabulary, and knowledge of kanji."
+        },
+        {
+          "number": 3,
+          "title": "Practical Readings in Advanced Japanese",
+          "description": "For students with an advanced level of proficiency in Japanese. Conducted in Japanese. Readings selected to promote a wide variety of reading skills such as scanning, skimming, prediction, reading for details, and reading for meaning. Readings include essays, comic strips, short stories, websites, magazine and newspaper articles, and other authentic materials."
+        },
+        {
+          "number": 4,
+          "title": "Reading Japanese Literature",
+          "description": "Japanese 330 (Topic: Reading Japanese Literature) and 330 (Topic 4) may not both be counted."
+        },
+        {
+          "number": 5,
+          "title": "Murakami Haruki and the Art of Translation",
+          "description": "Explore the fiction of the novelist Murakami Haruki in relation to the act of translation. Engage with Murakami's Japanese-language literary style and experiment with ways of rendering it into literary English. Recommended for those with an advanced level of proficiency in Japanese. Japanese 330 (Topic: Murakami and Translation) and 330 (Topic 5) may not both be counted."
+        }
+      ],
+      "prerequisites": "Japanese 320L with a grade of at least C.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "asian-cultures-languages-japanese-specialization-ba"
+      ]
+    },
+    {
+      "code": "JPN 330.2",
+      "codes": [
+        "JPN 330.2"
+      ],
+      "prefix": "JPN",
+      "number": "330.2",
+      "title": "Advanced Readings in Newspaper Articles",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 330.2": 3
+      },
+      "level": "upper",
+      "description": "For students with an advanced level of proficiency in Japanese. Conducted in Japanese. Readings from newspaper articles and other authentic materials, including short stories and websites, selected to expand linguistic and social knowledge, vocabulary, and knowledge of kanji.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 330.3",
+      "codes": [
+        "JPN 330.3"
+      ],
+      "prefix": "JPN",
+      "number": "330.3",
+      "title": "Practical Readings in Advanced Japanese",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 330.3": 3
+      },
+      "level": "upper",
+      "description": "For students with an advanced level of proficiency in Japanese. Conducted in Japanese. Readings selected to promote a wide variety of reading skills such as scanning, skimming, prediction, reading for details, and reading for meaning. Readings include essays, comic strips, short stories, websites, magazine and newspaper articles, and other authentic materials.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 330.4",
+      "codes": [
+        "JPN 330.4"
+      ],
+      "prefix": "JPN",
+      "number": "330.4",
+      "title": "Reading Japanese Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 330.4": 3
+      },
+      "level": "upper",
+      "description": "Japanese 330 (Topic: Reading Japanese Literature) and 330 (Topic 4) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 330.5",
+      "codes": [
+        "JPN 330.5"
+      ],
+      "prefix": "JPN",
+      "number": "330.5",
+      "title": "Murakami Haruki and the Art of Translation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 330.5": 3
+      },
+      "level": "upper",
+      "description": "Explore the fiction of the novelist Murakami Haruki in relation to the act of translation. Engage with Murakami's Japanese-language literary style and experiment with ways of rendering it into literary English. Recommended for those with an advanced level of proficiency in Japanese. Japanese 330 (Topic: Murakami and Translation) and 330 (Topic 5) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 130D",
+      "codes": [
+        "JPN 130D"
+      ],
+      "prefix": "JPN",
+      "number": "130D",
+      "title": "Japanese across Disciplines",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 130D": 1
+      },
+      "level": "upper",
+      "description": "Reading and discussion of Japanese language materials related to the subject matter of another designated course in Asian studies. Meetings with the instructor will be devoted to the discussion of linguistic problems, literary features, and crucial passages. May not be counted toward fulfillment of the foreign language requirement for any bachelor's degree. Individual instruction.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, concurrent enrollment in an appropriate Asian studies course, and written consent of instructor on form obtained from the undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 360",
+      "codes": [
+        "JPN 360"
+      ],
+      "prefix": "JPN",
+      "number": "360",
+      "title": "Conference Course in Japanese Language and Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 360": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual study of selected problems in Japanese language or literature. Conference course.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, six semester hours of upper-division coursework in Japanese, and written consent of instructor on form obtained from the undergraduate adviser.",
+      "restrictions": "Not open to native speakers of Japanese.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 381",
+      "codes": [
+        "JPN 381"
+      ],
+      "prefix": "JPN",
+      "number": "381",
+      "title": "Conference Course in Japanese Language and Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 381": 3
+      },
+      "level": "doctoral",
+      "description": "Supervised individual study in Japanese language or culture. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and written consent of instructor on a form obtained from the graduate coordinator.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 384",
+      "codes": [
+        "JPN 384"
+      ],
+      "prefix": "JPN",
+      "number": "384",
+      "title": "Topics in Japanese Language and Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 384": 3
+      },
+      "level": "doctoral",
+      "description": "Study of various aspects and periods of Japanese language and culture. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Classical Japanese",
+          "description": "Only one of the following may be counted: Japanese 322, 340 (Topic: Classical Japanese), 384 (Topic 1)."
+        },
+        {
+          "number": 2,
+          "title": "Fantasy and Reality in Modern Japanese Literature",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Modern Japanese Literature",
+          "description": "Only one of the following may be counted: Asian Studies 386 (Topic 2), 384 (Topic 3)."
+        },
+        {
+          "number": 4,
+          "title": "Murakami Haruki and the Art of Translation",
+          "description": "Explore the fiction of the novelist Murakami Haruki in relation to the act of translation. Engage with Murakami's Japanese-language literary style and experiment with ways of rendering it into literary English. Japanese 384 (Topic: Murakami and Translation) and 384 (Topic 4) may not both be counted."
+        }
+      ],
+      "prerequisites": "Graduate standing, and six semester hours of upper-division coursework in Japanese with a grade of at least C or consent of instructor; additional prerequisites vary with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 384.3",
+      "codes": [
+        "JPN 384.3"
+      ],
+      "prefix": "JPN",
+      "number": "384.3",
+      "title": "Modern Japanese Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 384.3": 3
+      },
+      "level": "doctoral",
+      "description": "Only one of the following may be counted: Asian Studies 386 (Topic 2), 384 (Topic 3).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "JPN 384.4",
+      "codes": [
+        "JPN 384.4"
+      ],
+      "prefix": "JPN",
+      "number": "384.4",
+      "title": "Murakami Haruki and the Art of Translation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "JPN 384.4": 3
+      },
+      "level": "doctoral",
+      "description": "Explore the fiction of the novelist Murakami Haruki in relation to the act of translation. Engage with Murakami's Japanese-language literary style and experiment with ways of rendering it into literary English. Japanese 384 (Topic: Murakami and Translation) and 384 (Topic 4) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Japanese",
+      "departmentSlug": "jpn",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/jpn/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

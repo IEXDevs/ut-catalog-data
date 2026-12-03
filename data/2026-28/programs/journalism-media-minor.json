@@ -1,0 +1,113 @@
+{
+  "slug": "journalism-media-minor",
+  "name": "Journalism and Media Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/journalism-media-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "J 301F",
+                  "title": "Fundamental Issues in Journalism",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "J 302F",
+                  "title": "Digital Storytelling Basics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "J 313P",
+                      "title": "Multimedia News Reporting",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Journalism courses numbered 330 through 359T. Stated prerequisites will be enforced.",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Communication",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Nine hours of upper division coursework is required.",
+    "At least 12 hours must be taken in residence and for a letter grade.",
+    "Students must earn a C- or better in J 301F , and J 302F or J 313P ."
+  ],
+  "reviewCount": 7,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Journalism and Media",
+  "option": null,
+  "honors": false,
+  "college": "Moody College of Communication",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "J",
+  "deptLong": "Journalism",
+  "deptSource": "courses",
+  "courseCodes": [
+    "J 301F",
+    "J 302F",
+    "J 313P"
+  ],
+  "unknownCourseCodes": []
+}

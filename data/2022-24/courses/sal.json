@@ -1,0 +1,163 @@
+{
+  "slug": "sal",
+  "prefix": "SAL",
+  "name": "South Asian Languages",
+  "file": "sal.json",
+  "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/sal/",
+  "courseCount": 4,
+  "format": "summary",
+  "catalog": "2023-24",
+  "courses": [
+    {
+      "code": "SAL 506",
+      "codes": [
+        "SAL 506"
+      ],
+      "prefix": "SAL",
+      "number": "506",
+      "title": "First-Year South Asian Languages I",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SAL 506": 5
+      },
+      "level": "lower",
+      "description": "Emphasis on four-skills proficiency: listening, speaking, reading, and writing. Five lecture hours a week for one semester. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "South Asian Languages",
+      "departmentSlug": "sal",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/sal/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SAL 507",
+      "codes": [
+        "SAL 507"
+      ],
+      "prefix": "SAL",
+      "number": "507",
+      "title": "First-Year South Asian Languages II",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SAL 507": 5
+      },
+      "level": "lower",
+      "description": "Emphasis on four-skills proficiency: listening, speaking, reading, and writing. Five lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: South Asian Languages 506 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "South Asian Languages 506 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "South Asian Languages",
+      "departmentSlug": "sal",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/sal/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SAL 312K",
+      "codes": [
+        "SAL 312K"
+      ],
+      "prefix": "SAL",
+      "number": "312K",
+      "title": "Second-Year South Asian Languages I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SAL 312K": 3
+      },
+      "level": "lower",
+      "description": "Listening, speaking, reading, and writing at the second-year level. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: South Asian Languages 507 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "South Asian Languages 507 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "South Asian Languages",
+      "departmentSlug": "sal",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/sal/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "SAL 312L",
+      "codes": [
+        "SAL 312L"
+      ],
+      "prefix": "SAL",
+      "number": "312L",
+      "title": "Second-Year South Asian Languages II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "SAL 312L": 3
+      },
+      "level": "lower",
+      "description": "Listening, speaking, reading, and writing at the advanced, second-year level. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: South Asian Languages 312K with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "South Asian Languages 312K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "South Asian Languages",
+      "departmentSlug": "sal",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/sal/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-arts-plan-i",
+        "bachelor-of-arts-plan-ii"
+      ]
+    }
+  ]
+}

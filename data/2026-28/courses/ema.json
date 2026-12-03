@@ -1,0 +1,2913 @@
+{
+  "slug": "ema",
+  "prefix": "EMA",
+  "name": "Energy Management",
+  "file": "ema.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+  "courseCount": 64,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "EMA 180",
+      "codes": [
+        "EMA 180",
+        "EMA 280"
+      ],
+      "prefix": "EMA",
+      "number": "180",
+      "title": "Seminar in Energy Management",
+      "hours": {
+        "min": 1,
+        "max": 2,
+        "values": null,
+        "text": "1-2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 180": 1,
+        "EMA 280": 2
+      },
+      "level": "Master's",
+      "description": "Meet with leading energy experts from industry and academia to discuss recent developments in technology, policy, law, and business. Conference course. For each hour of credit earned, the equivalent of one hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 182",
+      "codes": [
+        "EMA 182",
+        "EMA 282",
+        "EMA 382"
+      ],
+      "prefix": "EMA",
+      "number": "182",
+      "title": "Topics in Economics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 182": 1,
+        "EMA 282": 2,
+        "EMA 382": 3
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Environmental Economics",
+          "description": "Explore economic theory and public policy as they apply to environmental problems. Includes the role of market failure in explaining the existence of pollution, alternative strategies for pollution control and environmental management, and global environmental issues."
+        },
+        {
+          "number": 2,
+          "title": "Managerial Economics",
+          "description": "Explore energy fundamentals through a detailed examination of the history, structure and functioning of the modern energy industry. Includes models of supply, demand, and transportation; market structure; game theoretic strategies and risk management; environmental issues; and policy and regulation."
+        },
+        {
+          "number": 9,
+          "title": "Advanced Economics",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing; additional prerequisites vary with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 182.1",
+      "codes": [
+        "EMA 182.1",
+        "EMA 282.1",
+        "EMA 382.1"
+      ],
+      "prefix": "EMA",
+      "number": "182.1",
+      "title": "Environmental Economics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 182.1": 1,
+        "EMA 282.1": 2,
+        "EMA 382.1": 3
+      },
+      "level": "Master's",
+      "description": "Explore economic theory and public policy as they apply to environmental problems. Includes the role of market failure in explaining the existence of pollution, alternative strategies for pollution control and environmental management, and global environmental issues.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 182.2",
+      "codes": [
+        "EMA 182.2",
+        "EMA 282.2",
+        "EMA 382.2"
+      ],
+      "prefix": "EMA",
+      "number": "182.2",
+      "title": "Managerial Economics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 182.2": 1,
+        "EMA 282.2": 2,
+        "EMA 382.2": 3
+      },
+      "level": "Master's",
+      "description": "Explore energy fundamentals through a detailed examination of the history, structure and functioning of the modern energy industry. Includes models of supply, demand, and transportation; market structure; game theoretic strategies and risk management; environmental issues; and policy and regulation.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 182.9",
+      "codes": [
+        "EMA 182.9",
+        "EMA 282.9",
+        "EMA 382.9"
+      ],
+      "prefix": "EMA",
+      "number": "182.9",
+      "title": "Advanced Economics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 182.9": 1,
+        "EMA 282.9": 2,
+        "EMA 382.9": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 184",
+      "codes": [
+        "EMA 184",
+        "EMA 284",
+        "EMA 384"
+      ],
+      "prefix": "EMA",
+      "number": "184",
+      "title": "Topics in Finance",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 184": 1,
+        "EMA 284": 2,
+        "EMA 384": 3
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Energy Markets and Risk Management",
+          "description": "Study how firms manage their financial risk exposures and how they use derivative securities."
+        },
+        {
+          "number": 2,
+          "title": "Valuation",
+          "description": "Explore financial modeling, derivatives in corporate finance, business valuation, and value-based management."
+        },
+        {
+          "number": 3,
+          "title": "Investments",
+          "description": "Analyze the investment decision-making process, including asset allocation, security analysis, risk and expected return measurement, asset-pricing models, and international investment."
+        },
+        {
+          "number": 4,
+          "title": "Advanced Corporate Finance",
+          "description": "Investigate advanced corporate financial management in the global marketplace, including valuation concepts, optimal capital structure, risk management, corporate control and restructuring, and mergers and acquisitions."
+        },
+        {
+          "number": 5,
+          "title": "Private Equity Mergers and Acquisitions",
+          "description": "Examine the application of advanced corporate finance concepts in the private equity markets and mergers and acquisitions."
+        },
+        {
+          "number": 6,
+          "title": "Energy and Environmental Markets",
+          "description": "Explore the business and public policy issues that these changes have raised in energy markets, and in the environmental markets to which they are closely tied using tools from economics and finance. Includes the development the political economy of deregulation, the environmental impacts and policies related to energy production and use, market power and antitrust in energy and environmental markets, and the transportation and storage of energy commodities."
+        },
+        {
+          "number": 7,
+          "title": "Environmental, Social, and Governance Investments",
+          "description": "Explore a conceptual and theoretical foundation for corporate ESG (Environmental, Social and Governance) policies and actions and investors' preferences regarding such policies and actions including how such policies and actions affect firm performance and investor reactions."
+        },
+        {
+          "number": 8,
+          "title": "Corporate Finance",
+          "description": "Explore principles of finance, with application to all aspects of the energy firm; particular attention to cost of capital, investment decisions, management of assets, and procurement of funds."
+        },
+        {
+          "number": 9,
+          "title": "Advanced Finance",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 184.1",
+      "codes": [
+        "EMA 184.1",
+        "EMA 284.1",
+        "EMA 384.1"
+      ],
+      "prefix": "EMA",
+      "number": "184.1",
+      "title": "Energy Markets and Risk Management",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 184.1": 1,
+        "EMA 284.1": 2,
+        "EMA 384.1": 3
+      },
+      "level": "Master's",
+      "description": "Study how firms manage their financial risk exposures and how they use derivative securities.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 184.2",
+      "codes": [
+        "EMA 184.2",
+        "EMA 284.2",
+        "EMA 384.2"
+      ],
+      "prefix": "EMA",
+      "number": "184.2",
+      "title": "Valuation",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 184.2": 1,
+        "EMA 284.2": 2,
+        "EMA 384.2": 3
+      },
+      "level": "Master's",
+      "description": "Explore financial modeling, derivatives in corporate finance, business valuation, and value-based management.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 184.3",
+      "codes": [
+        "EMA 184.3",
+        "EMA 284.3",
+        "EMA 384.3"
+      ],
+      "prefix": "EMA",
+      "number": "184.3",
+      "title": "Investments",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 184.3": 1,
+        "EMA 284.3": 2,
+        "EMA 384.3": 3
+      },
+      "level": "Master's",
+      "description": "Analyze the investment decision-making process, including asset allocation, security analysis, risk and expected return measurement, asset-pricing models, and international investment.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 184.4",
+      "codes": [
+        "EMA 184.4",
+        "EMA 284.4",
+        "EMA 384.4"
+      ],
+      "prefix": "EMA",
+      "number": "184.4",
+      "title": "Advanced Corporate Finance",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 184.4": 1,
+        "EMA 284.4": 2,
+        "EMA 384.4": 3
+      },
+      "level": "Master's",
+      "description": "Investigate advanced corporate financial management in the global marketplace, including valuation concepts, optimal capital structure, risk management, corporate control and restructuring, and mergers and acquisitions.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 184.5",
+      "codes": [
+        "EMA 184.5",
+        "EMA 284.5",
+        "EMA 384.5"
+      ],
+      "prefix": "EMA",
+      "number": "184.5",
+      "title": "Private Equity Mergers and Acquisitions",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 184.5": 1,
+        "EMA 284.5": 2,
+        "EMA 384.5": 3
+      },
+      "level": "Master's",
+      "description": "Examine the application of advanced corporate finance concepts in the private equity markets and mergers and acquisitions.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 184.6",
+      "codes": [
+        "EMA 184.6",
+        "EMA 284.6",
+        "EMA 384.6"
+      ],
+      "prefix": "EMA",
+      "number": "184.6",
+      "title": "Energy and Environmental Markets",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 184.6": 1,
+        "EMA 284.6": 2,
+        "EMA 384.6": 3
+      },
+      "level": "Master's",
+      "description": "Explore the business and public policy issues that these changes have raised in energy markets, and in the environmental markets to which they are closely tied using tools from economics and finance. Includes the development the political economy of deregulation, the environmental impacts and policies related to energy production and use, market power and antitrust in energy and environmental markets, and the transportation and storage of energy commodities.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 184.7",
+      "codes": [
+        "EMA 184.7",
+        "EMA 284.7",
+        "EMA 384.7"
+      ],
+      "prefix": "EMA",
+      "number": "184.7",
+      "title": "Environmental, Social, and Governance Investments",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 184.7": 1,
+        "EMA 284.7": 2,
+        "EMA 384.7": 3
+      },
+      "level": "Master's",
+      "description": "Explore a conceptual and theoretical foundation for corporate ESG (Environmental, Social and Governance) policies and actions and investors' preferences regarding such policies and actions including how such policies and actions affect firm performance and investor reactions.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 184.8",
+      "codes": [
+        "EMA 184.8",
+        "EMA 284.8",
+        "EMA 384.8"
+      ],
+      "prefix": "EMA",
+      "number": "184.8",
+      "title": "Corporate Finance",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 184.8": 1,
+        "EMA 284.8": 2,
+        "EMA 384.8": 3
+      },
+      "level": "Master's",
+      "description": "Explore principles of finance, with application to all aspects of the energy firm; particular attention to cost of capital, investment decisions, management of assets, and procurement of funds.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 184.9",
+      "codes": [
+        "EMA 184.9",
+        "EMA 284.9",
+        "EMA 384.9"
+      ],
+      "prefix": "EMA",
+      "number": "184.9",
+      "title": "Advanced Finance",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 184.9": 1,
+        "EMA 284.9": 2,
+        "EMA 384.9": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 186",
+      "codes": [
+        "EMA 186",
+        "EMA 286",
+        "EMA 386"
+      ],
+      "prefix": "EMA",
+      "number": "186",
+      "title": "Topics in Accounting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 186": 1,
+        "EMA 286": 2,
+        "EMA 386": 3
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Financial Accounting",
+          "description": "Explore transaction analysis, financial statement preparation, and analysis of financial statements."
+        },
+        {
+          "number": 2,
+          "title": "Cost Accounting",
+          "description": "Analyze manufacturing costs, and explore the development of cost estimates and preparation of relevant information for management decision making."
+        },
+        {
+          "number": 3,
+          "title": "Tax Accounting",
+          "description": "Introduction to the role of taxes in contemporary society and their impact on individuals and business entities, with an emphasis on federal income taxation."
+        },
+        {
+          "number": 4,
+          "title": "Environmental Accounting",
+          "description": "Explore the pursuit of the goal of sustainability. Investigate how corporate and government leaders must manage companies and economies in terms of balancing and optimizing the triple bottom line of social, environmental, and economic impacts."
+        },
+        {
+          "number": 5,
+          "title": "Oil and Gas Accounting",
+          "description": "Introduction to oil and gas accounting for upstream operations related to exploration and development of oil and gas. Includes accounting principles and procedures for exploration, acquisition, drilling, development and production costs in different phases when searching for producing oil and gas."
+        },
+        {
+          "number": 6,
+          "title": "Energy Accounting",
+          "description": "Introduction to accounting for the energy industry. Includes accounting principles and procedures for exploration, acquisition, construction, development and production costs in different phases for a producer of electricity or oil and gas."
+        },
+        {
+          "number": 7,
+          "title": "Intermediate Accounting",
+          "description": null
+        },
+        {
+          "number": 9,
+          "title": "Advanced Accounting",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 186.1",
+      "codes": [
+        "EMA 186.1",
+        "EMA 286.1",
+        "EMA 386.1"
+      ],
+      "prefix": "EMA",
+      "number": "186.1",
+      "title": "Financial Accounting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 186.1": 1,
+        "EMA 286.1": 2,
+        "EMA 386.1": 3
+      },
+      "level": "Master's",
+      "description": "Explore transaction analysis, financial statement preparation, and analysis of financial statements.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 186.2",
+      "codes": [
+        "EMA 186.2",
+        "EMA 286.2",
+        "EMA 386.2"
+      ],
+      "prefix": "EMA",
+      "number": "186.2",
+      "title": "Cost Accounting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 186.2": 1,
+        "EMA 286.2": 2,
+        "EMA 386.2": 3
+      },
+      "level": "Master's",
+      "description": "Analyze manufacturing costs, and explore the development of cost estimates and preparation of relevant information for management decision making.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 186.3",
+      "codes": [
+        "EMA 186.3",
+        "EMA 286.3",
+        "EMA 386.3"
+      ],
+      "prefix": "EMA",
+      "number": "186.3",
+      "title": "Tax Accounting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 186.3": 1,
+        "EMA 286.3": 2,
+        "EMA 386.3": 3
+      },
+      "level": "Master's",
+      "description": "Introduction to the role of taxes in contemporary society and their impact on individuals and business entities, with an emphasis on federal income taxation.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 186.4",
+      "codes": [
+        "EMA 186.4",
+        "EMA 286.4",
+        "EMA 386.4"
+      ],
+      "prefix": "EMA",
+      "number": "186.4",
+      "title": "Environmental Accounting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 186.4": 1,
+        "EMA 286.4": 2,
+        "EMA 386.4": 3
+      },
+      "level": "Master's",
+      "description": "Explore the pursuit of the goal of sustainability. Investigate how corporate and government leaders must manage companies and economies in terms of balancing and optimizing the triple bottom line of social, environmental, and economic impacts.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 186.5",
+      "codes": [
+        "EMA 186.5",
+        "EMA 286.5",
+        "EMA 386.5"
+      ],
+      "prefix": "EMA",
+      "number": "186.5",
+      "title": "Oil and Gas Accounting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 186.5": 1,
+        "EMA 286.5": 2,
+        "EMA 386.5": 3
+      },
+      "level": "Master's",
+      "description": "Introduction to oil and gas accounting for upstream operations related to exploration and development of oil and gas. Includes accounting principles and procedures for exploration, acquisition, drilling, development and production costs in different phases when searching for producing oil and gas.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 186.6",
+      "codes": [
+        "EMA 186.6",
+        "EMA 286.6",
+        "EMA 386.6"
+      ],
+      "prefix": "EMA",
+      "number": "186.6",
+      "title": "Energy Accounting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 186.6": 1,
+        "EMA 286.6": 2,
+        "EMA 386.6": 3
+      },
+      "level": "Master's",
+      "description": "Introduction to accounting for the energy industry. Includes accounting principles and procedures for exploration, acquisition, construction, development and production costs in different phases for a producer of electricity or oil and gas.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 186.7",
+      "codes": [
+        "EMA 186.7",
+        "EMA 286.7",
+        "EMA 386.7"
+      ],
+      "prefix": "EMA",
+      "number": "186.7",
+      "title": "Intermediate Accounting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 186.7": 1,
+        "EMA 286.7": 2,
+        "EMA 386.7": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 186.9",
+      "codes": [
+        "EMA 186.9",
+        "EMA 286.9",
+        "EMA 386.9"
+      ],
+      "prefix": "EMA",
+      "number": "186.9",
+      "title": "Advanced Accounting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 186.9": 1,
+        "EMA 286.9": 2,
+        "EMA 386.9": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 188",
+      "codes": [
+        "EMA 188",
+        "EMA 288",
+        "EMA 388"
+      ],
+      "prefix": "EMA",
+      "number": "188",
+      "title": "Topics in Management",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 188": 1,
+        "EMA 288": 2,
+        "EMA 388": 3
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Negotiations",
+          "description": "Explore the theories, processes, and practical techniques of negotiation to successfully negotiate and resolve disputes in a variety of situations including interpersonal, group, and international settings. Examine influence and conflict resolution strategies; identify interests, issues, and positions of the parties involved; analyze co-negotiators, their negotiation styles, and the negotiation situations; and manage the dynamics associated with most negotiations."
+        },
+        {
+          "number": 2,
+          "title": "Entrepreneurship",
+          "description": "Identify innovations and market opportunities. Explore how to write a business plan, obtain funding, and launch a new company."
+        },
+        {
+          "number": 3,
+          "title": "Creating and Managing Human Capital",
+          "description": "Investigate issues related to making human resource decisions in a more effective manner. Explore a strategic perspective, with particular emphasis on the links between human resource decisions and a firm's competitive position."
+        },
+        {
+          "number": 4,
+          "title": "Strategy",
+          "description": "Analyze business situations from the point of view of the practicing general manager. Address key tasks involved in general management, including strategic decisions that ensure the long-term health of the entire firm or a major division."
+        },
+        {
+          "number": 9,
+          "title": "Advanced Strategy",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 188.1",
+      "codes": [
+        "EMA 188.1",
+        "EMA 288.1",
+        "EMA 388.1"
+      ],
+      "prefix": "EMA",
+      "number": "188.1",
+      "title": "Negotiations",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 188.1": 1,
+        "EMA 288.1": 2,
+        "EMA 388.1": 3
+      },
+      "level": "Master's",
+      "description": "Explore the theories, processes, and practical techniques of negotiation to successfully negotiate and resolve disputes in a variety of situations including interpersonal, group, and international settings. Examine influence and conflict resolution strategies; identify interests, issues, and positions of the parties involved; analyze co-negotiators, their negotiation styles, and the negotiation situations; and manage the dynamics associated with most negotiations.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 188.2",
+      "codes": [
+        "EMA 188.2",
+        "EMA 288.2",
+        "EMA 388.2"
+      ],
+      "prefix": "EMA",
+      "number": "188.2",
+      "title": "Entrepreneurship",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 188.2": 1,
+        "EMA 288.2": 2,
+        "EMA 388.2": 3
+      },
+      "level": "Master's",
+      "description": "Identify innovations and market opportunities. Explore how to write a business plan, obtain funding, and launch a new company.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 188.3",
+      "codes": [
+        "EMA 188.3",
+        "EMA 288.3",
+        "EMA 388.3"
+      ],
+      "prefix": "EMA",
+      "number": "188.3",
+      "title": "Creating and Managing Human Capital",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 188.3": 1,
+        "EMA 288.3": 2,
+        "EMA 388.3": 3
+      },
+      "level": "Master's",
+      "description": "Investigate issues related to making human resource decisions in a more effective manner. Explore a strategic perspective, with particular emphasis on the links between human resource decisions and a firm's competitive position.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 188.4",
+      "codes": [
+        "EMA 188.4",
+        "EMA 288.4",
+        "EMA 388.4"
+      ],
+      "prefix": "EMA",
+      "number": "188.4",
+      "title": "Strategy",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 188.4": 1,
+        "EMA 288.4": 2,
+        "EMA 388.4": 3
+      },
+      "level": "Master's",
+      "description": "Analyze business situations from the point of view of the practicing general manager. Address key tasks involved in general management, including strategic decisions that ensure the long-term health of the entire firm or a major division.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 188.9",
+      "codes": [
+        "EMA 188.9",
+        "EMA 288.9",
+        "EMA 388.9"
+      ],
+      "prefix": "EMA",
+      "number": "188.9",
+      "title": "Advanced Strategy",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 188.9": 1,
+        "EMA 288.9": 2,
+        "EMA 388.9": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 190",
+      "codes": [
+        "EMA 190",
+        "EMA 290",
+        "EMA 390"
+      ],
+      "prefix": "EMA",
+      "number": "190",
+      "title": "Topics in Quantitative Analysis",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 190": 1,
+        "EMA 290": 2,
+        "EMA 390": 3
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Decision Analysis",
+          "description": "Study decision-making under risk and with multiple criteria. Focus on strategic decisions and operational decisions using decision trees, simulation and other quantitative tools."
+        },
+        {
+          "number": 2,
+          "title": "Supply Chain",
+          "description": "Investigate the operations or production functions, and the skills required for analyzing and solving related problems."
+        },
+        {
+          "number": 3,
+          "title": "Project Management",
+          "description": "Explore project management through a proven framework for leading and directing projects and teams to deliver project results within constraints such as schedule, budget, and available resources."
+        },
+        {
+          "number": 4,
+          "title": "Getting Product to Market and Trading",
+          "description": "Provide students a basic understanding of the various aspects of the energy supply chain covering the crude oil, natural gas and electric power supply chains with a focus on how energy products are transported from where they are produced to their ultimate markets."
+        },
+        {
+          "number": 5,
+          "title": "Optimization",
+          "description": "Frame, formulate, and apply quantitative optimization and descriptive models to management decisions, using spreadsheets and other software."
+        },
+        {
+          "number": 6,
+          "title": "Information Technology",
+          "description": "Explore the in-depth treatment of business data processing concerns such as database management, telecommunications, and the development of commercial systems."
+        },
+        {
+          "number": 7,
+          "title": "Analytics",
+          "description": "Investigate methods used to model and analyze data. Explore regression models and time-series models and their application in the area of energy."
+        },
+        {
+          "number": 8,
+          "title": "Operations and Supply Chain",
+          "description": "Investigate the operations or production functions, and the skills required for analyzing and solving related problems. Explore the use of developed predictive dynamic models in operations planning and operations decision making."
+        },
+        {
+          "number": 9,
+          "title": "Advanced Analytics",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate Standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 190.1",
+      "codes": [
+        "EMA 190.1",
+        "EMA 290.1",
+        "EMA 390.1"
+      ],
+      "prefix": "EMA",
+      "number": "190.1",
+      "title": "Decision Analysis",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 190.1": 1,
+        "EMA 290.1": 2,
+        "EMA 390.1": 3
+      },
+      "level": "Master's",
+      "description": "Study decision-making under risk and with multiple criteria. Focus on strategic decisions and operational decisions using decision trees, simulation and other quantitative tools.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 190.2",
+      "codes": [
+        "EMA 190.2",
+        "EMA 290.2",
+        "EMA 390.2"
+      ],
+      "prefix": "EMA",
+      "number": "190.2",
+      "title": "Supply Chain",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 190.2": 1,
+        "EMA 290.2": 2,
+        "EMA 390.2": 3
+      },
+      "level": "Master's",
+      "description": "Investigate the operations or production functions, and the skills required for analyzing and solving related problems.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 190.3",
+      "codes": [
+        "EMA 190.3",
+        "EMA 290.3",
+        "EMA 390.3"
+      ],
+      "prefix": "EMA",
+      "number": "190.3",
+      "title": "Project Management",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 190.3": 1,
+        "EMA 290.3": 2,
+        "EMA 390.3": 3
+      },
+      "level": "Master's",
+      "description": "Explore project management through a proven framework for leading and directing projects and teams to deliver project results within constraints such as schedule, budget, and available resources.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 190.4",
+      "codes": [
+        "EMA 190.4",
+        "EMA 290.4",
+        "EMA 390.4"
+      ],
+      "prefix": "EMA",
+      "number": "190.4",
+      "title": "Getting Product to Market and Trading",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 190.4": 1,
+        "EMA 290.4": 2,
+        "EMA 390.4": 3
+      },
+      "level": "Master's",
+      "description": "Provide students a basic understanding of the various aspects of the energy supply chain covering the crude oil, natural gas and electric power supply chains with a focus on how energy products are transported from where they are produced to their ultimate markets.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 190.5",
+      "codes": [
+        "EMA 190.5",
+        "EMA 290.5",
+        "EMA 390.5"
+      ],
+      "prefix": "EMA",
+      "number": "190.5",
+      "title": "Optimization",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 190.5": 1,
+        "EMA 290.5": 2,
+        "EMA 390.5": 3
+      },
+      "level": "Master's",
+      "description": "Frame, formulate, and apply quantitative optimization and descriptive models to management decisions, using spreadsheets and other software.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 190.6",
+      "codes": [
+        "EMA 190.6",
+        "EMA 290.6",
+        "EMA 390.6"
+      ],
+      "prefix": "EMA",
+      "number": "190.6",
+      "title": "Information Technology",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 190.6": 1,
+        "EMA 290.6": 2,
+        "EMA 390.6": 3
+      },
+      "level": "Master's",
+      "description": "Explore the in-depth treatment of business data processing concerns such as database management, telecommunications, and the development of commercial systems.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 190.7",
+      "codes": [
+        "EMA 190.7",
+        "EMA 290.7",
+        "EMA 390.7"
+      ],
+      "prefix": "EMA",
+      "number": "190.7",
+      "title": "Analytics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 190.7": 1,
+        "EMA 290.7": 2,
+        "EMA 390.7": 3
+      },
+      "level": "Master's",
+      "description": "Investigate methods used to model and analyze data. Explore regression models and time-series models and their application in the area of energy.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 190.8",
+      "codes": [
+        "EMA 190.8",
+        "EMA 290.8",
+        "EMA 390.8"
+      ],
+      "prefix": "EMA",
+      "number": "190.8",
+      "title": "Operations and Supply Chain",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 190.8": 1,
+        "EMA 290.8": 2,
+        "EMA 390.8": 3
+      },
+      "level": "Master's",
+      "description": "Investigate the operations or production functions, and the skills required for analyzing and solving related problems. Explore the use of developed predictive dynamic models in operations planning and operations decision making.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 190.9",
+      "codes": [
+        "EMA 190.9",
+        "EMA 290.9",
+        "EMA 390.9"
+      ],
+      "prefix": "EMA",
+      "number": "190.9",
+      "title": "Advanced Analytics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 190.9": 1,
+        "EMA 290.9": 2,
+        "EMA 390.9": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 192",
+      "codes": [
+        "EMA 192",
+        "EMA 292",
+        "EMA 392"
+      ],
+      "prefix": "EMA",
+      "number": "192",
+      "title": "Topics in Marketing",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 192": 1,
+        "EMA 292": 2,
+        "EMA 392": 3
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Energy Consumer Behavior",
+          "description": "Examine the acquisition and consumption of goods, services, time, and ideas by individuals and groups in the energy industry, including normative and descriptive theories."
+        },
+        {
+          "number": 2,
+          "title": "Consumer Analysis",
+          "description": "Introduction to the data and tools used to analyze the business environment and enable marketing decision making. Use real-world data and problems to evaluate strategic market opportunities and assess the impact of marketing decisions in the marketplace."
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 192.1",
+      "codes": [
+        "EMA 192.1",
+        "EMA 292.1",
+        "EMA 392.1"
+      ],
+      "prefix": "EMA",
+      "number": "192.1",
+      "title": "Energy Consumer Behavior",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 192.1": 1,
+        "EMA 292.1": 2,
+        "EMA 392.1": 3
+      },
+      "level": "Master's",
+      "description": "Examine the acquisition and consumption of goods, services, time, and ideas by individuals and groups in the energy industry, including normative and descriptive theories.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 192.2",
+      "codes": [
+        "EMA 192.2",
+        "EMA 292.2",
+        "EMA 392.2"
+      ],
+      "prefix": "EMA",
+      "number": "192.2",
+      "title": "Consumer Analysis",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 192.2": 1,
+        "EMA 292.2": 2,
+        "EMA 392.2": 3
+      },
+      "level": "Master's",
+      "description": "Introduction to the data and tools used to analyze the business environment and enable marketing decision making. Use real-world data and problems to evaluate strategic market opportunities and assess the impact of marketing decisions in the marketplace.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 194",
+      "codes": [
+        "EMA 194",
+        "EMA 294",
+        "EMA 394"
+      ],
+      "prefix": "EMA",
+      "number": "194",
+      "title": "Topics in Law",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 194": 1,
+        "EMA 294": 2,
+        "EMA 394": 3
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Law and Agreements",
+          "description": "Explore contracts and transfers by oil and gas lessees such as assignments, farmouts, operating agreements, purchase and sale agreements, and master service agreements. Consider the oil and gas development on federal, state, and American Indian lands as well as environmental regulation of the petroleum industry."
+        },
+        {
+          "number": 2,
+          "title": "Real Estate Law and Contracts",
+          "description": "Explore the legal framework of commercial real estate finance and development, including basic real estate law concepts, legal aspects of financing techniques and instruments, subdivision land-use controls, and the environmental regulation of real estate development."
+        },
+        {
+          "number": 3,
+          "title": "Domestic Petroleum Transactions",
+          "description": "Explore the practical aspects of the U.S. oil and gas legal regime, focusing on the relationship between energy companies and regulatory authorities. Investigate bankruptcy, energy finance, and land use control, as well as purchase of domestic oil and gas assets by foreigners."
+        },
+        {
+          "number": 4,
+          "title": "International Petroleum Transactions",
+          "description": "Explore international petroleum transactions in the context of a single industry. Includes the various participants and transactions that take place at each stage of the industry, from acquisition of development rights through exploration and production to transportation and marketing."
+        },
+        {
+          "number": 5,
+          "title": "Environmental Law",
+          "description": "Introduction to environmental thinking in the context of scarce publicly and privately owned natural resources. Explore the public trust doctrine, relevance of the Tenth Amendment to environmental protection, the National Endowment Policy Act, the Endangered Species Act, and the Fish and Wildlife Coordination Act."
+        },
+        {
+          "number": 6,
+          "title": "Law and Policy",
+          "description": "An introduction to the legal and regulatory regimes governing the energy industry, as well as the important economic and political concerns that underlie the regulation of the production and sale of energy."
+        },
+        {
+          "number": 9,
+          "title": "Advanced Law",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 194.1",
+      "codes": [
+        "EMA 194.1",
+        "EMA 294.1",
+        "EMA 394.1"
+      ],
+      "prefix": "EMA",
+      "number": "194.1",
+      "title": "Law and Agreements",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 194.1": 1,
+        "EMA 294.1": 2,
+        "EMA 394.1": 3
+      },
+      "level": "Master's",
+      "description": "Explore contracts and transfers by oil and gas lessees such as assignments, farmouts, operating agreements, purchase and sale agreements, and master service agreements. Consider the oil and gas development on federal, state, and American Indian lands as well as environmental regulation of the petroleum industry.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 194.2",
+      "codes": [
+        "EMA 194.2",
+        "EMA 294.2",
+        "EMA 394.2"
+      ],
+      "prefix": "EMA",
+      "number": "194.2",
+      "title": "Real Estate Law and Contracts",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 194.2": 1,
+        "EMA 294.2": 2,
+        "EMA 394.2": 3
+      },
+      "level": "Master's",
+      "description": "Explore the legal framework of commercial real estate finance and development, including basic real estate law concepts, legal aspects of financing techniques and instruments, subdivision land-use controls, and the environmental regulation of real estate development.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 194.3",
+      "codes": [
+        "EMA 194.3",
+        "EMA 294.3",
+        "EMA 394.3"
+      ],
+      "prefix": "EMA",
+      "number": "194.3",
+      "title": "Domestic Petroleum Transactions",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 194.3": 1,
+        "EMA 294.3": 2,
+        "EMA 394.3": 3
+      },
+      "level": "Master's",
+      "description": "Explore the practical aspects of the U.S. oil and gas legal regime, focusing on the relationship between energy companies and regulatory authorities. Investigate bankruptcy, energy finance, and land use control, as well as purchase of domestic oil and gas assets by foreigners.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 194.4",
+      "codes": [
+        "EMA 194.4",
+        "EMA 294.4",
+        "EMA 394.4"
+      ],
+      "prefix": "EMA",
+      "number": "194.4",
+      "title": "International Petroleum Transactions",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 194.4": 1,
+        "EMA 294.4": 2,
+        "EMA 394.4": 3
+      },
+      "level": "Master's",
+      "description": "Explore international petroleum transactions in the context of a single industry. Includes the various participants and transactions that take place at each stage of the industry, from acquisition of development rights through exploration and production to transportation and marketing.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 194.5",
+      "codes": [
+        "EMA 194.5",
+        "EMA 294.5",
+        "EMA 394.5"
+      ],
+      "prefix": "EMA",
+      "number": "194.5",
+      "title": "Environmental Law",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 194.5": 1,
+        "EMA 294.5": 2,
+        "EMA 394.5": 3
+      },
+      "level": "Master's",
+      "description": "Introduction to environmental thinking in the context of scarce publicly and privately owned natural resources. Explore the public trust doctrine, relevance of the Tenth Amendment to environmental protection, the National Endowment Policy Act, the Endangered Species Act, and the Fish and Wildlife Coordination Act.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 194.6",
+      "codes": [
+        "EMA 194.6",
+        "EMA 294.6",
+        "EMA 394.6"
+      ],
+      "prefix": "EMA",
+      "number": "194.6",
+      "title": "Law and Policy",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 194.6": 1,
+        "EMA 294.6": 2,
+        "EMA 394.6": 3
+      },
+      "level": "Master's",
+      "description": "An introduction to the legal and regulatory regimes governing the energy industry, as well as the important economic and political concerns that underlie the regulation of the production and sale of energy.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 194.9",
+      "codes": [
+        "EMA 194.9",
+        "EMA 294.9",
+        "EMA 394.9"
+      ],
+      "prefix": "EMA",
+      "number": "194.9",
+      "title": "Advanced Law",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 194.9": 1,
+        "EMA 294.9": 2,
+        "EMA 394.9": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196",
+      "codes": [
+        "EMA 196",
+        "EMA 296",
+        "EMA 396"
+      ],
+      "prefix": "EMA",
+      "number": "196",
+      "title": "Topics in Engineering and Science",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196": 1,
+        "EMA 296": 2,
+        "EMA 396": 3
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Oil and Gas Capstone",
+          "description": "Reinforce the interdisciplinary nature of developing petroleum assets. Includes the key stages of project development, such as: acquisition, exploration, development, production, abandonment, and exit."
+        },
+        {
+          "number": 2,
+          "title": "Electricity Capstone",
+          "description": "Reinforce the interdisciplinary nature of developing electricity generation assets. Explore the key stages of project development, including site selection, life-cycle analysis, due diligence, permitting, contracting, and financing."
+        },
+        {
+          "number": 3,
+          "title": "Energy Technology and Policy",
+          "description": "Explore the understanding of the broad context of energy production and consumption in the U.S. and the world. Discuss past energy trends and fundamentals of energy and power, including fossil fuels and renewable energy sources and technologies. Explore different energy resources, environmental impacts, and societal uses of energy. Evaluate future energy technology options."
+        },
+        {
+          "number": 4,
+          "title": "Electricity Systems",
+          "description": "Explore the locational marginal pricing (or nodal) model of organized or centralized day-ahead and real-time electricity markets. Investigate the solution of power flow, formulate optimal dispatch as an optimization problem, consider offer-based economic dispatch, transmission and unit commitment issues. Discuss pricing rules and incentives in markets, particularly in the context of transmission limits. Examine energy and transmission price risk hedging, network models, and capacity adequacy."
+        },
+        {
+          "number": 5,
+          "title": "Petroleum Systems",
+          "description": "Introduction to the petroleum system, including source rocks and reservoirs, maturation and migration of hydrocarbons, traps and seals, rock properties, basin, play and prospect risking and assessment and tools for subsurface analysis (wells and seismic) for nontechnical personnel. Examine prospecting strategies and leasing."
+        },
+        {
+          "number": 6,
+          "title": "Petroleum Engineering",
+          "description": "Introduction to drilling, reservoir engineering, surface facilities and processing, pipelines, and project abandonment for nontechnical personnel."
+        },
+        {
+          "number": 7,
+          "title": "Energy Networks",
+          "description": "Introduction to analysis, design and management of complex integrated systems typically in midstream oil and gas processes and electric grids."
+        },
+        {
+          "number": 8,
+          "title": "Advanced Electricity Systems",
+          "description": null
+        },
+        {
+          "number": 9,
+          "title": "Advanced Petroleum Systems",
+          "description": null
+        },
+        {
+          "number": 10,
+          "title": "Technology and Policy",
+          "description": "Investigate the broad context of energy production and consumption in the U.S. and the world. Discuss past energy trends and fundamentals of energy and power, including fossil fuels and renewable energy sources and technologies. Explore different energy resources, environmental impacts, and societal uses of energy, and evaluate future energy technology options."
+        },
+        {
+          "number": 11,
+          "title": "Financial Strategies for Energy Firms",
+          "description": "Perform an integrated analysis of the interaction between the investment and operating policies of a corporation and its financial strategies, with special emphasis on firms in the energy industry."
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.1",
+      "codes": [
+        "EMA 196.1",
+        "EMA 296.1",
+        "EMA 396.1"
+      ],
+      "prefix": "EMA",
+      "number": "196.1",
+      "title": "Oil and Gas Capstone",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.1": 1,
+        "EMA 296.1": 2,
+        "EMA 396.1": 3
+      },
+      "level": "Master's",
+      "description": "Reinforce the interdisciplinary nature of developing petroleum assets. Includes the key stages of project development, such as: acquisition, exploration, development, production, abandonment, and exit.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.10",
+      "codes": [
+        "EMA 196.10",
+        "EMA 296.10",
+        "EMA 396.10"
+      ],
+      "prefix": "EMA",
+      "number": "196.10",
+      "title": "Technology and Policy",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.10": 1,
+        "EMA 296.10": 2,
+        "EMA 396.10": 3
+      },
+      "level": "Master's",
+      "description": "Investigate the broad context of energy production and consumption in the U.S. and the world. Discuss past energy trends and fundamentals of energy and power, including fossil fuels and renewable energy sources and technologies. Explore different energy resources, environmental impacts, and societal uses of energy, and evaluate future energy technology options.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.11",
+      "codes": [
+        "EMA 196.11",
+        "EMA 296.11",
+        "EMA 396.11"
+      ],
+      "prefix": "EMA",
+      "number": "196.11",
+      "title": "Financial Strategies for Energy Firms",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.11": 1,
+        "EMA 296.11": 2,
+        "EMA 396.11": 3
+      },
+      "level": "Master's",
+      "description": "Perform an integrated analysis of the interaction between the investment and operating policies of a corporation and its financial strategies, with special emphasis on firms in the energy industry.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.2",
+      "codes": [
+        "EMA 196.2",
+        "EMA 296.2",
+        "EMA 396.2"
+      ],
+      "prefix": "EMA",
+      "number": "196.2",
+      "title": "Electricity Capstone",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.2": 1,
+        "EMA 296.2": 2,
+        "EMA 396.2": 3
+      },
+      "level": "Master's",
+      "description": "Reinforce the interdisciplinary nature of developing electricity generation assets. Explore the key stages of project development, including site selection, life-cycle analysis, due diligence, permitting, contracting, and financing.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.3",
+      "codes": [
+        "EMA 196.3",
+        "EMA 296.3",
+        "EMA 396.3"
+      ],
+      "prefix": "EMA",
+      "number": "196.3",
+      "title": "Energy Technology and Policy",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.3": 1,
+        "EMA 296.3": 2,
+        "EMA 396.3": 3
+      },
+      "level": "Master's",
+      "description": "Explore the understanding of the broad context of energy production and consumption in the U.S. and the world. Discuss past energy trends and fundamentals of energy and power, including fossil fuels and renewable energy sources and technologies. Explore different energy resources, environmental impacts, and societal uses of energy. Evaluate future energy technology options.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.4",
+      "codes": [
+        "EMA 196.4",
+        "EMA 296.4",
+        "EMA 396.4"
+      ],
+      "prefix": "EMA",
+      "number": "196.4",
+      "title": "Electricity Systems",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.4": 1,
+        "EMA 296.4": 2,
+        "EMA 396.4": 3
+      },
+      "level": "Master's",
+      "description": "Explore the locational marginal pricing (or nodal) model of organized or centralized day-ahead and real-time electricity markets. Investigate the solution of power flow, formulate optimal dispatch as an optimization problem, consider offer-based economic dispatch, transmission and unit commitment issues. Discuss pricing rules and incentives in markets, particularly in the context of transmission limits. Examine energy and transmission price risk hedging, network models, and capacity adequacy.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.5",
+      "codes": [
+        "EMA 196.5",
+        "EMA 296.5",
+        "EMA 396.5"
+      ],
+      "prefix": "EMA",
+      "number": "196.5",
+      "title": "Petroleum Systems",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.5": 1,
+        "EMA 296.5": 2,
+        "EMA 396.5": 3
+      },
+      "level": "Master's",
+      "description": "Introduction to the petroleum system, including source rocks and reservoirs, maturation and migration of hydrocarbons, traps and seals, rock properties, basin, play and prospect risking and assessment and tools for subsurface analysis (wells and seismic) for nontechnical personnel. Examine prospecting strategies and leasing.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.6",
+      "codes": [
+        "EMA 196.6",
+        "EMA 296.6",
+        "EMA 396.6"
+      ],
+      "prefix": "EMA",
+      "number": "196.6",
+      "title": "Petroleum Engineering",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.6": 1,
+        "EMA 296.6": 2,
+        "EMA 396.6": 3
+      },
+      "level": "Master's",
+      "description": "Introduction to drilling, reservoir engineering, surface facilities and processing, pipelines, and project abandonment for nontechnical personnel.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.7",
+      "codes": [
+        "EMA 196.7",
+        "EMA 296.7",
+        "EMA 396.7"
+      ],
+      "prefix": "EMA",
+      "number": "196.7",
+      "title": "Energy Networks",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.7": 1,
+        "EMA 296.7": 2,
+        "EMA 396.7": 3
+      },
+      "level": "Master's",
+      "description": "Introduction to analysis, design and management of complex integrated systems typically in midstream oil and gas processes and electric grids.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.8",
+      "codes": [
+        "EMA 196.8",
+        "EMA 296.8",
+        "EMA 396.8"
+      ],
+      "prefix": "EMA",
+      "number": "196.8",
+      "title": "Advanced Electricity Systems",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.8": 1,
+        "EMA 296.8": 2,
+        "EMA 396.8": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 196.9",
+      "codes": [
+        "EMA 196.9",
+        "EMA 296.9",
+        "EMA 396.9"
+      ],
+      "prefix": "EMA",
+      "number": "196.9",
+      "title": "Advanced Petroleum Systems",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 196.9": 1,
+        "EMA 296.9": 2,
+        "EMA 396.9": 3
+      },
+      "level": "Master's",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EMA 197",
+      "codes": [
+        "EMA 197",
+        "EMA 297",
+        "EMA 397"
+      ],
+      "prefix": "EMA",
+      "number": "197",
+      "title": "Advanced Energy Management",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EMA 197": 1,
+        "EMA 297": 2,
+        "EMA 397": 3
+      },
+      "level": "Master's",
+      "description": "Focus on the economics, strategy, business valuation, technology, science, policy and finance specific to the energy industry. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Energy Management",
+      "departmentSlug": "ema",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ema/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

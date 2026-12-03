@@ -1,0 +1,120 @@
+{
+  "slug": "liberal-arts-classical-studies-minor",
+  "name": "Classical Studies Minor",
+  "kind": "minor",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Classical Studies Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "GK 506",
+                  "title": "First-Year Greek I",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or LAT 506",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Twelve hours from the following: 1",
+                  "hours": 12,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Any Classical Civilization course or",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "AHC 325",
+                  "title": "Topics in Ancient History",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or AHC 378",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "---",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "1. At least six of these hours must be upper-division",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 7,
+  "suggestedArrangement": null,
+  "archiveEdition": "2023-24",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Classical Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "AHC",
+  "deptLong": "Ancient History and Classical Civilization",
+  "deptSource": "courses",
+  "degreesSource": null,
+  "courseCodes": [
+    "AHC 325",
+    "GK 506"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "applied-economics-minor",
+  "name": "Applied Economics Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/applied-economics-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECO 304K",
+                  "title": "Introduction to Microeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304L",
+                  "title": "Introduction to Macroeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division ECO (calculus or microeconomic theory in the prerequisite is not required)",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "All of the upper-division economics courses must be taken in residence.",
+    "All courses must be taken on a letter-grade basis.",
+    "A student may complete only one of the Economics Minor and the Applied Economics Minor."
+  ],
+  "reviewCount": 6,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Applied Economics",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "ECO",
+  "deptLong": "Economics",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ECO 304K",
+    "ECO 304L"
+  ],
+  "unknownCourseCodes": []
+}

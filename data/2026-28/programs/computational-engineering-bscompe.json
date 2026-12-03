@@ -1,0 +1,1106 @@
+{
+  "slug": "computational-engineering-bscompe",
+  "name": "Computational Engineering (BSCompE)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/computational-engineering-bscompe/",
+  "totalHours": 122,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 98,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "COE 301",
+                  "title": "Introduction to Computer Programming",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 311K",
+                  "title": "Engineering Computation",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 321K",
+                  "title": "Computational Methods for Structural Analysis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 322",
+                  "title": "Scientific Computation",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 332",
+                  "title": "Software Engineering and Design",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 347",
+                  "title": "Introduction to Computational Fluid Dynamics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 352",
+                  "title": "Topics in Advanced Scientific Computations",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 374D",
+                  "title": "Computational Systems Senior Design I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 374E",
+                  "title": "Computational Systems Senior Design II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ASE 320",
+                  "title": "Low-Speed Aerodynamics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ASE 330M",
+                  "title": "Linear System Analysis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ASE 375",
+                  "title": "Electromechanical Systems",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301",
+                  "title": "Principles of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E M 306",
+                  "title": "Statics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E M 311M",
+                  "title": "Dynamics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E M 319",
+                  "title": "Mechanics of Solids",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408D",
+                  "title": "Sequences, Series, and Multivariable Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427J",
+                  "title": "Differential Equations with Linear Algebra",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427L",
+                  "title": "Advanced Calculus for Applications II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 362",
+                  "title": "Engineering Probability and Statistics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "M 362K",
+                      "title": "Probability I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 210",
+                  "title": "Engineering Design Graphics",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 310T",
+                  "title": "Applied Thermodynamics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105M",
+                  "title": "Laboratory For Physics 302K, 303K, and 317K",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105N",
+                  "title": "Laboratory For Physics 302L, 303L, and 317L",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303K",
+                  "title": "Engineering Physics I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303L",
+                  "title": "Engineering Physics II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved technical electives",
+                  "hours": 12,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "E S 333T",
+                  "title": "Engineering Communication",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "RHE 306",
+                  "title": "Rhetoric and Writing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 0,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 24,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 24,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Engineering",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 122
+    },
+    {
+      "heading": "Technical Electives",
+      "sections": [
+        {
+          "title": "Math/Computational Elective",
+          "subtotal": null,
+          "hours": 3,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "M 325K",
+                  "title": "Discrete Mathematics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 340L",
+                  "title": "Matrices and Matrix Calculations",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 368K",
+                  "title": "Numerical Methods for Applications",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 322E",
+                  "title": "Elements of Data Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 324E",
+                  "title": "Elements of Regression Analysis",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Technical Electives",
+      "sections": [
+        {
+          "title": "Foundational Elective",
+          "subtotal": null,
+          "hours": 3,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ASE 362K",
+                  "title": "Compressible Flow",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ASE 366K",
+                  "title": "Spacecraft Dynamics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ASE 479W",
+                  "title": "Aerial Robotics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 344",
+                  "title": "Dynamic Systems and Controls",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "RBT 350",
+                  "title": "Gateway to Robotics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Technical Electives",
+      "sections": [
+        {
+          "title": "Advanced Elective or Math/Computational Elective",
+          "subtotal": null,
+          "hours": 6,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "COE 379L.1",
+                  "title": "Introduction to Machine Learning and Data Sciences",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 379L.2",
+                  "title": "Simulation-based Aerodynamic Design and Analysis",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 379L.3",
+                  "title": "Computational Methods",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "COE 379L.6",
+                  "title": "Software Design for Responsible Intelligent Systems",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 361K",
+                  "title": "Introduction to Real Analysis",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "COE 301"
+                ],
+                "title": "Introduction to Computer Programming",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303K"
+                ],
+                "title": "Engineering Physics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105M"
+                ],
+                "title": "Laboratory For Physics 302K, 303K, and 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 210"
+                ],
+                "title": "Engineering Design Graphics",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "E M 306"
+                ],
+                "title": "Statics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "COE 322"
+                ],
+                "title": "Scientific Computation",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427J"
+                ],
+                "title": "Differential Equations with Linear Algebra",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303L"
+                ],
+                "title": "Engineering Physics II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105N"
+                ],
+                "title": "Laboratory For Physics 302L, 303L, and 317L",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M E 310T"
+                ],
+                "title": "Applied Thermodynamics",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "COE 311K"
+                ],
+                "title": "Engineering Computation",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "COE 332"
+                ],
+                "title": "Software Engineering and Design",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "E M 311M"
+                ],
+                "title": "Dynamics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427L"
+                ],
+                "title": "Advanced Calculus for Applications II",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ASE 320"
+                ],
+                "title": "Low-Speed Aerodynamics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "E S 333T"
+                ],
+                "title": "Engineering Communication",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "COE 352"
+                ],
+                "title": "Topics in Advanced Scientific Computations",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "E M 319"
+                ],
+                "title": "Mechanics of Solids",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "COE 362",
+                  "M 362K"
+                ],
+                "title": "Engineering Probability and Statistics or Probability I",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ASE 330M"
+                ],
+                "title": "Linear System Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "COE 321K"
+                ],
+                "title": "Computational Methods for Structural Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "COE 347"
+                ],
+                "title": "Introduction to Computational Fluid Dynamics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Technical Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "COE 374D"
+                ],
+                "title": "Computational Systems Senior Design I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ASE 375"
+                ],
+                "title": "Electromechanical Systems",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Technical electives",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "COE 374E"
+                ],
+                "title": "Computational Systems Senior Design II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Technical electives",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 122
+  },
+  "policies": [
+    "Courses used to fulfill technical elective requirements must be approved by the computational engineering faculty before the student enrolls in them.",
+    "The student must take all courses required for the degree on the letter-grade basis and must earn a grade of at least C- in each course, except for those listed as Remaining Core Curriculum Courses. Students must also maintain grade point averages of at least 2.00 in the major area of study and in required technical courses as described in Academic Standards , and a cumulative University grade point average of at least 2.00 as described in General Information .",
+    "The technical electives allow students to focus in a specific area. Of the 12 hours in the degree plan, the following distribution is required. The course selections can vary based on the student's needs. A current list of approved electives is available on the department's website."
+  ],
+  "reviewCount": 9,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSCompE",
+      "title": "Bachelor of Science in Computational Engineering",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Computational Engineering",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": "Department of Aerospace Engineering and Engineering Mechanics",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "COE",
+  "deptLong": "Computational Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "ASE 320",
+    "ASE 330M",
+    "ASE 362K",
+    "ASE 366K",
+    "ASE 375",
+    "ASE 479W",
+    "CH 301",
+    "COE 301",
+    "COE 311K",
+    "COE 321K",
+    "COE 322",
+    "COE 332",
+    "COE 347",
+    "COE 352",
+    "COE 362",
+    "COE 374D",
+    "COE 374E",
+    "COE 379L.1",
+    "COE 379L.2",
+    "COE 379L.3",
+    "COE 379L.6",
+    "E M 306",
+    "E M 311M",
+    "E M 319",
+    "E S 333T",
+    "M 325K",
+    "M 340L",
+    "M 361K",
+    "M 362K",
+    "M 368K",
+    "M 408C",
+    "M 408D",
+    "M 427J",
+    "M 427L",
+    "M E 210",
+    "M E 310T",
+    "M E 344",
+    "PHY 105M",
+    "PHY 105N",
+    "PHY 303K",
+    "PHY 303L",
+    "RBT 350",
+    "RHE 306",
+    "SDS 322E",
+    "SDS 324E"
+  ],
+  "unknownCourseCodes": []
+}

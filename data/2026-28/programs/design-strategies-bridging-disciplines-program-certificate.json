@@ -1,0 +1,295 @@
+{
+  "slug": "design-strategies-bridging-disciplines-program-certificate",
+  "name": "Design Strategies Bridging Disciplines Program Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/design-strategies-bridging-disciplines-program-certificate/",
+  "totalHours": 19,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ITD 101",
+                  "title": "Introduction to Integrated Design",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ITD 301D",
+                  "title": "Introduction to Design Thinking",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved Hours chosen from: Skills Foundation",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ITD 102",
+                  "title": "Sketching for Thinking and Communication",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ITD 104",
+                  "title": "Design in Business",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ITD 106",
+                  "title": "Presentation and Improvisational Skills in Design Thinking",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Multidisciplinary Strand",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ADV 365",
+                      "title": "Audience Development and Engagement",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 319K",
+                      "title": "Social Psychology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "E S 301",
+                      "title": "Engineering Design and Problem Solving",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ITD 312",
+                      "title": "Introduction to Design for Health",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "RHE 330C.10",
+                      "title": "Access Designed",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Approved Hours chosen from",
+                      "hours": 6,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "ITD 375",
+                          "title": "Capstone in Integrated Design",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BDP 320K",
+                          "title": "Connecting Research Experience",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BDP X20K"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BDP 320L",
+                          "title": "Connecting Research Experience",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BDP X20L"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BDP 325K",
+                          "title": "Connecting Internship Experience",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BDP X25K"
+                          ]
+                        }
+                      ],
+                      "note": "Connecting Experiences (requires approved Capstone; additional research or internship is optional. See advisor)"
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 19
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "A three to four page essay in which students reflect on what they have learned and accomplished through their experience is required. The essay is reviewed and must be approved by a member of the faculty panel in order to complete the certificate requirements",
+    "To create an interdisciplinary experience, students must choose courses from a variety of disciplines. Only one of the strand courses may come from the student's major department(s) or from same as with the student's major department(s). The certificate as a whole must represent a variety of disciplines; the advisor can help ensure that the coursework will meet the certificate requirements for interdisciplinarity.",
+    "In courses taken for a letter grade, the student must obtain a grade of at least C- .",
+    "A cumulative certificate GPA of at least 2.0 is required.",
+    "Only one BDP course, including connecting experience, may be taken pass/fail. Any exceptions will be considered by the faculty panel on an individual basis.",
+    "The student may be able to count courses toward the certificate that are not listed, if enough of the course content relates to the BDP topic. Consult with the advisor to petition a course to count towards the certificate."
+  ],
+  "reviewCount": 10,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Design Strategies",
+  "option": null,
+  "honors": false,
+  "college": "Undergraduate Studies",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "ITD",
+  "deptLong": "Integrated Design",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ADV 365",
+    "BDP 320K",
+    "BDP 320L",
+    "BDP 325K",
+    "E S 301",
+    "ITD 101",
+    "ITD 102",
+    "ITD 104",
+    "ITD 106",
+    "ITD 301D",
+    "ITD 312",
+    "ITD 375",
+    "PSY 319K",
+    "RHE 330C.10"
+  ],
+  "unknownCourseCodes": []
+}

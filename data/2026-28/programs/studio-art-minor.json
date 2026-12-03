@@ -1,0 +1,172 @@
+{
+  "slug": "studio-art-minor",
+  "name": "Studio Art Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/studio-art-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 15,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ART 350",
+                      "title": "Philosophy, Theory, and Criticism",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ART 352J",
+                      "title": "Photography for Nonmajors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ART 352C",
+                      "title": "Painting for Nonmajors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ART 352D",
+                      "title": "Drawing for Nonmajors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ART 352E",
+                      "title": "Figure Drawing for Nonmajors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ART 352F",
+                      "title": "Print for Nonmajors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ART 352G",
+                      "title": "Sculpture for Nonmajors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ART 352K",
+                      "title": "Transmedia for Nonmajors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Fine Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "The courses above are intended for Studio Art minors and other nonmajors. Other Studio Art courses are also applicable toward minor requirements; however, registration access in those courses is often limited to majors.",
+    "A 2.50 overall grade point average in minor coursework is required. All courses must be taken on the letter-grade basis. At least nine semester hours must be upper-division. At least nine semester hours must be in residence."
+  ],
+  "reviewCount": 4,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Studio Art",
+  "option": null,
+  "honors": false,
+  "college": "College of Fine Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "ART",
+  "deptLong": "Studio Art",
+  "deptSource": "major",
+  "courseCodes": [
+    "ART 350",
+    "ART 352C",
+    "ART 352D",
+    "ART 352E",
+    "ART 352F",
+    "ART 352G",
+    "ART 352J",
+    "ART 352K"
+  ],
+  "unknownCourseCodes": []
+}

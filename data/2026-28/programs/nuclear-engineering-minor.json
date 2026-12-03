@@ -1,0 +1,213 @@
+{
+  "slug": "nuclear-engineering-minor",
+  "name": "Nuclear Engineering Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/nuclear-engineering-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "M E 336P",
+                  "title": "Concepts in Nuclear and Radiation Engineering",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "N E 336P",
+                      "title": "Concepts in Nuclear and Radiation Engineering",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M E 337C",
+                      "title": "Introduction to Nuclear Power Systems",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "N E 337C",
+                          "title": "Introduction to Nuclear Power Systems",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M E 337F",
+                      "title": "Nuclear Environmental Protection",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "N E 337F",
+                          "title": "Nuclear Environmental Protection",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M E 337G",
+                      "title": "Nuclear Safety and Security",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "N E 337G",
+                          "title": "Nuclear Safety and Security",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M E 361E",
+                      "title": "Nuclear Reactor Operations and Engineering",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "N E 361E",
+                          "title": "Nuclear Reactor Operations and Engineering",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M E 361F",
+                      "title": "Radiation and Radiation Protection Laboratory",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "N E 361F",
+                          "title": "Radiation and Radiation Protection Laboratory",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Engineering",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Mechanical Engineering Majors: Courses for a minor must be taken outside a student’s major degree Field of Study, so Mechanical Engineering majors must take the N E courses (not M E courses) for the courses to count toward a minor in Nuclear Engineering.",
+    "Physics Majors: At least nine credit hours toward a minor must not count toward student’s major, so students taking the Radiation Physics degree options are not eligible for the Nuclear Engineering Minor. Physics majors in all other degree options are eligible for the Nuclear Engineering Minor.",
+    "All classes must be taken on a letter-grade basis. The student must earn a combined grade point average of at least 2.00 in these courses"
+  ],
+  "reviewCount": 5,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Nuclear Engineering",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "N E",
+  "deptLong": "Nuclear Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "M E 336P",
+    "M E 337C",
+    "M E 337F",
+    "M E 337G",
+    "M E 361E",
+    "M E 361F",
+    "N E 336P",
+    "N E 337C",
+    "N E 337F",
+    "N E 337G",
+    "N E 361E",
+    "N E 361F"
+  ],
+  "unknownCourseCodes": []
+}

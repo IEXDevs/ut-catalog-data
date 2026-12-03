@@ -1,0 +1,180 @@
+{
+  "slug": "deaf-access-certificate",
+  "name": "Deaf Access Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/deaf-access-certificate/",
+  "totalHours": 24,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ASL 601D",
+                  "title": "American Sign Language I: Beginning",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ASL 610D",
+                  "title": "American Sign Language II: Beginning",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "SLH 308K",
+                      "title": "Perspectives on Deafness",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ASL 350",
+                      "title": "Topics in American Sign Language, Deaf Studies, and Interpreting",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "I 310J",
+                      "title": "Introduction to Social Justice Informatics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "I 320J",
+                      "title": "Topics in Social Justice Informatics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "EDP 340D",
+                  "title": "Deaf Cognition and Learning",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EDP 378D",
+                  "title": "Practicum in Deaf Accessibility",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Education",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 24
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Students must earn a ‘B’ or better in either ASL 601D or 610D in order to be admitted into the certificate.",
+    "Students must satisfy the courses used to fulfill certificate requirements on the letter-grade basis, except for credit by exam and the internship/practicum class.",
+    "The student must earn a combined grade point average of at least 2.00 in these courses"
+  ],
+  "reviewCount": 5,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Deaf Access",
+  "option": null,
+  "honors": false,
+  "college": "College of Education",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "ASL",
+  "deptLong": "American Sign Language",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ASL 350",
+    "ASL 601D",
+    "ASL 610D",
+    "EDP 340D",
+    "EDP 378D",
+    "I 310J",
+    "I 320J",
+    "SLH 308K"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "marketing-minor-business-majors",
+  "name": "Marketing for Business Majors Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/marketing-minor-business-majors/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "B A 324",
+                  "title": "Business Communication: Oral and Written",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "B A 324H",
+                      "title": "Business Communication: Oral and Written: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MKT 337",
+                  "title": "Principles of Marketing",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "MKT 337H",
+                      "title": "Principles of Marketing: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: upper-division marketing",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Business",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Marketing for Business Majors",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "MKT",
+  "deptLong": "Marketing",
+  "deptSource": "major",
+  "courseCodes": [
+    "B A 324",
+    "B A 324H",
+    "MKT 337",
+    "MKT 337H"
+  ],
+  "unknownCourseCodes": []
+}

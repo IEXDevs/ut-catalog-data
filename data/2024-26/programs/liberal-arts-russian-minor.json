@@ -1,0 +1,117 @@
+{
+  "slug": "liberal-arts-russian-minor",
+  "name": "Russian Minor",
+  "kind": "minor",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Russian Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "RUS 406",
+                  "title": "First-Year Russian I and First-Year Russian II",
+                  "hours": 8,
+                  "alternatives": [],
+                  "with": [
+                    "RUS 407"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 5
+                  },
+                  "withCourses": [
+                    {
+                      "code": "RUS 407",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 5
+                      },
+                      "title": "First-Year Russian II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or RUS 601C",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "RUS 412K",
+                  "title": "Second-Year Russian I",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or RUS 611C",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Three hours of upper-division coursework in RUS",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 4,
+  "suggestedArrangement": null,
+  "archiveEdition": "2025-26",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Russian",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "RUS",
+  "deptLong": "Russian",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "RUS 406",
+    "RUS 407",
+    "RUS 412K"
+  ],
+  "unknownCourseCodes": []
+}

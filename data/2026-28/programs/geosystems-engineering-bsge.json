@@ -1,0 +1,884 @@
+{
+  "slug": "geosystems-engineering-bsge",
+  "name": "Geosystems Engineering (BSGE)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/geosystems-engineering-bsge/",
+  "totalHours": 132,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 108,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "PGE 311",
+                  "title": "Numerical Methods and Programming",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 322K",
+                  "title": "Transport Phenomena in Geosystems",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 323K",
+                  "title": "Reservoir Engineering I: Primary Recovery",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 326",
+                  "title": "Thermodynamics and Phase Behavior",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 333T",
+                  "title": "Engineering Communication",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 334",
+                  "title": "Reservoir Geomechanics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 358",
+                  "title": "Principles of Formation Evaluation",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 365",
+                  "title": "Resource Economics and Valuation",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 373L",
+                  "title": "Geosystems Engineering Design and Analysis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 424",
+                  "title": "Petrophysics",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PGE 430",
+                  "title": "Drilling and Well Completions",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301",
+                  "title": "Principles of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302",
+                  "title": "Principles of Chemistry II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E M 306",
+                  "title": "Statics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E M 319",
+                  "title": "Mechanics of Solids",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 303",
+                  "title": "Introduction to Geology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 376L",
+                  "title": "Field Methods in Groundwater Hydrology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 416E",
+                  "title": "Solid Earth Processes",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 416S",
+                  "title": "Earth and Planetary Processes Through Time",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 416W",
+                  "title": "Climate, Water, and the Environment",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 420K",
+                  "title": "Introduction to Field and Stratigraphic Methods",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GEO 476K",
+                  "title": "Groundwater Hydrology",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408D",
+                  "title": "Sequences, Series, and Multivariable Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427J",
+                  "title": "Differential Equations with Linear Algebra",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105M",
+                  "title": "Laboratory For Physics 302K, 303K, and 317K",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105N",
+                  "title": "Laboratory For Physics 302L, 303L, and 317L",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303K",
+                  "title": "Engineering Physics I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303L",
+                  "title": "Engineering Physics II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved engineering electives",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved geosciences technical electives",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "RHE 306",
+                  "title": "Rhetoric and Writing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 24,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 24,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Engineering",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 132
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GEO 303"
+                ],
+                "title": "Introduction to Geology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "CH 302"
+                ],
+                "title": "Principles of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303K"
+                ],
+                "title": "Engineering Physics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105M"
+                ],
+                "title": "Laboratory For Physics 302K, 303K, and 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PGE 333T"
+                ],
+                "title": "Engineering Communication",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "GEO 416E"
+                ],
+                "title": "Solid Earth Processes",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GEO 416S"
+                ],
+                "title": "Earth and Planetary Processes Through Time",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "E M 306"
+                ],
+                "title": "Statics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427J"
+                ],
+                "title": "Differential Equations with Linear Algebra",
+                "hours": 4,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "E M 319"
+                ],
+                "title": "Mechanics of Solids",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PGE 311"
+                ],
+                "title": "Numerical Methods and Programming",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GEO 416W"
+                ],
+                "title": "Climate, Water, and the Environment",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PGE 326"
+                ],
+                "title": "Thermodynamics and Phase Behavior",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303L"
+                ],
+                "title": "Engineering Physics II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105N"
+                ],
+                "title": "Laboratory For Physics 302L, 303L, and 317L",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "GEO 476K"
+                ],
+                "title": "Groundwater Hydrology",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PGE 322K"
+                ],
+                "title": "Transport Phenomena in Geosystems",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PGE 323K"
+                ],
+                "title": "Reservoir Engineering I: Primary Recovery",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PGE 424"
+                ],
+                "title": "Petrophysics",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "comment": "Engineering Technical Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GEO 420K"
+                ],
+                "title": "Introduction to Field and Stratigraphic Methods",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PGE 334"
+                ],
+                "title": "Reservoir Geomechanics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PGE 358"
+                ],
+                "title": "Principles of Formation Evaluation",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 3,
+            "items": [
+              {
+                "codes": [
+                  "GEO 376L"
+                ],
+                "title": "Field Methods in Groundwater Hydrology",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "PGE 430"
+                ],
+                "title": "Drilling and Well Completions",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Geoscience Technical Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PGE 365"
+                ],
+                "title": "Resource Economics and Valuation",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Engineering Technical Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "PGE 373L"
+                ],
+                "title": "Geosystems Engineering Design and Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Geoscience Technical Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 132
+  },
+  "policies": [
+    "The student must take all courses applied to degree requirements on the letter-grade basis. Students must earn a grade of at least C- in each course, except for those listed as Remaining Core Curriculum courses. Students must also maintain grade point averages of at least 2.00 in the major area of study and in required technical courses as described in Academic Standards, and a cumulative University grade point average of at least 2.00 as described in the General Information Catalog.",
+    "Courses used to fulfill technical and nontechnical elective requirements must be approved by the petroleum and geosystems engineering faculty and the geological sciences faculty before the student registers for them.",
+    "Students entering Geosystems Engineering are required to have access to a portable computing device capable of running programs suitable for use in the classroom and on the university wireless network. The use of this device will be necessary in many required courses, and individual instructors may require the device be brought to class or lab sessions. For a list of minimum system requirements see https://www.pge.utexas.edu/undergraduate/advising/ .",
+    "This program is accredited by the Engineering Accreditation Commission of ABET (Accreditation Board for Engineering and Technology)."
+  ],
+  "reviewCount": 11,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSGE",
+      "title": "Bachelor of Science in Geosystems Engineering",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Geosystems Engineering",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": "Hildebrand Department of Petroleum and Geosystems Engineering",
+  "jointly": "the Hildebrand Department of Petroleum and Geosystems Engineering and the Jackson School of Geosciences",
+  "collegeSource": "degree-programs",
+  "deptShort": "PGE",
+  "deptLong": "Petroleum and Geosystems Engineering",
+  "deptSource": "department",
+  "courseCodes": [
+    "CH 301",
+    "CH 302",
+    "E M 306",
+    "E M 319",
+    "GEO 303",
+    "GEO 376L",
+    "GEO 416E",
+    "GEO 416S",
+    "GEO 416W",
+    "GEO 420K",
+    "GEO 476K",
+    "M 408C",
+    "M 408D",
+    "M 427J",
+    "PGE 311",
+    "PGE 322K",
+    "PGE 323K",
+    "PGE 326",
+    "PGE 333T",
+    "PGE 334",
+    "PGE 358",
+    "PGE 365",
+    "PGE 373L",
+    "PGE 424",
+    "PGE 430",
+    "PHY 105M",
+    "PHY 105N",
+    "PHY 303K",
+    "PHY 303L",
+    "RHE 306"
+  ],
+  "unknownCourseCodes": []
+}

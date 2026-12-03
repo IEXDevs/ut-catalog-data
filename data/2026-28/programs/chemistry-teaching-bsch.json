@@ -1,0 +1,2664 @@
+{
+  "slug": "chemistry-teaching-bsch",
+  "name": "Chemistry, Teaching (BSCh)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/chemistry-teaching-bsch/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": 47,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 408C",
+                      "title": "Differential and Integral Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408D",
+                      "title": "Sequences, Series, and Multivariable Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408N",
+                      "title": "Differential Calculus for Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408S",
+                      "title": "Integral Calculus for Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 308M",
+                      "title": "Multivariable Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "HIS 329U",
+                  "title": "Perspectives on Science and Mathematics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "PHL 329U",
+                      "title": "Perspectives on Science and Mathematics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: One of the following certification areas (see course lists):",
+                  "hours": 18,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Composite science certification",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Physical sciences certification",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Mathematics, physical science, and engineering certification",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Middle grade certification",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Professional development coursework",
+                      "hours": 18,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "EDC 651S.4",
+                          "title": "Secondary School Teaching Practicum: Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 9
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "EDC 365C",
+                          "title": "Knowing and Learning in Math and Science",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "UTS 350",
+                              "title": "Knowing and Learning in Math and Science",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "EDC 365D",
+                          "title": "Classroom Interactions",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "UTS 355",
+                              "title": "Classroom Interactions",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "EDC 365E",
+                          "title": "Project-Based Instruction",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "UTS 360",
+                              "title": "Project-Based Instruction",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "UTS 101",
+                          "title": "Secondary Teacher Education Preparation: Step 1",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "UTS 110",
+                          "title": "Secondary Teacher Education Preparation: STEP 2",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "UTS 170",
+                          "title": "Student Teaching Seminar",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 31,
+          "hours": 31,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 0,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Science in Chemistry (BSCh)",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408C",
+                          "title": "Differential and Integral Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408D",
+                          "title": "Sequences, Series, and Multivariable Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408N",
+                          "title": "Differential Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408S",
+                          "title": "Integral Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408M",
+                          "title": "Multivariable Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427J",
+                  "title": "Differential Equations with Linear Algebra",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320E",
+                  "title": "Elements of Statistics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 301",
+                          "title": "Mechanics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 101L",
+                          "title": "Laboratory for Physics 301",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 316",
+                          "title": "Electricity and Magnetism",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 116L",
+                          "title": "Laboratory for Physics 316",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "PHY 303K",
+                          "title": "Engineering Physics I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 105M",
+                          "title": "Laboratory For Physics 302K, 303K, and 317K",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 303L",
+                          "title": "Engineering Physics II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "PHY 105N",
+                          "title": "Laboratory For Physics 302L, 303L, and 317L",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 401",
+                  "title": "Principles of Chemistry I",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "CH 401C",
+                      "title": "Foundations of Chemistry I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 402",
+                          "title": "Principles of Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 402C",
+                          "title": "Foundations of Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 3",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 302",
+                          "title": "Principles of Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 204",
+                          "title": "Introduction to Chemical Practice",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 2,
+                            "max": 2
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 4",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 302C",
+                          "title": "Foundations of Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 204",
+                          "title": "Introduction to Chemical Practice",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 2,
+                            "max": 2
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 328C",
+                          "title": "Structure and Reactivity of Organic Molecules I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 329C",
+                          "title": "Structure and Reactivity of Organic Molecules II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 128K",
+                          "title": "Organic Chemistry Laboratory",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 128L",
+                          "title": "Organic Chemistry Laboratory",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 320M",
+                          "title": "Organic Chemistry I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 320N",
+                          "title": "Organic Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 220C",
+                          "title": "Organic Chemistry Laboratory",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 2,
+                            "max": 2
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 3",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "CH 328M",
+                          "title": "Organic Chemistry I",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 328N",
+                          "title": "Organic Chemistry II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 128K",
+                          "title": "Organic Chemistry Laboratory",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "CH 128L",
+                          "title": "Organic Chemistry Laboratory",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 119C",
+                  "title": "Professional Development for Chemists",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 353",
+                  "title": "Physical Chemistry I",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CH 353M",
+                      "title": "Physical Chemistry I for Life Sciences",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 153K",
+                  "title": "Physical Chemistry Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 354",
+                  "title": "Quantum Chemistry and Spectroscopy",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "All students must complete at least 36 semester hours of upper-division coursework; at least 21 semester hours of upper-division coursework in chemistry must be completed in residence at the University.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 47
+    },
+    {
+      "heading": "Composite Science Certification",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PHY X01",
+                      "title": "Mechanics and Laboratory for Physics 301 and Electricity and Magnetism and Laboratory for Physics 316 (Science 365 and Physics 108 may substitute for Physics 316 and Physics 116L, Physics 317L and Physics 105N, or Physics 303L and Physics 105N. Physics 108 is offered on the pass/fail basis.)",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "PHY X01L",
+                        "PHY X16",
+                        "PHY X16L"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "PHY 301"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "PHY X01L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 101L"
+                          ],
+                          "title": "Laboratory for Physics 301"
+                        },
+                        {
+                          "code": "PHY X16",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 316"
+                          ],
+                          "title": "Electricity and Magnetism"
+                        },
+                        {
+                          "code": "PHY X16L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 116L"
+                          ],
+                          "title": "Laboratory for Physics 316"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY X03K",
+                      "title": "Engineering Physics I and Laboratory For Physics 302K, 303K, and 317K and Engineering Physics II and Laboratory For Physics 302L, 303L, and 317L (Science 365 and Physics 108 may substitute for Physics 316 and Physics 116L, Physics 317L and Physics 105N, or Physics 303L and Physics 105N. Physics 108 is offered on the pass/fail basis.)",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "PHY X05M",
+                        "PHY X03L",
+                        "PHY X05N"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "PHY 303K"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "PHY X05M",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 105M"
+                          ],
+                          "title": "Laboratory For Physics 302K, 303K, and 317K"
+                        },
+                        {
+                          "code": "PHY X03L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 303L"
+                          ],
+                          "title": "Engineering Physics II"
+                        },
+                        {
+                          "code": "PHY X05N",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 105N"
+                          ],
+                          "title": "Laboratory For Physics 302L, 303L, and 317L"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY X17K",
+                      "title": "General Physics I and Laboratory For Physics 302K, 303K, and 317K and General Physics II and Laboratory For Physics 302L, 303L, and 317L (Science 365 and Physics 108 may substitute for Physics 316 and Physics 116L, Physics 317L and Physics 105N, or Physics 303L and Physics 105N. Physics 108 is offered on the pass/fail basis.)",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "PHY X05M",
+                        "PHY X17L",
+                        "PHY X05N"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "PHY 317K"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "PHY X05M",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 105M"
+                          ],
+                          "title": "Laboratory For Physics 302K, 303K, and 317K"
+                        },
+                        {
+                          "code": "PHY X17L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 317L"
+                          ],
+                          "title": "General Physics II"
+                        },
+                        {
+                          "code": "PHY X05N",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 105N"
+                          ],
+                          "title": "Laboratory For Physics 302L, 303L, and 317L"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311C",
+                  "title": "Introductory Biology I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11C"
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "GEO 401",
+                      "title": "Physical Geology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 303",
+                      "title": "Introduction to Geology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 302C",
+                      "title": "Climate: Past, Present, and Future",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 302E",
+                      "title": "Earth, Wind, and Fire",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 302G",
+                      "title": "Earth Science and Sustainability",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 302M",
+                      "title": "The Age of Mammals",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 302N",
+                      "title": "Geology of National Parks",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 303E",
+                      "title": "Earth in 2100",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 302J",
+                      "title": "Crisis of Our Planet",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GEO 302T",
+                      "title": "Climate and the Energy Transition",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved coursework in biology, geological sciences, or physics to provide the required 12 hours in a second field",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CH 368.1",
+                      "title": "Research Methods: UTeach (Topic 1: Research Methods: UTeach)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "An upper-division chemistry course that includes a substantial research component (with the consent of the UTeach-Natural Sciences academic advisor)",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "The following courses can count in place of Chemistry 119, Chemistry 353 or 353M, 153K, and 354 for a total of at least 34 semester hours of chemistry:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BCH 339F",
+                  "title": "Foundations of Biochemistry",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "BCH 369",
+                      "title": "Fundamentals of Biochemistry",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 353",
+                  "title": "Physical Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 455",
+                  "title": "Fundamentals of Analytical Chemistry",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "CH 456",
+                      "title": "Analytical Chemistry",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 27
+    },
+    {
+      "heading": "Physical Sciences Certification",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Select one of the following:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PHY X01",
+                      "title": "Mechanics and Laboratory for Physics 301 and Electricity and Magnetism and Laboratory for Physics 316 and Wave Motion and Optics and Laboratory for Physics 315",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "PHY X01L",
+                        "PHY X16",
+                        "PHY X16L",
+                        "PHY X15",
+                        "PHY X15L"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "PHY 301"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "PHY X01L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 101L"
+                          ],
+                          "title": "Laboratory for Physics 301"
+                        },
+                        {
+                          "code": "PHY X16",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 316"
+                          ],
+                          "title": "Electricity and Magnetism"
+                        },
+                        {
+                          "code": "PHY X16L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 116L"
+                          ],
+                          "title": "Laboratory for Physics 316"
+                        },
+                        {
+                          "code": "PHY X15",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 315"
+                          ],
+                          "title": "Wave Motion and Optics"
+                        },
+                        {
+                          "code": "PHY X15L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 115L"
+                          ],
+                          "title": "Laboratory for Physics 315"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY X03K",
+                      "title": "Engineering Physics I and Laboratory For Physics 302K, 303K, and 317K and Engineering Physics II and Laboratory For Physics 302L, 303L, and 317L and Wave Motion and Optics and Laboratory for Physics 315",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "PHY X05M",
+                        "PHY X03L",
+                        "PHY X05N",
+                        "PHY X15",
+                        "PHY X15L"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "PHY 303K"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "PHY X05M",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 105M"
+                          ],
+                          "title": "Laboratory For Physics 302K, 303K, and 317K"
+                        },
+                        {
+                          "code": "PHY X03L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 303L"
+                          ],
+                          "title": "Engineering Physics II"
+                        },
+                        {
+                          "code": "PHY X05N",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 105N"
+                          ],
+                          "title": "Laboratory For Physics 302L, 303L, and 317L"
+                        },
+                        {
+                          "code": "PHY X15",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 315"
+                          ],
+                          "title": "Wave Motion and Optics"
+                        },
+                        {
+                          "code": "PHY X15L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 115L"
+                          ],
+                          "title": "Laboratory for Physics 315"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 153K",
+                  "title": "Physical Chemistry Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 354C",
+                  "title": "Statistical Mechanics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 154K",
+                  "title": "Physical Chemistry Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 354",
+                  "title": "Quantum Chemistry and Spectroscopy",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division coursework in physics",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CH 368",
+                      "title": "Advanced Topics in Chemistry",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division chemistry course that includes a substantial research component (with the consent of the UTeach-Natural Sciences academic advisor)",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "The following courses can count in place of Chemistry 119, Chemistry 353 or 353M, 153K, and 354 for a total of at least 34 semester hours of chemistry:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BCH 339F",
+                  "title": "Foundations of Biochemistry",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "BCH 369",
+                      "title": "Fundamentals of Biochemistry",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 353",
+                  "title": "Physical Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 455",
+                  "title": "Fundamentals of Analytical Chemistry",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "CH 456",
+                      "title": "Analytical Chemistry",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 36
+    },
+    {
+      "heading": "Mathematics, Physical Science, and Engineering Certification",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PHY X01",
+                      "title": "Mechanics and Laboratory for Physics 301 and Electricity and Magnetism and Laboratory for Physics 316 and Wave Motion and Optics and Laboratory for Physics 315",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "PHY X01L",
+                        "PHY X16",
+                        "PHY X16L",
+                        "PHY X15",
+                        "PHY X15L"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "PHY 301"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "PHY X01L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 101L"
+                          ],
+                          "title": "Laboratory for Physics 301"
+                        },
+                        {
+                          "code": "PHY X16",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 316"
+                          ],
+                          "title": "Electricity and Magnetism"
+                        },
+                        {
+                          "code": "PHY X16L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 116L"
+                          ],
+                          "title": "Laboratory for Physics 316"
+                        },
+                        {
+                          "code": "PHY X15",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 315"
+                          ],
+                          "title": "Wave Motion and Optics"
+                        },
+                        {
+                          "code": "PHY X15L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 115L"
+                          ],
+                          "title": "Laboratory for Physics 315"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY X03K",
+                      "title": "Engineering Physics I and Laboratory For Physics 302K, 303K, and 317K and Engineering Physics II and Laboratory For Physics 302L, 303L, and 317L and Wave Motion and Optics and Laboratory for Physics 315",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "PHY X05M",
+                        "PHY X03L",
+                        "PHY X05N",
+                        "PHY X15",
+                        "PHY X15L"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "PHY 303K"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "PHY X05M",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 105M"
+                          ],
+                          "title": "Laboratory For Physics 302K, 303K, and 317K"
+                        },
+                        {
+                          "code": "PHY X03L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 303L"
+                          ],
+                          "title": "Engineering Physics II"
+                        },
+                        {
+                          "code": "PHY X05N",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 105N"
+                          ],
+                          "title": "Laboratory For Physics 302L, 303L, and 317L"
+                        },
+                        {
+                          "code": "PHY X15",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 315"
+                          ],
+                          "title": "Wave Motion and Optics"
+                        },
+                        {
+                          "code": "PHY X15L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "PHY 115L"
+                          ],
+                          "title": "Laboratory for Physics 315"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "M 315C",
+                  "title": "Foundations, Functions, and Regression Models",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 375D",
+                  "title": "Discovery: An Introduction to Advanced Study in Mathematics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427J",
+                  "title": "Differential Equations with Linear Algebra",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "M 427K",
+                      "title": "Advanced Calculus for Applications I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 333L",
+                  "title": "Structure of Modern Geometry",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E S 301",
+                  "title": "Engineering Design and Problem Solving",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 377K",
+                  "title": "Projects in Mechanical Engineering (upon approval of the project by the UTeach Program)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CH 368.1",
+                      "title": "Research Methods: UTeach (Topic 1: Research Methods: UTeach)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "An upper-division chemistry course that includes a substantial research component (with the consent of the UTeach-Natural Sciences academic advisor)",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "The following courses can count in place of Chemistry 119, Chemistry 353 or 353M, 153K, and 354 for a total of at least 30 semester hours of chemistry:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "CH X53",
+                  "title": "Physical Chemistry I and Physical Chemistry Laboratory",
+                  "hours": 4,
+                  "alternatives": [],
+                  "with": [
+                    "CH X53K"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "CH 353"
+                  ],
+                  "withCourses": [
+                    {
+                      "code": "CH X53K",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "CH 153K"
+                      ],
+                      "title": "Physical Chemistry Laboratory"
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 455",
+                  "title": "Fundamentals of Analytical Chemistry",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BCH 369",
+                  "title": "Fundamentals of Biochemistry",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 45
+    },
+    {
+      "heading": "Middle Grades Certification",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "EDC 339E",
+                  "title": "Secondary School Literacy across the Disciplines",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 3
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "CH 301C"
+                ],
+                "title": "Foundations of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "UTS 101"
+                ],
+                "title": "Secondary Teacher Education Preparation: Step 1",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "CH 302C"
+                ],
+                "title": "Foundations of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 204"
+                ],
+                "title": "Introduction to Chemical Practice",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "UTS 110"
+                ],
+                "title": "Secondary Teacher Education Preparation: STEP 2",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 4,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "CH 320M"
+                ],
+                "title": "Organic Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 301"
+                ],
+                "title": "Mechanics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 101L"
+                ],
+                "title": "Laboratory for Physics 301",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427J"
+                ],
+                "title": "Differential Equations with Linear Algebra",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 365C"
+                ],
+                "title": "Knowing and Learning in Math and Science",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "CH 320N"
+                ],
+                "title": "Organic Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "CH 220C"
+                ],
+                "title": "Organic Chemistry Laboratory",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 316"
+                ],
+                "title": "Electricity and Magnetism",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 116L"
+                ],
+                "title": "Laboratory for Physics 316",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427L"
+                ],
+                "title": "Advanced Calculus for Applications II",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 365D"
+                ],
+                "title": "Classroom Interactions",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "CH 353"
+                ],
+                "title": "Physical Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BCH 339F"
+                ],
+                "title": "Foundations of Biochemistry",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 315"
+                ],
+                "title": "Wave Motion and Optics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "&",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PHY 115L"
+                ],
+                "title": "Laboratory for Physics 315",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HIS 329U"
+                ],
+                "title": "Perspectives on Science and Mathematics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "CH 153K"
+                ],
+                "title": "Physical Chemistry Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 368"
+                ],
+                "title": "Advanced Topics in Chemistry",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 354"
+                ],
+                "title": "Quantum Chemistry and Spectroscopy",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division physics",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "CH 354C"
+                ],
+                "title": "Statistical Mechanics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 154K"
+                ],
+                "title": "Physical Chemistry Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 455"
+                ],
+                "title": "Fundamentals of Analytical Chemistry",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 365E"
+                ],
+                "title": "Project-Based Instruction",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "EDC 651S"
+                ],
+                "title": "Topics in Secondary School Teaching Practicum",
+                "hours": 6,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "UTS 170"
+                ],
+                "title": "Student Teaching Seminar",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Students in all concentrations must fulfill both the University's General Requirements for graduation and the college requirements . They must also earn a grade of at least C- in each mathematics and science course required for the degree, and a University grade point average in these courses of at least 2.00. More information about grades and the grade point average is given in the General Information Catalog .",
+    "Students begin the Bachelor of Science in Chemistry degree program with eight or nine hours of introductory chemistry for science majors ( CH 401 or CH 401C , and CH 402 , CH 402C , or CH 302 and CH 204 ), as well as M 408C or M 408N . Students should consult with their academic advisors about planning to choose a chemistry degree focus area, appropriate course in mathematics and physical sciences, and about course load and balance between laboratory and lecture courses. Most students will select a degree focus area by the end of the second year and take at least 21 hours of upper-division coursework in the major requirements in the third and fourth years.",
+    "E S 301 ; and M E 377K upon approval of the project by the UTeach Program."
+  ],
+  "reviewCount": 24,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSCh",
+      "title": "Bachelor of Science in Chemistry",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Chemistry",
+  "option": "Teaching",
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "Department of Chemistry",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "CH",
+  "deptLong": "Chemistry",
+  "deptSource": "major",
+  "courseCodes": [
+    "BCH 339F",
+    "BCH 369",
+    "BIO 311C",
+    "CH 119C",
+    "CH 128K",
+    "CH 128L",
+    "CH 153K",
+    "CH 154K",
+    "CH 204",
+    "CH 220C",
+    "CH 302",
+    "CH 302C",
+    "CH 320M",
+    "CH 320N",
+    "CH 328C",
+    "CH 328M",
+    "CH 328N",
+    "CH 329C",
+    "CH 353",
+    "CH 353M",
+    "CH 354",
+    "CH 354C",
+    "CH 368",
+    "CH 368.1",
+    "CH 401",
+    "CH 401C",
+    "CH 402",
+    "CH 402C",
+    "CH 455",
+    "CH 456",
+    "CH X53",
+    "CH X53K",
+    "E S 301",
+    "EDC 339E",
+    "EDC 365C",
+    "EDC 365D",
+    "EDC 365E",
+    "EDC 651S.4",
+    "GEO 302C",
+    "GEO 302E",
+    "GEO 302G",
+    "GEO 302J",
+    "GEO 302M",
+    "GEO 302N",
+    "GEO 302T",
+    "GEO 303",
+    "GEO 303E",
+    "GEO 401",
+    "HIS 329U",
+    "M 308M",
+    "M 315C",
+    "M 333L",
+    "M 375D",
+    "M 408C",
+    "M 408D",
+    "M 408M",
+    "M 408N",
+    "M 408S",
+    "M 427J",
+    "M 427K",
+    "M E 377K",
+    "PHL 329U",
+    "PHY 101L",
+    "PHY 105M",
+    "PHY 105N",
+    "PHY 116L",
+    "PHY 301",
+    "PHY 303K",
+    "PHY 303L",
+    "PHY 316",
+    "PHY X01",
+    "PHY X01L",
+    "PHY X03K",
+    "PHY X03L",
+    "PHY X05M",
+    "PHY X05N",
+    "PHY X15",
+    "PHY X15L",
+    "PHY X16",
+    "PHY X16L",
+    "PHY X17K",
+    "PHY X17L",
+    "SDS 320E",
+    "UTS 101",
+    "UTS 110",
+    "UTS 170",
+    "UTS 350",
+    "UTS 355",
+    "UTS 360"
+  ],
+  "unknownCourseCodes": []
+}

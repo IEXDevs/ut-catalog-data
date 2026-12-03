@@ -1,0 +1,4166 @@
+{
+  "slug": "ped",
+  "prefix": "PED",
+  "name": "Physical Education",
+  "file": "ped.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+  "courseCount": 100,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "PED 101J",
+      "codes": [
+        "PED 101J"
+      ],
+      "prefix": "PED",
+      "number": "101J",
+      "title": "Topics in Swimming",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 101J": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Swimming I",
+          "description": "Elementary physical and mental adjustments, four basic strokes, water safety. Restrictions: For nonswimmers."
+        },
+        {
+          "number": 2,
+          "title": "Beginning Swimming II",
+          "description": "Five basic strokes, elementary diving, water safety. Restrictions: For well-adjusted but weak swimmers."
+        },
+        {
+          "number": 3,
+          "title": "Intermediate Swimming",
+          "description": "Six power strokes, diving, water safety, introduction to conditioning. Restrictions: For the average swimmer."
+        },
+        {
+          "number": 5,
+          "title": "Stroke Technique and Fitness Swimming",
+          "description": null
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 101J.1",
+      "codes": [
+        "PED 101J.1"
+      ],
+      "prefix": "PED",
+      "number": "101J.1",
+      "title": "Beginning Swimming I",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 101J.1": 1
+      },
+      "level": "lower",
+      "description": "Elementary physical and mental adjustments, four basic strokes, water safety.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For nonswimmers.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 101J.2",
+      "codes": [
+        "PED 101J.2"
+      ],
+      "prefix": "PED",
+      "number": "101J.2",
+      "title": "Beginning Swimming II",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 101J.2": 1
+      },
+      "level": "lower",
+      "description": "Five basic strokes, elementary diving, water safety.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For well-adjusted but weak swimmers.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 101J.3",
+      "codes": [
+        "PED 101J.3"
+      ],
+      "prefix": "PED",
+      "number": "101J.3",
+      "title": "Intermediate Swimming",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 101J.3": 1
+      },
+      "level": "lower",
+      "description": "Six power strokes, diving, water safety, introduction to conditioning.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For the average swimmer.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 101J.5",
+      "codes": [
+        "PED 101J.5"
+      ],
+      "prefix": "PED",
+      "number": "101J.5",
+      "title": "Stroke Technique and Fitness Swimming",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 101J.5": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 102G",
+      "codes": [
+        "PED 102G"
+      ],
+      "prefix": "PED",
+      "number": "102G",
+      "title": "Topics in Skin Diving and Scuba Diving",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 102G": 1
+      },
+      "level": "lower",
+      "description": "Training in underwater safety, skin and scuba skills, care of equipment. Culminates in PADI certification. Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Basic Scuba Diving",
+          "description": "Classroom, pool, and open water training with emphasis on underwater safety, the skills of skin and scuba diving, equipment, the underwater environment, planning for a dive. Culminates in nationally recognized certification."
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Scuba Diving",
+          "description": "Classroom, pool, and open water training with emphasis on navigation, air consumption, emergency procedures, night dives. Culminates in nationally recognized certification. Restrictions: Open to divers with Basic Certification."
+        },
+        {
+          "number": 3,
+          "title": "Advanced Scuba Diving",
+          "description": "Classroom, pool, and open water training with emphasis on deep dives, mapping, search and research diving, equipment rescue work. Culminates in nationally recognized certification. Restrictions: Open to experienced divers with Intermediate Certification."
+        }
+      ],
+      "prerequisites": "Advanced-level swimming skills. Strong swimming and survival skills required.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 102G.1",
+      "codes": [
+        "PED 102G.1"
+      ],
+      "prefix": "PED",
+      "number": "102G.1",
+      "title": "Basic Scuba Diving",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 102G.1": 1
+      },
+      "level": "lower",
+      "description": "Classroom, pool, and open water training with emphasis on underwater safety, the skills of skin and scuba diving, equipment, the underwater environment, planning for a dive. Culminates in nationally recognized certification.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 102G.2",
+      "codes": [
+        "PED 102G.2"
+      ],
+      "prefix": "PED",
+      "number": "102G.2",
+      "title": "Intermediate Scuba Diving",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 102G.2": 1
+      },
+      "level": "lower",
+      "description": "Classroom, pool, and open water training with emphasis on navigation, air consumption, emergency procedures, night dives. Culminates in nationally recognized certification.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Open to divers with Basic Certification.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 102G.3",
+      "codes": [
+        "PED 102G.3"
+      ],
+      "prefix": "PED",
+      "number": "102G.3",
+      "title": "Advanced Scuba Diving",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 102G.3": 1
+      },
+      "level": "lower",
+      "description": "Classroom, pool, and open water training with emphasis on deep dives, mapping, search and research diving, equipment rescue work. Culminates in nationally recognized certification.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Open to experienced divers with Intermediate Certification.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 103L",
+      "codes": [
+        "PED 103L"
+      ],
+      "prefix": "PED",
+      "number": "103L",
+      "title": "Topics in Social Dance",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 103L": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Social Dance: Leads",
+          "description": "Introduction to popular social dances, including swing, waltz, bachata, nightclub two-step, cross-step waltz, salsa, west coast swing, and tango. Emphasis on connecting with a dance partner and the art of leading and following. Must register for the role you want to learn: lead or follow. Only one of the following may be counted: Kinesiology 119 (Topic 16), Kinesiology 119 (Topic 20), Physical Education 103L (Topic 1), 103L (Topic 7)."
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Social Dance",
+          "description": "An intermediate survey of popular social dances. Includes more complex partnering and variations in familiar and new dance styles. Only one of the following may be counted: Physical Education 103L (Topic 2), 103L (Topic 4), 103L (Topic 8). Additional prerequisite: Kinesiology 119 (Topic 16) or Physical Education 103L (Topic 1)."
+        },
+        {
+          "number": 3,
+          "title": "Advanced Social Dance",
+          "description": "An advanced survey of popular social partner dances. Includes advanced partnering, role reversal, and an emphasis on creativity and style. Only one of the following may be counted: Physical Education 103L (Topic 3), 103L (Topic 5), 103L (Topic 6). Additional prerequisite: Physical Education 103L (Topic 2), and audition on first class meeting."
+        },
+        {
+          "number": 4,
+          "title": "Intermediate Social Dance: Follows",
+          "description": "Continue exploring the skills learned in Beginning Social Dance. Examine intermediate variations and partnering as well as new dances. Only one of the following may be counted: Physical Education 103L (Topic 2), 103L (Topic 4), 103L (Topic 8). Additional prerequisite: Physical Education 103L (topic 1), or 103L (topic 7); or Kinesiology 119 (topic 16), or 119 (topic 20)"
+        },
+        {
+          "number": 5,
+          "title": "Advanced Social Dance: Leads",
+          "description": "An advanced survey of popular social partner dances. Includes advanced partnering, role reversal, and an emphasis on creativity and style. Only one of the following may be counted: Physical Education 103L (Topic 3), 103L (Topic 5), 103L (Topic 6). Additional prerequisite: Physical Education 103L (Topic 8), and audition on first class meeting."
+        },
+        {
+          "number": 6,
+          "title": "Advanced Social Dance: Follows",
+          "description": "An advanced survey of popular social partner dances. Includes advanced partnering, role reversal, and an emphasis on creativity and style. Only one of the following may be counted: Physical Education 103L (Topic 3), 103L (Topic 5), 103L (Topic 6). Additional prerequisite: Physical Education 103L (Topic 4), and audition on first class meeting."
+        },
+        {
+          "number": 7,
+          "title": "Beginning Social Dance: Follows",
+          "description": "Introduction to popular social dances, including swing, waltz, bachata, nightclub two-step, cross-step waltz, salsa, west coast swing, and tango. Emphasis on connecting with a dance partner and the art of leading and following. Must register for the role you want to learn: lead or follow. Only one of the following may be counted: Kinesiology 119 (Topic 16), Kinesiology 119 (Topic 20), Physical Education 103L (Topic 1), 103L (Topic 7)."
+        },
+        {
+          "number": 8,
+          "title": "Intermediate Social Dance: Leads",
+          "description": "Continue exploring the skills learned in Beginning Social Dance. Examine intermediate variations and partnering as well as new dances. Only one of the following may be counted: Physical Education 103L (Topic 2), 103L (Topic 4), 103L (Topic 8). Additional prerequisite: Physical Education 103L (topic 1), or 103L (topic 7); or Kinesiology 119 (topic 16), or 119 (topic 20)"
+        }
+      ],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 103L.1",
+      "codes": [
+        "PED 103L.1"
+      ],
+      "prefix": "PED",
+      "number": "103L.1",
+      "title": "Beginning Social Dance: Leads",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 103L.1": 1
+      },
+      "level": "lower",
+      "description": "Introduction to popular social dances, including swing, waltz, bachata, nightclub two-step, cross-step waltz, salsa, west coast swing, and tango. Emphasis on connecting with a dance partner and the art of leading and following. Must register for the role you want to learn: lead or follow. Only one of the following may be counted: Kinesiology 119 (Topic 16), Kinesiology 119 (Topic 20), Physical Education 103L (Topic 1), 103L (Topic 7).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 103L.2",
+      "codes": [
+        "PED 103L.2"
+      ],
+      "prefix": "PED",
+      "number": "103L.2",
+      "title": "Intermediate Social Dance",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 103L.2": 1
+      },
+      "level": "lower",
+      "description": "An intermediate survey of popular social dances. Includes more complex partnering and variations in familiar and new dance styles. Only one of the following may be counted: Physical Education 103L (Topic 2), 103L (Topic 4), 103L (Topic 8).",
+      "topics": [],
+      "prerequisites": "Kinesiology 119 (Topic 16) or Physical Education 103L (Topic 1).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 103L.3",
+      "codes": [
+        "PED 103L.3"
+      ],
+      "prefix": "PED",
+      "number": "103L.3",
+      "title": "Advanced Social Dance",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 103L.3": 1
+      },
+      "level": "lower",
+      "description": "An advanced survey of popular social partner dances. Includes advanced partnering, role reversal, and an emphasis on creativity and style. Only one of the following may be counted: Physical Education 103L (Topic 3), 103L (Topic 5), 103L (Topic 6).",
+      "topics": [],
+      "prerequisites": "Physical Education 103L (Topic 2), and audition on first class meeting.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 103L.4",
+      "codes": [
+        "PED 103L.4"
+      ],
+      "prefix": "PED",
+      "number": "103L.4",
+      "title": "Intermediate Social Dance: Follows",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 103L.4": 1
+      },
+      "level": "lower",
+      "description": "Continue exploring the skills learned in Beginning Social Dance. Examine intermediate variations and partnering as well as new dances. Only one of the following may be counted: Physical Education 103L (Topic 2), 103L (Topic 4), 103L (Topic 8).",
+      "topics": [],
+      "prerequisites": "Physical Education 103L (topic 1), or 103L (topic 7); or Kinesiology 119 (topic 16), or 119 (topic 20)",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 103L.5",
+      "codes": [
+        "PED 103L.5"
+      ],
+      "prefix": "PED",
+      "number": "103L.5",
+      "title": "Advanced Social Dance: Leads",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 103L.5": 1
+      },
+      "level": "lower",
+      "description": "An advanced survey of popular social partner dances. Includes advanced partnering, role reversal, and an emphasis on creativity and style. Only one of the following may be counted: Physical Education 103L (Topic 3), 103L (Topic 5), 103L (Topic 6).",
+      "topics": [],
+      "prerequisites": "Physical Education 103L (Topic 8), and audition on first class meeting.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 103L.6",
+      "codes": [
+        "PED 103L.6"
+      ],
+      "prefix": "PED",
+      "number": "103L.6",
+      "title": "Advanced Social Dance: Follows",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 103L.6": 1
+      },
+      "level": "lower",
+      "description": "An advanced survey of popular social partner dances. Includes advanced partnering, role reversal, and an emphasis on creativity and style. Only one of the following may be counted: Physical Education 103L (Topic 3), 103L (Topic 5), 103L (Topic 6).",
+      "topics": [],
+      "prerequisites": "Physical Education 103L (Topic 4), and audition on first class meeting.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 103L.7",
+      "codes": [
+        "PED 103L.7"
+      ],
+      "prefix": "PED",
+      "number": "103L.7",
+      "title": "Beginning Social Dance: Follows",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 103L.7": 1
+      },
+      "level": "lower",
+      "description": "Introduction to popular social dances, including swing, waltz, bachata, nightclub two-step, cross-step waltz, salsa, west coast swing, and tango. Emphasis on connecting with a dance partner and the art of leading and following. Must register for the role you want to learn: lead or follow. Only one of the following may be counted: Kinesiology 119 (Topic 16), Kinesiology 119 (Topic 20), Physical Education 103L (Topic 1), 103L (Topic 7).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 103L.8",
+      "codes": [
+        "PED 103L.8"
+      ],
+      "prefix": "PED",
+      "number": "103L.8",
+      "title": "Intermediate Social Dance: Leads",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 103L.8": 1
+      },
+      "level": "lower",
+      "description": "Continue exploring the skills learned in Beginning Social Dance. Examine intermediate variations and partnering as well as new dances. Only one of the following may be counted: Physical Education 103L (Topic 2), 103L (Topic 4), 103L (Topic 8).",
+      "topics": [],
+      "prerequisites": "Physical Education 103L (topic 1), or 103L (topic 7); or Kinesiology 119 (topic 16), or 119 (topic 20)",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 104P",
+      "codes": [
+        "PED 104P"
+      ],
+      "prefix": "PED",
+      "number": "104P",
+      "title": "Topics in Tennis",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 104P": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Tennis",
+          "description": "Restrictions: For the nonplayer."
+        },
+        {
+          "number": 2,
+          "title": "Advanced Beginning Tennis",
+          "description": "Restrictions: For players with weak strokes and serves."
+        },
+        {
+          "number": 3,
+          "title": "Intermediate Tennis",
+          "description": "Additional prerequisite: Physical Education 104P (Topic 1) or consent of instructor."
+        },
+        {
+          "number": 4,
+          "title": "Advanced Intermediate Tennis",
+          "description": "Additional prerequisite: Physical Education 104P (Topic 1) or consent of instructor."
+        },
+        {
+          "number": 5,
+          "title": "Advanced Tennis",
+          "description": "Additional prerequisite: Physical Education 104P (Topic 1) or consent of instructor."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 104P.1",
+      "codes": [
+        "PED 104P.1"
+      ],
+      "prefix": "PED",
+      "number": "104P.1",
+      "title": "Beginning Tennis",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 104P.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For the nonplayer.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 104P.2",
+      "codes": [
+        "PED 104P.2"
+      ],
+      "prefix": "PED",
+      "number": "104P.2",
+      "title": "Advanced Beginning Tennis",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 104P.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For players with weak strokes and serves.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 104P.3",
+      "codes": [
+        "PED 104P.3"
+      ],
+      "prefix": "PED",
+      "number": "104P.3",
+      "title": "Intermediate Tennis",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 104P.3": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Physical Education 104P (Topic 1) or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 104P.4",
+      "codes": [
+        "PED 104P.4"
+      ],
+      "prefix": "PED",
+      "number": "104P.4",
+      "title": "Advanced Intermediate Tennis",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 104P.4": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Physical Education 104P (Topic 1) or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 104P.5",
+      "codes": [
+        "PED 104P.5"
+      ],
+      "prefix": "PED",
+      "number": "104P.5",
+      "title": "Advanced Tennis",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 104P.5": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Physical Education 104P (Topic 1) or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 104R",
+      "codes": [
+        "PED 104R"
+      ],
+      "prefix": "PED",
+      "number": "104R",
+      "title": "Topics in Racquetball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 104R": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Racquetball",
+          "description": "Restrictions: For the nonplayer."
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Racquetball",
+          "description": "Additional prerequisite: Credit for Physical Education 104R (Topic 1) or consent of instructor."
+        },
+        {
+          "number": 3,
+          "title": "Advanced Racquetball",
+          "description": "Additional prerequisite: Credit for Physical Education 104R (Topic 2) or consent of instructor."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 104R.1",
+      "codes": [
+        "PED 104R.1"
+      ],
+      "prefix": "PED",
+      "number": "104R.1",
+      "title": "Beginning Racquetball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 104R.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For the nonplayer.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 104R.2",
+      "codes": [
+        "PED 104R.2"
+      ],
+      "prefix": "PED",
+      "number": "104R.2",
+      "title": "Intermediate Racquetball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 104R.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Credit for Physical Education 104R (Topic 1) or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 104R.3",
+      "codes": [
+        "PED 104R.3"
+      ],
+      "prefix": "PED",
+      "number": "104R.3",
+      "title": "Advanced Racquetball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 104R.3": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Credit for Physical Education 104R (Topic 2) or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105C",
+      "codes": [
+        "PED 105C"
+      ],
+      "prefix": "PED",
+      "number": "105C",
+      "title": "Topics in Handball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105C": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Handball",
+          "description": "Restrictions: For the nonplayer."
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Handball",
+          "description": "Additional prerequisite: Physical Education 105C (Topic 1) or consent of instructor."
+        },
+        {
+          "number": 3,
+          "title": "Advanced Handball",
+          "description": "Additional prerequisite: Physical Education 105C (Topic 2) or consent of instructor."
+        },
+        {
+          "number": 4,
+          "title": "Handball Doubles",
+          "description": "Additional prerequisite: Physical Education 105C or consent of instructor."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105C.1",
+      "codes": [
+        "PED 105C.1"
+      ],
+      "prefix": "PED",
+      "number": "105C.1",
+      "title": "Beginning Handball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105C.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For the nonplayer.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105C.2",
+      "codes": [
+        "PED 105C.2"
+      ],
+      "prefix": "PED",
+      "number": "105C.2",
+      "title": "Intermediate Handball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105C.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Physical Education 105C (Topic 1) or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105C.3",
+      "codes": [
+        "PED 105C.3"
+      ],
+      "prefix": "PED",
+      "number": "105C.3",
+      "title": "Advanced Handball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105C.3": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Physical Education 105C (Topic 2) or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105C.4",
+      "codes": [
+        "PED 105C.4"
+      ],
+      "prefix": "PED",
+      "number": "105C.4",
+      "title": "Handball Doubles",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105C.4": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Physical Education 105C or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105M",
+      "codes": [
+        "PED 105M"
+      ],
+      "prefix": "PED",
+      "number": "105M",
+      "title": "Topics in Fencing",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105M": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Fencing: Foil",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Beginning Fencing: Epee",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Intermediate Fencing: Foil",
+          "description": "Additional prerequisite: Physical Education 105M (Topic 1)."
+        },
+        {
+          "number": 4,
+          "title": "Intermediate Fencing: Epee",
+          "description": "Additional prerequisite: Physical Education 105M (Topic 2)."
+        },
+        {
+          "number": 5,
+          "title": "Intermediate Fencing: Saber",
+          "description": "Additional prerequisite: Physical Education 105M (Topic 1)."
+        },
+        {
+          "number": 6,
+          "title": "Advanced Fencing: Foil",
+          "description": "Additional prerequisite: Any intermediate-level fencing course."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105M.1",
+      "codes": [
+        "PED 105M.1"
+      ],
+      "prefix": "PED",
+      "number": "105M.1",
+      "title": "Beginning Fencing: Foil",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105M.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105M.2",
+      "codes": [
+        "PED 105M.2"
+      ],
+      "prefix": "PED",
+      "number": "105M.2",
+      "title": "Beginning Fencing: Epee",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105M.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105M.3",
+      "codes": [
+        "PED 105M.3"
+      ],
+      "prefix": "PED",
+      "number": "105M.3",
+      "title": "Intermediate Fencing: Foil",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105M.3": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Physical Education 105M (Topic 1).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105M.4",
+      "codes": [
+        "PED 105M.4"
+      ],
+      "prefix": "PED",
+      "number": "105M.4",
+      "title": "Intermediate Fencing: Epee",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105M.4": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Physical Education 105M (Topic 2).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105M.5",
+      "codes": [
+        "PED 105M.5"
+      ],
+      "prefix": "PED",
+      "number": "105M.5",
+      "title": "Intermediate Fencing: Saber",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105M.5": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Physical Education 105M (Topic 1).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105M.6",
+      "codes": [
+        "PED 105M.6"
+      ],
+      "prefix": "PED",
+      "number": "105M.6",
+      "title": "Advanced Fencing: Foil",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105M.6": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Any intermediate-level fencing course.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105R",
+      "codes": [
+        "PED 105R"
+      ],
+      "prefix": "PED",
+      "number": "105R",
+      "title": "Topics in Karate/Tae Kwon Do",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105R": 1
+      },
+      "level": "lower",
+      "description": "Includes self-defense. Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Karate/Tae Kwon Do",
+          "description": "Explore basic hand strikes, kicks, blocks, and fighting combinations. Engage in strikes and kicks on pads and learn practical self-defense techniques. Examine physical conditioning, discipline, and respect. Additional prerequisite: No experience required."
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Karate/Tae Kwon Do",
+          "description": "Explore beginner and intermediate hand strikes, kicks, blocks, and fighting combinations. Engage in strikes on pads and learn practical self-defense techniques. Examine light sparring, form training, conditioning, respect, and discipline. Additional prerequisite: Basic knowledge and experience of martial arts."
+        },
+        {
+          "number": 3,
+          "title": "Advanced Karate/Tae Kwon Do",
+          "description": "Additional prerequisite: Karate/Taekwondo experience."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105R.1",
+      "codes": [
+        "PED 105R.1"
+      ],
+      "prefix": "PED",
+      "number": "105R.1",
+      "title": "Beginning Karate/Tae Kwon Do",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105R.1": 1
+      },
+      "level": "lower",
+      "description": "Explore basic hand strikes, kicks, blocks, and fighting combinations. Engage in strikes and kicks on pads and learn practical self-defense techniques. Examine physical conditioning, discipline, and respect.",
+      "topics": [],
+      "prerequisites": "No experience required.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105R.2",
+      "codes": [
+        "PED 105R.2"
+      ],
+      "prefix": "PED",
+      "number": "105R.2",
+      "title": "Intermediate Karate/Tae Kwon Do",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105R.2": 1
+      },
+      "level": "lower",
+      "description": "Explore beginner and intermediate hand strikes, kicks, blocks, and fighting combinations. Engage in strikes on pads and learn practical self-defense techniques. Examine light sparring, form training, conditioning, respect, and discipline.",
+      "topics": [],
+      "prerequisites": "Basic knowledge and experience of martial arts.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105R.3",
+      "codes": [
+        "PED 105R.3"
+      ],
+      "prefix": "PED",
+      "number": "105R.3",
+      "title": "Advanced Karate/Tae Kwon Do",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105R.3": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Karate/Taekwondo experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105T",
+      "codes": [
+        "PED 105T"
+      ],
+      "prefix": "PED",
+      "number": "105T",
+      "title": "Topics in Judo",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105T": 1
+      },
+      "level": "lower",
+      "description": "Includes self-defense. Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Judo",
+          "description": "Additional prerequisite: No experience required."
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Judo",
+          "description": "Additional prerequisite: Judo experience."
+        },
+        {
+          "number": 3,
+          "title": "Advanced Judo",
+          "description": "Additional prerequisite: Previous judo experience."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105T.1",
+      "codes": [
+        "PED 105T.1"
+      ],
+      "prefix": "PED",
+      "number": "105T.1",
+      "title": "Beginning Judo",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105T.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "No experience required.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105T.2",
+      "codes": [
+        "PED 105T.2"
+      ],
+      "prefix": "PED",
+      "number": "105T.2",
+      "title": "Intermediate Judo",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105T.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Judo experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105T.3",
+      "codes": [
+        "PED 105T.3"
+      ],
+      "prefix": "PED",
+      "number": "105T.3",
+      "title": "Advanced Judo",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105T.3": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Previous judo experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105U",
+      "codes": [
+        "PED 105U"
+      ],
+      "prefix": "PED",
+      "number": "105U",
+      "title": "Beginning Hapkido/Self-Defense",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105U": 1
+      },
+      "level": "lower",
+      "description": "Physical Education 105T (Topic: Beginning Hapkido/Self-Defense) and 105U may not both be counted. Three laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 105V",
+      "codes": [
+        "PED 105V"
+      ],
+      "prefix": "PED",
+      "number": "105V",
+      "title": "Kickboxing and Self-Defense",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 105V": 1
+      },
+      "level": "lower",
+      "description": "Explore basic karate and boxing hand strikes, kicks, and blocks. Work fighting combinations on pads and understand concepts of speed and power. Examine conditioning and practical self-defense strategies. Three laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C",
+      "codes": [
+        "PED 106C"
+      ],
+      "prefix": "PED",
+      "number": "106C",
+      "title": "Topics in Conditioning",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Swim Conditioning",
+          "description": "Additional prerequisite: Comfortable in deep water and able to swim 50 yards."
+        },
+        {
+          "number": 2,
+          "title": "Cardiovascular and Weight Training",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Aerobic Walking",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Aerobics",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "Body Works",
+          "description": "Step training with emphasis on muscular/strength endurance work, and inclusion of yoga and pilates. Combines aerobic conditioning with muscular work for a shorter, more intense aerobic segment followed by a challenging muscular workout for the trunk and upper and lower body. Designed to improve body composition, aerobic capacity, muscular endurance, muscular strength, and overall flexibility."
+        },
+        {
+          "number": 6,
+          "title": "Circuit Aerobics",
+          "description": null
+        },
+        {
+          "number": 7,
+          "title": "Weight Training",
+          "description": null
+        },
+        {
+          "number": 8,
+          "title": "Running",
+          "description": null
+        },
+        {
+          "number": 9,
+          "title": "Introductory Yoga",
+          "description": "Explore the principles and benefits of mind-body fitness through the lens of yoga and examine the relationship between exercise, health, and wellness. Discover a yogic approach to cardio and strength training exercises through hatha and vinyasa styles of yoga, as well as mental focus and breathing techniques. Explore aerobic capacity, muscular endurance, muscular strength, mental focus, and overall flexibility."
+        },
+        {
+          "number": 10,
+          "title": "Intermediate Yoga",
+          "description": "Explore yogic physical and subtle body anatomy through poses, breath and meditation techniques. Follow alignment-based instruction to deepen poses learned in Beginner's Yoga and to further explore new and more challenging poses. Employ breathing and meditation practices to experience increased self-regulation and self-awareness. Additional prerequisite: Physical Education 106C (Topic 5), 106C (Topic 9), 106C (Topic 12)."
+        },
+        {
+          "number": 11,
+          "title": "Advanced Yoga",
+          "description": "Continue exploring yoga poses, breathing, and meditation techniques. Discover the modern-day relevance and application of the ancient teachings of yoga as explored in the text The Yogi Sutras. Additional prerequisite: Physical Education 106C (Topic 10)."
+        },
+        {
+          "number": 12,
+          "title": "Beginning Yoga",
+          "description": "Explore the principles and benefits of mind-body fitness through the lens of yoga and examine the relationship between exercise, health, and wellness. Discover a yogic approach to cardio and strength training exercises through hatha and vinyasa styles of yoga, as well as mental focus and breathing techniques. Explore aerobic capacity, muscular endurance, muscular strength, mental focus, and overall flexibility. Physical Education 106C (Topic 9) and 106C (Topic 12) may not both be counted."
+        },
+        {
+          "number": 13,
+          "title": "Beginning Pickleball",
+          "description": "Learn to play pickleball: a racquet sport which merges elements of badminton, tennis, and table tennis. Work on the basic pickleball shots and discuss how to keep score, rules, ways to win or lose points, serve order, safety, and etiquette. Play singles and doubles matches. Physical Education 106C (Topic: Beginning Pickleball) and 106C (Topic 13) may not both be counted."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.1",
+      "codes": [
+        "PED 106C.1"
+      ],
+      "prefix": "PED",
+      "number": "106C.1",
+      "title": "Swim Conditioning",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Comfortable in deep water and able to swim 50 yards.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.10",
+      "codes": [
+        "PED 106C.10"
+      ],
+      "prefix": "PED",
+      "number": "106C.10",
+      "title": "Intermediate Yoga",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.10": 1
+      },
+      "level": "lower",
+      "description": "Explore yogic physical and subtle body anatomy through poses, breath and meditation techniques. Follow alignment-based instruction to deepen poses learned in Beginner's Yoga and to further explore new and more challenging poses. Employ breathing and meditation practices to experience increased self-regulation and self-awareness.",
+      "topics": [],
+      "prerequisites": "Physical Education 106C (Topic 5), 106C (Topic 9), 106C (Topic 12).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.11",
+      "codes": [
+        "PED 106C.11"
+      ],
+      "prefix": "PED",
+      "number": "106C.11",
+      "title": "Advanced Yoga",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.11": 1
+      },
+      "level": "lower",
+      "description": "Continue exploring yoga poses, breathing, and meditation techniques. Discover the modern-day relevance and application of the ancient teachings of yoga as explored in the text The Yogi Sutras.",
+      "topics": [],
+      "prerequisites": "Physical Education 106C (Topic 10).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.12",
+      "codes": [
+        "PED 106C.12"
+      ],
+      "prefix": "PED",
+      "number": "106C.12",
+      "title": "Beginning Yoga",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.12": 1
+      },
+      "level": "lower",
+      "description": "Explore the principles and benefits of mind-body fitness through the lens of yoga and examine the relationship between exercise, health, and wellness. Discover a yogic approach to cardio and strength training exercises through hatha and vinyasa styles of yoga, as well as mental focus and breathing techniques. Explore aerobic capacity, muscular endurance, muscular strength, mental focus, and overall flexibility. Physical Education 106C (Topic 9) and 106C (Topic 12) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.13",
+      "codes": [
+        "PED 106C.13"
+      ],
+      "prefix": "PED",
+      "number": "106C.13",
+      "title": "Beginning Pickleball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.13": 1
+      },
+      "level": "lower",
+      "description": "Learn to play pickleball: a racquet sport which merges elements of badminton, tennis, and table tennis. Work on the basic pickleball shots and discuss how to keep score, rules, ways to win or lose points, serve order, safety, and etiquette. Play singles and doubles matches. Physical Education 106C (Topic: Beginning Pickleball) and 106C (Topic 13) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.2",
+      "codes": [
+        "PED 106C.2"
+      ],
+      "prefix": "PED",
+      "number": "106C.2",
+      "title": "Cardiovascular and Weight Training",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.3",
+      "codes": [
+        "PED 106C.3"
+      ],
+      "prefix": "PED",
+      "number": "106C.3",
+      "title": "Aerobic Walking",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.3": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.4",
+      "codes": [
+        "PED 106C.4"
+      ],
+      "prefix": "PED",
+      "number": "106C.4",
+      "title": "Aerobics",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.4": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.5",
+      "codes": [
+        "PED 106C.5"
+      ],
+      "prefix": "PED",
+      "number": "106C.5",
+      "title": "Body Works",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.5": 1
+      },
+      "level": "lower",
+      "description": "Step training with emphasis on muscular/strength endurance work, and inclusion of yoga and pilates. Combines aerobic conditioning with muscular work for a shorter, more intense aerobic segment followed by a challenging muscular workout for the trunk and upper and lower body. Designed to improve body composition, aerobic capacity, muscular endurance, muscular strength, and overall flexibility.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.6",
+      "codes": [
+        "PED 106C.6"
+      ],
+      "prefix": "PED",
+      "number": "106C.6",
+      "title": "Circuit Aerobics",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.6": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106C.7",
+      "codes": [
+        "PED 106C.7"
+      ],
+      "prefix": "PED",
+      "number": "106C.7",
+      "title": "Weight Training",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106C.7": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106D",
+      "codes": [
+        "PED 106D"
+      ],
+      "prefix": "PED",
+      "number": "106D",
+      "title": "Topics in Running",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106D": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Running",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Running",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Advanced Running",
+          "description": null
+        }
+      ],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106D.1",
+      "codes": [
+        "PED 106D.1"
+      ],
+      "prefix": "PED",
+      "number": "106D.1",
+      "title": "Beginning Running",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106D.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106D.2",
+      "codes": [
+        "PED 106D.2"
+      ],
+      "prefix": "PED",
+      "number": "106D.2",
+      "title": "Intermediate Running",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106D.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 106D.3",
+      "codes": [
+        "PED 106D.3"
+      ],
+      "prefix": "PED",
+      "number": "106D.3",
+      "title": "Advanced Running",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 106D.3": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107C",
+      "codes": [
+        "PED 107C"
+      ],
+      "prefix": "PED",
+      "number": "107C",
+      "title": "Topics in Archery",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107C": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Archery",
+          "description": "Basic form."
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Archery",
+          "description": "Bow mechanics and competition. Additional prerequisite: Archery experience."
+        },
+        {
+          "number": 3,
+          "title": "Intermediate Field Archery",
+          "description": "Additional prerequisite: Archery experience."
+        },
+        {
+          "number": 4,
+          "title": "Advanced Archery",
+          "description": "Tournament shooting and psychology of competition. Additional prerequisite: Intermediate-level archery skills or 225 FITA average."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107C.1",
+      "codes": [
+        "PED 107C.1"
+      ],
+      "prefix": "PED",
+      "number": "107C.1",
+      "title": "Beginning Archery",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107C.1": 1
+      },
+      "level": "lower",
+      "description": "Basic form.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107C.2",
+      "codes": [
+        "PED 107C.2"
+      ],
+      "prefix": "PED",
+      "number": "107C.2",
+      "title": "Intermediate Archery",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107C.2": 1
+      },
+      "level": "lower",
+      "description": "Bow mechanics and competition.",
+      "topics": [],
+      "prerequisites": "Archery experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107C.3",
+      "codes": [
+        "PED 107C.3"
+      ],
+      "prefix": "PED",
+      "number": "107C.3",
+      "title": "Intermediate Field Archery",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107C.3": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Archery experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107C.4",
+      "codes": [
+        "PED 107C.4"
+      ],
+      "prefix": "PED",
+      "number": "107C.4",
+      "title": "Advanced Archery",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107C.4": 1
+      },
+      "level": "lower",
+      "description": "Tournament shooting and psychology of competition.",
+      "topics": [],
+      "prerequisites": "Intermediate-level archery skills or 225 FITA average.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107D",
+      "codes": [
+        "PED 107D"
+      ],
+      "prefix": "PED",
+      "number": "107D",
+      "title": "Topics in Golf",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107D": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Golf",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Golf",
+          "description": "Additional prerequisite: One semester of beginning golf or an eighteen hole scoring average of seventy five to ninety."
+        },
+        {
+          "number": 3,
+          "title": "Beginning Golf II",
+          "description": "Physical Education 107D (Topic: Beginning Golf II) and 107D (Topic 3) may not both be counted. Additional prerequisite: Physical Education 107D (Topic 1)."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107D.1",
+      "codes": [
+        "PED 107D.1"
+      ],
+      "prefix": "PED",
+      "number": "107D.1",
+      "title": "Beginning Golf",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107D.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107D.2",
+      "codes": [
+        "PED 107D.2"
+      ],
+      "prefix": "PED",
+      "number": "107D.2",
+      "title": "Intermediate Golf",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107D.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "One semester of beginning golf or an eighteen hole scoring average of seventy five to ninety.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107D.3",
+      "codes": [
+        "PED 107D.3"
+      ],
+      "prefix": "PED",
+      "number": "107D.3",
+      "title": "Beginning Golf II",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107D.3": 1
+      },
+      "level": "lower",
+      "description": "Physical Education 107D (Topic: Beginning Golf II) and 107D (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Physical Education 107D (Topic 1).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107L",
+      "codes": [
+        "PED 107L"
+      ],
+      "prefix": "PED",
+      "number": "107L",
+      "title": "Topics in Gymnastics",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107L": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Tumbling and Trampoline",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Tumbling and Trampoline",
+          "description": "Additional prerequisite: Tumbling and trampoline experience."
+        },
+        {
+          "number": 3,
+          "title": "Rhythmic Gymnastics",
+          "description": "Combination of gymnastics and dance movements performed to music using the hand apparatus of balls, hoops, ribbons, or ropes."
+        },
+        {
+          "number": 4,
+          "title": "Beginning Gymnastics I",
+          "description": "Apparatus work in either men's or women's Olympic gymnastics events."
+        },
+        {
+          "number": 5,
+          "title": "Beginning Gymnastics II",
+          "description": "Apparatus work in either men's or women's Olympic gymnastics events. Additional prerequisite: Limited gymnastics experience."
+        },
+        {
+          "number": 6,
+          "title": "Intermediate Gymnastics",
+          "description": "Apparatus work in either men's or women's Olympic gymnastics events. Additional prerequisite: Gymnastics experience."
+        },
+        {
+          "number": 7,
+          "title": "Intermediate Advanced Gymnastics",
+          "description": "Apparatus work in either men's or women's Olympic gymnastics events. Intense activity. Additional prerequisite: Gymnastics experience."
+        },
+        {
+          "number": 8,
+          "title": "Advanced Gymnastics",
+          "description": "Apparatus work in either men's or women's Olympic gymnastics events. Intense activity. Additional prerequisite: Intermediate-level gymnastics experience."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107L.1",
+      "codes": [
+        "PED 107L.1"
+      ],
+      "prefix": "PED",
+      "number": "107L.1",
+      "title": "Beginning Tumbling and Trampoline",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107L.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107L.2",
+      "codes": [
+        "PED 107L.2"
+      ],
+      "prefix": "PED",
+      "number": "107L.2",
+      "title": "Intermediate Tumbling and Trampoline",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107L.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Tumbling and trampoline experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107L.3",
+      "codes": [
+        "PED 107L.3"
+      ],
+      "prefix": "PED",
+      "number": "107L.3",
+      "title": "Rhythmic Gymnastics",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107L.3": 1
+      },
+      "level": "lower",
+      "description": "Combination of gymnastics and dance movements performed to music using the hand apparatus of balls, hoops, ribbons, or ropes.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107L.4",
+      "codes": [
+        "PED 107L.4"
+      ],
+      "prefix": "PED",
+      "number": "107L.4",
+      "title": "Beginning Gymnastics I",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107L.4": 1
+      },
+      "level": "lower",
+      "description": "Apparatus work in either men's or women's Olympic gymnastics events.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107L.5",
+      "codes": [
+        "PED 107L.5"
+      ],
+      "prefix": "PED",
+      "number": "107L.5",
+      "title": "Beginning Gymnastics II",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107L.5": 1
+      },
+      "level": "lower",
+      "description": "Apparatus work in either men's or women's Olympic gymnastics events.",
+      "topics": [],
+      "prerequisites": "Limited gymnastics experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107L.6",
+      "codes": [
+        "PED 107L.6"
+      ],
+      "prefix": "PED",
+      "number": "107L.6",
+      "title": "Intermediate Gymnastics",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107L.6": 1
+      },
+      "level": "lower",
+      "description": "Apparatus work in either men's or women's Olympic gymnastics events.",
+      "topics": [],
+      "prerequisites": "Gymnastics experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107L.7",
+      "codes": [
+        "PED 107L.7"
+      ],
+      "prefix": "PED",
+      "number": "107L.7",
+      "title": "Intermediate Advanced Gymnastics",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107L.7": 1
+      },
+      "level": "lower",
+      "description": "Apparatus work in either men's or women's Olympic gymnastics events. Intense activity.",
+      "topics": [],
+      "prerequisites": "Gymnastics experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 107L.8",
+      "codes": [
+        "PED 107L.8"
+      ],
+      "prefix": "PED",
+      "number": "107L.8",
+      "title": "Advanced Gymnastics",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 107L.8": 1
+      },
+      "level": "lower",
+      "description": "Apparatus work in either men's or women's Olympic gymnastics events. Intense activity.",
+      "topics": [],
+      "prerequisites": "Intermediate-level gymnastics experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 108C",
+      "codes": [
+        "PED 108C"
+      ],
+      "prefix": "PED",
+      "number": "108C",
+      "title": "Topics in Basketball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 108C": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Basketball",
+          "description": "Restrictions: For those with little or no basketball experience."
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Basketball",
+          "description": "Restrictions: For those with some skills in the game."
+        },
+        {
+          "number": 3,
+          "title": "Advanced Basketball",
+          "description": "Restrictions: For those with high skill and some competitive experience."
+        },
+        {
+          "number": 4,
+          "title": "Basketball: All Level",
+          "description": "Physical Education 108C (Topic: Basketball: All Level) and 108C (Topic 4) may not both be counted."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 108C.1",
+      "codes": [
+        "PED 108C.1"
+      ],
+      "prefix": "PED",
+      "number": "108C.1",
+      "title": "Beginning Basketball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 108C.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For those with little or no basketball experience.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 108C.2",
+      "codes": [
+        "PED 108C.2"
+      ],
+      "prefix": "PED",
+      "number": "108C.2",
+      "title": "Intermediate Basketball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 108C.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For those with some skills in the game.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 108C.3",
+      "codes": [
+        "PED 108C.3"
+      ],
+      "prefix": "PED",
+      "number": "108C.3",
+      "title": "Advanced Basketball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 108C.3": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For those with high skill and some competitive experience.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 108C.4",
+      "codes": [
+        "PED 108C.4"
+      ],
+      "prefix": "PED",
+      "number": "108C.4",
+      "title": "Basketball: All Level",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 108C.4": 1
+      },
+      "level": "lower",
+      "description": "Physical Education 108C (Topic: Basketball: All Level) and 108C (Topic 4) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 108S",
+      "codes": [
+        "PED 108S"
+      ],
+      "prefix": "PED",
+      "number": "108S",
+      "title": "Topics in Softball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 108S": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Softball",
+          "description": "Restrictions: For those with few softball skills."
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Softball",
+          "description": "Restrictions: For those with experience and good basic skills."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 108S.1",
+      "codes": [
+        "PED 108S.1"
+      ],
+      "prefix": "PED",
+      "number": "108S.1",
+      "title": "Beginning Softball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 108S.1": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For those with few softball skills.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 108S.2",
+      "codes": [
+        "PED 108S.2"
+      ],
+      "prefix": "PED",
+      "number": "108S.2",
+      "title": "Intermediate Softball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 108S.2": 1
+      },
+      "level": "lower",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "For those with experience and good basic skills.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 109D",
+      "codes": [
+        "PED 109D"
+      ],
+      "prefix": "PED",
+      "number": "109D",
+      "title": "Topics in Volleyball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 109D": 1
+      },
+      "level": "lower",
+      "description": "Three laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Beginning Volleyball",
+          "description": "Designed for students with few or no volleyball skills. Physical Education 109D (Topic 1) and 108J (Topic 1) may not both be counted."
+        },
+        {
+          "number": 2,
+          "title": "Intermediate Volleyball",
+          "description": "Designed for students with good basic skills: bump, set, spike, serve. Physical Education 109D (Topic 2) and 108J (Topic 2) may not both be counted."
+        },
+        {
+          "number": 3,
+          "title": "Advanced Volleyball",
+          "description": "Designed for students with high skills and knowledge of multiple offenses. Physical Education 109D (Topic 3) and 108J (Topic 3) may not both be counted."
+        },
+        {
+          "number": 4,
+          "title": "Sand Volleyball",
+          "description": "Explore basic motor skills and apply systems and skills of outdoor sand volleyball. Examine physical activity, service learning, cardiovascular health and fitness, and overall well-being. Physical Education 106C (Topic: Sand Volleyball) and 109D (Topic 4) may not both be counted. Additional prerequisite: Basic recreational or competitive volleyball playing experience."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 109D.1",
+      "codes": [
+        "PED 109D.1"
+      ],
+      "prefix": "PED",
+      "number": "109D.1",
+      "title": "Beginning Volleyball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 109D.1": 1
+      },
+      "level": "lower",
+      "description": "Designed for students with few or no volleyball skills. Physical Education 109D (Topic 1) and 108J (Topic 1) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 109D.2",
+      "codes": [
+        "PED 109D.2"
+      ],
+      "prefix": "PED",
+      "number": "109D.2",
+      "title": "Intermediate Volleyball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 109D.2": 1
+      },
+      "level": "lower",
+      "description": "Designed for students with good basic skills: bump, set, spike, serve. Physical Education 109D (Topic 2) and 108J (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 109D.3",
+      "codes": [
+        "PED 109D.3"
+      ],
+      "prefix": "PED",
+      "number": "109D.3",
+      "title": "Advanced Volleyball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 109D.3": 1
+      },
+      "level": "lower",
+      "description": "Designed for students with high skills and knowledge of multiple offenses. Physical Education 109D (Topic 3) and 108J (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 109D.4",
+      "codes": [
+        "PED 109D.4"
+      ],
+      "prefix": "PED",
+      "number": "109D.4",
+      "title": "Sand Volleyball",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 109D.4": 1
+      },
+      "level": "lower",
+      "description": "Explore basic motor skills and apply systems and skills of outdoor sand volleyball. Examine physical activity, service learning, cardiovascular health and fitness, and overall well-being. Physical Education 106C (Topic: Sand Volleyball) and 109D (Topic 4) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Basic recreational or competitive volleyball playing experience.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 119S",
+      "codes": [
+        "PED 119S",
+        "PED 219S",
+        "PED 319S",
+        "PED 419S",
+        "PED 519S",
+        "PED 619S",
+        "PED 719S",
+        "PED 819S",
+        "PED 919S"
+      ],
+      "prefix": "PED",
+      "number": "119S",
+      "title": "Topics in Physical Education",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 119S": 1,
+        "PED 219S": 2,
+        "PED 319S": 3,
+        "PED 419S": 4,
+        "PED 519S": 5,
+        "PED 619S": 6,
+        "PED 719S": 7,
+        "PED 819S": 8,
+        "PED 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Kinesiology and Health Education. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 129S",
+      "codes": [
+        "PED 129S",
+        "PED 229S",
+        "PED 329S",
+        "PED 429S",
+        "PED 529S",
+        "PED 629S",
+        "PED 729S",
+        "PED 829S",
+        "PED 929S"
+      ],
+      "prefix": "PED",
+      "number": "129S",
+      "title": "Topics in Physical Education",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 129S": 1,
+        "PED 229S": 2,
+        "PED 329S": 3,
+        "PED 429S": 4,
+        "PED 529S": 5,
+        "PED 629S": 6,
+        "PED 729S": 7,
+        "PED 829S": 8,
+        "PED 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Kinesiology and Health Education. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PED 130S",
+      "codes": [
+        "PED 130S",
+        "PED 230S",
+        "PED 330S"
+      ],
+      "prefix": "PED",
+      "number": "130S",
+      "title": "Topics in Physical Education",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PED 130S": 1,
+        "PED 230S": 2,
+        "PED 330S": 3
+      },
+      "level": "upper",
+      "description": "For each semester hour of credit earned, one-and-one-half laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to health education and kinesiology majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Physical Education",
+      "departmentSlug": "ped",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ped/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

@@ -1,0 +1,1988 @@
+{
+  "slug": "biology-biology-honors-bsbio",
+  "name": "Biology, Biology Honors (BSBio)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/biology-biology-honors-bsbio/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": null,
+          "hours": null,
+          "groups": []
+        },
+        {
+          "title": "Breadth Requirement (Credit earned by examination may not be counted toward this requirement)",
+          "subtotal": 73,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Honors Mathematics or Statistics and Data Science course",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 315H",
+                  "title": "Advanced Introduction to Genetics: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X15H"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 325H",
+                  "title": "Genetics: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X25H"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301C",
+                  "title": "Foundations of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302C",
+                  "title": "Foundations of Chemistry II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Coursework from the College of Liberal Arts and/or the College of Fine Arts",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Additional Coursework approved by the departmental honors advisor",
+                  "hours": 18,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 21,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Cellular, developmental, and molecular biology:",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "BCH 369",
+                  "title": "Fundamentals of Biochemistry",
+                  "hours": null,
+                  "alternatives": [
+                    {
+                      "code": "BCH 339F",
+                      "title": "Foundations of Biochemistry",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BCH 339J",
+                  "title": "Chemical and Synthetic Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BCH 339M",
+                  "title": "Structure and Function of Molecular Machines",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BCH 364F",
+                  "title": "Astrobiology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 320",
+                  "title": "Cell Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 326R",
+                  "title": "General Microbiology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 330",
+                  "title": "Molecular Biology of Animal Viruses",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 336",
+                  "title": "Tumor Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 355",
+                  "title": "Microbial Biochemistry",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 339M",
+                  "title": "Bacterial Behavior and Signaling Mechanisms",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 344",
+                  "title": "Molecular Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 360K",
+                  "title": "Immunology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 350",
+                  "title": "Developmental, Stem Cell, and Regenerative Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 350M",
+                  "title": "Plant Molecular Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 361",
+                  "title": "Human Infectious Diseases",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Genetics and genomics:",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "BCH 339N",
+                  "title": "Systems Biology and Bioinformatics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 321G",
+                  "title": "Principles of Computational Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 366",
+                  "title": "Microbial Genetics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 366R",
+                  "title": "Molecular Genetics and Medicine",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 471",
+                  "title": "Introduction to Systematics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 322E",
+                  "title": "Elements of Data Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Physiology, neuroscience, and behavior:",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MBS 328",
+                  "title": "Introductory Plant Physiology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 438L",
+                  "title": "Animal Communication",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 359K",
+                  "title": "Principles of Animal Behavior",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 361T",
+                  "title": "Comparative Animal Physiology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 367C",
+                  "title": "Cellular and Molecular Bases of Neural Development",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 365S",
+                  "title": "Human Systems Physiology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 374",
+                  "title": "Plant Anatomy with Histological Techniques",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 355C",
+                  "title": "Physiology of Fishes",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Ecology, evolution, and biodiversity:",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "INB 322",
+                  "title": "Structure, Physiology, and Reproduction of Seed Plants",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 323",
+                  "title": "Mathematical Modeling for Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 324",
+                  "title": "Survey of the Plant Kingdom",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 346",
+                  "title": "Human Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 351",
+                  "title": "Economic Botany",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 364",
+                  "title": "Microbial Ecology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 471G",
+                  "title": "Natural History Museum Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 373",
+                  "title": "Ecology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 375",
+                  "title": "Conservation Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 320",
+                  "title": "Marine Ecology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 352C",
+                  "title": "Estuarine Ecology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 352D",
+                  "title": "Marine Botany",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 352E",
+                  "title": "Marine Conservation Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 353",
+                  "title": "Topics in Marine Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 354",
+                  "title": "Marine Invertebrates",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 354C",
+                  "title": "Biology of Fishes",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 354E",
+                  "title": "Aquatic Microbiology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 354Q",
+                  "title": "Marine Environmental Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 356",
+                  "title": "Ecosystem Oceanography",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MNS 357",
+                  "title": "Marine Phytoplankton Diversity",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division Laboratory Courses in Biology (BIO 377 or 379H may be used as only one of the three required upper-division laboratory courses)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "UGS 303",
+                  "title": "First-Year Signature Course (approved by the departmental honors advisor)",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "UGS 302",
+                      "title": "First-Year Signature Course",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 1,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.1",
+                      "title": "Planning Your Capstone Experience (for Health Science Scholars)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.2",
+                      "title": "Health Science Scholars Capstone Experience Preparation (for Dean's Scholars)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.4",
+                      "title": "Polymathic Capstone Field Invention (for Polymathic Scholars)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "BIO 379H",
+                          "title": "Honors Tutorial Course (taken twice)",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BIO X79H"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "NSC 323",
+                          "title": "Natural Sciences Topics",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 9
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "NSC 371",
+                          "title": "Capstone Thesis Seminar",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below) (Note: some requirements above count in place of below degree requirements)",
+          "subtotal": 23,
+          "hours": 22,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 1,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 24,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 24,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Science Biology (BSBio)",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 408C",
+                      "title": "Differential and Integral Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408R",
+                      "title": "Differential and Integral Calculus for the Sciences",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M X08S",
+                      "title": "Integral Calculus for Science and Differential Calculus for Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "M X08N"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "M 408S"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "M X08N",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "M 408N"
+                          ],
+                          "title": "Differential Calculus for Science"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320E",
+                  "title": "Elements of Statistics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CH 301",
+                      "title": "Principles of Chemistry I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 301C",
+                      "title": "Foundations of Chemistry I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 401",
+                      "title": "Principles of Chemistry I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CH 302",
+                      "title": "Principles of Chemistry II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 302C",
+                      "title": "Foundations of Chemistry II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 402",
+                      "title": "Principles of Chemistry II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 204",
+                  "title": "Introduction to Chemical Practice",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from a single sequence below:",
+                  "hours": 8,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 1",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 317K",
+                  "title": "General Physics I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 117M",
+                  "title": "Laboratory for Physics 317K",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 317L",
+                  "title": "General Physics II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 117N",
+                  "title": "Laboratory for Physics 317L",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 301",
+                  "title": "Mechanics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 101L",
+                  "title": "Laboratory for Physics 301",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 316",
+                  "title": "Electricity and Magnetism",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 116L",
+                  "title": "Laboratory for Physics 316",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 3",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303K",
+                  "title": "Engineering Physics I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 103M",
+                  "title": "Laboratory for Physics 303K",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303L",
+                  "title": "Engineering Physics II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 103N",
+                  "title": "Laboratory for Physics 303L",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 4",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 302K",
+                  "title": "General Physics Technical Course: Mechanics, Heat, and Sound",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 102M",
+                  "title": "Laboratory for Physics 302K",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 302L",
+                  "title": "General Physics Technical Course: Electricity and Magnetism, Light, Atomic and Nuclear Physics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 102N",
+                  "title": "Laboratory for Physics 302L",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from a single sequence below:",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 1",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311C",
+                  "title": "Introductory Biology I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11C"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311D",
+                  "title": "Introductory Biology II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11D"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 325",
+                  "title": "Genetics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X25"
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 315H",
+                  "title": "Advanced Introduction to Genetics: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X15H"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 325H",
+                  "title": "Genetics: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X25H"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 206L",
+                  "title": "Introductory Laboratory Experiments in Biology",
+                  "hours": 2,
+                  "alternatives": [
+                    {
+                      "code": "INB 208L",
+                      "title": "Field Biology",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "code": "MBS 226L",
+                      "title": "General Microbiology Laboratory",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X06L"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 370",
+                  "title": "Evolution",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "All students must complete at least 36 semester hours of upper-division coursework; at least 21 semester hours of upper-division coursework in biology must be completed in residence at the University.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 34
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 315H"
+                ],
+                "title": "Advanced Introduction to Genetics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301C"
+                ],
+                "title": "Foundations of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "BIO 325H"
+                ],
+                "title": "Genetics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 302C"
+                ],
+                "title": "Foundations of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 204"
+                ],
+                "title": "Introduction to Chemical Practice",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "SDS 322E"
+                ],
+                "title": "Elements of Data Science",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "INB 370"
+                ],
+                "title": "Evolution",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 206L"
+                ],
+                "title": "Introductory Laboratory Experiments in Biology",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Additional Mathematics honors course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "MNS 320"
+                ],
+                "title": "Marine Ecology",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "MBS 326R"
+                ],
+                "title": "General Microbiology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: upper-division BIO Lab",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: additional coursework approved by the departmental honors advisor",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "PHY 317K"
+                ],
+                "title": "General Physics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 117M"
+                ],
+                "title": "Laboratory for Physics 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BCH 339N"
+                ],
+                "title": "Systems Biology and Bioinformatics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 321G"
+                ],
+                "title": "Principles of Computational Biology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 309S"
+                ],
+                "title": "Critical Reading and Persuasive Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MNS 356"
+                ],
+                "title": "Ecosystem Oceanography",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "PHY 317L"
+                ],
+                "title": "General Physics II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 117N"
+                ],
+                "title": "Laboratory for Physics 317L",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MBS 328"
+                ],
+                "title": "Introductory Plant Physiology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: additional coursework approved by the departmental honors advisor",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "BIO 379H"
+                ],
+                "title": "Honors Tutorial Course",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 322"
+                ],
+                "title": "Structure, Physiology, and Reproduction of Seed Plants",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 351"
+                ],
+                "title": "Economic Botany",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Liberal Arts/Fine Arts course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "BIO 379H"
+                ],
+                "title": "Honors Tutorial Course",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MBS 366"
+                ],
+                "title": "Microbial Genetics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 373"
+                ],
+                "title": "Ecology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Liberal Arts/Fine Arts course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 1,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "NSC 109.2"
+                ],
+                "title": "Health Science Scholars Capstone Experience Preparation",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Students in all Options must fulfill both the University's General Requirements for graduation and the college requirements . They must also earn a grade of at least C - in each mathematics and science course required for the degree, and a grade point average in these courses of at least 2.00. More information about grades and the grade point average is given in the General Information Catalog .",
+    "To graduate under Biology Honors, students must remain in good standing in the Dean’s Scholars, Health Science Scholars, or Polymathic Scholars Honors Program , must submit an honors thesis, and present their research in an approved public forum, such as the college’s annual Undergraduate Research Forum. More information about the Undergraduate Research Forum is available at https://cns.utexas.edu/ .",
+    "Students begin the Bachelor of Science in Biology degree program with six hours of introductory biology for science majors ( BIO 311C and BIO 311D ), as well as CH 301 or CH 301C and CH 302 or CH 302C and M 408C , M 408N , or M 408R . Students should consult with academic advisors about specific concentrations within biology, about appropriate courses in mathematics and physical sciences, and about course load and the balance between laboratory and nonlaboratory work. Most students select a concentration by the end of the second year and take at least 21 hours of upper-division coursework in the major in the third and fourth years."
+  ],
+  "reviewCount": 22,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSBio",
+      "title": "Bachelor of Science in Biology",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Biology",
+  "option": "Biology Honors",
+  "honors": true,
+  "college": "College of Natural Sciences",
+  "department": "Biology Instruction Office",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "BIO",
+  "deptLong": "Biology",
+  "deptSource": "major",
+  "courseCodes": [
+    "BCH 339F",
+    "BCH 339J",
+    "BCH 339M",
+    "BCH 339N",
+    "BCH 364F",
+    "BCH 369",
+    "BIO 206L",
+    "BIO 311C",
+    "BIO 311D",
+    "BIO 315H",
+    "BIO 325",
+    "BIO 325H",
+    "BIO 379H",
+    "CH 204",
+    "CH 301",
+    "CH 301C",
+    "CH 302",
+    "CH 302C",
+    "CH 401",
+    "CH 402",
+    "INB 208L",
+    "INB 321G",
+    "INB 322",
+    "INB 323",
+    "INB 324",
+    "INB 346",
+    "INB 351",
+    "INB 359K",
+    "INB 361T",
+    "INB 364",
+    "INB 365S",
+    "INB 370",
+    "INB 373",
+    "INB 374",
+    "INB 375",
+    "INB 438L",
+    "INB 471",
+    "INB 471G",
+    "M 408C",
+    "M 408R",
+    "M X08N",
+    "M X08S",
+    "MBS 226L",
+    "MBS 320",
+    "MBS 326R",
+    "MBS 328",
+    "MBS 330",
+    "MBS 336",
+    "MBS 339M",
+    "MBS 344",
+    "MBS 350",
+    "MBS 350M",
+    "MBS 355",
+    "MBS 360K",
+    "MBS 361",
+    "MBS 366",
+    "MBS 366R",
+    "MBS 367C",
+    "MNS 320",
+    "MNS 352C",
+    "MNS 352D",
+    "MNS 352E",
+    "MNS 353",
+    "MNS 354",
+    "MNS 354C",
+    "MNS 354E",
+    "MNS 354Q",
+    "MNS 355C",
+    "MNS 356",
+    "MNS 357",
+    "NSC 109.1",
+    "NSC 109.2",
+    "NSC 109.4",
+    "NSC 323",
+    "NSC 371",
+    "PHY 101L",
+    "PHY 102M",
+    "PHY 102N",
+    "PHY 103M",
+    "PHY 103N",
+    "PHY 116L",
+    "PHY 117M",
+    "PHY 117N",
+    "PHY 301",
+    "PHY 302K",
+    "PHY 302L",
+    "PHY 303K",
+    "PHY 303L",
+    "PHY 316",
+    "PHY 317K",
+    "PHY 317L",
+    "SDS 320E",
+    "SDS 322E",
+    "UGS 302",
+    "UGS 303"
+  ],
+  "unknownCourseCodes": []
+}

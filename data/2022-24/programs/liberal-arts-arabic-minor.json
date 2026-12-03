@@ -1,0 +1,90 @@
+{
+  "slug": "liberal-arts-arabic-minor",
+  "name": "Arabic Minor",
+  "kind": "minor",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Arabic Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ARA 601C",
+                  "title": "Intensive Arabic I",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARA 611C",
+                  "title": "Intensive Arabic II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Six hours upper-division Arabic",
+                  "hours": 6,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 2,
+  "suggestedArrangement": null,
+  "archiveEdition": "2023-24",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Arabic",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "ARA",
+  "deptLong": "Arabic",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "ARA 601C",
+    "ARA 611C"
+  ],
+  "unknownCourseCodes": []
+}

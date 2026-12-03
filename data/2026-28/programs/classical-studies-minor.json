@@ -1,0 +1,119 @@
+{
+  "slug": "classical-studies-minor",
+  "name": "Classical Studies Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/classical-studies-minor/",
+  "totalHours": 17,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "GK 506",
+                  "title": "First-Year Greek I",
+                  "hours": 5,
+                  "alternatives": [
+                    {
+                      "code": "LAT 506",
+                      "title": "First-Year Latin I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 5,
+                        "max": 5
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: (at least six of these hours must be upper-division):",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Any Classical Civilization course",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "AHC 325",
+                      "title": "Topics in Ancient History",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "AHC 378",
+                          "title": "Topics in Undergraduate Seminar in Ancient History",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 17
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Classical Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "AHC",
+  "deptLong": "Ancient History and Classical Civilization",
+  "deptSource": "courses",
+  "courseCodes": [
+    "AHC 325",
+    "AHC 378",
+    "GK 506",
+    "LAT 506"
+  ],
+  "unknownCourseCodes": []
+}

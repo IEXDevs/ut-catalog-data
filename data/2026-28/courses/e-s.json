@@ -1,0 +1,1640 @@
+{
+  "slug": "e-s",
+  "prefix": "E S",
+  "name": "Engineering Studies",
+  "file": "e-s.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+  "courseCount": 40,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "E S 301",
+      "codes": [
+        "E S 301"
+      ],
+      "prefix": "E S",
+      "number": "301",
+      "title": "Engineering Design and Problem Solving",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 301": 3
+      },
+      "level": "lower",
+      "description": "Intended for non-Cockrell School of Engineering students. Introduction to the scope of engineering, foundations of engineering science, and engineering design. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "093",
+      "coreCurriculumText": "Natural Science and Technology, Part II",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "chemistry-teaching-bsch",
+        "design-strategies-bridging-disciplines-program-certificate",
+        "mathematics-teaching-option-bsmath",
+        "physics-teaching-option-bsphy"
+      ]
+    },
+    {
+      "code": "E S 102",
+      "codes": [
+        "E S 102"
+      ],
+      "prefix": "E S",
+      "number": "102",
+      "title": "Spatial Visualization",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 102": 1
+      },
+      "level": "lower",
+      "description": "Instruction in the learned ability to mentally manipulate two- and three-dimensional structures. Engineering Studies 102 and General Engineering 119, 219, 319 (Topic: Spatial Visualization) may not both be counted. The equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 119",
+      "codes": [
+        "E S 119",
+        "E S 219",
+        "E S 319"
+      ],
+      "prefix": "E S",
+      "number": "119",
+      "title": "Topics in Engineering",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 119": 1,
+        "E S 219": 2,
+        "E S 319": 3
+      },
+      "level": "lower",
+      "description": "Engineering Studies 119, 219, 319 and General Engineering 119, 219, 319 may not both be counted unless the topics vary. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": "Restricted to engineering students.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 119S",
+      "codes": [
+        "E S 119S",
+        "E S 219S",
+        "E S 319S",
+        "E S 419S",
+        "E S 519S",
+        "E S 619S",
+        "E S 719S",
+        "E S 819S",
+        "E S 919S"
+      ],
+      "prefix": "E S",
+      "number": "119S",
+      "title": "Topics in Engineering Studies",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 119S": 1,
+        "E S 219S": 2,
+        "E S 319S": 3,
+        "E S 419S": 4,
+        "E S 519S": 5,
+        "E S 619S": 6,
+        "E S 719S": 7,
+        "E S 819S": 8,
+        "E S 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the School of Engineering. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 321G",
+      "codes": [
+        "E S 321G"
+      ],
+      "prefix": "E S",
+      "number": "321G",
+      "title": "GLUE Undergraduate Research",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 321G": 3
+      },
+      "level": "upper",
+      "description": "Research experience and seminar for undergraduate engineers. Seminar involves workshops, discussion, and oral reports. Semester long research project required. Only one of the following may be counted unless topics vary: Engineering Studies 122, 222, 322, 321G (or 322G), General Engineering 222. One and one-half lecture hours and six laboratory hours a week for one semester, with additional laboratory hours to be arranged.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": "Restricted to engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "humanitarian-engineering-certificate"
+      ]
+    },
+    {
+      "code": "E S 122",
+      "codes": [
+        "E S 122",
+        "E S 222",
+        "E S 322"
+      ],
+      "prefix": "E S",
+      "number": "122",
+      "title": "Topics in Professional Development",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 122": 1,
+        "E S 222": 2,
+        "E S 322": 3
+      },
+      "level": "upper",
+      "description": "Small-group seminar involving reading, discussion, and oral reports. Only one of the following may be counted unless topics vary: Engineering Studies 122, 222, 322, 321G (or 322G), General Engineering 222. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "EOE Career Development Seminar",
+          "description": "Introduction to skills and professional practices in engineering. Engineering Studies 122, 222, 322 (Topic: EOE Career Development Seminar) and 122, 222, 322 (Topic 1) may not both be counted."
+        },
+        {
+          "number": 2,
+          "title": "EOE Leadership Development Seminar",
+          "description": "Introduction to professional practices that focus on self-awareness and in-depth discussion of leadership styles and skill development. Engineering Studies 122, 222, 322 (Topic: EOE Leadership Development Seminar) and 122, 222, 322 (Topic 2) may not both be counted."
+        },
+        {
+          "number": 3,
+          "title": "WEP Leadership Seminar",
+          "description": "Practical applications to assess leadership and communication styles. Engineering Studies 122, 222, 322 (Topic: WEP Leadership Seminar) and 122, 222, 322 (Topic 3) may not both be counted."
+        }
+      ],
+      "prerequisites": null,
+      "restrictions": "Restricted to engineering students.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 122.1",
+      "codes": [
+        "E S 122.1",
+        "E S 222.1",
+        "E S 322.1"
+      ],
+      "prefix": "E S",
+      "number": "122.1",
+      "title": "EOE Career Development Seminar",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 122.1": 1,
+        "E S 222.1": 2,
+        "E S 322.1": 3
+      },
+      "level": "upper",
+      "description": "Introduction to skills and professional practices in engineering. Engineering Studies 122, 222, 322 (Topic: EOE Career Development Seminar) and 122, 222, 322 (Topic 1) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 122.2",
+      "codes": [
+        "E S 122.2",
+        "E S 222.2",
+        "E S 322.2"
+      ],
+      "prefix": "E S",
+      "number": "122.2",
+      "title": "EOE Leadership Development Seminar",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 122.2": 1,
+        "E S 222.2": 2,
+        "E S 322.2": 3
+      },
+      "level": "upper",
+      "description": "Introduction to professional practices that focus on self-awareness and in-depth discussion of leadership styles and skill development. Engineering Studies 122, 222, 322 (Topic: EOE Leadership Development Seminar) and 122, 222, 322 (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 122.3",
+      "codes": [
+        "E S 122.3",
+        "E S 222.3",
+        "E S 322.3"
+      ],
+      "prefix": "E S",
+      "number": "122.3",
+      "title": "WEP Leadership Seminar",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 122.3": 1,
+        "E S 222.3": 2,
+        "E S 322.3": 3
+      },
+      "level": "upper",
+      "description": "Practical applications to assess leadership and communication styles. Engineering Studies 122, 222, 322 (Topic: WEP Leadership Seminar) and 122, 222, 322 (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 225C",
+      "codes": [
+        "E S 225C"
+      ],
+      "prefix": "E S",
+      "number": "225C",
+      "title": "Humanitarian Product Design",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 225C": 2
+      },
+      "level": "upper",
+      "description": "Design a product that addresses the needs of people in marginalized communities such as those living in refugee camps or in other severely resource-limited environments. Examine and apply design tools, project management methods, and other principles of product development. Present project to an advisory board. Engineering Studies 225C and 277 (Topic: Humanitarian Product Design) may not both be counted. Two lecture hours and two laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Consent of the instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "humanitarian-engineering-certificate"
+      ]
+    },
+    {
+      "code": "E S 225D",
+      "codes": [
+        "E S 225D"
+      ],
+      "prefix": "E S",
+      "number": "225D",
+      "title": "Humanitarian Product Prototyping",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 225D": 2
+      },
+      "level": "upper",
+      "description": "Build and test prototype. Examine and apply design tools, project management methods, and other principles of product development. Present project to an advisory board. Engineering Studies 225D and 277 (Topic: Humanitarian Prodct Prototypng) may not both be counted. Two lecture hours and two laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Engineering Studies 225C with a grade of at least C- and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "humanitarian-engineering-certificate"
+      ]
+    },
+    {
+      "code": "E S 225K",
+      "codes": [
+        "E S 225K"
+      ],
+      "prefix": "E S",
+      "number": "225K",
+      "title": "Cooperative Engineering",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 225K": 2
+      },
+      "level": "upper",
+      "description": "Covers the work period of engineering students in the Cooperative Engineering Program. Forty laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Consent of the Co-op program coordinator, and appointment for a full-time cooperative work tour.",
+      "restrictions": "Restricted to Cockrell School of Engineering students.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 225L",
+      "codes": [
+        "E S 225L"
+      ],
+      "prefix": "E S",
+      "number": "225L",
+      "title": "Cooperative Engineering",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 225L": 2
+      },
+      "level": "upper",
+      "description": "Covers the work period of engineering students in the Cooperative Engineering Program. Forty laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Consent of the Co-op program coordinator, Engineering Studies 225K, and appointment for a full-time cooperative work tour.",
+      "restrictions": "Restricted to Cockrell School of Engineering students.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 125N",
+      "codes": [
+        "E S 125N"
+      ],
+      "prefix": "E S",
+      "number": "125N",
+      "title": "Cooperative Engineering",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 125N": 1
+      },
+      "level": "upper",
+      "description": "Covers the work period of engineering students in the Cooperative Engineering Program. Forty laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Consent of the Co-op program coordinator, and appointment for a full-time cooperative work tour.",
+      "restrictions": "Restricted to Cockrell School of Engineering students.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 129S",
+      "codes": [
+        "E S 129S",
+        "E S 229S",
+        "E S 329S",
+        "E S 429S",
+        "E S 529S",
+        "E S 629S",
+        "E S 729S",
+        "E S 829S",
+        "E S 929S"
+      ],
+      "prefix": "E S",
+      "number": "129S",
+      "title": "Topics in Engineering Studies",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 129S": 1,
+        "E S 229S": 2,
+        "E S 329S": 3,
+        "E S 429S": 4,
+        "E S 529S": 5,
+        "E S 629S": 6,
+        "E S 729S": 7,
+        "E S 829S": 8,
+        "E S 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the School of Engineering. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 333T",
+      "codes": [
+        "E S 333T"
+      ],
+      "prefix": "E S",
+      "number": "333T",
+      "title": "Engineering Communication",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 333T": 3
+      },
+      "level": "upper",
+      "description": "Explore technical communication skills for engineers, especially researching and writing technical documents for many kinds of readers, managing and documenting sources of information, using and explaining graphics, delivering oral presentations, working collaboratively, and eliciting information from experts and stakeholders. Only one of the following may be counted: Aerospace Engineering 333T, Biomedical Engineering 333T, Communication 333T, Civil Engineering 333T, Chemical Engineering 333T, Electrical and Computer Engineering 333T, Electrical Engineering 333T, Engineering Studies 333T, Mechanical Engineering 333T, Petroleum and Geosystems Engineering 333T. Two lecture hours and one-and-one-half laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Rhetoric and Writing 306 with a grade of at least C-",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "aerospace-engineering-bsase",
+        "architectural-engineering-bsarche",
+        "architecture-barch-architectural-engineering-bsarche",
+        "biomedical-engineering-biomedical-imaging-instrumentation-bsbiomede",
+        "biomedical-engineering-bsbiomede-mse",
+        "biomedical-engineering-cellular-biomolecular-engineering-bsbiomede",
+        "biomedical-engineering-computational-biomedical-engineering-bsbiomede",
+        "biomedical-engineering-molecular-cellular-tissue-biomechanics-bsbiomede",
+        "chemical-engineering-bsche",
+        "chemical-engineering-honors-bsche",
+        "civil-engineering-bsce",
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe",
+        "environmental-engineering-bsenve",
+        "mechanical-engineering-bsme",
+        "mechanical-engineering-bsme-mse"
+      ]
+    },
+    {
+      "code": "E S 358C",
+      "codes": [
+        "E S 358C"
+      ],
+      "prefix": "E S",
+      "number": "358C",
+      "title": "Industrial Design I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 358C": 3
+      },
+      "level": "upper",
+      "description": "Explore methods and techniques for industrial design. Design 358C and Engineering Studies 358C may not both be counted. Six studio hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Design 314 or Engineering Studies 319.",
+      "restrictions": "Restricted to design majors.",
+      "crossListings": [
+        "DES 358C"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 160",
+      "codes": [
+        "E S 160",
+        "E S 260",
+        "E S 360"
+      ],
+      "prefix": "E S",
+      "number": "160",
+      "title": "Service Learning for Engineers",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 160": 1,
+        "E S 260": 2,
+        "E S 360": 3
+      },
+      "level": "upper",
+      "description": "Supervised participation in a service-learning project that helps meet a community need. May be repeated for credit when the projects vary. With approval of the student's major department, may be counted toward an engineering degree.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "E S 360M",
+      "codes": [
+        "E S 360M"
+      ],
+      "prefix": "E S",
+      "number": "360M",
+      "title": "Experiments in Materials Science and Engineering",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 360M": 3
+      },
+      "level": "upper",
+      "description": "Hands-on lab-based course designed to teach practical techniques in the synthesis and characterization of materials and their properties, and to use experiments to explore fundamental and potentially abstract materials concepts. Only one of the following may be counted: Engineering Studies 360M, 377 (Topic: Experiments in Materials Science and Engineering), Materials Science and Engineering 360M. Four-and-one-half laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Chemistry 301, Math 408C, 408D and 427J, and Physics 303K and 303L. For students in majors that offer an introductory materials science and engineering course, it is advised to take it prior to taking this course.",
+      "restrictions": null,
+      "crossListings": [
+        "MSE 360M"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "chemistry-chemistry-honors-bsch",
+        "chemistry-materials-chemistry-bsch"
+      ]
+    },
+    {
+      "code": "E S 369N",
+      "codes": [
+        "E S 369N"
+      ],
+      "prefix": "E S",
+      "number": "369N",
+      "title": "Sustainability Issues in Energy",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 369N": 3
+      },
+      "level": "upper",
+      "description": "Introduction to sustainable energy in the context of sustainable development goals and the technologies that can help achieve them. Discuss carbon capture and sequestration; geothermal energy; hydrogen storage and distribution; solar, wind, and biomass power generation; and batteries and distribution networks. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to engineering, chemistry, or geological sciences majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "leadership-global-sustainability-minor",
+        "sustainable-energy-minor"
+      ]
+    },
+    {
+      "code": "E S 370H",
+      "codes": [
+        "E S 370H"
+      ],
+      "prefix": "E S",
+      "number": "370H",
+      "title": "Engineering Entrepreneurship",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 370H": 3
+      },
+      "level": "upper",
+      "description": "Principles of engineering entrepreneurship, including legal aspects and the ethics of practice. Engineering Studies 370H and General Engineering 370H may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Admission to an appropriate major sequence in engineering and to the Engineering Honors Program.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 370L",
+      "codes": [
+        "E S 370L"
+      ],
+      "prefix": "E S",
+      "number": "370L",
+      "title": "Nanofabrication and Nanomaterials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 370L": 3
+      },
+      "level": "upper",
+      "description": "Covers the basic tools and materials involved in the fabrication processes needed to create nano-scale structures and functional nanomaterials. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 370M",
+      "codes": [
+        "E S 370M"
+      ],
+      "prefix": "E S",
+      "number": "370M",
+      "title": "Nanodevices",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 370M": 3
+      },
+      "level": "upper",
+      "description": "Covers the basic theory behind nano-scale devices used in the electronics, display, and energy industries. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, Engineering Studies 370L, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 370N",
+      "codes": [
+        "E S 370N"
+      ],
+      "prefix": "E S",
+      "number": "370N",
+      "title": "Nanotechnology Innovation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 370N": 3
+      },
+      "level": "upper",
+      "description": "Provides a framework for innovation with a specific focus on applications of nanotechnology. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, Engineering Studies 370L and 370M, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 370O",
+      "codes": [
+        "E S 370O"
+      ],
+      "prefix": "E S",
+      "number": "370O",
+      "title": "Nanometrology and Big Data",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 370O": 3
+      },
+      "level": "upper",
+      "description": "Explore key concepts of metrology and data analytics in nanomanufacturing systems. Discuss the key steps in big data analytics which enable transformation of metrology and sensing data into optimal decisions. Examine key enabling methodologies and examples for statistical and dynamic modeling of big data in nanomanufacturing systems, as well as how those models are used for system-wide optimal decisions in terms of process control and system operations. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Engineering Studies 370M, upper-division standing, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 177",
+      "codes": [
+        "E S 177",
+        "E S 277",
+        "E S 377"
+      ],
+      "prefix": "E S",
+      "number": "177",
+      "title": "Topics in Engineering",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 177": 1,
+        "E S 277": 2,
+        "E S 377": 3
+      },
+      "level": "upper",
+      "description": "For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Longhorn Startup Seminar",
+          "description": "Overview of entrepreneurship using real-world examples. Only one of the following may be counted: Biomedical Engineering 177T, 277T, 377T (Topic: Longhorn Startup Seminar), Computer Science 178, 378 (Topic: Longhorn Startup Seminar), Engineering Studies 177, 277, 377 (Topic: Longhorn Startup Seminar), 177, 277, 377 (Topic 1), Fine Arts 160, 260, 360 (Topic: Longhorn Startup Seminar), 170, 270, 370, Management 137, 237, 337 (Topic: Longhorn Startup Seminar), Communication 125, 225, 325 (Topic: Longhorn Startup Seminar)."
+        },
+        {
+          "number": 2,
+          "title": "21st Century Grand Challenges",
+          "description": "Explore the five components of the NAE Grand Challenges Scholars Program: grand challenges research and design, interdisciplinary curriculum, entrepreneurship, global perspectives, and service learning. Engineering Studies 377 (Topic: Grand Challenges-21st Century) and 177, 277, 377 (Topic 2) may not both be counted. Restrictions: Restricted to Cockrell School of Engineering students."
+        }
+      ],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 177.1",
+      "codes": [
+        "E S 177.1",
+        "E S 277.1",
+        "E S 377.1"
+      ],
+      "prefix": "E S",
+      "number": "177.1",
+      "title": "Longhorn Startup Seminar",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 177.1": 1,
+        "E S 277.1": 2,
+        "E S 377.1": 3
+      },
+      "level": "upper",
+      "description": "Overview of entrepreneurship using real-world examples. Only one of the following may be counted: Biomedical Engineering 177T, 277T, 377T (Topic: Longhorn Startup Seminar), Computer Science 178, 378 (Topic: Longhorn Startup Seminar), Engineering Studies 177, 277, 377 (Topic: Longhorn Startup Seminar), 177, 277, 377 (Topic 1), Fine Arts 160, 260, 360 (Topic: Longhorn Startup Seminar), 170, 270, 370, Management 137, 237, 337 (Topic: Longhorn Startup Seminar), Communication 125, 225, 325 (Topic: Longhorn Startup Seminar).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "innovation-creativity-and-entrepreneurship-bridging-disciplines-program"
+      ]
+    },
+    {
+      "code": "E S 177.2",
+      "codes": [
+        "E S 177.2",
+        "E S 277.2",
+        "E S 377.2"
+      ],
+      "prefix": "E S",
+      "number": "177.2",
+      "title": "21st Century Grand Challenges",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 177.2": 1,
+        "E S 277.2": 2,
+        "E S 377.2": 3
+      },
+      "level": "upper",
+      "description": "Explore the five components of the NAE Grand Challenges Scholars Program: grand challenges research and design, interdisciplinary curriculum, entrepreneurship, global perspectives, and service learning. Engineering Studies 377 (Topic: Grand Challenges-21st Century) and 177, 277, 377 (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to Cockrell School of Engineering students.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "national-academy-engineering-grand-challenges-scholars-program-certificate"
+      ]
+    },
+    {
+      "code": "E S 377E",
+      "codes": [
+        "E S 377E"
+      ],
+      "prefix": "E S",
+      "number": "377E",
+      "title": "Interdisciplinary Entrepreneurship: Elective",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 377E": 3
+      },
+      "level": "upper",
+      "description": "Projects must differ significantly from those developed for Electrical Engineering 364D and 364E. Focus on skill development and mentoring in start-up formation, technology development, market validation, marketing, sales, operations, human resources, program management, and finance. Includes discussion of intellectual property, social issues in design, as well as ethical and safety considerations. Emphasis on written and oral presentation of start-up activities. Only one of the following may be counted: Computer Science 374L, 378 (Topic: Longhorn Startup), Electrical and Computer Engineering 364E, Electrical Engineering 377E, Engineering Studies 377E, Management 337 (Topic 2), 372T (Topic 2). The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": "Restricted to engineering students.",
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "entrepreneurship-minor"
+      ]
+    },
+    {
+      "code": "E S 277K",
+      "codes": [
+        "E S 277K"
+      ],
+      "prefix": "E S",
+      "number": "277K",
+      "title": "Project Development with Underserved Communities",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 277K": 2
+      },
+      "level": "upper",
+      "description": "Focus on skills to initiate, evaluate, and plan an international engineering service project with an underserved community. Only one of the following may be counted: Engineering Studies 277K, Civil Engineering 277K (Topic: Project Development for Underserved Communities), Mechanical Engineering 279M (Topic: Project Development for Underserved Communities). Two lecture hours and two lab hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Consent of the instructor.",
+      "restrictions": "Restricted to engineering and social work majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "humanitarian-engineering-certificate"
+      ]
+    },
+    {
+      "code": "E S 277L",
+      "codes": [
+        "E S 277L"
+      ],
+      "prefix": "E S",
+      "number": "277L",
+      "title": "Project Design with Underserved Communities",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 277L": 2
+      },
+      "level": "upper",
+      "description": "Focuses on design of basic infrastructure systems in developing countries. Only one of the following may be counted: Engineering Studies 277L, Civil Engineering 277K (Topic: Project Design for Underserved Communities), Mechanical Engineering 279M (Topic: Project Design for Underserved Communities). Two lecture hours and two lab hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": "Restricted to students in the Projects for Underserved Communities program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "humanitarian-engineering-certificate"
+      ]
+    },
+    {
+      "code": "E S 177M",
+      "codes": [
+        "E S 177M"
+      ],
+      "prefix": "E S",
+      "number": "177M",
+      "title": "Project Implementation with Underserved Communities",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 177M": 1
+      },
+      "level": "upper",
+      "description": "Taught on location in international locations such as India, Tanzania, and Guatemala. Entails implementation of project, collecting information for future projects, and checking on previously completed PUC projects if applicable. Only one of the following may be counted: Engineering Studies 177M, 177 (Topic: Proj Impl Undersrvd Comms-Gua), 177 (Topic: Proj Implm Undersrvd Comms-Ind), 177 (Topic: Proj Implm Undersrvd Comms-Tan), 177 (Topic: Proj Implm Undersrvd Comms-Tha), Mechanical Engineering 179M (Topic: Project Imp Underserved Commun), 179M (Topic: PUC Implementation-Intl). The equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the Projects for Underserved Communities program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 279K",
+      "codes": [
+        "E S 279K"
+      ],
+      "prefix": "E S",
+      "number": "279K",
+      "title": "Undergraduate Research Experience",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 279K": 2
+      },
+      "level": "upper",
+      "description": "Directed study or research in a selected area of engineering. Engineering Studies 279K and General Engineering 279K may not both be counted. One lecture hour and three laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "A major in engineering and a University grade point average of at least 3.00.",
+      "restrictions": "Restricted to undergraduate students in the Graduates Linking with Undergraduates in Engineering (GLUE) program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 279L",
+      "codes": [
+        "E S 279L"
+      ],
+      "prefix": "E S",
+      "number": "279L",
+      "title": "Women in Engineering Leadership Seminar",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 279L": 2
+      },
+      "level": "upper",
+      "description": "Lectures, discussions, and exercises related to various leadership issues. Engineering Studies 279L and General Engineering 279L may not both be counted. Two lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to engineering students.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 079M",
+      "codes": [
+        "E S 079M"
+      ],
+      "prefix": "E S",
+      "number": "079M",
+      "title": "Undergraduate Research Experience",
+      "hours": {
+        "min": 0,
+        "max": 0,
+        "values": null,
+        "text": "0"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 079M": 0
+      },
+      "level": "upper",
+      "description": "One lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "A major in engineering and a University grade point average of at least 3.00.",
+      "restrictions": "Restricted to undergraduate students in the Equal Opportunity in Engineering Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 380L",
+      "codes": [
+        "E S 380L"
+      ],
+      "prefix": "E S",
+      "number": "380L",
+      "title": "Nanofabrication and Nanomaterials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 380L": 3
+      },
+      "level": "Master's",
+      "description": "Provides an understanding of the basic tools and materials involved in the fabrication processes needed to create nano-scale structures and functional nanomaterials. Engineering Studies 377 (Topic: Nanofabrication/Nanomatls-WB) and 380L may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Consent of graduate adviser and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 380M",
+      "codes": [
+        "E S 380M"
+      ],
+      "prefix": "E S",
+      "number": "380M",
+      "title": "Nanodevices",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 380M": 3
+      },
+      "level": "Master's",
+      "description": "Provides an understanding of the basic theory behind important nano-scale devices used in the electronics, display, and energy industries. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Consent of graduate adviser and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 380N",
+      "codes": [
+        "E S 380N"
+      ],
+      "prefix": "E S",
+      "number": "380N",
+      "title": "Nanotechnology Innovation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 380N": 3
+      },
+      "level": "Master's",
+      "description": "Provides a framework for innovation with a specific focus on applications of nanotechnology. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Engineering Studies 380L and 380M. Consent of graduate adviser and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 380O",
+      "codes": [
+        "E S 380O"
+      ],
+      "prefix": "E S",
+      "number": "380O",
+      "title": "Nanometrology and Big Data",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 380O": 3
+      },
+      "level": "Master's",
+      "description": "Explore key concepts of metrology and data analytics in nanomanufacturing systems. Discuss the key steps in big data analytics which enable transformation of metrology and sensing data into optimal decisions. Examine key enabling methodologies and examples for statistical and dynamic modeling of big data in nanomanufacturing systems, as well as how those models are used for system-wide optimal decisions in terms of process control and system operations. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, Engineering Studies 380M, consent of graduate advisor, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E S 197",
+      "codes": [
+        "E S 197",
+        "E S 297",
+        "E S 397"
+      ],
+      "prefix": "E S",
+      "number": "197",
+      "title": "Special Subjects in Engineering",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E S 197": 1,
+        "E S 297": 2,
+        "E S 397": 3
+      },
+      "level": "doctoral",
+      "description": "With consent of instructor, may be repeated for credit. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Studies",
+      "departmentSlug": "e-s",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-s/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

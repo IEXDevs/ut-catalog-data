@@ -1,0 +1,438 @@
+{
+  "slug": "ben",
+  "prefix": "BEN",
+  "name": "Bengali",
+  "file": "ben.json",
+  "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+  "courseCount": 10,
+  "format": "summary",
+  "catalog": "2025-26",
+  "courses": [
+    {
+      "code": "BEN 506",
+      "codes": [
+        "BEN 506"
+      ],
+      "prefix": "BEN",
+      "number": "506",
+      "title": "First-Year Bengali I",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BEN 506": 5
+      },
+      "level": "lower",
+      "description": "Not open to native speakers of Bengali. Five class hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Bengali",
+      "departmentSlug": "ben",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BEN 507",
+      "codes": [
+        "BEN 507"
+      ],
+      "prefix": "BEN",
+      "number": "507",
+      "title": "First-Year Bengali II",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BEN 507": 5
+      },
+      "level": "lower",
+      "description": "Not open to native speakers of Bengali. Continuation of Bengali 506. Five class hours a week for one semester. Prerequisite: Bengali 506 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Bengali 506 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Bengali",
+      "departmentSlug": "ben",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BEN 312K",
+      "codes": [
+        "BEN 312K"
+      ],
+      "prefix": "BEN",
+      "number": "312K",
+      "title": "Second-Year Bengali I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BEN 312K": 3
+      },
+      "level": "lower",
+      "description": "Not open to native speakers of Bengali. Three class hours a week for one semester. Prerequisite: Bengali 507 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Bengali 507 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Bengali",
+      "departmentSlug": "ben",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BEN 312L",
+      "codes": [
+        "BEN 312L"
+      ],
+      "prefix": "BEN",
+      "number": "312L",
+      "title": "Second-Year Bengali II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BEN 312L": 3
+      },
+      "level": "lower",
+      "description": "Not open to native speakers of Bengali. Continuation of Bengali 312K. Three class hours a week for one semester. Prerequisite: Bengali 312K with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Bengali 312K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Bengali",
+      "departmentSlug": "ben",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-arts-plan-i",
+        "bachelor-of-arts-plan-ii",
+        "bs-behavioral-and-social-data-science"
+      ]
+    },
+    {
+      "code": "BEN 119S",
+      "codes": [
+        "BEN 119S",
+        "BEN 219S",
+        "BEN 319S",
+        "BEN 419S",
+        "BEN 519S",
+        "BEN 619S",
+        "BEN 719S",
+        "BEN 819S",
+        "BEN 919S"
+      ],
+      "prefix": "BEN",
+      "number": "119S",
+      "title": "Topics in Bengali",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BEN 119S": 1,
+        "BEN 219S": 2,
+        "BEN 319S": 3,
+        "BEN 419S": 4,
+        "BEN 519S": 5,
+        "BEN 619S": 6,
+        "BEN 719S": 7,
+        "BEN 819S": 8,
+        "BEN 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Asian Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Bengali",
+      "departmentSlug": "ben",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BEN 320K",
+      "codes": [
+        "BEN 320K"
+      ],
+      "prefix": "BEN",
+      "number": "320K",
+      "title": "Advanced Bengali I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BEN 320K": 3
+      },
+      "level": "upper",
+      "description": "Not open to native speakers of Bengali. Three class hours a week for one semester. Prerequisite: Bengali 312L with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Bengali 312L with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Bengali",
+      "departmentSlug": "ben",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BEN 320L",
+      "codes": [
+        "BEN 320L"
+      ],
+      "prefix": "BEN",
+      "number": "320L",
+      "title": "Advanced Bengali II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BEN 320L": 3
+      },
+      "level": "upper",
+      "description": "Not open to native speakers of Bengali. Continuation of Bengali 320K. Three class hours a week for one semester. Prerequisite: Bengali 320K with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Bengali 320K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Bengali",
+      "departmentSlug": "ben",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BEN 129S",
+      "codes": [
+        "BEN 129S",
+        "BEN 229S",
+        "BEN 329S",
+        "BEN 429S",
+        "BEN 529S",
+        "BEN 629S",
+        "BEN 729S",
+        "BEN 829S",
+        "BEN 929S"
+      ],
+      "prefix": "BEN",
+      "number": "129S",
+      "title": "Topics in Bengali",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BEN 129S": 1,
+        "BEN 229S": 2,
+        "BEN 329S": 3,
+        "BEN 429S": 4,
+        "BEN 529S": 5,
+        "BEN 629S": 6,
+        "BEN 729S": 7,
+        "BEN 829S": 8,
+        "BEN 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Asian Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Bengali",
+      "departmentSlug": "ben",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BEN 360",
+      "codes": [
+        "BEN 360"
+      ],
+      "prefix": "BEN",
+      "number": "360",
+      "title": "Conference Course in Bengali Language and Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BEN 360": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual study of selected problems in Bengali language and literature. Conference course. May be repeated for credit. Prerequisite: Upper-division standing and written consent of instructor on form obtained from the undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and written consent of instructor on form obtained from the undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Bengali",
+      "departmentSlug": "ben",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "BEN 381",
+      "codes": [
+        "BEN 381"
+      ],
+      "prefix": "BEN",
+      "number": "381",
+      "title": "Conference Course in Bengali Language and Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "BEN 381": 3
+      },
+      "level": "graduate",
+      "description": "Supervised individual study in Bengali language or culture. The equivalent of 3 lecture hours a week for one semester. May be repeated for credit. Prerequisite: Graduate standing and written consent of instructor on form obtained from the graduate coordinator.",
+      "topics": [],
+      "prerequisites": "Graduate standing and written consent of instructor on form obtained from the graduate coordinator.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Bengali",
+      "departmentSlug": "ben",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ben/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

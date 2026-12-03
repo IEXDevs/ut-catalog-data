@@ -1,0 +1,541 @@
+{
+  "slug": "philosophy",
+  "name": "Philosophy",
+  "kind": "degree",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/philosophy/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Major",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": 1,
+                  "text": "Three hours of symbolic logic: Philosophy 313, 313K, or 313Q",
+                  "codes": [
+                    "PHL 313",
+                    "PHL 313K",
+                    "PHL 313Q"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 2,
+                  "text": "Philosophy 329K or 329L, which may also be counted toward requirement 3 or 4 below",
+                  "codes": [
+                    "PHL 329K",
+                    "PHL 329L"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 3,
+                  "text": "Three hours of ancient philosophy: Philosophy 301K or 329K",
+                  "codes": [
+                    "PHL 301K",
+                    "PHL 329K"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 4,
+                  "text": "Three hours of early modern philosophy: Philosophy 301L or 329L",
+                  "codes": [
+                    "PHL 301L",
+                    "PHL 329L"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 5,
+                  "text": "Six hours chosen from Philosophy 321K, 323K, 323M, 323S, 325K, and 332",
+                  "codes": [
+                    "PHL 321K",
+                    "PHL 323K",
+                    "PHL 323M",
+                    "PHL 323S",
+                    "PHL 325K",
+                    "PHL 332"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 5,
+  "suggestedArrangement": {
+    "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/liberal-arts/degrees-and-programs/bachelor-of-arts-plan-i/philosophy/sugg-philosophy-ba/",
+    "courseLists": [
+      {
+        "heading": "2025-26 Edition",
+        "sections": [
+          {
+            "title": null,
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "Requirements",
+                    "hours": null,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "1st Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "Free elective (Elective)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Visual and Performing Arts (Core) 050",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "RHE 306",
+                    "title": "Rhetoric and Writing (Core) 010",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Social and Behavioral Sciences (Core) 080",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "UGS 302",
+                    "title": "First-Year Signature Course (Core) 090",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or UGS 303",
+                    "hours": null,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "2nd Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "Mathematics (Core) 020",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "U.S. History (Core) 060",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Lower-division PHL course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Social Science course (General Education)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Free elective (Elective)",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "3rd Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "PHL 301K",
+                    "title": "Ancient Philosophy (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "E 316L",
+                    "title": "British Literature (Core) 040",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or E 316M",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or E 316N",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or E 316P",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Natural Science and Technology, Part I (Core) 030",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Foreign Language (General Education)",
+                    "hours": 6,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "4th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "Lower-division PHL course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Natural Science and Technology, Part I (Core) 030",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "U.S. History (Core) 060",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Foreign Language (General Education)",
+                    "hours": 6,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "5th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "PHL 323K",
+                    "title": "Metaphysics (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or PHL 323M",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or PHL 325K",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or PHL 332",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "PHL 313",
+                    "title": "Introductory Symbolic Logic (Major, General Education)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Natural Science and Technology, Part II (Core) 093",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "GOV 310L",
+                    "title": "American and Texas Government (Core) 070",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "6th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "PHL 323K",
+                    "title": "Metaphysics (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or PHL 323M",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or PHL 325K",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or PHL 332",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "PHL 329L",
+                    "title": "Early Modern Philosophy: Descartes to Kant (Major, General Education)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Upper-division PHL course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "GOV 312L",
+                    "title": "Issues and Policies in American Government (Core) 070",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "7th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "Upper-division PHL course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "HIS prior to 1800 course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Free electives (Elective)",
+                    "hours": 6,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "8th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "Upper-division PHL course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Free electives (Elective)",
+                    "hours": 6,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "total": 120
+      }
+    ]
+  },
+  "archiveEdition": "2025-26",
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BA",
+      "title": "Bachelor of Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Philosophy",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "PHL",
+  "deptLong": "Philosophy",
+  "deptSource": "major",
+  "degreesSource": "parent-page",
+  "courseCodes": [
+    "PHL 301K",
+    "PHL 301L",
+    "PHL 313",
+    "PHL 313K",
+    "PHL 313Q",
+    "PHL 321K",
+    "PHL 323K",
+    "PHL 323M",
+    "PHL 323S",
+    "PHL 325K",
+    "PHL 329K",
+    "PHL 329L",
+    "PHL 332"
+  ],
+  "unknownCourseCodes": []
+}

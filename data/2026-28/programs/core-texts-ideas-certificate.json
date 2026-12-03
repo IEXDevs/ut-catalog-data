@@ -1,0 +1,128 @@
+{
+  "slug": "core-texts-ideas-certificate",
+  "name": "Core Texts and Ideas Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/core-texts-ideas-certificate/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: (or approved alternatives as listed on the CTI Certificate Plan)",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CTI 301G",
+                      "title": "Introduction to Ancient Greece",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CTI 302",
+                      "title": "Classics of Social and Political Thought",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CTI 304",
+                      "title": "Topics in World Religions: Traditions and Texts",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GOV 312P",
+                      "title": "Constitutional Principles: Core Texts",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: CTI (or other courses chosen from a list of approved electives)",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "The Certificate Plan and list of approved electives for each semester are available from the academic advisor in the Thomas Jefferson Center for the Study of Core Texts and Ideas.",
+    "All courses must be taken on the letter-grade basis.",
+    "The certificate program requires 18 semester hours of coursework, including at least six hours of upper-division coursework and at least 12 hours completed in residence."
+  ],
+  "reviewCount": 6,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Core Texts and Ideas",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "CTI",
+  "deptLong": "Core Texts and Ideas",
+  "deptSource": "major",
+  "courseCodes": [
+    "CTI 301G",
+    "CTI 302",
+    "CTI 304",
+    "GOV 312P"
+  ],
+  "unknownCourseCodes": []
+}

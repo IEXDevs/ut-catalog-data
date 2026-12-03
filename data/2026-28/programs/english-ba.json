@@ -1,0 +1,960 @@
+{
+  "slug": "english-ba",
+  "name": "English (BA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/english-ba/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Major (see details below)",
+          "subtotal": 33,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Literary Skills Course",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "E 314J",
+                      "title": "Topics in Literature Across the Curriculum",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "E 314L",
+                      "title": "Topics in Introduction to Literary Studies",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "E 314T",
+                      "title": "Advanced Placement Credit in English",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "E 314V",
+                      "title": "Topics in Introduction to Literature and Culture",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Literary Survey Course",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "E 316L",
+                      "title": "British Literature",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "E 316M",
+                      "title": "American Literature",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "E 316N",
+                      "title": "World Literature",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "E 316P",
+                      "title": "Masterworks of Literature",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Additional Coursework",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: English (Diverse Perspectives)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: English (1940-present)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division English (1830-1940)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division English (1630-1830)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division English (Pre-1630)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division English (Single or Dual Author)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Additional upper-division English coursework",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 57,
+          "hours": 51,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 6,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 30,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 30,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Intermediate Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree - Bachelor of Arts (BA) - Liberal Arts",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Literature and Writing",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "RHE 306",
+                  "title": "Rhetoric and Writing (Plan II honors requires at least a C-; may also count toward Core Curriculum)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Writing intensive coursework-see course list (may also count toward Core Curriculum; Plan II honors requires at least a C-)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division Writing intensive coursework-see course list (may also count toward Core Curriculum; Plan II honors requires at least a C-)",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "E 303C",
+                          "title": "Plan II World Literature Part I",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "T C 303C",
+                              "title": "Plan II World Literature Part I",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "note": "Plan II Honors (requires at least a C-; may also count toward Core Curriculum)"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "E 316L",
+                          "title": "British Literature",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "E 316M",
+                              "title": "American Literature",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            },
+                            {
+                              "code": "E 316N",
+                              "title": "World Literature",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "note": "Plan I"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Foreign Language other than English, Intermediate Proficiency",
+              "rules": []
+            },
+            {
+              "title": "Choose a sequence below: Social Science",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Sequence 1: Plan II Honors (requires at least a C-; may also count toward Core Curriculum)",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "S S 302C",
+                  "title": "Honors Social Science: Methods and Theory",
+                  "hours": null,
+                  "alternatives": [
+                    {
+                      "code": "S S 302D",
+                      "title": "Honors Social Science: Psychology",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "S S 302E",
+                      "title": "Honors Social Science: Anthropology",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "S S 302E",
+                      "title": "Honors Social Science: Anthropology",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "S S 302F",
+                      "title": "Honors Social Science: Economics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2: Plan I",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Additional Social Science (may not also be counted toward Core Curriculum)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Mathematics",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below: (M 301, M 316K, and M 316L do not count toward this requirement)",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 310P",
+                          "title": "Modern Mathematics: Plan II",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "note": "Plan II Honors"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [],
+                      "note": "Plan I"
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Mathematics",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Choose a sequence below:",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Sequence 1: Plan II Honors",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "T C 310",
+                  "title": "Modes of Reasoning",
+                  "hours": null,
+                  "alternatives": [
+                    {
+                      "code": "PHL 313Q",
+                      "title": "Logic and Scientific Reasoning",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2: Plan I",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Cultural Expression, Human Experience, and Thought (may not also be counted toward Core Curriculum)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Choose a sequence below:",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Sequence 1: Plan II Honors",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Six Hours chosen from: Astronomy, biology, chemistry, geological sciences, physical science, or physics (may also count toward Core Curriculum)",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 301E",
+                  "title": "Problems in Modern Biology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X01E"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 321",
+                  "title": "Modern Physics: Plan II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Three Hours chosen from:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Art history, music history, or history of theatre and dance",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Upper-division classical civilization, humanities, literature, or philosophy",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2: Plan I International Relations and Global Studies",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 3: Other Plan I",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Transcript-recognized minor or certificate",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Liberal Arts multi-disciplinary minor in the Social and Behavioral Sciences",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Liberal Arts multi-disciplinary minor in Cultural Expression, Human Experience, and Thought",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 51
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Foreign Language other than English, Intermediate Proficiency",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Foreign Language other than English, Intermediate Proficiency",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "comment": "Mathematics (020)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "E 314J"
+                ],
+                "title": "Topics in Literature Across the Curriculum",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: English (Diverse Perspectives)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "E 316P"
+                ],
+                "title": "Masterworks of Literature",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Additional Social Science (may not also be counted toward Core Curriculum)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: English (1940-Present)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Cultural Expression, Human Experience, and Thought (may not also be counted toward Core Curriculum)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division English (1830-1940)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division English (1630-1830)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division English",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division English (Pre-1630)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: English (Single or Dual Author)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division English",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division English",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective (upper-division)",
+                "hours": 9,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "A list of courses that may be used to fulfill requirements is available in the English Advising Office, Parlin Hall 114 , and on the Department of English website .",
+    "The student must make a grade of at least C- in each course counted toward fulfillment of the major requirements. A minimum grade point average of 2.00 in courses taken at the University and counted toward the major is also required.",
+    "Students are discouraged from taking more than six semester hours of coursework in English in a semester. No student may take more than nine hours of coursework in English in a semester."
+  ],
+  "reviewCount": 36,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BA",
+      "title": "Bachelor of Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "English",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": "Department of English",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "E",
+  "deptLong": "English",
+  "deptSource": "major",
+  "courseCodes": [
+    "BIO 301E",
+    "E 303C",
+    "E 314J",
+    "E 314L",
+    "E 314T",
+    "E 314V",
+    "E 316L",
+    "E 316M",
+    "E 316N",
+    "E 316P",
+    "M 310P",
+    "PHL 313Q",
+    "PHY 321",
+    "RHE 306",
+    "S S 302C",
+    "S S 302D",
+    "S S 302E",
+    "S S 302F",
+    "T C 303C",
+    "T C 310"
+  ],
+  "unknownCourseCodes": []
+}

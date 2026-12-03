@@ -1,0 +1,744 @@
+{
+  "slug": "biology",
+  "name": "Biology",
+  "kind": "degree",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/biology/",
+  "format": "prose",
+  "description": "Major",
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": null,
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": 1,
+                  "text": "Mathematics: Mathematics 408C, 408R, or 408N and 408S. Students who intend to take additional calculus coursework should begin the sequence with Mathematics 408C or 408N. Statistics and Data Sciences 320E.",
+                  "codes": [
+                    "M 408C",
+                    "M 408R",
+                    "M 408N",
+                    "M 408S",
+                    "SDS 320E"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 2,
+                  "text": "Primary science: Biology 206L, 311C, 311D, [325, or (315H and 325H)], Integrative Biology 370, Molecular Biosciences 320, Integrative Biology 373. Complete one of the following: Ecology, evolution, and biodiversity (4 courses total): One course from the following list: Integrative Biology 364, 448L, 463L, 440L, 359L, 369F, 369L, 453L, 455L, 470L. One course from the following list: Integrative Biology 322 / 122L, 374 / 174L, Biology 456L, Integrative Biology 478L, 373L, 448L, 463L, 440L, 369F, 369L, 453L, 455L, 321G, Biology 377. Two courses from the following list: Integrative Biology 322 / 122L, 323, 351, 359K, 364, 374 / 174L, 375, 471, Biology 456L, Integrative Biology 478L, 373L, 448L, 463L, 440L, 369F, 369L, 453L, 455L, 321G, 377; Marine Science 352C, 320, 357, 354E, 352E. ​Organismal biology and physiology (4 courses total): Three courses from the following list: Integrative Biology 346, 365S / 165U, 361T, Molecular Biosciences 328, Integrative Biology 446L, 374 / 174L, 478L, 440L, 369F, 453L, 448L, Biology 377; Neuroscience 320; Marine Science 355C, 354U, 354C, 357, 354, 352D. One course from the following list: Integrative Biology 446L, 478L, 440L, 369F, 453L, 448L, 371L, Biology 377. Genetics, genomics, and computational biology (4 courses total): Three courses from the following list: Molecular Biosciences 325T, 350, 356E, 327G, 366, 366R, Biology 325L, 377, Integrative Biology 321G; Statistics and Data Sciences 322E; Marine Science 354E. One course from the following list: Biology 325L, Integrative Biology 321G, Biology 377. Molecular, cell, and developmental biology (4 courses total): ​ Molecular Biosciences 350 One course from the following list: Molecular Biosciences 349L, 320L, 331L, 226L, 230L, 260L, 361L, Biology 377. Two courses from the following list: Molecular Biosciences 344, 366R, 361, 336, 350M, 355, 349L, 320L, 331L, 230L, 260L, 361L, Biology 377; Biochemistry 369. Microbiology and infectious disease (4 courses total): Molecular Biosciences 326R Molecular Biosciences 226L Two courses from the following list: Molecular Biosciences 330, 360K, 361, 366, 339M, 260L, 361L Biochemistry (4 courses total): Biochemistry 219L Biochemistry 369 or 339F Molecular Biosciences 344 One course from the following list: Biochemistry 339M, 339J, 370, 330M.",
+                  "codes": [
+                    "BIO 206L",
+                    "BIO 311C",
+                    "BIO 311D",
+                    "BIO 325",
+                    "BIO 315H",
+                    "BIO 325H",
+                    "INB 370",
+                    "MBS 320",
+                    "INB 373",
+                    "INB 364",
+                    "INB 448L",
+                    "INB 463L",
+                    "INB 440L",
+                    "INB 359L",
+                    "INB 369F",
+                    "INB 369L",
+                    "INB 453L",
+                    "INB 455L",
+                    "INB 470L",
+                    "INB 322",
+                    "INB 122L",
+                    "INB 374",
+                    "INB 174L",
+                    "BIO 456L",
+                    "INB 478L",
+                    "INB 373L",
+                    "INB 321G",
+                    "BIO 377",
+                    "INB 323",
+                    "INB 351",
+                    "INB 359K",
+                    "INB 375",
+                    "INB 471",
+                    "MNS 352C",
+                    "MNS 320",
+                    "MNS 357",
+                    "MNS 354E",
+                    "MNS 352E",
+                    "INB 346",
+                    "INB 365S",
+                    "INB 165U",
+                    "INB 361T",
+                    "MBS 328",
+                    "INB 446L",
+                    "NEU 320",
+                    "MNS 355C",
+                    "MNS 354U",
+                    "MNS 354C",
+                    "MNS 354",
+                    "MNS 352D",
+                    "INB 371L",
+                    "MBS 325T",
+                    "MBS 350",
+                    "MBS 356E",
+                    "MBS 327G",
+                    "MBS 366",
+                    "MBS 366R",
+                    "BIO 325L",
+                    "SDS 322E",
+                    "MBS 349L",
+                    "MBS 320L",
+                    "MBS 331L",
+                    "MBS 226L",
+                    "MBS 230L",
+                    "MBS 260L",
+                    "MBS 361L",
+                    "MBS 344",
+                    "MBS 361",
+                    "MBS 336",
+                    "MBS 350M",
+                    "MBS 355",
+                    "BCH 369",
+                    "MBS 326R",
+                    "MBS 330",
+                    "MBS 360K",
+                    "MBS 339M",
+                    "BCH 219L",
+                    "BCH 339F",
+                    "BCH 339M",
+                    "BCH 339J",
+                    "BCH 370",
+                    "BCH 330M"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 3,
+                  "text": "Secondary science: Chemistry 301 or 301C; 302 or 302C; and 204 or 104M and 104N Complete one of the following: Physics 302K and 105M (recommended) Physics 317K and 105M Physics 303K and 105M ​ Physics 301 and 101L",
+                  "codes": [
+                    "CH 301",
+                    "CH 301C",
+                    "CH 302",
+                    "CH 302C",
+                    "CH 204",
+                    "CH 104M",
+                    "CH 104N",
+                    "PHY 302K",
+                    "PHY 105M",
+                    "PHY 317K",
+                    "PHY 303K",
+                    "PHY 301",
+                    "PHY 101L"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "suggestedArrangement": {
+    "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-science-and-arts/biology/sugg-bio-bsa/",
+    "courseLists": [
+      {
+        "heading": "2025-26 Edition",
+        "sections": [
+          {
+            "title": null,
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "Requirements",
+                    "hours": null,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "1st Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "M 408C",
+                    "title": "Differential and Integral Calculus (Core) 020",
+                    "hours": 4,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or M 408R",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or M 408N",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "BIO 311C",
+                    "title": "Introductory Biology I (Core, Major) 093",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "CH 301",
+                    "title": "Principles of Chemistry I (Core, Major) 030",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "UGS 302",
+                    "title": "First-Year Signature Course (Core) 090",
+                    "hours": 3,
+                    "alternatives": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "2nd Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "M 408S",
+                    "title": "Integral Calculus for Science (Major)",
+                    "hours": 4,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "BIO 311D",
+                    "title": "Introductory Biology II (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "CH 302",
+                    "title": "Principles of Chemistry II (Core, Major) 030",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "CH 204",
+                    "title": "Introduction to Chemical Practice (Major)",
+                    "hours": 2,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "RHE 306",
+                    "title": "Rhetoric and Writing (Core) 010",
+                    "hours": 3,
+                    "alternatives": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "3rd Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "note",
+                    "text": "U.S. History (Core) 060",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "4th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "CH 320M",
+                    "title": "Organic Chemistry I (Elective)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "BIO 325",
+                    "title": "Genetics (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "BIO 206L",
+                    "title": "Introductory Laboratory Experiments in Biology (Major)",
+                    "hours": 2,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Language, Arts, and Culture (General Education)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Social and Behavioral Sciences (Core) 080",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "5th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "CH 320N",
+                    "title": "Organic Chemistry II (Elective)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "CH 220C",
+                    "title": "Organic Chemistry Laboratory (Elective)",
+                    "hours": 2,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "course",
+                    "code": "INB 370",
+                    "title": "Evolution (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Visual and Performing Arts (Core) 050",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "6th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "GOV 312L",
+                    "title": "Issues and Policies in American Government (Core) 070",
+                    "hours": 3,
+                    "alternatives": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "7th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "PHY 302K",
+                    "title": "General Physics Technical Course: Mechanics, Heat, and Sound and Laboratory For Physics 302K, 303K, and 317K (Major)",
+                    "hours": 4,
+                    "alternatives": [],
+                    "with": [
+                      "PHY 105M"
+                    ]
+                  },
+                  {
+                    "kind": "course",
+                    "code": "MBS 230L",
+                    "title": "Virology Laboratory (Major)",
+                    "hours": 2,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Language, Arts, and Culture (General Education)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "E 316L",
+                    "title": "British Literature (Core) 040",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or E 316M",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or E 316N",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or E 316P",
+                    "hours": null,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "8th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "PHY 302L",
+                    "title": "General Physics Technical Course: Electricity and Magnetism, Light, Atomic and Nuclear Physics and Laboratory For Physics 302L, 303L, and 317L (Elective)",
+                    "hours": 4,
+                    "alternatives": [],
+                    "with": [
+                      "PHY 105N"
+                    ]
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Upper-division BIO course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "course",
+                    "code": "SDS 320E",
+                    "title": "Elements of Statistics (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Language, Arts, and Culture (General Education)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "9th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "MBS 320",
+                    "title": "Cell Biology (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "or MBS 344",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Upper-division BIO course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Upper-division BIO course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "10th Semester",
+            "subtotal": null,
+            "hours": null,
+            "groups": [
+              {
+                "title": null,
+                "rules": [
+                  {
+                    "kind": "course",
+                    "code": "INB 373",
+                    "title": "Ecology (Major)",
+                    "hours": 3,
+                    "alternatives": []
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Upper-division BIO course (Major)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Minor/Certificate course (Major)",
+                    "hours": null,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "Language, Arts, and Culture (General Education)",
+                    "hours": 3,
+                    "needsReview": true
+                  },
+                  {
+                    "kind": "note",
+                    "text": "U.S. History (Core) 060",
+                    "hours": 3,
+                    "needsReview": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "total": 120
+      }
+    ]
+  },
+  "archiveEdition": "2025-26",
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSA",
+      "title": "Bachelor of Science and Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Biology",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "BIO",
+  "deptLong": "Biology",
+  "deptSource": "major",
+  "degreesSource": "parent-page",
+  "courseCodes": [
+    "BCH 219L",
+    "BCH 330M",
+    "BCH 339F",
+    "BCH 339J",
+    "BCH 339M",
+    "BCH 369",
+    "BCH 370",
+    "BIO 206L",
+    "BIO 311C",
+    "BIO 311D",
+    "BIO 315H",
+    "BIO 325",
+    "BIO 325H",
+    "BIO 325L",
+    "BIO 377",
+    "BIO 456L",
+    "CH 104M",
+    "CH 104N",
+    "CH 204",
+    "CH 301",
+    "CH 301C",
+    "CH 302",
+    "CH 302C",
+    "INB 122L",
+    "INB 165U",
+    "INB 174L",
+    "INB 321G",
+    "INB 322",
+    "INB 323",
+    "INB 346",
+    "INB 351",
+    "INB 359K",
+    "INB 359L",
+    "INB 361T",
+    "INB 364",
+    "INB 365S",
+    "INB 369F",
+    "INB 369L",
+    "INB 370",
+    "INB 371L",
+    "INB 373",
+    "INB 373L",
+    "INB 374",
+    "INB 375",
+    "INB 440L",
+    "INB 446L",
+    "INB 448L",
+    "INB 453L",
+    "INB 455L",
+    "INB 463L",
+    "INB 470L",
+    "INB 471",
+    "INB 478L",
+    "M 408C",
+    "M 408N",
+    "M 408R",
+    "M 408S",
+    "MBS 226L",
+    "MBS 230L",
+    "MBS 260L",
+    "MBS 320",
+    "MBS 320L",
+    "MBS 325T",
+    "MBS 326R",
+    "MBS 327G",
+    "MBS 328",
+    "MBS 330",
+    "MBS 331L",
+    "MBS 336",
+    "MBS 339M",
+    "MBS 344",
+    "MBS 349L",
+    "MBS 350",
+    "MBS 350M",
+    "MBS 355",
+    "MBS 356E",
+    "MBS 360K",
+    "MBS 361",
+    "MBS 361L",
+    "MBS 366",
+    "MBS 366R",
+    "MNS 320",
+    "MNS 352C",
+    "MNS 352D",
+    "MNS 352E",
+    "MNS 354",
+    "MNS 354C",
+    "MNS 354E",
+    "MNS 354U",
+    "MNS 355C",
+    "MNS 357",
+    "NEU 320",
+    "PHY 101L",
+    "PHY 105M",
+    "PHY 301",
+    "PHY 302K",
+    "PHY 303K",
+    "PHY 317K",
+    "SDS 320E",
+    "SDS 322E"
+  ],
+  "unknownCourseCodes": []
+}

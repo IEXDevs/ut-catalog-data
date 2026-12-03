@@ -1,0 +1,4558 @@
+{
+  "slug": "ger",
+  "prefix": "GER",
+  "name": "German",
+  "file": "ger.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+  "courseCount": 107,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "GER 604",
+      "codes": [
+        "GER 604"
+      ],
+      "prefix": "GER",
+      "number": "604",
+      "title": "Accelerated First-Year German",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 604": 6
+      },
+      "level": "lower",
+      "description": "Only one of the following may be counted: German 601C, 604, 506. Only one of the following may be counted: German 601C, 604, 507, 507R, 508K. Six lecture hours a week for one semester, with optional laboratory available.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 506",
+      "codes": [
+        "GER 506"
+      ],
+      "prefix": "GER",
+      "number": "506",
+      "title": "First-Year German I",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": "5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 506": 5
+      },
+      "level": "lower",
+      "description": "Basic training in grammatical patterns and usage of modern German. Only one of the following may be counted: German 601C, 604, 506. Five lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "GERM 1411"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "GER 507",
+      "codes": [
+        "GER 507"
+      ],
+      "prefix": "GER",
+      "number": "507",
+      "title": "First-Year German II",
+      "hours": {
+        "min": 5,
+        "max": 5,
+        "values": null,
+        "text": "5"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 507": 5
+      },
+      "level": "lower",
+      "description": "Advanced training in grammatical patterns and usage of modern German. Only one of the following may be counted: German 601C, 604, 507, 507R, 508K. Five lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 506 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "GERM 1412"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "GER 612",
+      "codes": [
+        "GER 612"
+      ],
+      "prefix": "GER",
+      "number": "612",
+      "title": "Accelerated Second-Year German: Readings in Modern German",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 612": 6
+      },
+      "level": "lower",
+      "description": "Grammar review, composition, readings and recitation, discussion of literary works, and German culture. Only one of the following may be counted: German 611C, 612, 312K, 312V. Only one of the following may be counted: German 611C, 612, 312L, 312W. Six lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 604 or 507 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 312K",
+      "codes": [
+        "GER 312K"
+      ],
+      "prefix": "GER",
+      "number": "312K",
+      "title": "Second-Year German I: Readings in Humanities and Social Sciences",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 312K": 3
+      },
+      "level": "lower",
+      "description": "Only one of the following may be counted: German 611C, 612, 312K, 312V. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 604 or 507 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "GERM 2311"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 312L",
+      "codes": [
+        "GER 312L"
+      ],
+      "prefix": "GER",
+      "number": "312L",
+      "title": "Second-Year German II: Readings in Humanities and Social Sciences",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 312L": 3
+      },
+      "level": "lower",
+      "description": "Only one of the following may be counted: German 611C, 612, 312L, 312W. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 312K or 312V with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "GERM 2312"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 312V",
+      "codes": [
+        "GER 312V"
+      ],
+      "prefix": "GER",
+      "number": "312V",
+      "title": "Second-Year German I: Business German",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 312V": 3
+      },
+      "level": "lower",
+      "description": "German 312V covers the same material as 312K, but with readings, discussions, and exercises that focus on the business world. Emphasis on practical, career-oriented competence. Only one of the following may be counted: German 611C, 612, 312K, 312V. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 604 or 507 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 312W",
+      "codes": [
+        "GER 312W"
+      ],
+      "prefix": "GER",
+      "number": "312W",
+      "title": "Second-Year German II: Business German",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 312W": 3
+      },
+      "level": "lower",
+      "description": "German 312W covers the same material as 312L, but with readings, discussions, and exercises that focus on the business world. Emphasis on practical, career-oriented competence. Only one of the following may be counted: German 611C, 612, 312L, 312W. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 312K or 312V with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 119S",
+      "codes": [
+        "GER 119S",
+        "GER 219S",
+        "GER 319S",
+        "GER 419S",
+        "GER 519S",
+        "GER 619S",
+        "GER 719S",
+        "GER 819S",
+        "GER 919S"
+      ],
+      "prefix": "GER",
+      "number": "119S",
+      "title": "Topics in German",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 119S": 1,
+        "GER 219S": 2,
+        "GER 319S": 3,
+        "GER 419S": 4,
+        "GER 519S": 5,
+        "GER 619S": 6,
+        "GER 719S": 7,
+        "GER 819S": 8,
+        "GER 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "GER 322D",
+      "codes": [
+        "GER 322D"
+      ],
+      "prefix": "GER",
+      "number": "322D",
+      "title": "Conversation and Composition: Individuals and Society",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 322D": 3
+      },
+      "level": "upper",
+      "description": "Explore everyday lives and language use in German-speaking societies through readings and media texts discussing popular culture, university life, and work. Focus on developing practical German skills: comprehension (reading and listening), speaking (conversations and informational presentations), and writing. German 322D and 328 may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 612, 312L, or 312W.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 322E",
+      "codes": [
+        "GER 322E"
+      ],
+      "prefix": "GER",
+      "number": "322E",
+      "title": "Conversation and Composition: Contemporary Controversies",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 322E": 3
+      },
+      "level": "upper",
+      "description": "Explore contemporary and often controversial issues confronting German-speaking populations (such as migration) through readings and diverse media texts. Produce oral and written work for specific audiences and purposes (recommendations, comparisons, evaluations), with a review of advanced grammar resources. Only one of the following may be counted: German 322E, 330C, 331L. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 612, 312L, or 312W with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 328",
+      "codes": [
+        "GER 328"
+      ],
+      "prefix": "GER",
+      "number": "328",
+      "title": "Advanced German Grammar",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 328": 3
+      },
+      "level": "upper",
+      "description": "Description of German sounds, grammatical structures, pronunciation, word formation. German 322D and 328 may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 612, 312L, or 312W with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 129S",
+      "codes": [
+        "GER 129S",
+        "GER 229S",
+        "GER 329S",
+        "GER 429S",
+        "GER 529S",
+        "GER 629S",
+        "GER 729S",
+        "GER 829S",
+        "GER 929S"
+      ],
+      "prefix": "GER",
+      "number": "129S",
+      "title": "Topics in German",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 129S": 1,
+        "GER 229S": 2,
+        "GER 329S": 3,
+        "GER 429S": 4,
+        "GER 529S": 5,
+        "GER 629S": 6,
+        "GER 729S": 7,
+        "GER 829S": 8,
+        "GER 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded to work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "GER 330C",
+      "codes": [
+        "GER 330C"
+      ],
+      "prefix": "GER",
+      "number": "330C",
+      "title": "Advanced Conversation and Composition: Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 330C": 3
+      },
+      "level": "upper",
+      "description": "German cultural material from print and visual media provides the basis for advanced conversation and composition, with considerable practice in the writing of short essays in German. Only one of the following may be counted: German 322E, 330C, 331L. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 612, 312L, or 312W with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 130D",
+      "codes": [
+        "GER 130D"
+      ],
+      "prefix": "GER",
+      "number": "130D",
+      "title": "German across Disciplines",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 130D": 1
+      },
+      "level": "upper",
+      "description": "Students read and discuss German language materials related to the subject matter of another designated course. One lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in German with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 331L",
+      "codes": [
+        "GER 331L"
+      ],
+      "prefix": "GER",
+      "number": "331L",
+      "title": "Advanced Conversation and Composition: Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 331L": 3
+      },
+      "level": "upper",
+      "description": "German literary material from print and visual media provides the basis for advanced conversation and composition, with considerable practice in the writing of short essays in German. Only one of the following may be counted: German 322E, 330C, 331L. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "German 612, 312L, or 312W with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 342K",
+      "codes": [
+        "GER 342K"
+      ],
+      "prefix": "GER",
+      "number": "342K",
+      "title": "Middle Ages-Early Modern Era Cultural History",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 342K": 3
+      },
+      "level": "upper",
+      "description": "Explore German-language cultures between the Middle Ages and Early Modern Europe (ca. 1200 to 1750), from medieval kings through religious reforms, globalizing wars, and the rising middle class. Examine how texts reflect changing social, political, and religious values, tying stories and essays to important moments in emerging German-language cultures. German 340C and 342K may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in German with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 343C",
+      "codes": [
+        "GER 343C"
+      ],
+      "prefix": "GER",
+      "number": "343C",
+      "title": "Contemporary German Civilization",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 343C": 3
+      },
+      "level": "upper",
+      "description": "Cultural, social, and literary history of Germany between 1900 and reunification. Taught in German. German 343C and 344K may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in German with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 343K",
+      "codes": [
+        "GER 343K"
+      ],
+      "prefix": "GER",
+      "number": "343K",
+      "title": "Enlightenment to 1900 Cultural History",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 343K": 3
+      },
+      "level": "upper",
+      "description": "Explore cultural movements through literature, essays, and philosophy from German-speaking Europe between absolutism and its imperial eras (circa 1750-1900). Focus on how texts reflect common themes and concerns of the emerging nation-states. German 343K and 346L may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in German with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 344K",
+      "codes": [
+        "GER 344K"
+      ],
+      "prefix": "GER",
+      "number": "344K",
+      "title": "Twentieth Century Cultural History",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 344K": 3
+      },
+      "level": "upper",
+      "description": "Explore German-speaking Europe's century of global wars, modernization, and political transformations from World War I through World War II and the resonances of the Cold War. Focus on how cultural movements and landmark texts in literature, visual arts, film, and digital media reflect transformations in cultural history and social values. German 343C and 344K may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in German with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 347L",
+      "codes": [
+        "GER 347L"
+      ],
+      "prefix": "GER",
+      "number": "347L",
+      "title": "Language and Society in the German-speaking Countries",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 347L": 3
+      },
+      "level": "upper",
+      "description": "Uses language and linguistics to study the culture and society of the German-speaking countries. Taught in German. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in German with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 348D",
+      "codes": [
+        "GER 348D"
+      ],
+      "prefix": "GER",
+      "number": "348D",
+      "title": "German Play: Student Production",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 348D": 3
+      },
+      "level": "upper",
+      "description": "Discussion, staging, and production of a German play. Three hours of lecture or laboratory a week for one semester.",
+      "topics": [],
+      "prerequisites": "One of the following with a grade of at least C: German 612 or 312L.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 149T",
+      "codes": [
+        "GER 149T",
+        "GER 249T",
+        "GER 349T"
+      ],
+      "prefix": "GER",
+      "number": "149T",
+      "title": "Introduction to Teaching German",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 149T": 1,
+        "GER 249T": 2,
+        "GER 349T": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual instruction designed to offer students an introduction to principles of foreign language education and the opportunity to teach German in local elementary schools. May be repeated for credit, but no more than three semester hours may be counted toward a degree in the College of Liberal Arts. May not be counted toward a major in German. Weekly class meetings for four weeks, followed by one, two, or three student teaching hours a week for eight weeks. Additional class meetings may also be required.",
+      "topics": [],
+      "prerequisites": "Credit or registration for German 312L or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 363K",
+      "codes": [
+        "GER 363K"
+      ],
+      "prefix": "GER",
+      "number": "363K",
+      "title": "Topics in German Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 363K": 3
+      },
+      "level": "upper",
+      "description": "Study of selected aspects of Germanic civilization, such as science and philosophy, fine arts, film, history, social institutions. Conducted in German. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Classics of German Cinema",
+          "description": "An introduction to German cinema through its most innovative, influential, and important films and filmmakers. German 363K (Topic: German Cinema Since 1933) and 363K (Topic 1) may not both be counted."
+        },
+        {
+          "number": 2,
+          "title": "Heimat: No Place Like Home",
+          "description": "Examine the cultural and political history of German-speaking countries, using the concept of Heimat as a common thread, by means of a variety of media. Investi-gate the roles Heimat played in the medical discovery of nostalgia\" in the German Romantic period, the rise of German natio-n-alism, the post-war Ger-manies, and in the German environmentalist movement. German 363K (Topic: Heimat: No Place Like Home) and 363K (Topic 2) may not both be counted."
+        },
+        {
+          "number": 3,
+          "title": "Popular Music and West Germany",
+          "description": "Explore West German culture and society through the lens of popular music from the 1950s to the present. Examine an array of sources, from literature, film, television, and music journalism to identify the national and transnational intersections and impacts of popular music on understanding Germany. German 363K (Topic: Pop Music and West Germany) and 363K (Topic 3) may not both be counted."
+        },
+        {
+          "number": 4,
+          "title": "Perspectives in German Film and Literature",
+          "description": "Explore German literature and cinema throughout the 20th and 21st century. German 363K (Topic: Mrglzd Prspctv Ger Film/Lit) and 363K (Topic 4) may not both be counted."
+        }
+      ],
+      "prerequisites": "Six semester hours of upper-division coursework in German.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 363K.1",
+      "codes": [
+        "GER 363K.1"
+      ],
+      "prefix": "GER",
+      "number": "363K.1",
+      "title": "Classics of German Cinema",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 363K.1": 3
+      },
+      "level": "upper",
+      "description": "An introduction to German cinema through its most innovative, influential, and important films and filmmakers. German 363K (Topic: German Cinema Since 1933) and 363K (Topic 1) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 363K.2",
+      "codes": [
+        "GER 363K.2"
+      ],
+      "prefix": "GER",
+      "number": "363K.2",
+      "title": "Heimat: No Place Like Home",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 363K.2": 3
+      },
+      "level": "upper",
+      "description": "Examine the cultural and political history of German-speaking countries, using the concept of Heimat as a common thread, by means of a variety of media. Investi-gate the roles Heimat played in the medical discovery of nostalgia\" in the German Romantic period, the rise of German natio-n-alism, the post-war Ger-manies, and in the German environmentalist movement. German 363K (Topic: Heimat: No Place Like Home) and 363K (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 363K.3",
+      "codes": [
+        "GER 363K.3"
+      ],
+      "prefix": "GER",
+      "number": "363K.3",
+      "title": "Popular Music and West Germany",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 363K.3": 3
+      },
+      "level": "upper",
+      "description": "Explore West German culture and society through the lens of popular music from the 1950s to the present. Examine an array of sources, from literature, film, television, and music journalism to identify the national and transnational intersections and impacts of popular music on understanding Germany. German 363K (Topic: Pop Music and West Germany) and 363K (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 363K.4",
+      "codes": [
+        "GER 363K.4"
+      ],
+      "prefix": "GER",
+      "number": "363K.4",
+      "title": "Perspectives in German Film and Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 363K.4": 3
+      },
+      "level": "upper",
+      "description": "Explore German literature and cinema throughout the 20th and 21st century. German 363K (Topic: Mrglzd Prspctv Ger Film/Lit) and 363K (Topic 4) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 369",
+      "codes": [
+        "GER 369"
+      ],
+      "prefix": "GER",
+      "number": "369",
+      "title": "Topics in Germanic Languages",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 369": 3
+      },
+      "level": "upper",
+      "description": "Introduction to the phonology, morphology, syntax, dialectology, or lexicography of individual Germanic languages. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "The Structure of the German Language",
+          "description": "Only one of the following may be counted: German 369 (Topic 1), German, Scandinavian, and Dutch Studies 373I, Linguistics 373I."
+        },
+        {
+          "number": 2,
+          "title": "The Sounds of the German Language",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Introduction to Middle High German",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "The German Language: Historical Perspectives",
+          "description": "Only one of the following may be counted: Anthropology 320J, German 369 (Topic 4), Linguistics 373G."
+        },
+        {
+          "number": 5,
+          "title": "German: Contemporary Social and Regional Dialects",
+          "description": null
+        },
+        {
+          "number": 6,
+          "title": "Applied Linguistics and the Teaching of German",
+          "description": null
+        },
+        {
+          "number": 7,
+          "title": "Translation I",
+          "description": null
+        },
+        {
+          "number": 8,
+          "title": "Translation II",
+          "description": null
+        },
+        {
+          "number": 9,
+          "title": "Business German Preparation",
+          "description": "Preparation for the International Certificate in Business German. Restrictions: Recommended for students planning a career in international business."
+        }
+      ],
+      "prerequisites": "Three semester hours of upper-division coursework in German.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 369.1",
+      "codes": [
+        "GER 369.1"
+      ],
+      "prefix": "GER",
+      "number": "369.1",
+      "title": "The Structure of the German Language",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 369.1": 3
+      },
+      "level": "upper",
+      "description": "Only one of the following may be counted: German 369 (Topic 1), German, Scandinavian, and Dutch Studies 373I, Linguistics 373I.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 369.4",
+      "codes": [
+        "GER 369.4"
+      ],
+      "prefix": "GER",
+      "number": "369.4",
+      "title": "The German Language: Historical Perspectives",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 369.4": 3
+      },
+      "level": "upper",
+      "description": "Only one of the following may be counted: Anthropology 320J, German 369 (Topic 4), Linguistics 373G.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 369.7",
+      "codes": [
+        "GER 369.7"
+      ],
+      "prefix": "GER",
+      "number": "369.7",
+      "title": "Translation I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 369.7": 3
+      },
+      "level": "upper",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 369.8",
+      "codes": [
+        "GER 369.8"
+      ],
+      "prefix": "GER",
+      "number": "369.8",
+      "title": "Translation II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 369.8": 3
+      },
+      "level": "upper",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 373",
+      "codes": [
+        "GER 373"
+      ],
+      "prefix": "GER",
+      "number": "373",
+      "title": "Topics in Germanic Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 373": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "German Short Prose",
+          "description": "The linguistic, stylistic, and thematic varieties of short prose (anecdotes, meditations, fables, parables, reports, impressions, and sketches) seen through translation, critical discussion, and literary-historical contextualization."
+        },
+        {
+          "number": 2,
+          "title": "German Folktale and Fantasy Tale",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Biography and Autobiography",
+          "description": "German 373 (Topic: Biography and Autobiography) and 373 (Topic 3) may not both be counted."
+        },
+        {
+          "number": 4,
+          "title": "German Science Fiction",
+          "description": "German 373 (Topic: German Science Fiction) and 373 (Topic 4) may not both be counted."
+        },
+        {
+          "number": 5,
+          "title": "German Travel Literature",
+          "description": "German 373 (Topic: German Travel Literature) and 373 (Topic 5) may not both be counted."
+        },
+        {
+          "number": 6,
+          "title": "Writing: A Media History",
+          "description": "Focus on how the act and process of writing literature involves the writer's thoughts and writing skills and techniques, as well as the media, tools, and technologies through which they write. Read the draft traces of how an author brought a work into being to reconstruct the writing and thought process, reveal the evolution of poetic concepts, and evaluate the role of writing strategies and techniques. Explore the literary manuscript and writing process through the history of writing technologies, media and their ecosystems, as product of the evolution of literary writing as a Kulturtechnik (culture technique / technology). German 373 (Topic: Writing Media History) and 373 (Topic 6) may not both be counted."
+        },
+        {
+          "number": 7,
+          "title": "Plagiarism and Forgery in German Literature 18th to 21st Century",
+          "description": "Look at the history of the discourse around originality, plagiarism, copyright, and remix culture in German literature from the 18th to the 21st century. German 373 (Topic: Remix Plagiarism German Lit) and 373 (Topic 7) may not both be counted. Three lecture hours a week for one semester."
+        }
+      ],
+      "prerequisites": "Six semester hours of upper-division coursework in German.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 373.3",
+      "codes": [
+        "GER 373.3"
+      ],
+      "prefix": "GER",
+      "number": "373.3",
+      "title": "Biography and Autobiography",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 373.3": 3
+      },
+      "level": "upper",
+      "description": "German 373 (Topic: Biography and Autobiography) and 373 (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 373.4",
+      "codes": [
+        "GER 373.4"
+      ],
+      "prefix": "GER",
+      "number": "373.4",
+      "title": "German Science Fiction",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 373.4": 3
+      },
+      "level": "upper",
+      "description": "German 373 (Topic: German Science Fiction) and 373 (Topic 4) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 373.5",
+      "codes": [
+        "GER 373.5"
+      ],
+      "prefix": "GER",
+      "number": "373.5",
+      "title": "German Travel Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 373.5": 3
+      },
+      "level": "upper",
+      "description": "German 373 (Topic: German Travel Literature) and 373 (Topic 5) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 373.6",
+      "codes": [
+        "GER 373.6"
+      ],
+      "prefix": "GER",
+      "number": "373.6",
+      "title": "Writing: A Media History",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 373.6": 3
+      },
+      "level": "upper",
+      "description": "Focus on how the act and process of writing literature involves the writer's thoughts and writing skills and techniques, as well as the media, tools, and technologies through which they write. Read the draft traces of how an author brought a work into being to reconstruct the writing and thought process, reveal the evolution of poetic concepts, and evaluate the role of writing strategies and techniques. Explore the literary manuscript and writing process through the history of writing technologies, media and their ecosystems, as product of the evolution of literary writing as a Kulturtechnik (culture technique / technology). German 373 (Topic: Writing Media History) and 373 (Topic 6) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 373.7",
+      "codes": [
+        "GER 373.7"
+      ],
+      "prefix": "GER",
+      "number": "373.7",
+      "title": "Plagiarism and Forgery in German Literature 18th to 21st Century",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 373.7": 3
+      },
+      "level": "upper",
+      "description": "Look at the history of the discourse around originality, plagiarism, copyright, and remix culture in German literature from the 18th to the 21st century. German 373 (Topic: Remix Plagiarism German Lit) and 373 (Topic 7) may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 179",
+      "codes": [
+        "GER 179",
+        "GER 279",
+        "GER 379"
+      ],
+      "prefix": "GER",
+      "number": "179",
+      "title": "Conference Course in Germanic Language or Literature",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 179": 1,
+        "GER 279": 2,
+        "GER 379": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual instruction course in which students engage in special studies necessary to expand their acquaintance with any subject in Germanic languages or literature. Conference course.",
+      "topics": [],
+      "prerequisites": "Six semester hours of upper-division coursework in German.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "course-number",
+      "usedBy": [
+        "german-ba"
+      ]
+    },
+    {
+      "code": "GER 679H",
+      "codes": [
+        "GER 679H"
+      ],
+      "prefix": "GER",
+      "number": "679H",
+      "title": "Honors Tutorial Course",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 679H": 6
+      },
+      "level": "upper",
+      "description": "Supervised individual research on a literary or linguistic problem, culminating in an honors paper of some length. Conference course for two semesters.",
+      "topics": [],
+      "prerequisites": "For 679HA, upper-division standing, six semester hours of upper-division German, a University grade point average of at least 3.00, a grade point average in German of at least 3.50, and admission to the Germanic Studies Honors Program; for 679HB, German 679HA.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 380C",
+      "codes": [
+        "GER 380C"
+      ],
+      "prefix": "GER",
+      "number": "380C",
+      "title": "German for Graduate Students in Other Departments",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 380C": 3
+      },
+      "level": "doctoral",
+      "description": "Intensive reading course, emphasizing basic grammar and vocabulary with translation practice. German 301 and 380C may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "No auditors permitted.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 381",
+      "codes": [
+        "GER 381"
+      ],
+      "prefix": "GER",
+      "number": "381",
+      "title": "Topics in Germanic Linguistics and Philology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 381": 3
+      },
+      "level": "doctoral",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Middle High German Language and Literature",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Introduction to Synchronic Linguistics: German",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Introduction to Diachronic Linguistics: Germanic",
+          "description": "Only one of the following may be counted: Classical Civilizations 383 (Topic 2), German 381 (Topic 3), Linguistics 383 (Topic 8). Same as: C C 383.2, LIN 383.8"
+        },
+        {
+          "number": 4,
+          "title": "German Phonetics and Phonology",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "German Syntax",
+          "description": null
+        },
+        {
+          "number": 6,
+          "title": "Older Germanic Languages",
+          "description": null
+        },
+        {
+          "number": 7,
+          "title": "Introduction to Old Norse",
+          "description": null
+        },
+        {
+          "number": 8,
+          "title": "History of the Scandinavian Languages",
+          "description": null
+        },
+        {
+          "number": 9,
+          "title": "Middle Dutch",
+          "description": null
+        },
+        {
+          "number": 10,
+          "title": "History of the Dutch Language",
+          "description": null
+        },
+        {
+          "number": 11,
+          "title": "History of the German Language",
+          "description": null
+        },
+        {
+          "number": 12,
+          "title": "",
+          "description": null
+        },
+        {
+          "number": 13,
+          "title": "Major Works in Twentieth-Century Linguistic Theory",
+          "description": "French 392K (Topic: Major Works in Twentieth-Century Linguistic Theory) and German 381 (Topic 13) may not both be counted."
+        },
+        {
+          "number": 14,
+          "title": "Introduction to the Sociolinguistics of German",
+          "description": null
+        },
+        {
+          "number": 15,
+          "title": "Introduction to Germanic Linguistics",
+          "description": "Survey the problems, methods, and major projects of Germanic linguistics using both synchronic and diachronic perspectives. German 381 (Topic: Intro Germanic Linguistics) and 381 (Topic 15) may not both be counted. Additional prerequisite: Graduate standing."
+        }
+      ],
+      "prerequisites": "Graduate standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 381.14",
+      "codes": [
+        "GER 381.14"
+      ],
+      "prefix": "GER",
+      "number": "381.14",
+      "title": "Introduction to the Sociolinguistics of German",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 381.14": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 381.15",
+      "codes": [
+        "GER 381.15"
+      ],
+      "prefix": "GER",
+      "number": "381.15",
+      "title": "Introduction to Germanic Linguistics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 381.15": 3
+      },
+      "level": "doctoral",
+      "description": "Survey the problems, methods, and major projects of Germanic linguistics using both synchronic and diachronic perspectives. German 381 (Topic: Intro Germanic Linguistics) and 381 (Topic 15) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 381.2",
+      "codes": [
+        "GER 381.2"
+      ],
+      "prefix": "GER",
+      "number": "381.2",
+      "title": "Introduction to Synchronic Linguistics: German",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 381.2": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 381.3",
+      "codes": [
+        "GER 381.3"
+      ],
+      "prefix": "GER",
+      "number": "381.3",
+      "title": "Introduction to Diachronic Linguistics: Germanic",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 381.3": 3
+      },
+      "level": "doctoral",
+      "description": "Only one of the following may be counted: Classical Civilizations 383 (Topic 2), German 381 (Topic 3), Linguistics 383 (Topic 8).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [
+        "C C 383.2",
+        "LIN 383.8"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382M",
+      "codes": [
+        "GER 382M"
+      ],
+      "prefix": "GER",
+      "number": "382M",
+      "title": "Topics in Cultural History",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382M": 3
+      },
+      "level": "doctoral",
+      "description": "Study of various political, intellectual, artistic, and social movements in the cultures of Germanic countries. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 2,
+          "title": "German Democratic Republic Culture",
+          "description": "Explore the cultural mechanisms and values associated with the arts (literature, architecture, film), ideologies, and practices of public life in the German Democratic Republic. German 382M (Topic: GDR Culture) and 382M (Topic 2) may not both be counted. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 3,
+          "title": "Canons and Classicisms",
+          "description": "Explore how and why national canons use ideologies of classicism, starting with Weimar Classicism. Only one of the following may be counted: Comparative Literature 381 (Topic: Classic Legends: Canonicity), German 382M (Topic: Classic Legends: Canonicity), 382M (Topic 3), Russian, East European, and Eurasian Studies 386 (Topic: Classic Legends: Canonicity). Three lecture hours a week for one semester. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 4,
+          "title": "Transatlantic Memory Cultures",
+          "description": "Explore and compare European and United States Memory Cultures since the nineteenth century. Only one of the following may be counted: American Studies 391 (Topic: Transatlantic Memory Culture), European Studies 381 (Topic: Transatlantic Memory Culture), German 382M (Topic: Transatlantic Memory Culture), 382M (Topic 4), History 383 (Topic: Transatlantic Memory Culture)."
+        }
+      ],
+      "prerequisites": "Graduate standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382M.2",
+      "codes": [
+        "GER 382M.2"
+      ],
+      "prefix": "GER",
+      "number": "382M.2",
+      "title": "German Democratic Republic Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382M.2": 3
+      },
+      "level": "doctoral",
+      "description": "Explore the cultural mechanisms and values associated with the arts (literature, architecture, film), ideologies, and practices of public life in the German Democratic Republic. German 382M (Topic: GDR Culture) and 382M (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382M.3",
+      "codes": [
+        "GER 382M.3"
+      ],
+      "prefix": "GER",
+      "number": "382M.3",
+      "title": "Canons and Classicisms",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382M.3": 3
+      },
+      "level": "doctoral",
+      "description": "Explore how and why national canons use ideologies of classicism, starting with Weimar Classicism. Only one of the following may be counted: Comparative Literature 381 (Topic: Classic Legends: Canonicity), German 382M (Topic: Classic Legends: Canonicity), 382M (Topic 3), Russian, East European, and Eurasian Studies 386 (Topic: Classic Legends: Canonicity). Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382M.4",
+      "codes": [
+        "GER 382M.4"
+      ],
+      "prefix": "GER",
+      "number": "382M.4",
+      "title": "Transatlantic Memory Cultures",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382M.4": 3
+      },
+      "level": "doctoral",
+      "description": "Explore and compare European and United States Memory Cultures since the nineteenth century. Only one of the following may be counted: American Studies 391 (Topic: Transatlantic Memory Culture), European Studies 381 (Topic: Transatlantic Memory Culture), German 382M (Topic: Transatlantic Memory Culture), 382M (Topic 4), History 383 (Topic: Transatlantic Memory Culture).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382N",
+      "codes": [
+        "GER 382N"
+      ],
+      "prefix": "GER",
+      "number": "382N",
+      "title": "Topics in Intellectual History",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382N": 3
+      },
+      "level": "doctoral",
+      "description": "An interdisciplinary investigation of the significance of ideological structures of thought in historical contexts. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "French-German Philosophy and Theory",
+          "description": "Explore core philosophical texts from the nineteenth and twentieth century that ground post-World War II French post-structuralism. Only one of the following may be counted: French 391K (Topic 10), German 382N (Topic 1), Philosophy 380N. Same as: FR 391K.10, PHL 380N Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 2,
+          "title": "Culture, Technology, and Techniques",
+          "description": "Explore the cultures of technology and how tech influences the production and reproduction of cultures. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 3,
+          "title": "German Origins of Modern Humanities Research",
+          "description": "Explore the history of and approaches to research projects and priorities in contemporary cultural and literary studies, including research design. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 4,
+          "title": "Memory and Trauma",
+          "description": "Examine and apply current theories in memory and trauma studies used in cultural studies. Only one of the following may be counted: Comparative Literature 381 (Topic: Memory and Trauma), German 382N (Topic: Memory and Trauma), 382N (Topic 4), Women's and Gender Studies 393 (Topic: Memory and Trauma). Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 5,
+          "title": "German and European Models of Power and Governmentality",
+          "description": "Examine twentieth-century models of power, governmentality, and law from Germany and Europe. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 6,
+          "title": "Digital Mapping of Cultural Networks",
+          "description": "Examine how humanities has mapped cultural, literary, and inter/intratextual networks from the eighteenth century through current digital art and literature. Additional prerequisite: Graduate standing."
+        }
+      ],
+      "prerequisites": "Graduate standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382N.1",
+      "codes": [
+        "GER 382N.1"
+      ],
+      "prefix": "GER",
+      "number": "382N.1",
+      "title": "French-German Philosophy and Theory",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382N.1": 3
+      },
+      "level": "doctoral",
+      "description": "Explore core philosophical texts from the nineteenth and twentieth century that ground post-World War II French post-structuralism. Only one of the following may be counted: French 391K (Topic 10), German 382N (Topic 1), Philosophy 380N.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [
+        "FR 391K.10",
+        "PHL 380N"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382N.2",
+      "codes": [
+        "GER 382N.2"
+      ],
+      "prefix": "GER",
+      "number": "382N.2",
+      "title": "Culture, Technology, and Techniques",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382N.2": 3
+      },
+      "level": "doctoral",
+      "description": "Explore the cultures of technology and how tech influences the production and reproduction of cultures.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382N.3",
+      "codes": [
+        "GER 382N.3"
+      ],
+      "prefix": "GER",
+      "number": "382N.3",
+      "title": "German Origins of Modern Humanities Research",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382N.3": 3
+      },
+      "level": "doctoral",
+      "description": "Explore the history of and approaches to research projects and priorities in contemporary cultural and literary studies, including research design.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382N.4",
+      "codes": [
+        "GER 382N.4"
+      ],
+      "prefix": "GER",
+      "number": "382N.4",
+      "title": "Memory and Trauma",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382N.4": 3
+      },
+      "level": "doctoral",
+      "description": "Examine and apply current theories in memory and trauma studies used in cultural studies. Only one of the following may be counted: Comparative Literature 381 (Topic: Memory and Trauma), German 382N (Topic: Memory and Trauma), 382N (Topic 4), Women's and Gender Studies 393 (Topic: Memory and Trauma).",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382N.5",
+      "codes": [
+        "GER 382N.5"
+      ],
+      "prefix": "GER",
+      "number": "382N.5",
+      "title": "German and European Models of Power and Governmentality",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382N.5": 3
+      },
+      "level": "doctoral",
+      "description": "Examine twentieth-century models of power, governmentality, and law from Germany and Europe.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 382N.6",
+      "codes": [
+        "GER 382N.6"
+      ],
+      "prefix": "GER",
+      "number": "382N.6",
+      "title": "Digital Mapping of Cultural Networks",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 382N.6": 3
+      },
+      "level": "doctoral",
+      "description": "Examine how humanities has mapped cultural, literary, and inter/intratextual networks from the eighteenth century through current digital art and literature.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 185",
+      "codes": [
+        "GER 185",
+        "GER 285",
+        "GER 385"
+      ],
+      "prefix": "GER",
+      "number": "185",
+      "title": "Conference Course in Germanic Languages or Literature",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 185": 1,
+        "GER 285": 2,
+        "GER 385": 3
+      },
+      "level": "graduate",
+      "description": "Conference course.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "GER 386",
+      "codes": [
+        "GER 386"
+      ],
+      "prefix": "GER",
+      "number": "386",
+      "title": "Topics in Periods in Germanic Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 386": 3
+      },
+      "level": "doctoral",
+      "description": "Thorough survey of the principal periods of Germanic literature. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "German Literature and Culture: Middle Ages through Humanism (800-1450)",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "German Literature and Culture: Renaissance/Reformation through Baroque",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "German Literature and Culture: Enlightenment through Realism",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "German Literature and Culture: Naturalism since 1890",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "Old Norse Literature and Culture",
+          "description": null
+        },
+        {
+          "number": 6,
+          "title": "Nineteenth-Century Scandinavian Literature",
+          "description": null
+        },
+        {
+          "number": 7,
+          "title": "Twentieth-Century Scandinavian Literature",
+          "description": null
+        },
+        {
+          "number": 8,
+          "title": "Medieval Dutch Literature",
+          "description": null
+        },
+        {
+          "number": 9,
+          "title": "Baroque Dutch Literature",
+          "description": null
+        },
+        {
+          "number": 10,
+          "title": "Dutch Literature and Culture",
+          "description": null
+        },
+        {
+          "number": 12,
+          "title": "Scandinavian Literature and Culture",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 386.1",
+      "codes": [
+        "GER 386.1"
+      ],
+      "prefix": "GER",
+      "number": "386.1",
+      "title": "German Literature and Culture: Middle Ages through Humanism (800-1450)",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 386.1": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 386.10",
+      "codes": [
+        "GER 386.10"
+      ],
+      "prefix": "GER",
+      "number": "386.10",
+      "title": "Dutch Literature and Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 386.10": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 386.12",
+      "codes": [
+        "GER 386.12"
+      ],
+      "prefix": "GER",
+      "number": "386.12",
+      "title": "Scandinavian Literature and Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 386.12": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 386.2",
+      "codes": [
+        "GER 386.2"
+      ],
+      "prefix": "GER",
+      "number": "386.2",
+      "title": "German Literature and Culture: Renaissance/Reformation through Baroque (1450-1730)",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 386.2": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 386.3",
+      "codes": [
+        "GER 386.3"
+      ],
+      "prefix": "GER",
+      "number": "386.3",
+      "title": "German Literature and Culture: Enlightenment through Realism (1730-1890)",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 386.3": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 386.4",
+      "codes": [
+        "GER 386.4"
+      ],
+      "prefix": "GER",
+      "number": "386.4",
+      "title": "German Literature and Culture: Naturalism since 1890",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 386.4": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 386.5",
+      "codes": [
+        "GER 386.5"
+      ],
+      "prefix": "GER",
+      "number": "386.5",
+      "title": "Old Norse Literature and Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 386.5": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 389K",
+      "codes": [
+        "GER 389K"
+      ],
+      "prefix": "GER",
+      "number": "389K",
+      "title": "Topics in Methods in the Study of Literature and Linguistics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 389K": 3
+      },
+      "level": "doctoral",
+      "description": "An introduction to the critical and technical procedures used in Germanic studies, especially bibliographical aids. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Fundamentals of Scholarship",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Methods and History of Literary Criticism",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Linguistic Methods and Sources",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Methods for Cultural Studies",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "Translation",
+          "description": "German 383K and 389K (Topic 5) may not both be counted; German 383L and 389K (Topic 5) may not both be counted."
+        },
+        {
+          "number": 6,
+          "title": "German Rhetoric and Stylistics",
+          "description": null
+        },
+        {
+          "number": 7,
+          "title": "Thinking Digital: Literature, Language, and Culture",
+          "description": "Explore a range of digital tools, methods, and approaches to research in the humanities. German 389K (Topic: Think Dig Lit/Lang/Culture) and 389K (Topic 7) may not both be counted. Additional prerequisite: Graduate standing."
+        }
+      ],
+      "prerequisites": "Graduate standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 389K.1",
+      "codes": [
+        "GER 389K.1"
+      ],
+      "prefix": "GER",
+      "number": "389K.1",
+      "title": "Fundamentals of Scholarship",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 389K.1": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 389K.6",
+      "codes": [
+        "GER 389K.6"
+      ],
+      "prefix": "GER",
+      "number": "389K.6",
+      "title": "German Rhetoric and Stylistics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 389K.6": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 389K.7",
+      "codes": [
+        "GER 389K.7"
+      ],
+      "prefix": "GER",
+      "number": "389K.7",
+      "title": "Thinking Digital: Literature, Language, and Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 389K.7": 3
+      },
+      "level": "doctoral",
+      "description": "Explore a range of digital tools, methods, and approaches to research in the humanities. German 389K (Topic: Think Dig Lit/Lang/Culture) and 389K (Topic 7) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 392",
+      "codes": [
+        "GER 392"
+      ],
+      "prefix": "GER",
+      "number": "392",
+      "title": "Topics in Seminar in Germanic Literature and Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 392": 3
+      },
+      "level": "doctoral",
+      "description": "Study of problems, topics, writers, genres, and movements in Germanic literature and culture. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "German Literature and Cinema",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Fascist Aesthetics",
+          "description": "Explore the aesthetic theories and practices used by fascist regimes to represent their ideologies in the public sphere. Only one of the following may be counted: Comparative Literature 382 (Topic: The Fascist Aesthetic), German 392 (Topic: The Fascist Aesthetic), 392 (Topic 2). Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 3,
+          "title": "Travel and Literature",
+          "description": "Study masterworks of travel literature as genres and in historical and intertextual contexts. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 4,
+          "title": "Space, Travel, and Discovery in Early Modern Narratives",
+          "description": "Study narratives about travel and discovery in Early Modern Europe, especially as implicating science and new experiences of space. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 5,
+          "title": "Cultures of Nationalism",
+          "description": "Explore how literature can reflect, transmit, and naturalize nationalist ideologies and identities. Additional prerequisite: Graduate standing."
+        }
+      ],
+      "prerequisites": "Graduate standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 392.2",
+      "codes": [
+        "GER 392.2"
+      ],
+      "prefix": "GER",
+      "number": "392.2",
+      "title": "Fascist Aesthetics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 392.2": 3
+      },
+      "level": "doctoral",
+      "description": "Explore the aesthetic theories and practices used by fascist regimes to represent their ideologies in the public sphere. Only one of the following may be counted: Comparative Literature 382 (Topic: The Fascist Aesthetic), German 392 (Topic: The Fascist Aesthetic), 392 (Topic 2).",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 392.3",
+      "codes": [
+        "GER 392.3"
+      ],
+      "prefix": "GER",
+      "number": "392.3",
+      "title": "Travel and Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 392.3": 3
+      },
+      "level": "doctoral",
+      "description": "Study masterworks of travel literature as genres and in historical and intertextual contexts.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 392.4",
+      "codes": [
+        "GER 392.4"
+      ],
+      "prefix": "GER",
+      "number": "392.4",
+      "title": "Space, Travel, and Discovery in Early Modern Narratives",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 392.4": 3
+      },
+      "level": "doctoral",
+      "description": "Study narratives about travel and discovery in Early Modern Europe, especially as implicating science and new experiences of space.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 392.5",
+      "codes": [
+        "GER 392.5"
+      ],
+      "prefix": "GER",
+      "number": "392.5",
+      "title": "Cultures of Nationalism",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 392.5": 3
+      },
+      "level": "doctoral",
+      "description": "Explore how literature can reflect, transmit, and naturalize nationalist ideologies and identities.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K",
+      "codes": [
+        "GER 393K"
+      ],
+      "prefix": "GER",
+      "number": "393K",
+      "title": "Topics in Seminar in Germanic Linguistics and Philology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K": 3
+      },
+      "level": "doctoral",
+      "description": "Study of linguistic topics in Germanic languages, such as grammar, morphology, phonology, dialectology, syntax, lexicology, sociolinguistics. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "German Syntax",
+          "description": "Same as: LIN 384.4"
+        },
+        {
+          "number": 2,
+          "title": "Older Germanic Languages",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "The Acquisition of German",
+          "description": "Special problems in the acquisition of German or another Germanic language as a first or second language. German 381 (Topic: The Acquisition of German) and 393K (Topic 3) may not both be counted."
+        },
+        {
+          "number": 4,
+          "title": "Synchronic Linguistics: German Morphology",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "Language Variation in German",
+          "description": "Historic roots of present-day German language variations, including regional, social, and gender-based differences."
+        },
+        {
+          "number": 6,
+          "title": "Sociolinguistics: Language Contact and Death",
+          "description": null
+        },
+        {
+          "number": 7,
+          "title": "Sociolinguistics: Texas German Dialect",
+          "description": null
+        },
+        {
+          "number": 8,
+          "title": "Sociolinguistics: German Dialectology",
+          "description": null
+        },
+        {
+          "number": 9,
+          "title": "Synchronic Linguistics: Phonetics and Phonology",
+          "description": null
+        },
+        {
+          "number": 10,
+          "title": "Older Germanic Languages and Cultures: Old Norse",
+          "description": null
+        },
+        {
+          "number": 11,
+          "title": "Older Germanic Languages and Cultures: Gothic",
+          "description": null
+        },
+        {
+          "number": 12,
+          "title": "Older Germanic Languages and Cultures: Old High German",
+          "description": null
+        },
+        {
+          "number": 13,
+          "title": "Older Germanic Languages and Cultures: Middle High German",
+          "description": null
+        },
+        {
+          "number": 14,
+          "title": "Older Germanic Languages and Cultures: Old Saxon",
+          "description": null
+        },
+        {
+          "number": 15,
+          "title": "Frame Semantics",
+          "description": "Explore theories and applications frame semantics within linguistics. Only one of the following may be counted: German 393K (Topic: Frame Semantics), 393K (Topic 15), Linguistics 393 (Topic: Frame Semantics), 393S (Topic 3). Same as: LIN 393S.3 Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 16,
+          "title": "Landmarks of Linguistic Thought",
+          "description": "Explore the development of linguistic thought through readings of historically important essays. Only one of the following may be counted: Anthropology 393 (Topic: Landmarks Linguistics Thought), German 393K (Topic: Landmarks Linguistic Thought), 393K (Topic 16). Additional prerequisite: Graduate standing."
+        }
+      ],
+      "prerequisites": "Graduate standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.1",
+      "codes": [
+        "GER 393K.1"
+      ],
+      "prefix": "GER",
+      "number": "393K.1",
+      "title": "German Syntax",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.1": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [
+        "LIN 384.4"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.10",
+      "codes": [
+        "GER 393K.10"
+      ],
+      "prefix": "GER",
+      "number": "393K.10",
+      "title": "Older Germanic Languages and Cultures: Old Norse",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.10": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.11",
+      "codes": [
+        "GER 393K.11"
+      ],
+      "prefix": "GER",
+      "number": "393K.11",
+      "title": "Older Germanic Languages and Cultures: Gothic",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.11": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.12",
+      "codes": [
+        "GER 393K.12"
+      ],
+      "prefix": "GER",
+      "number": "393K.12",
+      "title": "Older Germanic Languages and Cultures: Old High German",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.12": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.13",
+      "codes": [
+        "GER 393K.13"
+      ],
+      "prefix": "GER",
+      "number": "393K.13",
+      "title": "Older Germanic Languages and Cultures: Middle High German",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.13": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.14",
+      "codes": [
+        "GER 393K.14"
+      ],
+      "prefix": "GER",
+      "number": "393K.14",
+      "title": "Older Germanic Languages and Cultures: Old Saxon",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.14": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.15",
+      "codes": [
+        "GER 393K.15"
+      ],
+      "prefix": "GER",
+      "number": "393K.15",
+      "title": "Frame Semantics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.15": 3
+      },
+      "level": "doctoral",
+      "description": "Explore theories and applications frame semantics within linguistics. Only one of the following may be counted: German 393K (Topic: Frame Semantics), 393K (Topic 15), Linguistics 393 (Topic: Frame Semantics), 393S (Topic 3).",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [
+        "LIN 393S.3"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.16",
+      "codes": [
+        "GER 393K.16"
+      ],
+      "prefix": "GER",
+      "number": "393K.16",
+      "title": "Landmarks of Linguistic Thought",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.16": 3
+      },
+      "level": "doctoral",
+      "description": "Explore the development of linguistic thought through readings of historically important essays. Only one of the following may be counted: Anthropology 393 (Topic: Landmarks Linguistics Thought), German 393K (Topic: Landmarks Linguistic Thought), 393K (Topic 16).",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.3",
+      "codes": [
+        "GER 393K.3"
+      ],
+      "prefix": "GER",
+      "number": "393K.3",
+      "title": "The Acquisition of German",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.3": 3
+      },
+      "level": "doctoral",
+      "description": "Special problems in the acquisition of German or another Germanic language as a first or second language. German 381 (Topic: The Acquisition of German) and 393K (Topic 3) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.4",
+      "codes": [
+        "GER 393K.4"
+      ],
+      "prefix": "GER",
+      "number": "393K.4",
+      "title": "Synchronic Linguistics: German Morphology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.4": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.6",
+      "codes": [
+        "GER 393K.6"
+      ],
+      "prefix": "GER",
+      "number": "393K.6",
+      "title": "Sociolinguistics: Language Contact and Death",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.6": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.7",
+      "codes": [
+        "GER 393K.7"
+      ],
+      "prefix": "GER",
+      "number": "393K.7",
+      "title": "Sociolinguistics: Texas German Dialect",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.7": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.8",
+      "codes": [
+        "GER 393K.8"
+      ],
+      "prefix": "GER",
+      "number": "393K.8",
+      "title": "Sociolinguistics: German Dialectology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.8": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 393K.9",
+      "codes": [
+        "GER 393K.9"
+      ],
+      "prefix": "GER",
+      "number": "393K.9",
+      "title": "Synchronic Linguistics: Phonetics and Phonology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 393K.9": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 394C",
+      "codes": [
+        "GER 394C"
+      ],
+      "prefix": "GER",
+      "number": "394C",
+      "title": "Topics in Comparative, Cultural, or Theoretical Studies",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 394C": 3
+      },
+      "level": "doctoral",
+      "description": "Topics with a substantial Germanic component or application that fall outside of national-language literary and linguistic studies. May include comparative national approaches to genre, culture, or society; interdisciplinary studies; and surveys or focused studies on approaches to theory or methodology that apply to Germanic studies. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Multimodality in Nineteenth-Century Print Culture",
+          "description": "Examine theories and examples of image and text relations in nineteenth-century print culture as multimodal book culture. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 2,
+          "title": "Intersectionality: Identity and Politics",
+          "description": "Examine current theories of identity and identity politics from the US and Europe, deriving from theories of economic and class-based origins of identity. Only one of the following may be counted: Comparative Literature 382 (Topic: Identity/Politics), German 394C (Topic 2), Philosophy 387 (Topic: Identity/Politics), 387C, Women's and Gender Studies 393 (Topic: Identity/Politics). Same as: PHL 387C Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 3,
+          "title": "Cold War Cultures",
+          "description": "Examine Cold War political and threat narratives and cultures as represented in film, literature, and non-fiction. Only one of the following may be counted: Comparative Literature 381 (Topic: Cold War Culs: Beyond Empire), German 394C (Topic: Cold War Culs: Beyond Empire), (Topic 3), Russian, East European, and Eurasian Studies 386 (Topic: Cold War Culs: Beyond Empire). Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 4,
+          "title": "Introduction to German Film",
+          "description": "Introduction to German films and approaches to them from film studies. German 394C (Topic: Introduction to German Film) and 394C (Topic: 4) may not both be counted. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 5,
+          "title": "European Migration Cultures",
+          "description": "Study the issues around migration and cultural contact in Europe, through lenses from the social sciences, history, and cultural studies. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 6,
+          "title": "Power and Identities: Marginalization",
+          "description": "Examine theories of power and decolonization illuminating how individuals are marginalized by dominant cultures, supported by historical case studies. Additional prerequisite: Graduate standing."
+        }
+      ],
+      "prerequisites": "Graduate standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 394C.1",
+      "codes": [
+        "GER 394C.1"
+      ],
+      "prefix": "GER",
+      "number": "394C.1",
+      "title": "Multimodality in Nineteenth-Century Print Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 394C.1": 3
+      },
+      "level": "doctoral",
+      "description": "Examine theories and examples of image and text relations in nineteenth-century print culture as multimodal book culture.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 394C.2",
+      "codes": [
+        "GER 394C.2"
+      ],
+      "prefix": "GER",
+      "number": "394C.2",
+      "title": "Intersectionality: Identity and Politics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 394C.2": 3
+      },
+      "level": "doctoral",
+      "description": "Examine current theories of identity and identity politics from the US and Europe, deriving from theories of economic and class-based origins of identity. Only one of the following may be counted: Comparative Literature 382 (Topic: Identity/Politics), German 394C (Topic 2), Philosophy 387 (Topic: Identity/Politics), 387C, Women's and Gender Studies 393 (Topic: Identity/Politics).",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [
+        "PHL 387C"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 394C.3",
+      "codes": [
+        "GER 394C.3"
+      ],
+      "prefix": "GER",
+      "number": "394C.3",
+      "title": "Cold War Cultures",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 394C.3": 3
+      },
+      "level": "doctoral",
+      "description": "Examine Cold War political and threat narratives and cultures as represented in film, literature, and non-fiction. Only one of the following may be counted: Comparative Literature 381 (Topic: Cold War Culs: Beyond Empire), German 394C (Topic: Cold War Culs: Beyond Empire), (Topic 3), Russian, East European, and Eurasian Studies 386 (Topic: Cold War Culs: Beyond Empire).",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 394C.4",
+      "codes": [
+        "GER 394C.4"
+      ],
+      "prefix": "GER",
+      "number": "394C.4",
+      "title": "Introduction to German Film",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 394C.4": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction to German films and approaches to them from film studies. German 394C (Topic: Introduction to German Film) and 394C (Topic: 4) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 394C.5",
+      "codes": [
+        "GER 394C.5"
+      ],
+      "prefix": "GER",
+      "number": "394C.5",
+      "title": "European Migration Cultures",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 394C.5": 3
+      },
+      "level": "doctoral",
+      "description": "Study the issues around migration and cultural contact in Europe, through lenses from the social sciences, history, and cultural studies.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 394C.6",
+      "codes": [
+        "GER 394C.6"
+      ],
+      "prefix": "GER",
+      "number": "394C.6",
+      "title": "Power and Identities: Marginalization",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 394C.6": 3
+      },
+      "level": "doctoral",
+      "description": "Examine theories of power and decolonization illuminating how individuals are marginalized by dominant cultures, supported by historical case studies.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 397P",
+      "codes": [
+        "GER 397P"
+      ],
+      "prefix": "GER",
+      "number": "397P",
+      "title": "Topics in Applied Linguistics and Pedagogy",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 397P": 3
+      },
+      "level": "doctoral",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Second Language Comprehension and Processing",
+          "description": "Explore how second language (L2) learners process language and construct meaning during sentence comprehension. Consider theoretical constructs and research methods as well as the practical applications of sentence processing research. Only one of the following may be counted: German 397P (Topic: 2nd Lang Sentence Compr/Proc), 397P (Topic 1), Language Teaching and Coordination 388 (Topics: (Topic: 2nd Lang Sentence Compr/Proc), 388 (Topic 1). Same as: LTC 388.1"
+        },
+        {
+          "number": 2,
+          "title": "Second Language Assessment and Testing",
+          "description": "Explore how various tools of assessment are designed and implemented in the field of applied linguistics, in language teaching, and for program direction. German 397P (Topic: Second Language Assessment) and 397P (Topic 2) may not both be counted."
+        },
+        {
+          "number": 3,
+          "title": "Input Processing in Second Language Acquisition",
+          "description": "Study linguistic and social-psychological factors unique to second language acquisition situations. Additional prerequisite: Graduate standing."
+        },
+        {
+          "number": 4,
+          "title": "Course and Curricular Design",
+          "description": "Examine how theories of teaching and learning influence how courses and series of courses are designed to foster certain learning outcomes. Additional prerequisite: Graduate standing."
+        }
+      ],
+      "prerequisites": "Graduate standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 397P.1",
+      "codes": [
+        "GER 397P.1"
+      ],
+      "prefix": "GER",
+      "number": "397P.1",
+      "title": "Second Language Comprehension and Processing",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 397P.1": 3
+      },
+      "level": "doctoral",
+      "description": "Explore how second language (L2) learners process language and construct meaning during sentence comprehension. Consider theoretical constructs and research methods as well as the practical applications of sentence processing research. Only one of the following may be counted: German 397P (Topic: 2nd Lang Sentence Compr/Proc), 397P (Topic 1), Language Teaching and Coordination 388 (Topics: (Topic: 2nd Lang Sentence Compr/Proc), 388 (Topic 1).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [
+        "LTC 388.1"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 397P.2",
+      "codes": [
+        "GER 397P.2"
+      ],
+      "prefix": "GER",
+      "number": "397P.2",
+      "title": "Second Language Assessment and Testing",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 397P.2": 3
+      },
+      "level": "doctoral",
+      "description": "Explore how various tools of assessment are designed and implemented in the field of applied linguistics, in language teaching, and for program direction. German 397P (Topic: Second Language Assessment) and 397P (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 397P.3",
+      "codes": [
+        "GER 397P.3"
+      ],
+      "prefix": "GER",
+      "number": "397P.3",
+      "title": "Input Processing in Second Language Acquisition",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 397P.3": 3
+      },
+      "level": "doctoral",
+      "description": "Study linguistic and social-psychological factors unique to second language acquisition situations.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 397P.4",
+      "codes": [
+        "GER 397P.4"
+      ],
+      "prefix": "GER",
+      "number": "397P.4",
+      "title": "Course and Curricular Design",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 397P.4": 3
+      },
+      "level": "doctoral",
+      "description": "Examine how theories of teaching and learning influence how courses and series of courses are designed to foster certain learning outcomes.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 698",
+      "codes": [
+        "GER 698"
+      ],
+      "prefix": "GER",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 698": 6
+      },
+      "level": "Master's",
+      "description": "The equivalent of three lecture hours a week for two semesters.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in Germanic studies and consent of the graduate adviser; for 698B, German 698A.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 398R",
+      "codes": [
+        "GER 398R"
+      ],
+      "prefix": "GER",
+      "number": "398R",
+      "title": "Master's Report",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 398R": 3
+      },
+      "level": "Master's",
+      "description": "Preparation of a report to fulfill the requirement for the master's degree under the report option. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing in Germanic studies and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 398T",
+      "codes": [
+        "GER 398T"
+      ],
+      "prefix": "GER",
+      "number": "398T",
+      "title": "Supervised Teaching in German",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 398T": 3
+      },
+      "level": "doctoral",
+      "description": "Analysis of the major foreign language teaching methodologies; curriculum and curricular materials development. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "",
+          "description": "Content may vary."
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "GER 399W",
+      "codes": [
+        "GER 399W",
+        "GER 699W",
+        "GER 999W"
+      ],
+      "prefix": "GER",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "GER 399W": 3,
+        "GER 699W": 6,
+        "GER 999W": 9
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "German",
+      "departmentSlug": "ger",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/ger/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

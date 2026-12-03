@@ -1,0 +1,137 @@
+{
+  "slug": "lesbian-gay-bisexual-transgender-queers-exualities-studies-certificate",
+  "name": "Lesbian, Gay, Bisexual, Transgender, and Queer/Sexualities Studies Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/lesbian-gay-bisexual-transgender-queers-exualities-studies-certificate/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "WGS 303",
+                  "title": "Introduction to Lesbian, Gay, Bisexual, Transgender, and Queer Studies",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "WGS 305",
+                      "title": "Introduction to Women's and Gender Studies",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "WGS 335",
+                      "title": "Topics in Lesbian, Gay, Bisexual, Transgender, and Queer Studies",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: (At least three of these hours must be taken from outside the student’s major field of study)",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "WGS 335",
+                      "title": "Topics in Lesbian, Gay, Bisexual, Transgender, and Queer Studies (any two topics)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Upper-division WGS",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Another course approved by LGBTQ/Sexualities Research Cluster chair (see the listings in the Pink Book for suggested courses)",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Each semester, the list of approved courses that meet the requirements above is available in the Department of Social and Cultural Analysis undergraduate advising office. The list of courses known as the “Pink Book” is published on the Women’s and Gender Studies website.",
+    "The student must earn a grade of at least a C in each of the courses taken to fulfill the LGBTQ/Sexualities Studies certificate requirements.",
+    "At least nine semester hours must be completed in residence."
+  ],
+  "reviewCount": 7,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Lesbian",
+  "option": "Gay, Bisexual, Transgender, and Queer/Sexualities Studies",
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "WGS",
+  "deptLong": "Women's and Gender Studies",
+  "deptSource": "courses",
+  "courseCodes": [
+    "WGS 303",
+    "WGS 305",
+    "WGS 335"
+  ],
+  "unknownCourseCodes": []
+}

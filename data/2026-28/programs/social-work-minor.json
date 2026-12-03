@@ -1,0 +1,121 @@
+{
+  "slug": "social-work-minor",
+  "name": "Social Work Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/social-work-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "S W 310",
+                  "title": "Introduction to Social Work and Social Welfare",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "S W 312",
+                  "title": "Generalist Social Work Practice: Knowledge, Values, and Skills",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "S W 331",
+                  "title": "Applied Social Ethics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "S W 360K",
+                      "title": "Current Social Work Topics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Social Work",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "All courses in the Social Work minor must be taken on a letter grade basis and students must earn a minimum grade of a C .",
+    "All interested students must apply for admission to the minor.",
+    "To be eligible, students must have an overall minimum University of Texas at Austin GPA of 2.0."
+  ],
+  "reviewCount": 5,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Social Work",
+  "option": null,
+  "honors": false,
+  "college": "Steve Hicks School of Social Work",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "S W",
+  "deptLong": "Social Work",
+  "deptSource": "major",
+  "courseCodes": [
+    "S W 310",
+    "S W 312",
+    "S W 331",
+    "S W 360K"
+  ],
+  "unknownCourseCodes": []
+}

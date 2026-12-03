@@ -1,0 +1,2060 @@
+{
+  "slug": "e-m",
+  "prefix": "E M",
+  "name": "Engineering Mechanics",
+  "file": "e-m.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+  "courseCount": 49,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "E M 306",
+      "codes": [
+        "E M 306"
+      ],
+      "prefix": "E M",
+      "number": "306",
+      "title": "Statics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 306": 3
+      },
+      "level": "lower",
+      "description": "Vector algebra, force systems, free-body diagrams; engineering applications of equilibrium, including frames, friction, distributed loads; centroids, moments of inertia. Three lecture hours and two discussion hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Mathematics 408D, 408L, 408M, or 408S, and Physics 301 or 303K with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "ENGR 2301",
+        "ENGR 2401"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "aerospace-engineering-bsase",
+        "architectural-engineering-bsarche",
+        "architecture-barch-architectural-engineering-bsarche",
+        "civil-engineering-bsce",
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe",
+        "environmental-engineering-bsenve",
+        "geosystems-engineering-bsge",
+        "mechanical-engineering-bsme",
+        "mechanical-engineering-bsme-mse",
+        "petroleum-engineering-bspe"
+      ]
+    },
+    {
+      "code": "E M 311M",
+      "codes": [
+        "E M 311M"
+      ],
+      "prefix": "E M",
+      "number": "311M",
+      "title": "Dynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 311M": 3
+      },
+      "level": "lower",
+      "description": "Kinematics, dynamics, and energy and momentum methods for points as well as 2D/3D rigid bodies. Describe and predict the motion of different types of rigid bodies in space and time. Vibrations of simple systems. Three lecture hours and two discussion hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Engineering Mechanics 306, and Mathematics 408D or 408M with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "ENGR 2302",
+        "ENGR 2402"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "aerospace-engineering-bsase",
+        "civil-engineering-bsce",
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe"
+      ]
+    },
+    {
+      "code": "E M 319",
+      "codes": [
+        "E M 319"
+      ],
+      "prefix": "E M",
+      "number": "319",
+      "title": "Mechanics of Solids",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 319": 3
+      },
+      "level": "lower",
+      "description": "Internal forces and deformations in solids; stress and strain in elastic and plastic solids; application to simple engineering problems. Three lecture hours a week for one semester, with discussion hours if necessary.",
+      "topics": [],
+      "prerequisites": "Engineering Mechanics 306, and Mathematics 408D or 408M with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "ENGR 2332"
+      ],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "aerospace-engineering-bsase",
+        "architectural-engineering-bsarche",
+        "architecture-barch-architectural-engineering-bsarche",
+        "civil-engineering-bsce",
+        "computational-engineering-bscomp-mscsem",
+        "computational-engineering-bscompe",
+        "geosystems-engineering-bsge",
+        "mechanical-engineering-bsme",
+        "mechanical-engineering-bsme-mse",
+        "petroleum-engineering-bspe"
+      ]
+    },
+    {
+      "code": "E M 119S",
+      "codes": [
+        "E M 119S",
+        "E M 219S",
+        "E M 319S",
+        "E M 419S",
+        "E M 519S",
+        "E M 619S",
+        "E M 719S",
+        "E M 819S",
+        "E M 919S"
+      ],
+      "prefix": "E M",
+      "number": "119S",
+      "title": "Topics in Engineering Mechanics",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 119S": 1,
+        "E M 219S": 2,
+        "E M 319S": 3,
+        "E M 419S": 4,
+        "E M 519S": 5,
+        "E M 619S": 6,
+        "E M 719S": 7,
+        "E M 819S": 8,
+        "E M 919S": 9
+      },
+      "level": "lower",
+      "description": "Used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office or the school's International Engineering Education programs. Credit is recorded as assigned by the study abroad adviser in the Department of Aerospace Engineering and Engineering Mechanics. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 119T",
+      "codes": [
+        "E M 119T",
+        "E M 219T",
+        "E M 319T",
+        "E M 419T",
+        "E M 519T",
+        "E M 619T",
+        "E M 719T",
+        "E M 819T",
+        "E M 919T"
+      ],
+      "prefix": "E M",
+      "number": "119T",
+      "title": "Topics in Engineering Mechanics",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 119T": 1,
+        "E M 219T": 2,
+        "E M 319T": 3,
+        "E M 419T": 4,
+        "E M 519T": 5,
+        "E M 619T": 6,
+        "E M 719T": 7,
+        "E M 819T": 8,
+        "E M 919T": 9
+      },
+      "level": "lower",
+      "description": "For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 339",
+      "codes": [
+        "E M 339"
+      ],
+      "prefix": "E M",
+      "number": "339",
+      "title": "Advanced Strength of Materials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 339": 3
+      },
+      "level": "upper",
+      "description": "Curved beams, shear deformation, beam columns, beams on elastic foundations; inelastic behavior of members; elementary plate bending. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Engineering Mechanics 319 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [
+        "ASE 339"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "aerospace-engineering-bsase",
+        "architectural-engineering-bsarche"
+      ]
+    },
+    {
+      "code": "E M 360",
+      "codes": [
+        "E M 360"
+      ],
+      "prefix": "E M",
+      "number": "360",
+      "title": "Topics in Engineering Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 360": 3
+      },
+      "level": "upper",
+      "description": "Advanced work in the various areas of engineering mechanics, based on recent developments. Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 4,
+          "title": "Theory of Material Science",
+          "description": null
+        },
+        {
+          "number": 9,
+          "title": "Introduction to Biomechanics",
+          "description": null
+        },
+        {
+          "number": 11,
+          "title": "Biomedical Materials",
+          "description": null
+        },
+        {
+          "number": 12,
+          "title": "Mechanics of Product Liability",
+          "description": null
+        },
+        {
+          "number": 13,
+          "title": "Applications of Finite Element Methods",
+          "description": null
+        },
+        {
+          "number": 17,
+          "title": "Individual Research",
+          "description": null
+        }
+      ],
+      "prerequisites": "Upper-division standing in engineering and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 179S",
+      "codes": [
+        "E M 179S",
+        "E M 279S",
+        "E M 379S",
+        "E M 479S",
+        "E M 579S",
+        "E M 679S",
+        "E M 779S",
+        "E M 879S",
+        "E M 979S"
+      ],
+      "prefix": "E M",
+      "number": "179S",
+      "title": "Topics in Engineering Mechanics",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 179S": 1,
+        "E M 279S": 2,
+        "E M 379S": 3,
+        "E M 479S": 4,
+        "E M 579S": 5,
+        "E M 679S": 6,
+        "E M 779S": 7,
+        "E M 879S": 8,
+        "E M 979S": 9
+      },
+      "level": "upper",
+      "description": "Used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office or the school's International Engineering Education Programs. Credit is recorded as assigned by the study abroad adviser in the Department of Aerospace Engineering and Engineering Mechanics. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 380",
+      "codes": [
+        "E M 380"
+      ],
+      "prefix": "E M",
+      "number": "380",
+      "title": "Theory of Plasticity",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 380": 3
+      },
+      "level": "doctoral",
+      "description": "Physical basis of plastic deformation; mathematical theory of incremental plasticity; total theories; numerical implementation; slip and physical theories of plastic deformation; rate dependent (viscoplastic) models; applications to several engineering problems. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and Engineering Mechanics 388 or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 381",
+      "codes": [
+        "E M 381"
+      ],
+      "prefix": "E M",
+      "number": "381",
+      "title": "Advanced Dynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 381": 3
+      },
+      "level": "doctoral",
+      "description": "Dynamics of systems of particles and rigid bodies; vibration theory; analytical dynamics, including Lagrangian and Hamiltonian formulations; dynamic stability; continuous systems. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 382",
+      "codes": [
+        "E M 382"
+      ],
+      "prefix": "E M",
+      "number": "382",
+      "title": "Nonlinear Analysis",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 382": 3
+      },
+      "level": "doctoral",
+      "description": "Methods for analyzing various types of nonlinear differential equations of dynamical systems; exact methods, perturbation and averaging techniques, direct method of Liapunov. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 384K",
+      "codes": [
+        "E M 384K"
+      ],
+      "prefix": "E M",
+      "number": "384K",
+      "title": "Continuum Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 384K": 3
+      },
+      "level": "doctoral",
+      "description": "Foundations of the general nonlinear theories of continuum mechanics; general treatment of motion and deformation of continua, balance laws, constitutive theory; particular application to elastic solids and simple materials. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and Engineering Mechanics 386K or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 384L",
+      "codes": [
+        "E M 384L"
+      ],
+      "prefix": "E M",
+      "number": "384L",
+      "title": "Structural Dynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 384L": 3
+      },
+      "level": "doctoral",
+      "description": "Free and forced vibration of single-degree-of-freedom, multiple-degree-of-freedom, and continuous systems. Lagrange's equations and Hamilton's principle; discretization of continuous systems; numerical methods for response and algebraic eigenvalue problems. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [
+        "ASE 384P.3"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 386K",
+      "codes": [
+        "E M 386K"
+      ],
+      "prefix": "E M",
+      "number": "386K",
+      "title": "Analytical Methods I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 386K": 3
+      },
+      "level": "doctoral",
+      "description": "Basic topics in real and complex analysis, ordinary and partial differential equations, and other areas of applied mathematics with application to applied mechanics. Aerospace Engineering 380P (Topic 1) and Engineering Mechanics 386K may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 386L",
+      "codes": [
+        "E M 386L"
+      ],
+      "prefix": "E M",
+      "number": "386L",
+      "title": "Analytical Methods II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 386L": 3
+      },
+      "level": "doctoral",
+      "description": "Continuation of Engineering Mechanics 386K. Only one of the following may be counted: Aerospace Engineering 380P (Topic 2), Computational Science, Engineering, and Mathematics 386L, Engineering Mechanics 386L. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and Engineering Mechanics 386K or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 386M",
+      "codes": [
+        "E M 386M"
+      ],
+      "prefix": "E M",
+      "number": "386M",
+      "title": "Functional Analysis in Theoretical Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 386M": 3
+      },
+      "level": "doctoral",
+      "description": "An introduction to modern concepts in functional analysis and linear operator theory, with emphasis on their application to problems in theoretical mechanics; topological and metric spaces, norm linear spaces, theory of linear operators on Hilbert spaces, applications to boundary value problems in elasticity and dynamical systems. Computational Science, Engineering, and Mathematics 386M and Engineering Mechanics 386M may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, Engineering Mechanics 386L, and Mathematics 365C.",
+      "restrictions": null,
+      "crossListings": [
+        "CSE 386M"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 386N",
+      "codes": [
+        "E M 386N"
+      ],
+      "prefix": "E M",
+      "number": "386N",
+      "title": "Qualitative Methods in Nonlinear Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 386N": 3
+      },
+      "level": "doctoral",
+      "description": "A study of methods for assessing the qualitative behavior of solutions to equations governing nonlinear continuum mechanics. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Engineering Mechanics 386M.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 387",
+      "codes": [
+        "E M 387"
+      ],
+      "prefix": "E M",
+      "number": "387",
+      "title": "Foundations of Fluid Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 387": 3
+      },
+      "level": "doctoral",
+      "description": "Governing equations in differential and integral forms; applications to both inviscid and viscous flow problems. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 388",
+      "codes": [
+        "E M 388"
+      ],
+      "prefix": "E M",
+      "number": "388",
+      "title": "Solid Mechanics I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 388": 3
+      },
+      "level": "doctoral",
+      "description": "Mathematical description of stress, deformation, and constitutive equations of solid mechanics; boundary value problems of elasticity. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [
+        "ASE 384P.1"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 388F",
+      "codes": [
+        "E M 388F"
+      ],
+      "prefix": "E M",
+      "number": "388F",
+      "title": "Fracture Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 388F": 3
+      },
+      "level": "doctoral",
+      "description": "Griffith theory of brittle crack propagation, other theories, crack toughness testing concepts. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and Engineering Mechanics 388 or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 388L",
+      "codes": [
+        "E M 388L"
+      ],
+      "prefix": "E M",
+      "number": "388L",
+      "title": "Solid Mechanics II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 388L": 3
+      },
+      "level": "doctoral",
+      "description": "Continuation of Engineering Mechanics 388. Additional topics in elasticity, plasticity, viscoelasticity, variational methods, and other areas of solid mechanics. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, Engineering Mechanics 388 or Aerospace Engineering 384P (Topic 1), and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [
+        "ASE 384P.2"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 388M",
+      "codes": [
+        "E M 388M"
+      ],
+      "prefix": "E M",
+      "number": "388M",
+      "title": "Micromechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 388M": 3
+      },
+      "level": "doctoral",
+      "description": "Constitutive characterization of materials based on their microstructure. Relationships between internal structure and mechanical properties for composites, polycrystals, and polymers on the basis of linear elasticity, plasticity, and theories that account for rate-dependence. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and a graduate course in solid mechanics.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 388N",
+      "codes": [
+        "E M 388N"
+      ],
+      "prefix": "E M",
+      "number": "388N",
+      "title": "Mechanics of Soft Materials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 388N": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction to soft tissues and soft tissue mechanics; continuum mechanics (kinematics, stress, balance laws and hyperelasticity); and nonlinear finite element analysis in soft tissue mechanics. Engineering Mechanics 388N and 397 (Topic: Soft Materials) may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 388S",
+      "codes": [
+        "E M 388S"
+      ],
+      "prefix": "E M",
+      "number": "388S",
+      "title": "Soft Tissue Biomechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 388S": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction to soft tissues and soft tissue mechanics; continuum mechanics (kinematics, stress, balance laws and hyperelasticity); and nonlinear finite element analysis in soft tissue mechanics. Engineering Mechanics 388S and 397 (Topic: Soft Tissue Biomechanics) may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 388T",
+      "codes": [
+        "E M 388T"
+      ],
+      "prefix": "E M",
+      "number": "388T",
+      "title": "Thin Film Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 388T": 3
+      },
+      "level": "doctoral",
+      "description": "Discuss an extensive overview of mechanics-related subjects including stress, strain, fracture, delamination, instability, characterization, and important applications of thin films. Engineering Mechanics 388T and 397 (Topic: Thin Film Mechanics) may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 388V",
+      "codes": [
+        "E M 388V"
+      ],
+      "prefix": "E M",
+      "number": "388V",
+      "title": "Theory of Viscoelasticity",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 388V": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction to linear viscoelasticity; methods of characterizing viscoelastic material behavior; analytical and approximate solution techniques for engineering problems, including contact, wave propagation, and thermoviscoelastic problems. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and Engineering Mechanics 388 or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 389J",
+      "codes": [
+        "E M 389J"
+      ],
+      "prefix": "E M",
+      "number": "389J",
+      "title": "Experimental Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 389J": 3
+      },
+      "level": "doctoral",
+      "description": "Principles and techniques of measurement in mechanics; includes discussion of strain gauges, optical interference methods, photoelasticity, and dynamic measurements. Two lecture hours and three laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 391",
+      "codes": [
+        "E M 391"
+      ],
+      "prefix": "E M",
+      "number": "391",
+      "title": "Behavior and Mechanics of Active/Smart Materials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 391": 3
+      },
+      "level": "doctoral",
+      "description": "Continuum physics and thermodynamics including thermal, mechanical, electrical and magnetic behaviors of active/smart materials. Linear and non-linear behavior of ferroelectrics, ferromagnetic materials, and shape memory alloys. Crystal symmetry, domain structure, phenomenological constitutive models, phase-field modeling, and dielectric elastomers. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 392R",
+      "codes": [
+        "E M 392R"
+      ],
+      "prefix": "E M",
+      "number": "392R",
+      "title": "Random Vibrations",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 392R": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction to probability theory and its application to random excitation of linear and nonlinear systems; a probabilistic discussion of failure and fatigue in structures. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 393N",
+      "codes": [
+        "E M 393N"
+      ],
+      "prefix": "E M",
+      "number": "393N",
+      "title": "Numerical Methods for Flow and Transport Problems",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 393N": 3
+      },
+      "level": "doctoral",
+      "description": "Approximate solution methods for flow and transport problems in engineering and applied science. Finite element, finite difference, and residual methods for linear and nonlinear problems. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 394",
+      "codes": [
+        "E M 394"
+      ],
+      "prefix": "E M",
+      "number": "394",
+      "title": "Structural Stability",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 394": 3
+      },
+      "level": "doctoral",
+      "description": "Fundamental theory of buckling of elastic structural elements such as bars, frames, rings, plates, and shells; also special stability topics including inelastic buckling, creep buckling, and buckling under dynamic loading. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and Engineering Mechanics 388 or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 394F",
+      "codes": [
+        "E M 394F"
+      ],
+      "prefix": "E M",
+      "number": "394F",
+      "title": "Finite Element Methods",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 394F": 3
+      },
+      "level": "doctoral",
+      "description": "Derivation and implementation of the finite element method; basic coding techniques; application to problems of stress and diffusion. Only one of the following may be counted: Aerospace Engineering 384P (Topic 4), Computational Science, Engineering, and Mathematics 393F, Engineering Mechanics 394F. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [
+        "ASE 384P.4",
+        "CSE 393F"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 394G",
+      "codes": [
+        "E M 394G"
+      ],
+      "prefix": "E M",
+      "number": "394G",
+      "title": "Computational Techniques in Finite Elements",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 394G": 3
+      },
+      "level": "doctoral",
+      "description": "Organization and data management in finite element codes; element models and calculations; equation solving; preprocessing and postprocessing. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Engineering Mechanics 394F.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 394H",
+      "codes": [
+        "E M 394H"
+      ],
+      "prefix": "E M",
+      "number": "394H",
+      "title": "Advanced Theory of Finite Element Methods",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 394H": 3
+      },
+      "level": "doctoral",
+      "description": "Contemporary topics in the theory and application of finite element methods. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, Engineering Mechanics 394F, and Engineering Mechanics 386L or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 394V",
+      "codes": [
+        "E M 394V"
+      ],
+      "prefix": "E M",
+      "number": "394V",
+      "title": "Wave Propagation I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 394V": 3
+      },
+      "level": "doctoral",
+      "description": "Solutions of linear wave equations; waves in elastic media, including plates and cylinders; transient waves, transform methods, asymptotic approximation. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and Engineering Mechanics 388 or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 397",
+      "codes": [
+        "E M 397",
+        "E M 697",
+        "E M 997"
+      ],
+      "prefix": "E M",
+      "number": "397",
+      "title": "Topics in Advanced Engineering Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 397": 3,
+        "E M 697": 6,
+        "E M 997": 9
+      },
+      "level": "doctoral",
+      "description": "For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Advanced Topics in Viscoelasticity",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Individual Research",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Advanced Computational Flows and Transport",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Grid Generation and Adaptive Grids",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "Adaptive Boundary/Finite Element Methods",
+          "description": null
+        },
+        {
+          "number": 6,
+          "title": "Introduction to Machine Learning and Data Sciences",
+          "description": "Discuss machine learning algorithms, including linear models, kernel machines, tree-based algorithms, density estimation, clustering, dimensionality reduction and deep neural networks; foundations of machine learning, including optimization theory, probability theory, advanced linear algebra, statistics; evaluation of machine learning methods; and convolutational neural networks. Engineering Mechanics 397 (Topic: Intro to Machine Learning) and 397 (Topic 6) may not both be counted."
+        }
+      ],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 397.1",
+      "codes": [
+        "E M 397.1",
+        "E M 697.1",
+        "E M 997.1"
+      ],
+      "prefix": "E M",
+      "number": "397.1",
+      "title": "Advanced Topics in Viscoelasticity",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 397.1": 3,
+        "E M 697.1": 6,
+        "E M 997.1": 9
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 397.2",
+      "codes": [
+        "E M 397.2",
+        "E M 697.2",
+        "E M 997.2"
+      ],
+      "prefix": "E M",
+      "number": "397.2",
+      "title": "Individual Research",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 397.2": 3,
+        "E M 697.2": 6,
+        "E M 997.2": 9
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 397.3",
+      "codes": [
+        "E M 397.3",
+        "E M 697.3",
+        "E M 997.3"
+      ],
+      "prefix": "E M",
+      "number": "397.3",
+      "title": "Advanced Computational Flows and Transport",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 397.3": 3,
+        "E M 697.3": 6,
+        "E M 997.3": 9
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 397.4",
+      "codes": [
+        "E M 397.4",
+        "E M 697.4",
+        "E M 997.4"
+      ],
+      "prefix": "E M",
+      "number": "397.4",
+      "title": "Grid Generation and Adaptive Grids",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 397.4": 3,
+        "E M 697.4": 6,
+        "E M 997.4": 9
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 397.5",
+      "codes": [
+        "E M 397.5",
+        "E M 697.5",
+        "E M 997.5"
+      ],
+      "prefix": "E M",
+      "number": "397.5",
+      "title": "Adaptive Boundary/Finite Element Methods",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 397.5": 3,
+        "E M 697.5": 6,
+        "E M 997.5": 9
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 397.6",
+      "codes": [
+        "E M 397.6",
+        "E M 697.6",
+        "E M 997.6"
+      ],
+      "prefix": "E M",
+      "number": "397.6",
+      "title": "Introduction to Machine Learning and Data Sciences",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 397.6": 3,
+        "E M 697.6": 6,
+        "E M 997.6": 9
+      },
+      "level": "doctoral",
+      "description": "Discuss machine learning algorithms, including linear models, kernel machines, tree-based algorithms, density estimation, clustering, dimensionality reduction and deep neural networks; foundations of machine learning, including optimization theory, probability theory, advanced linear algebra, statistics; evaluation of machine learning methods; and convolutational neural networks. Engineering Mechanics 397 (Topic: Intro to Machine Learning) and 397 (Topic 6) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 397R",
+      "codes": [
+        "E M 397R",
+        "E M 697R",
+        "E M 997R"
+      ],
+      "prefix": "E M",
+      "number": "397R",
+      "title": "Individual Research",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 397R": 3,
+        "E M 697R": 6,
+        "E M 997R": 9
+      },
+      "level": "doctoral",
+      "description": "Must be arranged by mutual agreement between student and faculty member. Individual research.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 397S",
+      "codes": [
+        "E M 397S"
+      ],
+      "prefix": "E M",
+      "number": "397S",
+      "title": "Mechanics Seminar",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 397S": 3
+      },
+      "level": "doctoral",
+      "description": "Current topics in mechanics. All engineering mechanics graduate students are required to register for either Engineering Mechanics 397S or 397T each semester. Conference course.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 397T",
+      "codes": [
+        "E M 397T"
+      ],
+      "prefix": "E M",
+      "number": "397T",
+      "title": "Computational Mechanics Seminar",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 397T": 3
+      },
+      "level": "doctoral",
+      "description": "Current topics in computational mechanics. All engineering mechanics graduate students are required to register for either Engineering Mechanics 397S or 397T each semester. Conference course.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 698",
+      "codes": [
+        "E M 698"
+      ],
+      "prefix": "E M",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": "6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 698": 6
+      },
+      "level": "Master's",
+      "description": "The equivalent of three lecture hours a week for two semesters.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in engineering mechanics and consent of the supervising professor and the graduate adviser; for 698B, Engineering Mechanics 698A.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 398R",
+      "codes": [
+        "E M 398R"
+      ],
+      "prefix": "E M",
+      "number": "398R",
+      "title": "Master's Report",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 398R": 3
+      },
+      "level": "Master's",
+      "description": "Preparation of a report to fulfill the requirement for the master's degree under the report option. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing in engineering mechanics and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 398T",
+      "codes": [
+        "E M 398T"
+      ],
+      "prefix": "E M",
+      "number": "398T",
+      "title": "Supervised Teaching in Engineering Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 398T": 3
+      },
+      "level": "doctoral",
+      "description": "Teaching methods and objectives, criteria for evaluating teaching effectiveness, procedures and regulations, laboratory teaching. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and appointment as a teaching assistant.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "E M 399W",
+      "codes": [
+        "E M 399W",
+        "E M 699W",
+        "E M 999W"
+      ],
+      "prefix": "E M",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "E M 399W": 3,
+        "E M 699W": 6,
+        "E M 999W": 9
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Engineering Mechanics",
+      "departmentSlug": "e-m",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/e-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "slug": "liberal-arts-korean-minor",
+  "name": "Korean Minor",
+  "kind": "minor",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Korean Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "First-Year Korean Requirement",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "KOR 606",
+                  "title": "First-Year Korean I and First-Year Korean II",
+                  "hours": null,
+                  "alternatives": [],
+                  "with": [
+                    "KOR 607"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 6
+                  },
+                  "withCourses": [
+                    {
+                      "code": "KOR 607",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 5,
+                        "max": 6
+                      },
+                      "title": "First-Year Korean II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or KOR 604",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Second-Year Korean Requirement",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "KOR 312K",
+                  "title": "Second-Year Korean I and Second-Year Korean II",
+                  "hours": null,
+                  "alternatives": [],
+                  "with": [
+                    "KOR 312L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  },
+                  "withCourses": [
+                    {
+                      "code": "KOR 312L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      },
+                      "title": "Second-Year Korean II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or KOR 612",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Three hours upper-division Korean",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 6,
+  "suggestedArrangement": null,
+  "archiveEdition": "2023-24",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Korean",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "KOR",
+  "deptLong": "Korean",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "KOR 312K",
+    "KOR 312L",
+    "KOR 606",
+    "KOR 607"
+  ],
+  "unknownCourseCodes": []
+}

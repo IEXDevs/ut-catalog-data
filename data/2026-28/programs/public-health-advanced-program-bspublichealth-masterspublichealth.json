@@ -1,0 +1,1069 @@
+{
+  "slug": "public-health-advanced-program-bspublichealth-masterspublichealth",
+  "name": "Public Health, Advanced (BSPublichealth)",
+  "kind": "integrated",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/public-health-advanced-program-bspublichealth-masterspublichealth/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Math and Science",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "M 408N",
+                      "title": "Differential Calculus for Science",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "code": "M 408R",
+                      "title": "Differential and Integral Calculus for the Sciences",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "BIO 315H and BIO 325H may also count in place of the following three BIO courses; these courses must be completed before the student progresses to other upper-division biology and upper-division public health courses.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311C",
+                  "title": "Introductory Biology I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11C"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311D",
+                  "title": "Introductory Biology II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11D"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 325",
+                  "title": "Genetics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X25"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301",
+                  "title": "Principles of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CH 301C",
+                      "title": "Foundations of Chemistry I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302",
+                  "title": "Principles of Chemistry II",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CH 302C",
+                      "title": "Foundations of Chemistry II",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 104M",
+                  "title": "Introduction to Chemical Practice I",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 104N",
+                  "title": "Introduction to Chemical Practice II",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 320M",
+                  "title": "Organic Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BCH 369",
+                  "title": "Fundamentals of Biochemistry",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Foreign Language/Culture Choices",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "First course in a foreign language and a three-semester-hour course in the culture of the same language area",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Two three-semester-hour courses in one foreign culture area; the courses must be chosen from an approved list available in the dean's office and the college advising centers.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Advanced Coursework (with a grade of at least C-; may not be used for other requirements)",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: upper-division public health coursework transferred to UT Austin from The University of Texas Health Science Center School of Public Health",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 39,
+          "hours": 39,
+          "groups": []
+        },
+        {
+          "title": "General Education",
+          "subtotal": 39,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 9,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 30,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Science in Public Health (BSPublichealth)",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Foundation coursework, with a grade of at least C-:",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "PBH 317",
+                  "title": "Introduction to Public Health",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 326M",
+                  "title": "Introductory Medical Microbiology and Immunology",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "MBS 326R",
+                      "title": "General Microbiology",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "NTR 312",
+                  "title": "Introduction to Nutritional Sciences",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "NTR 312H",
+                      "title": "Introduction to Nutritional Sciences: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "NTR 306",
+                      "title": "Fundamentals of Nutrition",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 365S",
+                  "title": "Human Systems Physiology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECO 304K",
+                      "title": "Introduction to Microeconomics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECO 304L",
+                      "title": "Introduction to Macroeconomics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 301",
+                      "title": "Introduction to Psychology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 319",
+                      "title": "Introduction to Social Demography",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 354K",
+                      "title": "Sociology of Health and Illness",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "GOV 358",
+                  "title": "Introduction to Public Policy",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "MAN 320F",
+                      "title": "Foundations of Management and Organizational Behavior",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Public Health, with a grade of at least C-:",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "SDS 320E",
+                  "title": "Elements of Statistics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PBH 338",
+                  "title": "Environmental Health",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PBH 354",
+                  "title": "Epidemiology I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PBH 334",
+                  "title": "Global Health",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PBH 358D",
+                  "title": "Health Policy and Health Systems",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PBH 356",
+                  "title": "Health Behavior Theory and Practice",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "A cumulative, integrative, and scholarly or applied experience or inquiry project that serves as a capstone to the educational experience approved by the public health faculty",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PBH 341R",
+                      "title": "Public Health Research",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "PBH 379H",
+                          "title": "Honors Tutorial Course",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PBH X79H",
+                      "title": "Honors Tutorial Course and Honors Tutorial Course",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "H E X78H"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "PBH 179H"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "H E X78H",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "H E 178H"
+                          ],
+                          "title": "Honors Tutorial Course"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PBH 366",
+                      "title": "Global Health in Action",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PBH 137.1",
+                      "title": "Senior Seminar in Public Health",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 4
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 39
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "BIO 311C"
+                ],
+                "title": "Introductory Biology I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C",
+                  "M 408K",
+                  "M 408N",
+                  "M 408R"
+                ],
+                "title": "Differential and Integral Calculus or Differential Calculus or Differential Calculus for Science or Differential and Integral Calculus for the Sciences",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 104M"
+                ],
+                "title": "Introduction to Chemical Practice I",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "BIO 311D"
+                ],
+                "title": "Introductory Biology II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 302"
+                ],
+                "title": "Principles of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 104N"
+                ],
+                "title": "Introduction to Chemical Practice II",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PBH 317"
+                ],
+                "title": "Introduction to Public Health",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "SDS 320E"
+                ],
+                "title": "Elements of Statistics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 325"
+                ],
+                "title": "Genetics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 320M"
+                ],
+                "title": "Organic Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "NTR 312",
+                  "NTR 306"
+                ],
+                "title": "Introduction to Nutritional Sciences or Fundamentals of Nutrition",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "BCH 369"
+                ],
+                "title": "Fundamentals of Biochemistry",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "ECO 304K",
+                  "ECO 304L",
+                  "SOC 319",
+                  "SOC 354K"
+                ],
+                "title": "Introduction to Microeconomics or Introduction to Macroeconomics or Introduction to Social Demography or Sociology of Health and Illness",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "PBH 354"
+                ],
+                "title": "Epidemiology I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "MAN 320F",
+                  "GOV 358"
+                ],
+                "title": "Foundations of Management and Organizational Behavior or Introduction to Public Policy",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "PBH 358D"
+                ],
+                "title": "Health Policy and Health Systems",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PBH 356"
+                ],
+                "title": "Health Behavior Theory and Practice",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MBS 326M",
+                  "MBS 326R"
+                ],
+                "title": "Introductory Medical Microbiology and Immunology or General Microbiology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MBS 226L"
+                ],
+                "title": "General Microbiology Laboratory",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "PBH 334"
+                ],
+                "title": "Global Health",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PBH 338"
+                ],
+                "title": "Environmental Health",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PBH 137"
+                ],
+                "title": "Selected Topics in Public Health ( Topic 1: Senior Seminar in Public Health )",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Graduate School Course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Graduate School Course",
+                "hours": 4,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "INB 365S"
+                ],
+                "title": "Human Systems Physiology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "Graduate School Course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Graduate School Course",
+                "hours": 4,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "At least 21 semester hours of upper-division coursework must be completed in residence at the University. All students must complete at least 36 semester hours of upper-division coursework.",
+    "Students admitted to the public health, advanced program are required to follow the admission schedule and policies of Master of Public Health program at the School of Public Health at The University of Texas Health Science Center (UTHSC) at Houston. Students are expected to make continuous progress toward the undergraduate and graduate degrees by completing required undergraduate and graduate public health coursework each semester of the fourth year. Students who fail to complete graduate coursework two fall/spring semesters in a row will be removed from the program and must re-enroll at The University of Texas at Austin to complete the public health, public health program. Students will be notified prior to removal from the graduate program. Students must earn the Bachelor of Science in Public Health in their fourth year to be eligible to continue in the UTHSC Master of Public Health program in their fifth year."
+  ],
+  "reviewCount": 12,
+  "credential": "integrated",
+  "degrees": [
+    {
+      "abbreviation": "BSPublichealth",
+      "title": "Bachelor of Science in Public Health",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Public Health",
+  "option": "Advanced",
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "School of Health and Human Sciences",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "PBH",
+  "deptLong": "Public Health",
+  "deptSource": "major",
+  "courseCodes": [
+    "BCH 369",
+    "BIO 311C",
+    "BIO 311D",
+    "BIO 325",
+    "CH 104M",
+    "CH 104N",
+    "CH 301",
+    "CH 301C",
+    "CH 302",
+    "CH 302C",
+    "CH 320M",
+    "ECO 304K",
+    "ECO 304L",
+    "GOV 358",
+    "H E X78H",
+    "INB 365S",
+    "M 408C",
+    "M 408N",
+    "M 408R",
+    "MAN 320F",
+    "MBS 326M",
+    "MBS 326R",
+    "NTR 306",
+    "NTR 312",
+    "NTR 312H",
+    "PBH 137.1",
+    "PBH 317",
+    "PBH 334",
+    "PBH 338",
+    "PBH 341R",
+    "PBH 354",
+    "PBH 356",
+    "PBH 358D",
+    "PBH 366",
+    "PBH 379H",
+    "PBH X79H",
+    "PSY 301",
+    "SDS 320E",
+    "SOC 319",
+    "SOC 354K"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,531 @@
+{
+  "slug": "dsc",
+  "prefix": "DSC",
+  "name": "Data Science",
+  "file": "dsc.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+  "courseCount": 14,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "DSC 381",
+      "codes": [
+        "DSC 381"
+      ],
+      "prefix": "DSC",
+      "number": "381",
+      "title": "Probability and Simulation-Based Inference for Data Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 381": 3
+      },
+      "level": "Master's",
+      "description": "Introduction to inference, through the simulation process. Explore probability, exponential families, conditional probabilities and Bayes theorem, inference and Maximum Likelihood estimation, confidence intervals, and hypothesis testing (emphasis on simulation). The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 382",
+      "codes": [
+        "DSC 382"
+      ],
+      "prefix": "DSC",
+      "number": "382",
+      "title": "Foundations of Regression and Predictive Modeling",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 382": 3
+      },
+      "level": "Master's",
+      "description": "Introduction to the basics of regression-based modeling. Explore simple and multiple regression, interpretation of models and coefficients, prediction and estimates, regularization processes, and generalized linear models. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 381.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 383",
+      "codes": [
+        "DSC 383"
+      ],
+      "prefix": "DSC",
+      "number": "383",
+      "title": "Advanced Predictive Models for Complex Data",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 383": 3
+      },
+      "level": "Master's",
+      "description": "Explore advanced techniques used in practice for regression-based models. Examine time series and longitudinal data, repeated and mixed models, spatially correlated data, and Random Forest models. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing; Data Science 382 and 388G.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 384",
+      "codes": [
+        "DSC 384"
+      ],
+      "prefix": "DSC",
+      "number": "384",
+      "title": "Design Principles and Causal Inference",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 384": 3
+      },
+      "level": "Master's",
+      "description": "Explore the field of \"big data\" and the rigors of determining applicable design structures from that data. Examine classic design structures, non-typical data structures and novel design processes, and causal inference, and explore data-based decision making. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 381.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 385",
+      "codes": [
+        "DSC 385"
+      ],
+      "prefix": "DSC",
+      "number": "385",
+      "title": "Data Exploration, Visualization, and Foundations of Unsupervised Learning",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 385": 3
+      },
+      "level": "Master's",
+      "description": "Examine visualization techniques used in practice to discover insights about data. Explore data quality and relevance, data ethics and providence, clustering, dimension reduction, and reproducibility. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 388G.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 387",
+      "codes": [
+        "DSC 387"
+      ],
+      "prefix": "DSC",
+      "number": "387",
+      "title": "Topics in Statistics for Data Sciences",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 387": 3
+      },
+      "level": "Master's",
+      "description": "Explore topics in data science with a general overview of statistics theory and application. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 388",
+      "codes": [
+        "DSC 388"
+      ],
+      "prefix": "DSC",
+      "number": "388",
+      "title": "Natural Language Processing",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 388": 3
+      },
+      "level": "doctoral",
+      "description": "Explore computational methods for syntactic and semantic analysis of structures representing meanings of natural language, the study of current natural language processing systems, and methods for computing outlines and discourse structures of descriptive text. Only one of the following may be counted: Artificial Intelligence 388, Computer Science 388, Data Science 388, 395T (Topic: Natural Language Processing). Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 388G",
+      "codes": [
+        "DSC 388G"
+      ],
+      "prefix": "DSC",
+      "number": "388G",
+      "title": "Algorithms: Techniques and Theory",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 388G": 3
+      },
+      "level": "Master's",
+      "description": "Explore algorithm design and analysis including algorithmic paradigms, maximum flow, randomized algorithms, data structures, NP-completeness and approximation algorithms. Data Science 388G and Computer Science 388G may not both be counted. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 388J",
+      "codes": [
+        "DSC 388J"
+      ],
+      "prefix": "DSC",
+      "number": "388J",
+      "title": "Optimization",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 388J": 3
+      },
+      "level": "Master's",
+      "description": "Explore a background on convex sets and functions, linear programming, convex programming, and iterative first-order and second-order methods. Data Science 388J and 395T (Topic: Optimization) may not both be counted. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 388G.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 389",
+      "codes": [
+        "DSC 389"
+      ],
+      "prefix": "DSC",
+      "number": "389",
+      "title": "Data Structures",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 389": 3
+      },
+      "level": "doctoral",
+      "description": "Examine programming skills, including testing, debugging, and the basics of programming methodology. Explore fundamental concepts in data structures and algorithms. Data Sciences 389 and 395T (Topic: Data Structures) may not both be counted. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 391L",
+      "codes": [
+        "DSC 391L"
+      ],
+      "prefix": "DSC",
+      "number": "391L",
+      "title": "Principles of Machine Learning",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 391L": 3
+      },
+      "level": "Master's",
+      "description": "Examine computing systems that automatically improve their performance with experience, including various approaches to inductive classification such as version space, decision tree, rule-based, neural network, Bayesian, and instance-based methods; as well as computational learning theory, explanation-based learning, and knowledge refinement. Only one of the following may be counted: Artificial Intelligence 391L, Computer Science 391L, Data Science 391L. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 382.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 394D",
+      "codes": [
+        "DSC 394D"
+      ],
+      "prefix": "DSC",
+      "number": "394D",
+      "title": "Deep Learning",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 394D": 3
+      },
+      "level": "Master's",
+      "description": "Explore the basic building blocks and intuitions behind designing, training, tuning, and monitoring of deep networks. Examine both the theory of deep learning, as well as hands-on implementation sessions in pytorch. Explore a series of application areas of deep networks in: computer vision, sequence modeling in natural language processing, deep reinforcement learning, generative modeling, and adversarial learning. Only one of the following may be counted: Artificial Intelligence 394D, Computer Science 394D, Data Science 394D, 395T (Topic: Deep Learning). The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Data Science 381 and 382.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 394R",
+      "codes": [
+        "DSC 394R"
+      ],
+      "prefix": "DSC",
+      "number": "394R",
+      "title": "Reinforcement Learning",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 394R": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction to the theory and practice of modern reinforcement learning, with emphasis on temporal difference learning algorithms. Only one of the following may be counted: Artificial Intelligence 394R, Computer Science 394R, Data Science 394R, 395T (Topic: Reinforcement Learning). The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 395T",
+      "codes": [
+        "DSC 395T"
+      ],
+      "prefix": "DSC",
+      "number": "395T",
+      "title": "Topics in Computer Science for Data Sciences",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "DSC 395T": 3
+      },
+      "level": "Master's",
+      "description": "Explore topics in data science with a general overview of computer science application. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 381.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

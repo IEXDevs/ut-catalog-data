@@ -1,0 +1,286 @@
+{
+  "slug": "energy-studies-minor",
+  "name": "Energy Studies Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/energy-studies-minor/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 18,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ACC 372T.1",
+                      "title": "Oil and Gas Accounting and Sustainability",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BGS 372T.10",
+                      "title": "Nontechnical Exploration and Production",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BGS 372T.1",
+                      "title": "Energy Technology and Policy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECO 335K",
+                      "title": "Energy Economics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FIN 320F",
+                      "title": "Foundations of Finance",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "FIN 357",
+                          "title": "Business Finance",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FIN 337T.1",
+                      "title": "Valuing Natural Resources",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "GEO 316P",
+                          "title": "Sedimentary Rocks",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "code": "GEO 316M",
+                          "title": "Sedimentary Rocks",
+                          "inCatalog": false,
+                          "catalogHours": null
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FIN 337T.2",
+                      "title": "Energy Finance",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: BIO,CH GEO, GRG, or P S course (must satisfy the Natural Science and Technology, Part 1 of the UT Core Curriculum)",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "LEB 372T.3",
+                      "title": "Contracts and Real Property",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "LEB 372T.4",
+                      "title": "Oil and Gas Law",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "PGE 379.8",
+                          "title": "Oil, Gas, and Mineral Law",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "LEB 372T.7",
+                      "title": "Electricity Systems",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "LEB 372T.8",
+                      "title": "Energy Law and Policy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "LEB 372T.9",
+                      "title": "Behavioral Economics, Energy, and Sustainability",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 372T.8",
+                      "title": "Energy Strategy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Business",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Other courses may be considered for substitution, as approved by the Energy Studies Minor Committee.",
+    "Not all courses will be offered in all academic years."
+  ],
+  "reviewCount": 4,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Energy Studies",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "LEB",
+  "deptLong": "Legal Environment of Business",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ACC 372T.1",
+    "BGS 372T.1",
+    "BGS 372T.10",
+    "ECO 335K",
+    "FIN 320F",
+    "FIN 337T.1",
+    "FIN 337T.2",
+    "FIN 357",
+    "GEO 316M",
+    "GEO 316P",
+    "LEB 372T.3",
+    "LEB 372T.4",
+    "LEB 372T.7",
+    "LEB 372T.8",
+    "LEB 372T.9",
+    "MAN 372T.8",
+    "PGE 379.8"
+  ],
+  "unknownCourseCodes": [
+    "GEO 316M"
+  ]
+}

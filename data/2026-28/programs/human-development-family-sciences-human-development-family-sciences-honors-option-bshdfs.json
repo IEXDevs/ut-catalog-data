@@ -1,0 +1,918 @@
+{
+  "slug": "human-development-family-sciences-human-development-family-sciences-honors-option-bshdfs",
+  "name": "Human Development and Family Sciences, Human Development and Family Sciences Honors (BSHDFS)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/human-development-family-sciences-human-development-family-sciences-honors-option-bshdfs/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": null,
+          "hours": null,
+          "groups": []
+        },
+        {
+          "title": "Honors Breadth Requirement (credit earned by examination may not be counted toward this requirement)",
+          "subtotal": 72,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: (one of which must be a designated honors course)",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Calculus course",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Statistics course",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 315H",
+                  "title": "Advanced Introduction to Genetics: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X15H"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 325H",
+                  "title": "Genetics: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X25H"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301C",
+                  "title": "Foundations of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302C",
+                  "title": "Foundations of Chemistry II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Additional coursework approved by the departmental honors advisor",
+                  "hours": 19,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Coursework from the College of Liberal Arts and/or the College of Fine Arts",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: (lower-division)",
+                  "hours": 13,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "HDF 304H",
+                      "title": "Family Relationships: Honors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 313H",
+                      "title": "Child Development: Honors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 114H",
+                      "title": "Child Development Laboratory: Honors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 315L",
+                      "title": "Research Methods in Human Development and Family Sciences",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 305",
+                      "title": "Health and Development Across the Lifespan",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 306",
+                      "title": "Introduction to Gender and Sexuality",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "UGS 302",
+                  "title": "First-Year Signature Course (Must be approved by the departmental honors advisor)",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "UGS 303",
+                      "title": "First-Year Signature Course",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 1,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.1",
+                      "title": "Planning Your Capstone Experience (for Health Science Scholars)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.2",
+                      "title": "Health Science Scholars Capstone Experience Preparation (for Dean's Scholars)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NSC 109.4",
+                      "title": "Polymathic Capstone Field Invention (for Polymathic Scholars)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "HDF 355H",
+                      "title": "Problems Course: Honors (taken twice)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 6
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "HDF 379H",
+                          "title": "Honors Tutorial Course",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division research course approved by the departmental honors advisor",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "HDF 379H",
+                          "title": "Honors Tutorial Course",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 3
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "HDF 379H",
+                          "title": "Honors Tutorial Course (second section)",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 3",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "NSC 323",
+                  "title": "Natural Sciences Topics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "NSC 371",
+                  "title": "Capstone Thesis Seminar",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 30,
+          "hours": 30,
+          "groups": []
+        },
+        {
+          "title": "General Education",
+          "subtotal": 18,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 18,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree - Bachelor of Science in Human Development and Family Sciences (BSHDFS)",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "H E 101P",
+                  "title": "Professional Development I",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "H E 102P",
+                  "title": "Ethics Across Life",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "H E 103P",
+                  "title": "Professional Development II",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division HDF (excluding HDF 322, HDF 357, HDF 359, HDF 352, HDF 652F, HDF 352L, HDF 652P, HDF 355H, HDF 355R, and HDR 379H)",
+                  "hours": 18,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Select nine semester hours, at least three of which must be upper-division, from courses in economics, social or cultural anthropology, sociology, government, history, linguistics, philosophy, geography and the environment, and psychology (PSY 304, PSY 333D, and PSY 339 may not be counted toward this degree. Courses used to fulfill this requirement may not also be used to fulfill Core Curriculum requirements)",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 30
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "SDS 320H"
+                ],
+                "title": "Elements of Statistics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HDF 305"
+                ],
+                "title": "Health and Development Across the Lifespan",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301C"
+                ],
+                "title": "Foundations of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: ECO, SOC, PSY, ANT, GOV, GRG, HIS, LIN, or PHL",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "First-Year Signature Course (090) approved by departmental advisor",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "CH 302C"
+                ],
+                "title": "Foundations of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HDF 338"
+                ],
+                "title": "Developmentally Appropriate Practices with Young Children",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HDF 355H"
+                ],
+                "title": "Problems Course: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "H E 115H"
+                ],
+                "title": "Freshman Honors Seminar",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: ECO, SOC, PSY, ANT, GOV, GRG, HIS, LIN, or PHL",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "HDF 335"
+                ],
+                "title": "Adult Development",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "NTR 306"
+                ],
+                "title": "Fundamentals of Nutrition",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 315H"
+                ],
+                "title": "Advanced Introduction to Genetics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "HDF 315L"
+                ],
+                "title": "Research Methods in Human Development and Family Sciences",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division GOV, GRG, HIS, LIN, or PHL",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "H E 225H"
+                ],
+                "title": "Sophomore Honors Seminar",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 325H"
+                ],
+                "title": "Genetics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 408N"
+                ],
+                "title": "Differential Calculus for Science",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HDF 347"
+                ],
+                "title": "Socioeconomic Problems of Families",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division HDF",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 2,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division HDF",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "HDF 372K"
+                ],
+                "title": "Families in Transition",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HDF 322"
+                ],
+                "title": "Personal and Family Finance",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 309S"
+                ],
+                "title": "Critical Reading and Persuasive Writing ( restricted to students in the Dean's Scholars Honors Program )",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Coursework from the College of Liberal Arts and/or the College of Fine Arts",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division HDF",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "HDF 379H"
+                ],
+                "title": "Honors Tutorial Course",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: (Must be additional honors-designated or approved coursework)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Biology",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "comment": "Chemistry",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "comment": "Computer Science",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "comment": "Mathematics",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "comment": "Statistics and Data Sciences",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "comment": "Physics",
+                "hours": null,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division HDF",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division HDF",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "HDF 340"
+                ],
+                "title": "Ethical, Philosophical, and Professional Development Issues",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HDF 358"
+                ],
+                "title": "Parent-Child Relationships",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Students must fulfill both the University's General Requirements for graduation and the college requirements . They must earn a grade of at least C- in each mathematics and science course required for the degree, and grade point average in these courses of at least 2.00. More information about grades and the grade point average is given in the General Information Catalog ."
+  ],
+  "reviewCount": 13,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSHDFS",
+      "title": "Bachelor of Science in Human Development and Family Sciences",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Human Development and Family Sciences",
+  "option": "Human Development and Family Sciences Honors",
+  "honors": true,
+  "college": "College of Natural Sciences",
+  "department": "Department of Human Development and Family Sciences",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "HDF",
+  "deptLong": "Human Development and Family Sciences",
+  "deptSource": "major",
+  "courseCodes": [
+    "BIO 315H",
+    "BIO 325H",
+    "CH 301C",
+    "CH 302C",
+    "H E 101P",
+    "H E 102P",
+    "H E 103P",
+    "HDF 114H",
+    "HDF 304H",
+    "HDF 305",
+    "HDF 306",
+    "HDF 313H",
+    "HDF 315L",
+    "HDF 355H",
+    "HDF 379H",
+    "NSC 109.1",
+    "NSC 109.2",
+    "NSC 109.4",
+    "NSC 323",
+    "NSC 371",
+    "UGS 302",
+    "UGS 303"
+  ],
+  "unknownCourseCodes": []
+}

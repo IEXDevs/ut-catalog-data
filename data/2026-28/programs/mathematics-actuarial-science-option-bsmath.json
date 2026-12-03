@@ -1,0 +1,889 @@
+{
+  "slug": "mathematics-actuarial-science-option-bsmath",
+  "name": "Mathematics, Actuarial Science (BSMath)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/mathematics-actuarial-science-option-bsmath/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 15,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from majors-level coursework in one of the following areas:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Astronomy",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Biology",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Chemistry",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Geological Sciences",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Physics",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from a single sequence below:",
+                  "hours": 8,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 1",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408D",
+                  "title": "Sequences, Series, and Multivariable Calculus",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408N",
+                  "title": "Differential Calculus for Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408S",
+                  "title": "Integral Calculus for Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 3",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408K",
+                  "title": "Differential Calculus",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408L",
+                  "title": "Integral Calculus",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304K",
+                  "title": "Introduction to Microeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304L",
+                  "title": "Introduction to Macroeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ACC 310F",
+                      "title": "Foundations of Accounting",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ACC 311",
+                      "title": "Fundamentals of Financial Accounting",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ACC 312",
+                      "title": "Fundamentals of Managerial Accounting",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "FIN 357",
+                  "title": "Business Finance",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 303E",
+                  "title": "Elements of Computers and Programming",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Upper-division coursework (excluding Astronomy, Biology, Chemistry, Geological Sciences, Mathematics, and Physics. Philosophy courses in logic, Computer Science courses in discrete mathematics, Engineering, and Actuarial Foundation courses may not be used to fulfill this requirement)",
+                  "hours": 6,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Upper-division (one of the courses must be taught in the Inquiry Based Learning format)",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "M 325K",
+                  "title": "Discrete Mathematics (Mathematics 328K is recommended for students with substantial experience in writing proofs.)",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "M 328K",
+                      "title": "Introduction to Number Theory",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 341",
+                  "title": "Linear Algebra and Matrix Theory (Mathematics 340L may be substituted for Mathematics 341 if the course was completed prior to entry into the mathematics entry-level major.)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 362K",
+                  "title": "Probability I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 358K",
+                  "title": "Applied Statistics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "M 378K",
+                      "title": "Introduction to Mathematical Statistics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 329F",
+                  "title": "Theory of Interest",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 339D",
+                  "title": "Introduction to Financial Mathematics for Actuaries",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 339J",
+                  "title": "Probability Models with Actuarial Applications",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 339U",
+                  "title": "Actuarial Contingent Payments I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 339G",
+                  "title": "Predictive Analytics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 339V",
+                      "title": "Actuarial Contingent Payments II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 349P",
+                      "title": "Actuarial Statistical Estimates",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 339C",
+                      "title": "Actuarial Case Studies",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 349R",
+                      "title": "Applied Regression and Time Series",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 15,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 35,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 35,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "M 408N",
+                  "M 408C"
+                ],
+                "title": "Differential Calculus for Science or Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECO 304K"
+                ],
+                "title": "Introduction to Microeconomics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ACC 310F"
+                ],
+                "title": "Foundations of Accounting",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 408S"
+                ],
+                "title": "Integral Calculus for Science ( M X08D )",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECO 304L"
+                ],
+                "title": "Introduction to Macroeconomics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "C S 303E"
+                ],
+                "title": "Elements of Computers and Programming",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 2,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 325K"
+                ],
+                "title": "Discrete Mathematics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 362K"
+                ],
+                "title": "Probability I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division Coursework",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "M 329F"
+                ],
+                "title": "Theory of Interest",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 341"
+                ],
+                "title": "Linear Algebra and Matrix Theory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Majors-level coursework in Astronomy, Biology, Chemistry, Geological Sciences, or Physics",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Majors-level coursework in Astronomy, Biology, Chemistry, Geological Sciences, or Physics",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 339D"
+                ],
+                "title": "Introduction to Financial Mathematics for Actuaries",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 358K"
+                ],
+                "title": "Applied Statistics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division Coursework",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "M 339J"
+                ],
+                "title": "Probability Models with Actuarial Applications",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Upper-division Math",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "FIN 357"
+                ],
+                "title": "Business Finance",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 339U"
+                ],
+                "title": "Actuarial Contingent Payments I ( taught in IBL format )",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 349P"
+                ],
+                "title": "Actuarial Statistical Estimates",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division coursework (excluding Astronomy, Biology, Chemistry, Geological Sciences, Mathematics, and Physics. Philosophy courses in logic, Computer Science courses in discrete mathematics, Engineering, and Actuarial Foundation courses may not be used to fulfill this requirement)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "M 339V"
+                ],
+                "title": "Actuarial Contingent Payments II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division Coursework",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division coursework (excluding Astronomy, Biology, Chemistry, Geological Sciences, Mathematics, and Physics. Philosophy courses in logic, Computer Science courses in discrete mathematics, Engineering, and Actuarial Foundation courses may not be used to fulfill this requirement)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "M 339G"
+                ],
+                "title": "Predictive Analytics",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [],
+  "reviewCount": 17,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSMath",
+      "title": "Bachelor of Science in Mathematics",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Mathematics",
+  "option": "Actuarial Science",
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "Department of Mathematics",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "M",
+  "deptLong": "Mathematics",
+  "deptSource": "major",
+  "courseCodes": [
+    "ACC 310F",
+    "ACC 311",
+    "ACC 312",
+    "C S 303E",
+    "ECO 304K",
+    "ECO 304L",
+    "FIN 357",
+    "M 325K",
+    "M 328K",
+    "M 329F",
+    "M 339C",
+    "M 339D",
+    "M 339G",
+    "M 339J",
+    "M 339U",
+    "M 339V",
+    "M 341",
+    "M 349P",
+    "M 349R",
+    "M 358K",
+    "M 362K",
+    "M 378K",
+    "M 408C",
+    "M 408D",
+    "M 408K",
+    "M 408L",
+    "M 408N",
+    "M 408S"
+  ],
+  "unknownCourseCodes": []
+}

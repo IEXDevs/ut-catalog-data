@@ -1,0 +1,121 @@
+{
+  "slug": "child-and-family-health-minor",
+  "name": "Child and Family Health Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/child-and-family-health-minor/",
+  "totalHours": 16,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "HDF 313",
+                  "title": "Child Development",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HDF 113L",
+                  "title": "Child Development Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HDF 305",
+                  "title": "Health and Development Across the Lifespan",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PBH 317",
+                  "title": "Introduction to Public Health",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division HDF courses (excluding HDF 357, 359, 352, 652F, 352L, 652P, 355H, 355R, 379H, and 279H)",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 16
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "The transcript-recognized undergraduate academic Child and Family Health Minor must be completed in conjunction with an undergraduate degree at The University of Texas at Austin.",
+    "All classes must be taken on the letter-grade basis.",
+    "The student must earn a C or higher in each course."
+  ],
+  "reviewCount": 6,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Child and Family Health",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "HDF",
+  "deptLong": "Human Development and Family Sciences",
+  "deptSource": "courses",
+  "courseCodes": [
+    "HDF 113L",
+    "HDF 305",
+    "HDF 313",
+    "PBH 317"
+  ],
+  "unknownCourseCodes": []
+}

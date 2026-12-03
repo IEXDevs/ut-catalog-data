@@ -1,0 +1,2223 @@
+{
+  "slug": "inb",
+  "prefix": "INB",
+  "name": "Integrative Biology",
+  "file": "inb.json",
+  "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+  "courseCount": 53,
+  "format": "summary",
+  "catalog": "2025-26",
+  "courses": [
+    {
+      "code": "INB 208L",
+      "codes": [
+        "INB 208L"
+      ],
+      "prefix": "INB",
+      "number": "208L",
+      "title": "Field Biology",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 208L": 2
+      },
+      "level": "lower",
+      "description": "Explore the principles and applications of ecology, and some of the experimental and descriptive methods of ecological investigations, using field projects, laboratory exercises, field trips, and computer simulation exercises. One lecture hour and four laboratory hours a week for one semester. Biology 208L and Integrative Biology 208L may not both be counted. Prerequisite: Credit or registration for Biology 311D or 325H.",
+      "topics": [],
+      "prerequisites": "Credit or registration for Biology 311D or 325H.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-behavioral-and-social-data-science",
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "INB 119S",
+      "codes": [
+        "INB 119S",
+        "INB 219S",
+        "INB 319S",
+        "INB 419S",
+        "INB 519S",
+        "INB 619S",
+        "INB 719S",
+        "INB 819S",
+        "INB 919S"
+      ],
+      "prefix": "INB",
+      "number": "119S",
+      "title": "Topics in Integrative Biology",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 119S": 1,
+        "INB 219S": 2,
+        "INB 319S": 3,
+        "INB 419S": 4,
+        "INB 519S": 5,
+        "INB 619S": 6,
+        "INB 719S": 7,
+        "INB 819S": 8,
+        "INB 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad advisor in the Biology Instructional Office. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "INB 321G",
+      "codes": [
+        "INB 321G"
+      ],
+      "prefix": "INB",
+      "number": "321G",
+      "title": "Principles of Computational Biology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 321G": 3
+      },
+      "level": "upper",
+      "description": "Introduction to computational methods for the analysis of nucleic acid and protein sequences, with applications towards biological problems. Three lecture hours and two computer laboratory hours a week for one semester. Biology 321G and Integrative Biology 321G may not both be counted. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H; Statistics and Data Sciences 320E or 328M.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H; Statistics and Data Sciences 320E or 328M.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "natural-sciences-forensic-science-certificate",
+        "natural-sciences-scientific-computation-and-data-sciences-certificate"
+      ]
+    },
+    {
+      "code": "INB 321L",
+      "codes": [
+        "INB 321L"
+      ],
+      "prefix": "INB",
+      "number": "321L",
+      "title": "Aquatic Entomology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 321L": 3
+      },
+      "level": "upper",
+      "description": "Examine the taxonomy of aquatic insects, including the use of aquatic insects in biomonitoring. Two lecture hours and three laboratory hours a week for one semester. Only one of the following may be counted: Biology 321L, 370C (Topic: Applied Aquatic Entomology), Integrative Biology 321L. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 322",
+      "codes": [
+        "INB 322"
+      ],
+      "prefix": "INB",
+      "number": "322",
+      "title": "Structure, Physiology, and Reproduction of Seed Plants",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 322": 3
+      },
+      "level": "upper",
+      "description": "Explore the principles of structure and functioning of higher plants with special attention to the dynamics of growth and development and reproduction. Three lecture hours a week for one semester. Biology 322 and Integrative Biology 322 may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-; Chemistry 302, 302C, or 302H; and concurrent registration in Integrative Biology 122L.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-; Chemistry 302, 302C, or 302H; and concurrent registration in Integrative Biology 122L.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 122L",
+      "codes": [
+        "INB 122L"
+      ],
+      "prefix": "INB",
+      "number": "122L",
+      "title": "Structure, Physiology, and Reproduction of Seed Plants Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 122L": 1
+      },
+      "level": "upper",
+      "description": "Observe the structure and reproduction in seed plants and employ experimental techniques that demonstrate physiological processes, especially processes of growth and development. Two laboratory hours a week for one semester. Biology 122L and Integrative Biology 122L may not both be counted. Prerequisite: Concurrent enrollment in Integrative Biology 322; and the following with a grade of at least C-: Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Sciences 311.",
+      "topics": [],
+      "prerequisites": "Concurrent enrollment in Integrative Biology 322; and the following with a grade of at least C-: Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Sciences 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 323",
+      "codes": [
+        "INB 323"
+      ],
+      "prefix": "INB",
+      "number": "323",
+      "title": "Mathematical Modeling for Biology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 323": 3
+      },
+      "level": "upper",
+      "description": "Translate between qualitative hypotheses regarding biological processes and their more exact expression in the form of mathematical models. Analyze these models to determine predicted biological behavior under those hypotheses. Three lecture hours and two laboratory hours a week for one semester. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H and Mathematics 408C, 408S, or 408R.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H and Mathematics 408C, 408S, or 408R.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "INB 324",
+      "codes": [
+        "INB 324"
+      ],
+      "prefix": "INB",
+      "number": "324",
+      "title": "Survey of the Plant Kingdom",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 324": 3
+      },
+      "level": "upper",
+      "description": "Survey the groups of living and fossil plants, comparing organization and reproduction to understand major shifts in the evolution of plant life. Three lecture hours a week for one semester. Biology 324 and Integrative Biology 324 may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-, and concurrent registration in Integrative Biology 124L.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-, and concurrent registration in Integrative Biology 124L.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 124L",
+      "codes": [
+        "INB 124L"
+      ],
+      "prefix": "INB",
+      "number": "124L",
+      "title": "Survey of the Plant Kingdom Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 124L": 1
+      },
+      "level": "upper",
+      "description": "Explore major plant groups emphasizing organization, reproduction, and evolution. Examine cultures, prepared and living material. Local field trips. Two laboratory hours a week for one semester. Biology 124L and Integrative Biology 124L may not both be counted. Prerequisite: Concurrent registration in Integrative Biology 324; and the following with a grade of at least C-: Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Sciences 311.",
+      "topics": [],
+      "prerequisites": "Concurrent registration in Integrative Biology 324; and the following with a grade of at least C-: Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Sciences 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 129S",
+      "codes": [
+        "INB 129S",
+        "INB 229S",
+        "INB 329S",
+        "INB 429S",
+        "INB 529S",
+        "INB 629S",
+        "INB 729S",
+        "INB 829S",
+        "INB 929S"
+      ],
+      "prefix": "INB",
+      "number": "129S",
+      "title": "Topics in Integrative Biology",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 129S": 1,
+        "INB 229S": 2,
+        "INB 329S": 3,
+        "INB 429S": 4,
+        "INB 529S": 5,
+        "INB 629S": 6,
+        "INB 729S": 7,
+        "INB 829S": 8,
+        "INB 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad advisor in the Biology Instructional Office. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "INB 137",
+      "codes": [
+        "INB 137",
+        "INB 237",
+        "INB 337",
+        "INB 437"
+      ],
+      "prefix": "INB",
+      "number": "137",
+      "title": "Topics in Biology",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 137": 1,
+        "INB 237": 2,
+        "INB 337": 3,
+        "INB 437": 4
+      },
+      "level": "upper",
+      "description": "Examine recent developments and research methods in the biological sciences. For each semester hour of credit earned, one lecture hour a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Biology 325 or 325H with a grade of at least C-; additional prerequisites vary with the topic.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-; additional prerequisites vary with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "INB 438L",
+      "codes": [
+        "INB 438L"
+      ],
+      "prefix": "INB",
+      "number": "438L",
+      "title": "Animal Communication",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 438L": 4
+      },
+      "level": "upper",
+      "description": "Examine animal communication from a multidisciplinary perspective, with emphasis on quantitative analysis, sensory processing, and evolution of signals. Three lecture hours and three laboratory hours a week for one semester, with computer laboratory hours as required. Biology 438L and Integrative Biology 438L may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-, and Integrative Biology 359K (or Biology 359K) or 370 (or Biology 370) with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-, and Integrative Biology 359K (or Biology 359K) or 370 (or Biology 370) with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 440L",
+      "codes": [
+        "INB 440L"
+      ],
+      "prefix": "INB",
+      "number": "440L",
+      "title": "Biology of Birds",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 440L": 4
+      },
+      "level": "upper",
+      "description": "Examine the anatomy, physiology, classification, and ecology of birds Two lecture hours and three laboratory hours a week for one semester. Biology 340L and Integrative Biology 440L may not both be counted. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Sciences 311.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Sciences 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 345E",
+      "codes": [
+        "INB 345E"
+      ],
+      "prefix": "INB",
+      "number": "345E",
+      "title": "Endocrinology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 345E": 3
+      },
+      "level": "upper",
+      "description": "Examine vertebrate endocrinology (primarily mammalian), with a focus on human pathophysiology. Three lecture hours and one discussion hour a week for one semester. Only one of the following may be counted: Biology 337 (Topic: Endocrinology), 345E, Integrative Biology 345E. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 346",
+      "codes": [
+        "INB 346"
+      ],
+      "prefix": "INB",
+      "number": "346",
+      "title": "Human Biology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 346": 3
+      },
+      "level": "upper",
+      "description": "Introduction to human evolution, genetics, sexuality, senescence, and population growth. Three lecture hours and one discussion hour a week for one semester. Only one of the following may be counted: Biology 301G, 309F, 346, or Integrative Biology 346. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 446L",
+      "codes": [
+        "INB 446L"
+      ],
+      "prefix": "INB",
+      "number": "446L",
+      "title": "Human Microscopic and Gross Anatomy",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 446L": 4
+      },
+      "level": "upper",
+      "description": "Designed for students preparing for biomedical research and the health professions. Explore microscopic and gross anatomy of human tissues and organs, with an emphasis on structure function relationships. Examine the effects of disease and aging in addition to normal human anatomy. Three lecture hours and four laboratory hours a week for one semester. Integrative Biology 446L and Biology 446L may not both be counted. Prerequisite: The following courses with a grade of at least C-: Biology 325 or 325H; Chemistry 301; and Mathematics 408C, 408K, 408N, or 408R.",
+      "topics": [],
+      "prerequisites": "The following courses with a grade of at least C-: Biology 325 or 325H; Chemistry 301; and Mathematics 408C, 408K, 408N, or 408R.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-medical-laboratory-science",
+        "bs-nutrition",
+        "natural-sciences-forensic-science-certificate",
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "INB 448L",
+      "codes": [
+        "INB 448L"
+      ],
+      "prefix": "INB",
+      "number": "448L",
+      "title": "Invertebrate Biology",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 448L": 4
+      },
+      "level": "upper",
+      "description": "Examine the diversity and evolution of multicellular invertebrate animals, with emphasis on common themes in animal body construction and function. Three lecture hours and three laboratory hours a week for one semester. Biology 448L and Integrative Biology 448L may not both be counted. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 349P",
+      "codes": [
+        "INB 349P"
+      ],
+      "prefix": "INB",
+      "number": "349P",
+      "title": "Pandemic Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 349P": 3
+      },
+      "level": "upper",
+      "description": "Examine the history, spread, mitigation, and forecasting of pandemics. Three lecture hours a week for one semester. Only one of the following may be counted: Biology 337 (Topic: Pandemic Science), 349P, Integrative Biology 349P. Prerequisite: Biology 325 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "INB 351",
+      "codes": [
+        "INB 351"
+      ],
+      "prefix": "INB",
+      "number": "351",
+      "title": "Economic Botany",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 351": 3
+      },
+      "level": "upper",
+      "description": "Analyze the origin of domesticated plant species, the role in nature of plant products, and the ways natural products have been altered through artificial selection. Three lecture hours a week for one semester. Biology 351 and Integrative Biology 351 may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 352",
+      "codes": [
+        "INB 352"
+      ],
+      "prefix": "INB",
+      "number": "352",
+      "title": "Reproductive Biology of Flowering Plants",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 352": 3
+      },
+      "level": "upper",
+      "description": "Examine pollination biology, breeding systems, reproductive strategies, and fruit and seed dispersal from evolutionary and ecological vantage points. Three lecture hours a week for one semester. Biology 352 and Integrative Biology 352 may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "INB 353F",
+      "codes": [
+        "INB 353F"
+      ],
+      "prefix": "INB",
+      "number": "353F",
+      "title": "Field Entomology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 353F": 3
+      },
+      "level": "upper",
+      "description": "Discuss insects with emphasis on field study techniques, visual identification of species, collecting techniques, and curation in the field. The equivalent of three lecture hours week for one semester. Biology 353F and Integrative Biology 353F may not both be counted. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 453L",
+      "codes": [
+        "INB 453L"
+      ],
+      "prefix": "INB",
+      "number": "453L",
+      "title": "Entomology",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 453L": 4
+      },
+      "level": "upper",
+      "description": "Examine the characteristics, importance, and biology of the major groups of insects. Two lecture hours and three laboratory hours a week for one semester, with additional fieldwork hours to be arranged Biology 453L and Integrative Biology 453L may not both be counted. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 353S",
+      "codes": [
+        "INB 353S"
+      ],
+      "prefix": "INB",
+      "number": "353S",
+      "title": "Sleep Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 353S": 3
+      },
+      "level": "upper",
+      "description": "Explore the basics of sleep science. Examine current research questions and novel approaches. Discuss the range of sleep disorders and their diagnoses. Three lecture hours a week for one semester. Only one of the following may be counted: Biology 337 (Topic 7), 353S, Integrative Biology 353S. Prerequisite: For Neuroscience majors, Biology 325 or 325H and Neuroscience 335; for others, Biology 325 or 325H and Psychology 332.",
+      "topics": [],
+      "prerequisites": "For Neuroscience majors, Biology 325 or 325H and Neuroscience 335; for others, Biology 325 or 325H and Psychology 332.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-neuroscience",
+        "neuroscience"
+      ]
+    },
+    {
+      "code": "INB 354L",
+      "codes": [
+        "INB 354L"
+      ],
+      "prefix": "INB",
+      "number": "354L",
+      "title": "Ichthyology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 354L": 3
+      },
+      "level": "upper",
+      "description": "Discuss an overview of the evolution, biology, and ecology of fishes, emphasizing freshwater fishes. Three lecture hours and three hours of laboratory or fieldwork a week for one semester, with field trips to be arranged. Biology 354L and Integrative Biology 354L may not both be counted. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 455L",
+      "codes": [
+        "INB 455L"
+      ],
+      "prefix": "INB",
+      "number": "455L",
+      "title": "Vertebrate Natural History",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 455L": 4
+      },
+      "level": "upper",
+      "description": "Examine phylogeny, taxonomy, life histories, habits, and distribution. Two lecture hours and three hours of laboratory or fieldwork a week for one semester, with field trips to be arranged. Biology 455L and Integrative Biology 455L may not both be counted. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 456L",
+      "codes": [
+        "INB 456L"
+      ],
+      "prefix": "INB",
+      "number": "456L",
+      "title": "Limnology and Oceanography",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 456L": 4
+      },
+      "level": "upper",
+      "description": "Introduction to the study of the interactions between aquatic organisms and their environments. Two lecture hours and six laboratory hours a week for one semester. Biology 456L and Integrative Biology 456L may not both be counted Prerequisite: Chemistry 302, 302C, or 302H; and the following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "Chemistry 302, 302C, or 302H; and the following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "INB 359J",
+      "codes": [
+        "INB 359J"
+      ],
+      "prefix": "INB",
+      "number": "359J",
+      "title": "Behavioral Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 359J": 3
+      },
+      "level": "upper",
+      "description": "Examine behavioral ecology, with detailed consideration of animal communication, altruism, sexual selection, and plant-animal interactions. Three lecture hours and one discussion hour a week for one semester. Biology 359J and Integrative Biology 359J may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-, and Integrative Biology 359K (or Biology 359K) or 370 (or Biology 370) with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-, and Integrative Biology 359K (or Biology 359K) or 370 (or Biology 370) with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 359K",
+      "codes": [
+        "INB 359K"
+      ],
+      "prefix": "INB",
+      "number": "359K",
+      "title": "Principles of Animal Behavior",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 359K": 3
+      },
+      "level": "upper",
+      "description": "Introduction to the study of animal behavior: descriptive analysis of behavior; physiological basis of behavior; development of behavior; adaptive significance and evolution of behavior; communication and social behavior. Three lecture hours and one discussion hour a week for one semester. Biology 359K and Integrative Biology 359K may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences",
+        "bs-neuroscience",
+        "neuroscience"
+      ]
+    },
+    {
+      "code": "INB 359L",
+      "codes": [
+        "INB 359L"
+      ],
+      "prefix": "INB",
+      "number": "359L",
+      "title": "Animal Behavior Laboratory",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 359L": 3
+      },
+      "level": "upper",
+      "description": "Explore the evolution of animal behavior through hands-on modules that emphasize a range of analytical approaches commonly used in modern evolutionary biology. Six laboratory hours a week for one semester. Biology 337 (Topic: Evol of Animal Behav Quant Lab) and Integrative Biology 359L may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "INB 361T",
+      "codes": [
+        "INB 361T"
+      ],
+      "prefix": "INB",
+      "number": "361T",
+      "title": "Comparative Animal Physiology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 361T": 3
+      },
+      "level": "upper",
+      "description": "Examine the physiology of organ systems in animal phyla, with special emphasis on the neural and behavioral adaptations of organisms to their environment. Three lecture hours and one discussion hour a week for one semester. Only one of the following may be counted: Biology 361T, Integrative Biology 361T, Neuroscience 361T, 337 (Topic: Comparative Animal Physiology). Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences",
+        "natural-sciences-forensic-science-certificate"
+      ]
+    },
+    {
+      "code": "INB 463L",
+      "codes": [
+        "INB 463L"
+      ],
+      "prefix": "INB",
+      "number": "463L",
+      "title": "Plant Systematics",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 463L": 4
+      },
+      "level": "upper",
+      "description": "Examine the principles of plant classification, phylogeny, and diversity as exemplified by families and species of flowering plants found seasonally in Texas with an emphasis on the local flora. Two lecture hours and three laboratory hours a week for one semester, with additional field trips to be arranged. Biology 463L and Integrative Biology 463L may not both be counted Prerequisite: The following with grades of at least C-: Biology 325 or 325H; and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "The following with grades of at least C-: Biology 325 or 325H; and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 364",
+      "codes": [
+        "INB 364"
+      ],
+      "prefix": "INB",
+      "number": "364",
+      "title": "Microbial Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 364": 3
+      },
+      "level": "upper",
+      "description": "Examine population, community, and ecosystem ecology of microbes and microbiomes. Three lecture hours a week for one semester. Biology 364 and Integrative Biology 364 may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 365S",
+      "codes": [
+        "INB 365S"
+      ],
+      "prefix": "INB",
+      "number": "365S",
+      "title": "Human Systems Physiology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 365S": 3
+      },
+      "level": "upper",
+      "description": "Explore an overview of human physiology, including the cardiovascular, respiratory, and renal systems, with an emphasis on critical thinking, integration, and application. Examine membrane movement, osmolarity and tonicity, endocrinology, and neurophysiology. Three lecture hours and one discussion hour a week for one semester. Integrative Biology 365S and Biology 365S may not both be counted. Prerequisite: Biology 311C; Biology 325 or 325H, and Chemistry 301, 301C, or 301H with a grade of at least C- in each; and one of the following with a grade of at least C-: Mathematics 408C, 408K, 408N, 408R, or Statistics and Data Sciences 302F.",
+      "topics": [],
+      "prerequisites": "Biology 311C; Biology 325 or 325H, and Chemistry 301, 301C, or 301H with a grade of at least C- in each; and one of the following with a grade of at least C-: Mathematics 408C, 408K, 408N, 408R, or Statistics and Data Sciences 302F.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-chemical-engineering",
+        "bs-environmental-science-natural-sciences",
+        "bs-medical-laboratory-science",
+        "bs-nutrition",
+        "bs-public-health",
+        "natural-sciences-forensic-science-certificate",
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "INB 165U",
+      "codes": [
+        "INB 165U"
+      ],
+      "prefix": "INB",
+      "number": "165U",
+      "title": "Human Systems Physiology Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 165U": 1
+      },
+      "level": "upper",
+      "description": "Examine human physiology through case studies and hands on experience. Explore the scientific method through the reading of scientific journal articles; writing protocols for basic physiological experiments; and collecting, analyzing, and presenting data. Three laboratory hours a week for one semester. Biology 165U and Integrative Biology 165U may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-, and credit or registration for Integrative Biology 365S (or credit for Biology 365S).",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-, and credit or registration for Integrative Biology 365S (or credit for Biology 365S).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "natural-sciences-forensic-science-certificate",
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "INB 369F",
+      "codes": [
+        "INB 369F"
+      ],
+      "prefix": "INB",
+      "number": "369F",
+      "title": "Field Herpetology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 369F": 3
+      },
+      "level": "upper",
+      "description": "Explore species identification by sight and sound, and research techniques such as sampling populations, data collection, and analysis. One lecture hour and five laboratory hours a week for one semester, with additional field hours to be arranged. Biology 369F and Integrative Biology 369F may not both be counted. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 369L",
+      "codes": [
+        "INB 369L"
+      ],
+      "prefix": "INB",
+      "number": "369L",
+      "title": "Herpetology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 369L": 3
+      },
+      "level": "upper",
+      "description": "Examine the biology of amphibians and reptiles, including evolution, ecology, behavior, physiology, life history, and identification. Three lecture hours and three laboratory hours a week for one semester. Biology 369L and Integrative Biology 369L may not both be counted. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 370",
+      "codes": [
+        "INB 370"
+      ],
+      "prefix": "INB",
+      "number": "370",
+      "title": "Evolution",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 370": 3
+      },
+      "level": "upper",
+      "description": "Introduction to modern evolutionary biology, focusing on the evolution of molecular, developmental, morphological, and behavioral traits. Examine the genetic and ecological bases of evolutionary changes within populations and of evolutionary divergence in animals and plants. Three lecture hours and one discussion hour a week for one semester. Biology 370 and Integrative Biology 370 may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences",
+        "bs-neuroscience",
+        "natural-sciences-uteach-natural-sciences-secondary-teaching-option-certificate"
+      ]
+    },
+    {
+      "code": "INB 470L",
+      "codes": [
+        "INB 470L"
+      ],
+      "prefix": "INB",
+      "number": "470L",
+      "title": "Evolution Laboratory",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 470L": 4
+      },
+      "level": "upper",
+      "description": "Perform group lab and field experiments and observations, computer simulations and analyses, and independent research. Three laboratory hours and two lecture hours per week for one semester. Prerequisite: Credit or registration for Integrative Biology 370 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Credit or registration for Integrative Biology 370 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "INB 471",
+      "codes": [
+        "INB 471"
+      ],
+      "prefix": "INB",
+      "number": "471",
+      "title": "Introduction to Systematics",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 471": 4
+      },
+      "level": "upper",
+      "description": "Study diversification of living and fossil organisms, including speciation, biogeography, taxonomy, and phylogeny of genes, species, and higher taxa. Three lecture hours and three laboratory hours a week for one semester. Biology 471 and Integrative Biology 471 may not both be counted. Prerequisite: Biology 325 or 325H, and Integrative Biology 370 (or Biology 370) with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H, and Integrative Biology 370 (or Biology 370) with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "INB 471G",
+      "codes": [
+        "INB 471G"
+      ],
+      "prefix": "INB",
+      "number": "471G",
+      "title": "Natural History Museum Science",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 471G": 4
+      },
+      "level": "upper",
+      "description": "Introduction to curatorial practices in natural history museums. Three lecture hours and one discussion hour a week for one semester. Biology 471G and Integrative Biology 471G may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "INB 371L",
+      "codes": [
+        "INB 371L"
+      ],
+      "prefix": "INB",
+      "number": "371L",
+      "title": "Experimental Physiology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 371L": 3
+      },
+      "level": "upper",
+      "description": "Explore an experimental approach to physiological mechanisms by which animals adapt to their environment. Three lecture hour and four laboratory hours a week for one semester. Biology 371L and Integrative Biology 371L may not both be counted. Prerequisite: The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "The following with a grade of at least C-: Biology 325 or 325H, and Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences",
+        "natural-sciences-forensic-science-certificate"
+      ]
+    },
+    {
+      "code": "INB 373",
+      "codes": [
+        "INB 373"
+      ],
+      "prefix": "INB",
+      "number": "373",
+      "title": "Ecology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 373": 3
+      },
+      "level": "upper",
+      "description": "Introduction to ecology, the study of relationships among organisms and between organisms and their environment; adaptations, population, communities, and ecosystems. Examine both plants and animals and both terrestrial and aquatic ecosystems. Three lecture hours and one discussion hour a week for one semester. Biology 373 and Integrative Biology 373 may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 373L",
+      "codes": [
+        "INB 373L"
+      ],
+      "prefix": "INB",
+      "number": "373L",
+      "title": "Ecology Laboratory",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 373L": 3
+      },
+      "level": "upper",
+      "description": "Explore intensive field ecology, including group field experimentation and observation, independent projects, and field trips to other vegetation zones. Four laboratory hours and two lecture hours a week for one semester. Biology 373L and Integrative Biology 373L may not both be counted. Prerequisite: Credit with a grade of at least C- or registration for Integrative Biology 373 (or Biology 373); and the following with a grade of at least C-: Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- or registration for Integrative Biology 373 (or Biology 373); and the following with a grade of at least C-: Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Science 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 374",
+      "codes": [
+        "INB 374"
+      ],
+      "prefix": "INB",
+      "number": "374",
+      "title": "Plant Anatomy with Histological Techniques",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 374": 3
+      },
+      "level": "upper",
+      "description": "Examine tissue organization and cellular details of stems, roots, and leaves of seed plants, with emphasis on development and function. Three lecture hours a week for one semester. Biology 374 and Integrative Biology 374 may not both be counted. Prerequisite: Biology 325 or 325H with a grade of at least C-, and concurrent registration in Integrative Biology 174L.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-, and concurrent registration in Integrative Biology 174L.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "INB 174L",
+      "codes": [
+        "INB 174L"
+      ],
+      "prefix": "INB",
+      "number": "174L",
+      "title": "Laboratory in Plant Anatomy and Histological Techniques",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 174L": 1
+      },
+      "level": "upper",
+      "description": "Explore a demonstration of cellular details and tissue systems of plant organs. Discuss the preparation of plant materials for histological examination. Three laboratory hours a week for one semester. Biology 174L and Integrative Biology 174L may not both be counted. Prerequisite: Concurrent registration for Integrative Biology 374 (or credit for Biology 374); and the following with a grade of at least C-: Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Sciences 311.",
+      "topics": [],
+      "prerequisites": "Concurrent registration for Integrative Biology 374 (or credit for Biology 374); and the following with a grade of at least C-: Biology 206L, Integrative Biology 208L (or Biology 208L), Molecular Biosciences 226L (or Biology 226L), or Environmental Sciences 311.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "INB 375",
+      "codes": [
+        "INB 375"
+      ],
+      "prefix": "INB",
+      "number": "375",
+      "title": "Conservation Biology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 375": 3
+      },
+      "level": "upper",
+      "description": "Apply the principles of ecology to the preservation of wild plant and animal species and to the preservation, management, and restoration of natural and seminatural ecosystems. Focus on scientific, biological aspects of issues such as endangered species protection, preserve design, and forest management. Three lecture hours a week for one semester. Biology 375 and Integrative Biology 375 may not both be counted. Offered on the letter-grade basis only. Prerequisite: Biology 325 or 325H with a grade of at least C-, and Biology 357 or Integrative Biology 359J (or Biology 359J), or 373 (or Biology 373) with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-, and Biology 357 or Integrative Biology 359J (or Biology 359J), or 373 (or Biology 373) with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "INB 376G",
+      "codes": [
+        "INB 376G"
+      ],
+      "prefix": "INB",
+      "number": "376G",
+      "title": "Biodiversity in the Anthropocene",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 376G": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in the Plan II honors program. Examine how global change is impacting biodiversity in what is now called the Anthropocene -- a new geological era where humans are the largest driver of changes in the earth system. Three lecture hours per week for one semester. Biology 337 (Topic: Biodiversy in the Anthropocene) and Integrative Biology 376G may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the Plan II honors program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "INB 177",
+      "codes": [
+        "INB 177",
+        "INB 277",
+        "INB 377"
+      ],
+      "prefix": "INB",
+      "number": "177",
+      "title": "Undergraduate Research",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 177": 1,
+        "INB 277": 2,
+        "INB 377": 3
+      },
+      "level": "upper",
+      "description": "Conduct laboratory or field research in the various fields of biological science under the supervision of one or more faculty members. Supervised individual research. May be taken three times for credit. May be repeated for credit. Prerequisite: Biology 325 or 325H with a grade of at least C-, and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "INB 478L",
+      "codes": [
+        "INB 478L"
+      ],
+      "prefix": "INB",
+      "number": "478L",
+      "title": "Comparative Vertebrate Anatomy",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 478L": 4
+      },
+      "level": "upper",
+      "description": "Study vertebrate morphology from developmental anatomy to the function, biomechanics, and phylogenetic relationships of living and fossil taxa. Three lecture hours and four laboratory hours a week for one semester. Only of the following may be counted: Biology 478L, Integrative Biology 478L, Kinesiology 424K. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biology"
+      ]
+    },
+    {
+      "code": "INB 379H",
+      "codes": [
+        "INB 379H",
+        "INB 679H"
+      ],
+      "prefix": "INB",
+      "number": "379H",
+      "title": "Honors Tutorial Course",
+      "hours": {
+        "min": 3,
+        "max": 6,
+        "values": [
+          3,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 379H": 3,
+        "INB 679H": 6
+      },
+      "level": "upper",
+      "description": "Perform original laboratory or field research project under the direction of a faculty mentor, leading to a thesis or research presentation for students in the honors program in biology. For each semester hour of credit earned, the equivalent of one-and-one-half lab hours a week for one semester. Only one of the following may be counted: Biology 379H, 679H, Integrative Biology 379H, 679H, Molecular Biosciences 379H, 679H. Prerequisite: Consent of the student's research supervisor and the departmental honors advisor.",
+      "topics": [],
+      "prerequisites": "Consent of the student's research supervisor and the departmental honors advisor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "INB 698",
+      "codes": [
+        "INB 698"
+      ],
+      "prefix": "INB",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 698": 6
+      },
+      "level": "graduate",
+      "description": "The equivalent of three lecture hours a week for two semesters. Offered on the credit/no credit basis only. Prerequisite: For 698A, graduate standing in the Ecology, Evolution and Behavior or Plant Biology graduate program and consent of the graduate advisor; for 698B, Integrative Biology 698A or the equivalent.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in the Ecology, Evolution and Behavior or Plant Biology graduate program and consent of the graduate advisor; for 698B, Integrative Biology 698A or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "INB 398R",
+      "codes": [
+        "INB 398R"
+      ],
+      "prefix": "INB",
+      "number": "398R",
+      "title": "Master's Report",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 398R": 3
+      },
+      "level": "graduate",
+      "description": "Prepare a report to fulfill the requirement for the master's degree under the report option. The equivalent of three lecture hours a week for one semester. Offered on the credit/no credit basis only. Prerequisite: Graduate standing in the Ecology, Evolution and Behavior or Plant Biology graduate program and consent of the graduate advisor.",
+      "topics": [],
+      "prerequisites": "Graduate standing in the Ecology, Evolution and Behavior or Plant Biology graduate program and consent of the graduate advisor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "INB 399W",
+      "codes": [
+        "INB 399W",
+        "INB 699W",
+        "INB 999W"
+      ],
+      "prefix": "INB",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "INB 399W": 3,
+        "INB 699W": 6,
+        "INB 999W": 9
+      },
+      "level": "graduate",
+      "description": "May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Admission to candidacy for the doctoral degree.",
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Integrative Biology",
+      "departmentSlug": "inb",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/inb/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

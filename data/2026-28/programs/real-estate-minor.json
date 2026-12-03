@@ -1,0 +1,267 @@
+{
+  "slug": "real-estate-minor",
+  "name": "Real Estate Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/real-estate-minor/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Required Courses",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ACC 310F",
+                      "title": "Foundations of Accounting",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ACC 311",
+                      "title": "Fundamentals of Financial Accounting",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ACC 311H",
+                      "title": "Fundamentals of Financial Accounting: Honors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "FIN 357",
+                  "title": "Business Finance",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "FIN 357H",
+                      "title": "Business Finance: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "R E 358",
+                  "title": "Introduction to Real Estate and Urban Land Development",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "R E 376G",
+                  "title": "Real Estate Investment",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Elective Courses",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ACC 372T.13",
+                      "title": "Taxation of Real Estate Investments",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "R E 372T.13",
+                          "title": "Taxation of Real Estate Investments",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "R E 366P",
+                      "title": "Real Estate Practicum",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "R E 367",
+                      "title": "Real Estate Investment Trust Investing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "LEB 363",
+                      "title": "Real Estate Law",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "LEB 372T.3",
+                      "title": "Contracts and Real Property",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "R E 364",
+                      "title": "Real Estate Development",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "R E 378K",
+                      "title": "Real Estate Finance and Syndication",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "The courses necessary to complete the Real Estate Minor may have additional prerequisites, and admission to the program and instructor approval are required as conditions of enrollment in some courses.",
+    "R E 366P and R E 367 are part of the RE Investment Fund Program; participating students must enroll in both courses over two sequential semesters.",
+    "Other courses may be considered for substitution, as approved by the Real Estate Minor Committee."
+  ],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Real Estate",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "R E",
+  "deptLong": "Real Estate",
+  "deptSource": "major",
+  "courseCodes": [
+    "ACC 310F",
+    "ACC 311",
+    "ACC 311H",
+    "ACC 372T.13",
+    "FIN 357",
+    "FIN 357H",
+    "LEB 363",
+    "LEB 372T.3",
+    "R E 358",
+    "R E 364",
+    "R E 366P",
+    "R E 367",
+    "R E 372T.13",
+    "R E 376G",
+    "R E 378K"
+  ],
+  "unknownCourseCodes": []
+}

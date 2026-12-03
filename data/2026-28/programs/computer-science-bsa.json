@@ -1,0 +1,833 @@
+{
+  "slug": "computer-science-bsa",
+  "name": "Computer Science (BSA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/computer-science-bsa/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Major",
+          "subtotal": 49,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Mathematics",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408S",
+                          "title": "Integral Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        },
+                        {
+                          "kind": "course",
+                          "code": "M 408N",
+                          "title": "Differential Calculus for Science",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408C",
+                          "title": "Differential and Integral Calculus",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "M 340L",
+                  "title": "Matrices and Matrix Calculations",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "M 341",
+                      "title": "Linear Algebra and Matrix Theory",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 321",
+                  "title": "Introduction to Probability and Statistics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "M 362K",
+                      "title": "Probability I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Primary Science",
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Theory:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 311",
+                  "title": "Discrete Mathematics for Computer Science",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "C S 311H",
+                      "title": "Discrete Mathematics for Computer Science: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 331",
+                  "title": "Algorithms and Complexity",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "C S 331H",
+                      "title": "Algorithms and Complexity: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Programming:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 312",
+                  "title": "Introduction to Programming",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 314",
+                  "title": "Data Structures",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "C S 314H",
+                      "title": "Data Structures: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Systems:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 429",
+                  "title": "Computer Organization and Architecture",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "C S 429H",
+                      "title": "Computer Organization and Architecture: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 439",
+                  "title": "Principles of Computer Systems",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "C S 439H",
+                      "title": "Principles of Computer Systems: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: approved upper-division computer science",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Secondary Science",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from one Field of Study: biology, chemistry, or physics",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 1,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "C S 103F",
+                      "title": "Ethical Foundations of Computer Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 349",
+                      "title": "Contemporary Issues in Computer Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Approved Course",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 41,
+          "hours": 27,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 14,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 30,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 30,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Science and Arts (BSA)",
+      "sections": [
+        {
+          "title": "Language, Arts, and Culture",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours selected from at least two of the following four areas:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Fine arts",
+                      "hours": null,
+                      "courses": [],
+                      "note": "courses chosen from design, ensemble, fine arts, music, studio art, performance, visual art studies, art history, and theatre and dance"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Humanities",
+                      "hours": null,
+                      "courses": [],
+                      "note": "courses chosen from American studies, ancient history and classical civilization, classical civilization, comparative literature, creative writing, English, humanities, philosophy, religious studies, and rhetoric and writing"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Social and behavioral sciences",
+                      "hours": null,
+                      "courses": [],
+                      "note": "courses chosen from anthropology, economics, geography, government, history, linguistics, psychology, and sociology"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Foreign language and culture",
+                      "hours": null,
+                      "courses": [],
+                      "note": "foreign language courses or culture courses chosen from an approved list available in the college advising centers. Students who elect to pursue a foreign language must complete a beginning level competency. Students who complete intermediate or advanced level foreign language courses rather than courses equivalent to beginning level competency may count only one intermediate or advanced course toward the language, arts, and culture requirement (a maximum of six hours earned through credit by examination may count toward the language arts and culture requirment)"
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Requirements",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Completion of one of the following:",
+                  "hours": 15,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Transcript-recognized minor or certificate (minor outside the College of Pharmacy, Cockrell School of Engineering, Jackson School of Geosciences, and School of Nursing)",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Fifteen hours in a single field of study (outside the College of Natural Sciences, College of Pharmacy, Cockrell School of Engineering, Jackson School of Geosciences, and School of Nursing)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 27
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "C S 312"
+                ],
+                "title": "Introduction to Programming",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C",
+                  "M 408N"
+                ],
+                "title": "Differential and Integral Calculus or Differential Calculus for Science",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "First-Year Signature Course (090) approved by departmental advisor",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "C S 311"
+                ],
+                "title": "Discrete Mathematics for Computer Science",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "C S 314"
+                ],
+                "title": "Data Structures",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408S"
+                ],
+                "title": "Integral Calculus for Science",
+                "hours": 4,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "C S 429"
+                ],
+                "title": "Computer Organization and Architecture",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "SDS 321",
+                  "M 362K"
+                ],
+                "title": "Introduction to Probability and Statistics or Probability I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "C S 439"
+                ],
+                "title": "Principles of Computer Systems",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 340L"
+                ],
+                "title": "Matrices and Matrix Calculations",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 2,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "C S 331"
+                ],
+                "title": "Algorithms and Complexity",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 12,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division C S",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Students may not use a course counting toward one area of prescribed work to fulfill the requirements of another area of prescribed work unless expressly permitted as follows: Courses counting toward the university core curriculum may also count toward the major requirements, the additional requirement, and electives.",
+    "Per university policy, a minimum of nine hours of the transcript-recognized minor may not be also used to satisfy the major.",
+    "Per university policy, a minimum of one course taken in a transcript-recognized certificate to satisfy the additional requirement may not also count toward the major.",
+    "Students who seek a transcript-recognized minor or transcript-recognized certificate must meet the minimum grade requirements and grade point average requirements of the program.",
+    "Students must earn a University grade point average of at least 2.00 in all courses taken at the University (including credit by examination, correspondence, and extension), a grade of at least C- in each mathematics and science course counted toward the major, and a grade point average of at least 2.00 in the courses fulfilling the major.",
+    "Students must complete a minimum of 60 hours in residence at the University, including at least 18 hours of the major. The 18 hours of the major in residence must include at least nine hours of advanced coursework."
+  ],
+  "reviewCount": 21,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSA",
+      "title": "Bachelor of Science and Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Computer Science",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "Department of Computer Science",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "C S",
+  "deptLong": "Computer Science",
+  "deptSource": "major",
+  "courseCodes": [
+    "C S 103F",
+    "C S 311",
+    "C S 311H",
+    "C S 312",
+    "C S 314",
+    "C S 314H",
+    "C S 331",
+    "C S 331H",
+    "C S 349",
+    "C S 429",
+    "C S 429H",
+    "C S 439",
+    "C S 439H",
+    "M 340L",
+    "M 341",
+    "M 362K",
+    "M 408C",
+    "M 408N",
+    "M 408S",
+    "SDS 321"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "liberal-arts-latin-minor",
+  "name": "Latin Minor",
+  "kind": "minor",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Latin Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "LAT 506",
+                  "title": "First-Year Latin I and First-Year Latin II",
+                  "hours": 10,
+                  "alternatives": [],
+                  "with": [
+                    "LAT 507"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  },
+                  "withCourses": [
+                    {
+                      "code": "LAT 507",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 5,
+                        "max": 5
+                      },
+                      "title": "First-Year Latin II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "LAT 511K",
+                  "title": "Accelerated Intermediate Latin",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "LAT 322",
+                  "title": "Advanced Latin I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 1,
+  "suggestedArrangement": null,
+  "archiveEdition": "2025-26",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Latin",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "LAT",
+  "deptLong": "Latin",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "LAT 322",
+    "LAT 506",
+    "LAT 507",
+    "LAT 511K"
+  ],
+  "unknownCourseCodes": []
+}

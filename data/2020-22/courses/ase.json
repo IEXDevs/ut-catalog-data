@@ -1,0 +1,2572 @@
+{
+  "slug": "ase",
+  "prefix": "ASE",
+  "name": "Aerospace Engineering",
+  "file": "ase.json",
+  "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+  "courseCount": 65,
+  "format": "summary",
+  "catalog": "2020-21",
+  "courses": [
+    {
+      "code": "ASE 301",
+      "codes": [
+        "ASE 301"
+      ],
+      "prefix": "ASE",
+      "number": "301",
+      "title": "Introduction to Computer Programming",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 301": 3
+      },
+      "level": "lower",
+      "description": "Same as Computational Engineering 301. Basic computer programming concepts applied to engineering computations. Development of structured solutions to engineering and mathematical problems and an understanding of coding practices. Programming in MATLAB and C++. Three lecture hours a week for one semester. Aerospace Engineering 301 and Computational Engineering 301 may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "natural-sciences-scientific-computation-and-data-sciences-certificate"
+      ]
+    },
+    {
+      "code": "ASE 102",
+      "codes": [
+        "ASE 102"
+      ],
+      "prefix": "ASE",
+      "number": "102",
+      "title": "Introduction to Aerospace Engineering",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 102": 1
+      },
+      "level": "lower",
+      "description": "Restricted to first year students. Introduction to aerospace engineering, including problem solving and study skills. Examines opportunities and responsibilities of careers in aerospace engineering. One lecture hour a week for one semester. May not be counted toward any engineering degree. Offered on the pass/fail basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to first year students.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 118",
+      "codes": [
+        "ASE 118"
+      ],
+      "prefix": "ASE",
+      "number": "118",
+      "title": "Student Leadership Seminar",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 118": 1
+      },
+      "level": "lower",
+      "description": "Principles of human development, strategic learning, and teaching. Small-group seminar involving reading, discussion, and written reports. One lecture hour a week for one semester. Offered on the pass/fail basis only. Prerequisite: Consent of the engineering undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "Consent of the engineering undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 119K",
+      "codes": [
+        "ASE 119K"
+      ],
+      "prefix": "ASE",
+      "number": "119K",
+      "title": "Low-Speed Aerodynamics Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 119K": 1
+      },
+      "level": "lower",
+      "description": "Restricted to students in the aerospace engineering major sequence. Wind tunnel and water channel experiments at subsonic speeds; use of instrumentation and written reports. One lecture hour and three laboratory hours a week for one semester. Aerospace Engineering 119K and 120K may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the aerospace engineering major sequence.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 119L",
+      "codes": [
+        "ASE 119L"
+      ],
+      "prefix": "ASE",
+      "number": "119L",
+      "title": "High-Speed Aerodynamics Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 119L": 1
+      },
+      "level": "lower",
+      "description": "Restricted to students in the aerospace engineering major sequence. Experiments using a variable-Mach number supersonic wind tunnel and ballistics range, and an investigation of aerodynamics of blunt bodies and simple airfoils in supersonic flow. One lecture hour and three laboratory hours a week for one semester. Aerospace Engineering 119L and 162M may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the aerospace engineering major sequence.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 119M",
+      "codes": [
+        "ASE 119M"
+      ],
+      "prefix": "ASE",
+      "number": "119M",
+      "title": "Spacecraft Systems Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 119M": 1
+      },
+      "level": "lower",
+      "description": "Restricted to students in the aerospace engineering major sequence. Overview of spacecraft subsystems, mission design tools, numerical techniques, mission planning references, mission constraints, and mission design projects. Includes written reports. One lecture hour and one and one-half laboratory hours a week for one semester. Aerospace Engineering 119M and 166M may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the aerospace engineering major sequence.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 119N",
+      "codes": [
+        "ASE 119N"
+      ],
+      "prefix": "ASE",
+      "number": "119N",
+      "title": "Flight Dynamics Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 119N": 1
+      },
+      "level": "lower",
+      "description": "Restricted to students in the aerospace engineering major sequence Introduction to flight testing; instrumentation and methodology; performance testing. Computer modeling and dynamic simulation of aircraft motion; aircraft sizing. Written reports. One lecture hour and three laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the aerospace engineering major sequence Introduction to flight testing; instrumentation and methodology; performance testing.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 119S",
+      "codes": [
+        "ASE 119S",
+        "ASE 219S",
+        "ASE 319S",
+        "ASE 419S",
+        "ASE 519S",
+        "ASE 619S",
+        "ASE 719S",
+        "ASE 819S",
+        "ASE 919S"
+      ],
+      "prefix": "ASE",
+      "number": "119S",
+      "title": "Topics in Aerospace Engineering",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 119S": 1,
+        "ASE 219S": 2,
+        "ASE 319S": 3,
+        "ASE 419S": 4,
+        "ASE 519S": 5,
+        "ASE 619S": 6,
+        "ASE 719S": 7,
+        "ASE 819S": 8,
+        "ASE 919S": 9
+      },
+      "level": "lower",
+      "description": "Used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office or the school's International Engineering Education Programs. Credit is recorded as assigned by the study abroad adviser in the Department of Aerospace Engineering and Engineering Mechanics. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. May be repeated for credit when the topics vary. Offered on the letter-grade basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 320",
+      "codes": [
+        "ASE 320"
+      ],
+      "prefix": "ASE",
+      "number": "320",
+      "title": "Low-Speed Aerodynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 320": 3
+      },
+      "level": "upper",
+      "description": "Fundamental concepts, fluid statics; integral and differential analysis; detailed analysis of inviscid, incompressible flows; aerodynamics of airfoils and wings. Three lecture hours a week for one semester. Prerequisite: Mathematics 427L, and Mechanical Engineering 310T or 320, with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Mathematics 427L, and Mechanical Engineering 310T or 320, with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering",
+        "bs-computational-engineering"
+      ]
+    },
+    {
+      "code": "ASE 120K",
+      "codes": [
+        "ASE 120K"
+      ],
+      "prefix": "ASE",
+      "number": "120K",
+      "title": "Low-Speed Aerodynamics Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 120K": 1
+      },
+      "level": "upper",
+      "description": "Wind tunnel and water channel experiments at subsonic speeds; use of instrumentation and written reports. One lecture hour and three laboratory hours a week for one semester. Prerequisite: Credit with a grade of at least C- or registration for Aerospace Engineering 320; Aerospace Engineering 333T (or another approved engineering communication course) with a grade of at least C-; and Mathematics 427L with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- or registration for Aerospace Engineering 320; Aerospace Engineering 333T (or another approved engineering communication course) with a grade of at least C-; and Mathematics 427L with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 321K",
+      "codes": [
+        "ASE 321K"
+      ],
+      "prefix": "ASE",
+      "number": "321K",
+      "title": "Computational Methods for Structural Analysis",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 321K": 3
+      },
+      "level": "upper",
+      "description": "Same as Computational Engineering 321K. Matrix structural analysis of systems that can be idealized as being comprised of axial bar elements, beam elements, and frame elements. Notion of element-by-element assembly of the governing system of algebraic equations. A systematic introduction to (and use of) the fundamental idea of a weak statement of a boundary value problem, particularly as concerns the numerical treatment/approximation of such problems. Interpretation of the weak-statement in terms of the principle of virtual work. Galerkin's method as applied to structural analysis. An introduction to the classical Galerkin finite element method with application to structures and plane elasticity. Energy principles and their utility in solving problems in solid mechanics, as well as their connection to the finite element method. Three lecture hours a week for one semester, with discussion hours to be arranged. Aerospace Engineering 321K and Computational Engineering 321K may not both be counted. Prerequisite: Computational Engineering 311K (or Aerospace Engineering 211K or Computational Engineering 211K); and Engineering Mechanics 319 with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Computational Engineering 311K (or Aerospace Engineering 211K or Computational Engineering 211K); and Engineering Mechanics 319 with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 324L",
+      "codes": [
+        "ASE 324L"
+      ],
+      "prefix": "ASE",
+      "number": "324L",
+      "title": "Aerospace Materials Laboratory",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 324L": 3
+      },
+      "level": "upper",
+      "description": "Study of the deformation and fracture behavior of materials used in aerospace vehicles. Structure-property relations, methods of characterizing material behavior, use of properties in the design process. Case histories. Written reports. Two lecture hours and three laboratory hours a week for one semester. Prerequisite: Engineering Mechanics 319 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Engineering Mechanics 319 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering",
+        "engineering-materials-science-and-engineering-minor"
+      ]
+    },
+    {
+      "code": "ASE 325L",
+      "codes": [
+        "ASE 325L"
+      ],
+      "prefix": "ASE",
+      "number": "325L",
+      "title": "Cooperative Engineering",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 325L": 3
+      },
+      "level": "upper",
+      "description": "This course covers the work period of aerospace engineering students in the Cooperative Engineering Program. Forty laboratory hours a week for three semesters. The student must complete Aerospace Engineering 325LX, 325LY, and 325LZ before a grade and degree credit are awarded. May be repeated for credit. Prerequisite: For 325LX, application to become a member of the Cooperative Engineering Program, approval of the dean, and appointment for a full-time cooperative work tour; for 325LY, Aerospace Engineering 325LX and appointment for a full-time cooperative work tour; for 325LZ, Aerospace Engineering 325LY and appointment for a full-time cooperative work tour.",
+      "topics": [],
+      "prerequisites": "For 325LX, application to become a member of the Cooperative Engineering Program, approval of the dean, and appointment for a full-time cooperative work tour; for 325LY, Aerospace Engineering 325LX and appointment for a full-time cooperative work tour; for 325LZ, Aerospace Engineering 325LY and appointment for a full-time cooperative work tour.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 225M",
+      "codes": [
+        "ASE 225M"
+      ],
+      "prefix": "ASE",
+      "number": "225M",
+      "title": "Cooperative Engineering",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 225M": 2
+      },
+      "level": "upper",
+      "description": "This course covers the work period of aerospace engineering students in the Cooperative Engineering Program. Forty laboratory hours a week for two semesters. The student must complete Aerospace Engineering 225MA and 225MB before a grade and degree credit are awarded. Prerequisite: For 225MA, application to become a member of the Cooperative Engineering Program, approval of the dean, and appointment for a full-time cooperative work tour; for 225MB, Aerospace Engineering 225MA and appointment for a full-time cooperative work tour.",
+      "topics": [],
+      "prerequisites": "For 225MA, application to become a member of the Cooperative Engineering Program, approval of the dean, and appointment for a full-time cooperative work tour; for 225MB, Aerospace Engineering 225MA and appointment for a full-time cooperative work tour.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 125N",
+      "codes": [
+        "ASE 125N"
+      ],
+      "prefix": "ASE",
+      "number": "125N",
+      "title": "Cooperative Engineering",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 125N": 1
+      },
+      "level": "upper",
+      "description": "This course covers the work period of aerospace engineering students in the Cooperative Engineering Program. Forty laboratory hours a week for one semester. May be repeated for credit. Prerequisite: Aerospace Engineering 325LZ or 225MB, application to become a member of the Cooperative Engineering Program, approval of the dean, and appointment for a full-time cooperative work tour.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 325LZ or 225MB, application to become a member of the Cooperative Engineering Program, approval of the dean, and appointment for a full-time cooperative work tour.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 128",
+      "codes": [
+        "ASE 128"
+      ],
+      "prefix": "ASE",
+      "number": "128",
+      "title": "Aerospace Engineering Projects Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 128": 1
+      },
+      "level": "upper",
+      "description": "Directed work on an organized student project in aerospace engineering or engineering mechanics. The equivalent of one lecture hour a week for one semester. May be repeated for credit. Offered on the pass/fail basis only. Prerequisite: At least fifteen semester hours of coursework, a University grade point average of at least 2.50, preparation of a laboratory participation log and written report, and approval by both the faculty member directing the student project and the undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "At least fifteen semester hours of coursework, a University grade point average of at least 2.50, preparation of a laboratory participation log and written report, and approval by both the faculty member directing the student project and the undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 330M",
+      "codes": [
+        "ASE 330M"
+      ],
+      "prefix": "ASE",
+      "number": "330M",
+      "title": "Linear System Analysis",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 330M": 3
+      },
+      "level": "upper",
+      "description": "Explore the fundamentals of signals and systems; mathematical modeling of mechanical systems; transfer function; impulse response; Laplace transforms; response of linear, time-invariant systems; frequency response methods; time-domain analysis; introductory concepts for feedback control systems; multivariate linear dynamical systems; eigenvalues and eigenvectors; matrix exponentials. An introduction to fundamental elements of the theory of systems and signals and exposure to necessary concepts and tools required to perform modeling and analysis of linear dynamical systems. Demonstrate the theory through several simulation examples using MATLAB and Simulink relevant to applications of modern aerospace engineering systems. Three lecture hours a week for one semester. Prerequisite: Engineering Mechanics 311M, and Mathematics 427J or 427K with a grade of at least C- in each; and credit with a grade of at least C- or registration for Computational Engineering 311K (or Aerospace Engineering 211K or Computational Engineering 211K).",
+      "topics": [],
+      "prerequisites": "Engineering Mechanics 311M, and Mathematics 427J or 427K with a grade of at least C- in each; and credit with a grade of at least C- or registration for Computational Engineering 311K (or Aerospace Engineering 211K or Computational Engineering 211K).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering",
+        "bs-computational-engineering"
+      ]
+    },
+    {
+      "code": "ASE 333T",
+      "codes": [
+        "ASE 333T"
+      ],
+      "prefix": "ASE",
+      "number": "333T",
+      "title": "Engineering Communication",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 333T": 3
+      },
+      "level": "upper",
+      "description": "Restricted to aerospace engineering and computational engineering majors. Technical communication skills for engineers: written and oral reports; individual and collaborative composition; online and traditional research; editing techniques; document design for electronic and hard copy. Three lecture hours a week for one semester. Only one of the following may be counted: Aerospace Engineering 333T, Biomedical Engineering 333T, Communication 333T, Civil Engineering 333T, Chemical Engineering 333T, Electrical Engineering 333T, Mechanical Engineering 333T, Petroleum and Geosystems Engineering 333T. Prerequisite: Rhetoric and Writing 306 or the equivalent with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Rhetoric and Writing 306 or the equivalent with a grade of at least C-.",
+      "restrictions": "Restricted to aerospace engineering and computational engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering",
+        "bs-computational-engineering"
+      ]
+    },
+    {
+      "code": "ASE 339",
+      "codes": [
+        "ASE 339"
+      ],
+      "prefix": "ASE",
+      "number": "339",
+      "title": "Advanced Strength of Materials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 339": 3
+      },
+      "level": "upper",
+      "description": "Same as Engineering Mechanics 339. Curved beams, shear deformation, beam columns, beams on elastic foundations; inelastic behavior of members; elementary plate bending. Three lecture hours a week for one semester. Prerequisite: Engineering Mechanics 319 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Engineering Mechanics 319 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 346",
+      "codes": [
+        "ASE 346"
+      ],
+      "prefix": "ASE",
+      "number": "346",
+      "title": "Viscous Fluid Flow",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 346": 3
+      },
+      "level": "upper",
+      "description": "Navier-Stokes equations, laminar and turbulent boundary layers, transition, effects of pressure gradients, heat transfer, and compressibility. Three lecture hours a week for one semester. Prerequisite: Aerospace Engineering 320 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 320 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 355",
+      "codes": [
+        "ASE 355"
+      ],
+      "prefix": "ASE",
+      "number": "355",
+      "title": "Aeroelasticity",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 355": 3
+      },
+      "level": "upper",
+      "description": "Static aeroelastic phenomena; wing torsional divergence, control reversal, effect of wing sweep, flexibility effects on aircraft stability and control, and design implications; dynamic aeroelasticity; and galloping of transmission lines, flutter, and unsteady aerodynamics. Includes an introduction to experimental aeroelasticity. Three lecture hours a week for one semester. Prerequisite: Aerospace Engineering 320 and 365 with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 320 and 365 with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 357",
+      "codes": [
+        "ASE 357"
+      ],
+      "prefix": "ASE",
+      "number": "357",
+      "title": "Mechanics of Composite Materials",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 357": 3
+      },
+      "level": "upper",
+      "description": "Anisotropic constitutive relationships, lamination theory, failure theories, micromechanical behavior of laminates; laminated composite plates--bending, vibration, and buckling; composite fabrication, sandwich and other composite lightweight structures. Three lecture hours a week for one semester. Prerequisite: Engineering Mechanics 319 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Engineering Mechanics 319 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering",
+        "engineering-materials-science-and-engineering-minor"
+      ]
+    },
+    {
+      "code": "ASE 361K",
+      "codes": [
+        "ASE 361K"
+      ],
+      "prefix": "ASE",
+      "number": "361K",
+      "title": "Aircraft Design I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 361K": 3
+      },
+      "level": "upper",
+      "description": "Systems engineering based approach to conceptual design and analysis of an aircraft system to meet top-level mission requirements. Selected hands-on lab projects included. Three lecture hours and four laboratory hours a week for one semester. Prerequisite: Aerospace Engineering 320 with a grade of at least C-, and credit with a grade of at least C- or registration for Aerospace Engineering 367K.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 320 with a grade of at least C-, and credit with a grade of at least C- or registration for Aerospace Engineering 367K.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 361L",
+      "codes": [
+        "ASE 361L"
+      ],
+      "prefix": "ASE",
+      "number": "361L",
+      "title": "Aircraft Design II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 361L": 3
+      },
+      "level": "upper",
+      "description": "Systems Engineering based aircraft preliminary and detail design, build, flight test, and demonstration. The overall approach is applicable to all aircraft but the specific project is a small unmanned air system designed to meet defined mission requirements. Three lecture hours and four laboratory hours a week for one semester. Prerequisite: Aerospace Engineering 119K or 120K, and 361K with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 119K or 120K, and 361K with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 362K",
+      "codes": [
+        "ASE 362K"
+      ],
+      "prefix": "ASE",
+      "number": "362K",
+      "title": "Compressible Flow",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 362K": 3
+      },
+      "level": "upper",
+      "description": "Shock and expansion waves, quasi-one-dimensional flow, converging-diverging nozzles, diffusers, linearized flow, and compressibility effects on aerodynamics of airfoils and bodies. Three lecture hours a week for one semester. Prerequisite: Aerospace Engineering 320 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 320 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 162M",
+      "codes": [
+        "ASE 162M"
+      ],
+      "prefix": "ASE",
+      "number": "162M",
+      "title": "High-Speed Aerodynamics Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 162M": 1
+      },
+      "level": "upper",
+      "description": "Experiments using a variable-Mach number supersonic wind tunnel and shock tube. Aerodynamics of wedges, cones, spheres and diamond-shaped airfoils in supersonic flow. One-dimensional unsteady shock motion. High-speed flow measurement techniques. One lecture hour and three laboratory hours a week for one semester. Prerequisite: Aerospace Engineering 362K with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 362K with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 363L",
+      "codes": [
+        "ASE 363L"
+      ],
+      "prefix": "ASE",
+      "number": "363L",
+      "title": "History of Space Flight",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 363L": 3
+      },
+      "level": "upper",
+      "description": "History and principles of space flight from early Chinese rocket experiments to Apollo 17 and the Space Shuttle; technological benefits from the space program and future space projects, including commercial space activities and those related to national security. Three lecture hours a week for one semester. May not be counted as an aerospace engineering course for the Bachelor of Science in Aerospace Engineering; may not be counted as a technical elective, a technical area course, or an engineering elective for any engineering degree. Prerequisite: Upper-division standing or consent of instructor.",
+      "topics": [],
+      "prerequisites": "Upper-division standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 364",
+      "codes": [
+        "ASE 364"
+      ],
+      "prefix": "ASE",
+      "number": "364",
+      "title": "Applied Aerodynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 364": 3
+      },
+      "level": "upper",
+      "description": "Detailed analysis of aerodynamics of compressible and incompressible flows about wings and airfoils; wing and airfoil parameters and force and moment coefficients; and thin-airfoil theory, lifting-line theory, panel methods, high-lift devices, delta wings, transonic flows, and supersonic flows over wings. Three lecture hours a week for one semester. Aerospace Engineering 364 and 379L (Topic: Airfoil and Wing Design Theory) may not both be counted. Prerequisite: Aerospace Engineering 362K with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 362K with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 365",
+      "codes": [
+        "ASE 365"
+      ],
+      "prefix": "ASE",
+      "number": "365",
+      "title": "Structural Dynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 365": 3
+      },
+      "level": "upper",
+      "description": "Analysis of discrete and continuous vibrating systems; deriving equations of motion; determining response; and natural frequencies and modes of vibration. Three lecture hours a week for one semester. Prerequisite: Engineering Mechanics 319 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Engineering Mechanics 319 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 366K",
+      "codes": [
+        "ASE 366K"
+      ],
+      "prefix": "ASE",
+      "number": "366K",
+      "title": "Spacecraft Dynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 366K": 3
+      },
+      "level": "upper",
+      "description": "Examine Newton's gravity law, Kepler's laws, basic orbit propagation, orbit properties, orbital elements, coordinate systems and transformations, radar observations, ground tracks, orbit maneuvers, and trajectory design principles. Three lecture hours a week for one semester. Prerequisite: Computational Engineering 311K (or Aerospace Engineering 211K or Computational Engineering 211K), Engineering Mechanics 311M, and Mathematics 427J or 427K with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Computational Engineering 311K (or Aerospace Engineering 211K or Computational Engineering 211K), Engineering Mechanics 311M, and Mathematics 427J or 427K with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 366L",
+      "codes": [
+        "ASE 366L"
+      ],
+      "prefix": "ASE",
+      "number": "366L",
+      "title": "Applied Orbital Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 366L": 3
+      },
+      "level": "upper",
+      "description": "Selected subjects in satellite motion and satellite applications, including communication and navigation satellites, orbit selection/design for satellite applications, orbital coordinate systems, time, major perturbing forces, rendezvous and intercept, and interplanetary trajectories. Three lecture hours a week for one semester. Prerequisite: Aerospace Engineering 366K with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 366K with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 166M",
+      "codes": [
+        "ASE 166M"
+      ],
+      "prefix": "ASE",
+      "number": "166M",
+      "title": "Spacecraft Systems Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 166M": 1
+      },
+      "level": "upper",
+      "description": "Overview of spacecraft subsystems, mission design program library, numerical techniques, mission planning references, mission constraints, and mission design projects. Includes written reports. One and one-half lecture hours and one and one-half laboratory hours a week for one semester. Prerequisite: Aerospace Engineering 366K with a grade of at least C-, and credit with a grade of at least C- or registration for Aerospace Engineering 374K.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 366K with a grade of at least C-, and credit with a grade of at least C- or registration for Aerospace Engineering 374K.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 367K",
+      "codes": [
+        "ASE 367K"
+      ],
+      "prefix": "ASE",
+      "number": "367K",
+      "title": "Flight Dynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 367K": 3
+      },
+      "level": "upper",
+      "description": "Equations of motion for rigid aircraft; aircraft performance, weight and balance, static stability and control, and dynamic stability; design implications. Three lecture hours a week for one semester. Prerequisite: Aerospace Engineering 320 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 320 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 370C",
+      "codes": [
+        "ASE 370C"
+      ],
+      "prefix": "ASE",
+      "number": "370C",
+      "title": "Feedback Control Systems",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 370C": 3
+      },
+      "level": "upper",
+      "description": "Fundamentals of linear control analysis and design for single-input, single-output systems; stability and performance measures; Routh Hurwitz analysis; root locus methods; frequency response (Bode and Nyquist); introduction to full-state feedback. Three lecture hours a week for one semester. Aerospace Engineering 370C and 370L may not both be counted. Prerequisite: Aerospace Engineering 330M with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 330M with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 170P",
+      "codes": [
+        "ASE 170P"
+      ],
+      "prefix": "ASE",
+      "number": "170P",
+      "title": "Controls Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 170P": 1
+      },
+      "level": "upper",
+      "description": "Three laboratory hours a week for one semester. Prerequisite: Aerospace Engineering 370L with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 370L with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 372K",
+      "codes": [
+        "ASE 372K"
+      ],
+      "prefix": "ASE",
+      "number": "372K",
+      "title": "Attitude Dynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 372K": 3
+      },
+      "level": "upper",
+      "description": "Examine attitude representations, rotational kinematics, rigid-body dynamics, and torque-free motion. Explore satellite's sensors and actuators, attitude determination algorithms, and passive and active attitude control systems. Three lecture hours a week for one semester. Prerequisite: Aerospace Engineering 330M and 366K with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 330M and 366K with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 372L",
+      "codes": [
+        "ASE 372L"
+      ],
+      "prefix": "ASE",
+      "number": "372L",
+      "title": "Satellite Applications",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 372L": 3
+      },
+      "level": "upper",
+      "description": "Classical and modern orbit determination, remote sensors and their outputs, pattern recognition, image enhancement, satellite data analysis projects. Three lecture hours a week for one semester. Prerequisite: Aerospace Engineering 366K with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 366K with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 372N",
+      "codes": [
+        "ASE 372N"
+      ],
+      "prefix": "ASE",
+      "number": "372N",
+      "title": "Satellite-Based Navigation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 372N": 3
+      },
+      "level": "upper",
+      "description": "Satellite-based navigation systems, with focus on the Global Positioning System (GPS), ground and space segments, receiver location estimation, astrodynamics, satellite signal coordinate/time systems, differential techniques, GPS data analysis. Three lecture hours a week for one semester. Prerequisite: Aerospace Engineering 366K with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 366K with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 374K",
+      "codes": [
+        "ASE 374K"
+      ],
+      "prefix": "ASE",
+      "number": "374K",
+      "title": "Space Systems Engineering Design",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 374K": 3
+      },
+      "level": "upper",
+      "description": "Introduction to systems engineering: the systems engineering process, requirements, design fundamentals, trade studies, cost and risk analyses, integration, technical reviews, case studies, and ethics. Includes written reports. Three lecture hours a week for one semester. Aerospace Engineering 374K and Computational Engineering 373 may not both be counted. Prerequisite: Aerospace Engineering 366K with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 366K with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bba-in-science-and-technology-management",
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 374L",
+      "codes": [
+        "ASE 374L"
+      ],
+      "prefix": "ASE",
+      "number": "374L",
+      "title": "Spacecraft/Mission Design",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 374L": 3
+      },
+      "level": "upper",
+      "description": "Spacecraft systems characteristics, mission requirements, sensors, and consumables analyses; and mission phases, request for proposal, problem definition, ideation, proposal preparation, conceptual design review, preliminary design development and review, and design report preparation. Includes written reports. Two lecture hours and three laboratory hours a week for one semester. Prerequisite: Aerospace Engineering 166M and 374K with a grade of at least C- in each, and credit with a grade of at least C- or registration for Aerospace Engineering 376K.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 166M and 374K with a grade of at least C- in each, and credit with a grade of at least C- or registration for Aerospace Engineering 376K.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 375",
+      "codes": [
+        "ASE 375"
+      ],
+      "prefix": "ASE",
+      "number": "375",
+      "title": "Electromechanical Systems",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 375": 3
+      },
+      "level": "upper",
+      "description": "Restricted to aerospace engineering and computational engineering majors. Subjects include basic electronic circuits, operational amplifiers, concepts of impedance and feedback, sensors to measure temperature, displacement, strain, force and acceleration, impulse testing, shake testing, and triggered data acquisition. These concepts will be implemented via experiments that illustrate interesting phenomena in solids and structures. Two lecture hours and three laboratory hours a week for one semester. Aerospace Engineering 375 and Mechanical Engineering 340 may not both be counted. Prerequisite: Engineering Mechanics 319 and Physics 303L with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Engineering Mechanics 319 and Physics 303L with a grade of at least C- in each.",
+      "restrictions": "Restricted to aerospace engineering and computational engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering",
+        "bs-computational-engineering"
+      ]
+    },
+    {
+      "code": "ASE 376C",
+      "codes": [
+        "ASE 376C"
+      ],
+      "prefix": "ASE",
+      "number": "376C",
+      "title": "Rocket Engineering Practicum I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 376C": 3
+      },
+      "level": "upper",
+      "description": "An introduction to rocket engineering. Explore a high-level overview of the principles, systems, and design methodologies required to design a vehicle capable of going to space. Participate in project-based work embedded within actual systems of the Texas Rocket Engineering Laboratory. Three lecture hours a week for one semester. Aerospace 376C and 379L (Topic: Rocket Engineering Practicum) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 376D",
+      "codes": [
+        "ASE 376D"
+      ],
+      "prefix": "ASE",
+      "number": "376D",
+      "title": "Rocket Engineering Practicum II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 376D": 3
+      },
+      "level": "upper",
+      "description": "Explore the industry-relevant design and production environment encountered when working on a rocket subsystem in depth. Participate in project work embedded within systems of the Texas Rocket Engineering Laboratory. Three lecture hours a week for one semester. Aerospace Engineering 376D and 379L (Topic: Rocket Engr Practicum II) may not both be counted. Prerequisite: Aerospace Engineering 376C with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 376C with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 376K",
+      "codes": [
+        "ASE 376K"
+      ],
+      "prefix": "ASE",
+      "number": "376K",
+      "title": "Propulsion",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 376K": 3
+      },
+      "level": "upper",
+      "description": "Review of control volume analysis and quasi-one-dimensional compressible flow. Simple propeller theory. Analysis and design of rocket nozzles and air-breathing engines, including performance and cycle analysis; flow in nozzles, diffusers, compressor, and turbine stages; combustion chamber processes and propellants. Includes an introduction to chemical rocket propulsion. Three lecture hours a week for one semester. Prerequisite: Aerospace Engineering 362K with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 362K with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-aerospace-engineering"
+      ]
+    },
+    {
+      "code": "ASE 679H",
+      "codes": [
+        "ASE 679H"
+      ],
+      "prefix": "ASE",
+      "number": "679H",
+      "title": "Undergraduate Honors Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 679H": 6
+      },
+      "level": "upper",
+      "description": "Research performed during two consecutive semesters under the supervision of an engineering faculty member; topics are selected jointly by the student and the faculty member with approval by the director of the Engineering Honors Program. The student makes an oral presentation and writes a thesis. Individual instruction for two semesters. Students pursuing both the Bachelor of Arts, Plan II, and a Bachelor of Science in Engineering may use this course to fulfill the thesis requirement for the Bachelor of Arts, Plan II. Prerequisite: For 679HA, enrollment in the Engineering Honors Program; for 679HB, Aerospace Engineering 679HA and enrollment in the Engineering Honors Program.",
+      "topics": [],
+      "prerequisites": "For 679HA, enrollment in the Engineering Honors Program; for 679HB, Aerospace Engineering 679HA and enrollment in the Engineering Honors Program.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 179K",
+      "codes": [
+        "ASE 179K",
+        "ASE 279K",
+        "ASE 379K"
+      ],
+      "prefix": "ASE",
+      "number": "179K",
+      "title": "Research in Aerospace Engineering",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 179K": 1,
+        "ASE 279K": 2,
+        "ASE 379K": 3
+      },
+      "level": "upper",
+      "description": "Restricted to aerospace engineering majors. Directed study or research in a selected area of aerospace engineering. One, two, or three lecture hours a week for one semester. May be repeated for credit. Prerequisite: Upper-division standing, a University grade point average of at least 3.00, selection of project, and consent of the faculty member directing project and the undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, a University grade point average of at least 3.00, selection of project, and consent of the faculty member directing project and the undergraduate adviser.",
+      "restrictions": "Restricted to aerospace engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 379L",
+      "codes": [
+        "ASE 379L"
+      ],
+      "prefix": "ASE",
+      "number": "379L",
+      "title": "Studies in Aerospace Engineering",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 379L": 3
+      },
+      "level": "upper",
+      "description": "Current topics in aerospace engineering. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Varies with the topic.",
+      "topics": [],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 179R",
+      "codes": [
+        "ASE 179R"
+      ],
+      "prefix": "ASE",
+      "number": "179R",
+      "title": "Research Seminar",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 179R": 1
+      },
+      "level": "upper",
+      "description": "Designed for students who plan to pursue a substantial research project or undergraduate honors thesis in aerospace engineering. Department faculty present information and lead discussions about their current research projects so that students can learn about available research opportunities. One lecture hour a week for one semester. May not be repeated for credit. Offered on the pass/fail basis only. Prerequisite: Completion of at least twenty-four semester hours of coursework and a University grade point average of at least 3.50.",
+      "topics": [],
+      "prerequisites": "Completion of at least twenty-four semester hours of coursework and a University grade point average of at least 3.50.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 179S",
+      "codes": [
+        "ASE 179S",
+        "ASE 279S",
+        "ASE 379S",
+        "ASE 479S",
+        "ASE 579S",
+        "ASE 679S",
+        "ASE 779S",
+        "ASE 879S",
+        "ASE 979S"
+      ],
+      "prefix": "ASE",
+      "number": "179S",
+      "title": "Topics in Aerospace Engineering",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 179S": 1,
+        "ASE 279S": 2,
+        "ASE 379S": 3,
+        "ASE 479S": 4,
+        "ASE 579S": 5,
+        "ASE 679S": 6,
+        "ASE 779S": 7,
+        "ASE 879S": 8,
+        "ASE 979S": 9
+      },
+      "level": "upper",
+      "description": "Used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office or the school's International Engineering Education Programs. Credit is recorded as assigned by the study abroad adviser in the Department of Aerospace Engineering and Engineering Mechanics. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. May be repeated for credit when the topics vary. Offered on the letter-grade basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 479W",
+      "codes": [
+        "ASE 479W"
+      ],
+      "prefix": "ASE",
+      "number": "479W",
+      "title": "Aerial Robotics",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 479W": 4
+      },
+      "level": "upper",
+      "description": "Comprehensive introduction to robotic aircraft. Examine rotorcraft dynamics modeling, feedback control, sensing, state estimation, path planning, machine vision, and decision-making under uncertainty. Design an automation protocol, written in C++, that commands a squad of quadcopters competing in a game. Three lecture hours and three laboratory hours a week for one semester. Aerospace Engineering 379L (Topic: Aerial Robotics) and 479W may not both be counted. Prerequisite: Aerospace Engineering 330M with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Aerospace Engineering 330M with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 380P",
+      "codes": [
+        "ASE 380P"
+      ],
+      "prefix": "ASE",
+      "number": "380P",
+      "title": "Mathematical Analysis for Aerospace Engineers",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 380P": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 381P",
+      "codes": [
+        "ASE 381P"
+      ],
+      "prefix": "ASE",
+      "number": "381P",
+      "title": "System Theory",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 381P": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 382Q",
+      "codes": [
+        "ASE 382Q"
+      ],
+      "prefix": "ASE",
+      "number": "382Q",
+      "title": "Fluid Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 382Q": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 382R",
+      "codes": [
+        "ASE 382R"
+      ],
+      "prefix": "ASE",
+      "number": "382R",
+      "title": "Aerodynamics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 382R": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 384P",
+      "codes": [
+        "ASE 384P"
+      ],
+      "prefix": "ASE",
+      "number": "384P",
+      "title": "Structural and Solid Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 384P": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours or two lecture hours and three laboratory hours a week for one semester, depending on the topic. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 387P",
+      "codes": [
+        "ASE 387P"
+      ],
+      "prefix": "ASE",
+      "number": "387P",
+      "title": "Flight Mechanics, Guidance, Navigation, and Control",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 387P": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 388P",
+      "codes": [
+        "ASE 388P"
+      ],
+      "prefix": "ASE",
+      "number": "388P",
+      "title": "Celestial Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 388P": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 189",
+      "codes": [
+        "ASE 189",
+        "ASE 289",
+        "ASE 389",
+        "ASE 489",
+        "ASE 589",
+        "ASE 689"
+      ],
+      "prefix": "ASE",
+      "number": "189",
+      "title": "Topics in Aerospace Engineering",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 189": 1,
+        "ASE 289": 2,
+        "ASE 389": 3,
+        "ASE 489": 4,
+        "ASE 589": 5,
+        "ASE 689": 6
+      },
+      "level": "graduate",
+      "description": "For each semester hour of credit earned, one lecture hour a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 389P",
+      "codes": [
+        "ASE 389P"
+      ],
+      "prefix": "ASE",
+      "number": "389P",
+      "title": "Satellite Applications",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 389P": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 397",
+      "codes": [
+        "ASE 397"
+      ],
+      "prefix": "ASE",
+      "number": "397",
+      "title": "Graduate Seminar",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 397": 3
+      },
+      "level": "graduate",
+      "description": "Student, faculty, and visitor presentations of current research topics. Three lecture hours a week for one semester. May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 197R",
+      "codes": [
+        "ASE 197R",
+        "ASE 297R",
+        "ASE 397R",
+        "ASE 497R",
+        "ASE 597R",
+        "ASE 697R"
+      ],
+      "prefix": "ASE",
+      "number": "197R",
+      "title": "Research in Aerospace Engineering",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 197R": 1,
+        "ASE 297R": 2,
+        "ASE 397R": 3,
+        "ASE 497R": 4,
+        "ASE 597R": 5,
+        "ASE 697R": 6
+      },
+      "level": "graduate",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 698",
+      "codes": [
+        "ASE 698"
+      ],
+      "prefix": "ASE",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 698": 6
+      },
+      "level": "graduate",
+      "description": "The equivalent of three lecture hours a week for two semesters. Offered on the credit/no credit basis only. Prerequisite: For 698A, graduate standing in aerospace engineering and consent of the graduate adviser; for 698B, Aerospace Engineering 698A.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in aerospace engineering and consent of the graduate adviser; for 698B, Aerospace Engineering 698A.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 398R",
+      "codes": [
+        "ASE 398R"
+      ],
+      "prefix": "ASE",
+      "number": "398R",
+      "title": "Master's Report",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 398R": 3
+      },
+      "level": "graduate",
+      "description": "Preparation of a report to fulfill the requirement for the master's degree under the report option. The equivalent of three lecture hours a week for one semester. Offered on the credit/no credit basis only. Prerequisite: Graduate standing in aerospace engineering and consent of the graduate adviser.",
+      "topics": [],
+      "prerequisites": "Graduate standing in aerospace engineering and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 398T",
+      "codes": [
+        "ASE 398T"
+      ],
+      "prefix": "ASE",
+      "number": "398T",
+      "title": "Supervised Teaching in Aerospace Engineering",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 398T": 3
+      },
+      "level": "graduate",
+      "description": "Teaching methods and objectives, criteria for evaluating teaching effectiveness, procedural rules and regulations, laboratory teaching. Three lecture hours a week for one semester. Offered on the credit/no credit basis only. Prerequisite: Graduate standing and appointment as a teaching assistant.",
+      "topics": [],
+      "prerequisites": "Graduate standing and appointment as a teaching assistant.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "ASE 399W",
+      "codes": [
+        "ASE 399W",
+        "ASE 699W",
+        "ASE 999W"
+      ],
+      "prefix": "ASE",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "ASE 399W": 3,
+        "ASE 699W": 6,
+        "ASE 999W": 9
+      },
+      "level": "graduate",
+      "description": "May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Admission to candidacy for the doctoral degree.",
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Aerospace Engineering",
+      "departmentSlug": "ase",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/ase/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

@@ -1,0 +1,1480 @@
+{
+  "slug": "hed",
+  "prefix": "HED",
+  "name": "Health Education",
+  "file": "hed.json",
+  "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+  "courseCount": 36,
+  "format": "summary",
+  "catalog": "2020-21",
+  "courses": [
+    {
+      "code": "HED 110",
+      "codes": [
+        "HED 110"
+      ],
+      "prefix": "HED",
+      "number": "110",
+      "title": "Freshman seminar",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 110": 1
+      },
+      "level": "lower",
+      "description": "Provides an overview of the life skills that are critical to success, such as academic, social, and health behaviors. Offered on the pass/fail basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 311",
+      "codes": [
+        "HED 311"
+      ],
+      "prefix": "HED",
+      "number": "311",
+      "title": "Introduction to Health Promotion and Behavioral Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 311": 3
+      },
+      "level": "lower",
+      "description": "Restricted to health education and kinesiology majors. Provides an introduction to the concepts and core principles of health promotion and behavioral science. Three lecture hours a week for one semester. Offered on the letter-grade basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to health education and kinesiology majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-kinesiology-and-health"
+      ]
+    },
+    {
+      "code": "HED 119S",
+      "codes": [
+        "HED 119S",
+        "HED 219S",
+        "HED 319S",
+        "HED 419S",
+        "HED 519S",
+        "HED 619S",
+        "HED 719S",
+        "HED 819S",
+        "HED 919S"
+      ],
+      "prefix": "HED",
+      "number": "119S",
+      "title": "Topics in Health Education",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 119S": 1,
+        "HED 219S": 2,
+        "HED 319S": 3,
+        "HED 419S": 4,
+        "HED 519S": 5,
+        "HED 619S": 6,
+        "HED 719S": 7,
+        "HED 819S": 8,
+        "HED 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Kinesiology and Health Education. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 127L",
+      "codes": [
+        "HED 127L",
+        "HED 227L",
+        "HED 327L",
+        "HED 627L"
+      ],
+      "prefix": "HED",
+      "number": "127L",
+      "title": "Fieldwork in Health Promotion",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 127L": 1,
+        "HED 227L": 2,
+        "HED 327L": 3,
+        "HED 627L": 6
+      },
+      "level": "upper",
+      "description": "Restricted to health education and kinesiology majors. Applied experiences in development, delivery, or evaluation of professional health promotion programs. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester, with additional hours to be arranged. No more than twelve semester hours in the following courses may be counted: Health Education 127L, 227L, 327L, 627L, Kinesiology 127L, 227L, 327L, 627L. The six-hour fieldwork/internship will require 270 hours overall or about 20 hours per week. Prerequisite: Upper-division standing, consent of the instructor, and a University grade point average of at least 2.50.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, consent of the instructor, and a University grade point average of at least 2.50.",
+      "restrictions": "Restricted to health education and kinesiology majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 628",
+      "codes": [
+        "HED 628"
+      ],
+      "prefix": "HED",
+      "number": "628",
+      "title": "Internship in Health Promotion",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 628": 6
+      },
+      "level": "upper",
+      "description": "Applied experiences in development, delivery, or evaluation of professional health promotion programs. One conference hour and seventeen hours of fieldwork a week for one semester. May be repeated once for credit. Prerequisite: Upper-division standing, consent of the director of the degree program in kinesiology, and a University grade point average of at least 2.50. A higher grade point average may be required.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, consent of the director of the degree program in kinesiology, and a University grade point average of at least 2.50. A higher grade point average may be required.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 329K",
+      "codes": [
+        "HED 329K"
+      ],
+      "prefix": "HED",
+      "number": "329K",
+      "title": "Child and Adolescent Health",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 329K": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in the College of Education. The foundations of child and adolescent health; health education; and the biological, environmental, and behavioral health determinants of health. Includes the application of evidence-based child and adolescent health promotion concepts; prominent health risk behaviors established during youth that increase the risk of morbidity and mortality; and the application of personal health and wellness information. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the College of Education.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-applied-learning",
+        "bs-public-health",
+        "communication-health-communication-minor",
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "HED 129S",
+      "codes": [
+        "HED 129S",
+        "HED 229S",
+        "HED 329S",
+        "HED 629S"
+      ],
+      "prefix": "HED",
+      "number": "129S",
+      "title": "Topics in Health Education",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 129S": 1,
+        "HED 229S": 2,
+        "HED 329S": 3,
+        "HED 629S": 6
+      },
+      "level": "upper",
+      "description": "Restricted to health education and kinesiology majors. Credit is recorded while the student is enrolled at another institution in a program administered by the University's Study Abroad Office. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. Credit is recorded as assigned by the study abroad adviser in the Department of Kinesiology and Health Education. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to health education and kinesiology majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 335",
+      "codes": [
+        "HED 335"
+      ],
+      "prefix": "HED",
+      "number": "335",
+      "title": "Theories of Substance Use and Abuse",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 335": 3
+      },
+      "level": "upper",
+      "description": "Restricted to health education and kinesiology majors. An introduction to the psychological, social, pharmacological, and cultural aspects of substance use and abuse. Includes a study and critique of the theories of substance use and abuse. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to health education and kinesiology majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health",
+        "communication-health-communication-minor",
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "HED 343",
+      "codes": [
+        "HED 343"
+      ],
+      "prefix": "HED",
+      "number": "343",
+      "title": "Foundations of Epidemiology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 343": 3
+      },
+      "level": "upper",
+      "description": "Same as Health and Society 350E. Introduction to the basic tenets of epidemiology as well as the different types of epidemiological study designs. Three lecture hours a week for one semester. Only one of the following may be counted: Health Education 343, Health and Society 340 (Topic 1), 350E. Prerequisite: Consent of instructor.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-kinesiology-and-health",
+        "communication-health-communication-minor",
+        "health-and-society",
+        "natural-sciences-applied-statistical-modeling-certificate",
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "HED 350",
+      "codes": [
+        "HED 350"
+      ],
+      "prefix": "HED",
+      "number": "350",
+      "title": "Theories of Health Promotion & Behavioral Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 350": 3
+      },
+      "level": "upper",
+      "description": "Restricted to health promotion majors. Introduction to the field of health promotion, as applicable in the fields of health and education: theories, processes, activities, and settings for health promotion practice. Three lecture hours a week for one semester. Health Education 350 and 370K (Topic 1) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to health promotion majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-kinesiology-and-health"
+      ]
+    },
+    {
+      "code": "HED 351",
+      "codes": [
+        "HED 351"
+      ],
+      "prefix": "HED",
+      "number": "351",
+      "title": "Needs Assessment and Program Planning",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 351": 3
+      },
+      "level": "upper",
+      "description": "Restricted to health promotion majors. Introduction to the processes of planning, implementing, and evaluating health promotion programs. Three lecture hours a week for one semester. Only one of the following may be counted: Health Education 351, 352K (Topic 1), 371K. Prerequisite: Health Education 350.",
+      "topics": [],
+      "prerequisites": "Health Education 350.",
+      "restrictions": "Restricted to health promotion majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-kinesiology-and-health"
+      ]
+    },
+    {
+      "code": "HED 352K",
+      "codes": [
+        "HED 352K"
+      ],
+      "prefix": "HED",
+      "number": "352K",
+      "title": "Studies in Health: Topical Studies",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 352K": 3
+      },
+      "level": "upper",
+      "description": "Analysis and synthesis of the literature and discussion of current and specific issues in health. Three lecture hours a week for one semester. Laboratory work is required for some topics. May be repeated for credit when the topics vary. Prerequisite: Varies with the topic.",
+      "topics": [],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health",
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "HED 360",
+      "codes": [
+        "HED 360"
+      ],
+      "prefix": "HED",
+      "number": "360",
+      "title": "Adolescent Health Risk Behavior",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 360": 3
+      },
+      "level": "upper",
+      "description": "Overview of the biological, psychological, social, and environmental determinants of adolescent risk-taking behavior. Focuses on selected behaviors that can result in adolescent mortality, morbidity and social problems including: violence, sexual behavior, obesity-related behaviors, depression, alcohol, tobacco, and other substance use. Three lecture hours a week for one semester. Health Education 360 and 370K (Topic 2) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    },
+    {
+      "code": "HED 361",
+      "codes": [
+        "HED 361"
+      ],
+      "prefix": "HED",
+      "number": "361",
+      "title": "Psychosocial Issues in Women's Health",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 361": 3
+      },
+      "level": "upper",
+      "description": "Same as Women's and Gender Studies 345 (Topic 35). Explores psychosocial issues in women's physical and mental health, including traditional reproductive issues, disorders that are more common in women than in men, and the leading causes of death in women. Covers gender influences on health risk behaviors, and societal influences on women's health through a consideration of social norms and roles. Three lecture hours a week for one semester. Only one of the following may be counted: Health Education 352K (Topic 2: Psychosocial Issues in Women's Health), 361, Women's and Gender Studies 345 (Topic 35). Prerequisite: Upper-division standing.",
+      "topics": [],
+      "prerequisites": "Upper-division standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    },
+    {
+      "code": "HED 364",
+      "codes": [
+        "HED 364"
+      ],
+      "prefix": "HED",
+      "number": "364",
+      "title": "Strategic Health Communication",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 364": 3
+      },
+      "level": "upper",
+      "description": "Restricted to health education majors, kinesiology majors, and youth and community studies majors. Introduces essential components of effective communication strategies and persuasive messaging techniques to aid in the development of a strategic health campaign for a client in an allied health field. Three lecture hours a week for one semester. Health Education 352K (Topic 4) and 364 may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to health education majors, kinesiology majors, and youth and community studies majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-nutrition"
+      ]
+    },
+    {
+      "code": "HED 365",
+      "codes": [
+        "HED 365"
+      ],
+      "prefix": "HED",
+      "number": "365",
+      "title": "Social Determinants of Health and Health Disparities",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 365": 3
+      },
+      "level": "upper",
+      "description": "Restricted to health education and kinesiology majors. Explores social determinants of health and health disparities, as well as strategies to reduce them. Three lecture hours a week for one semester. Prerequisite: Upper-division standing.",
+      "topics": [],
+      "prerequisites": "Upper-division standing.",
+      "restrictions": "Restricted to health education and kinesiology majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 366",
+      "codes": [
+        "HED 366"
+      ],
+      "prefix": "HED",
+      "number": "366",
+      "title": "Human Sexuality",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 366": 3
+      },
+      "level": "upper",
+      "description": "Analysis of the physiological, psychological, and social factors in human sexuality. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-communication-and-leadership"
+      ]
+    },
+    {
+      "code": "HED 370K",
+      "codes": [
+        "HED 370K"
+      ],
+      "prefix": "HED",
+      "number": "370K",
+      "title": "Topical Seminar in Health Promotion",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 370K": 3
+      },
+      "level": "upper",
+      "description": "Identification, causes, incidence, prevention, control, and social implications of major problems in health. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Varies with the topic.",
+      "topics": [],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health",
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "HED 371K",
+      "codes": [
+        "HED 371K"
+      ],
+      "prefix": "HED",
+      "number": "371K",
+      "title": "Foundations of Health Promotion II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 371K": 3
+      },
+      "level": "upper",
+      "description": "Introduction to the processes of planning, implementing, and evaluating health promotion programs. Three lecture hours a week for one semester. Only one of the following may be counted: Health Education 351, 352K (Topic 1), 371K. Prerequisite: Upper-division standing and Health Education 370K (Topic 1).",
+      "topics": [],
+      "prerequisites": "Upper-division standing and Health Education 370K (Topic 1).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    },
+    {
+      "code": "HED 373",
+      "codes": [
+        "HED 373"
+      ],
+      "prefix": "HED",
+      "number": "373",
+      "title": "Evaluation and Research Design",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 373": 3
+      },
+      "level": "upper",
+      "description": "Restricted to health promotion students. Fosters a knowledge and understanding of the research process and uses this knowledge to plan and evaluate health promotion programs. Subjects include types of experimental and non-experimental research, validity, reliability, experimental and quasi-experimental research designs, data collection procedures, measurement of health knowledge, attitudes and behaviors, data analysis, and the presentation of results. Three lecture hours a week for one semester. Prerequisite: Upper-division standing.",
+      "topics": [],
+      "prerequisites": "Upper-division standing.",
+      "restrictions": "Restricted to health promotion students.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-kinesiology-and-health",
+        "bs-nutrition",
+        "bs-public-health",
+        "business-health-care-reform-and-innovation-minor",
+        "natural-sciences-applied-statistical-modeling-certificate",
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "HED 178C",
+      "codes": [
+        "HED 178C",
+        "HED 278C",
+        "HED 378C",
+        "HED 678C"
+      ],
+      "prefix": "HED",
+      "number": "178C",
+      "title": "Fieldwork in Health",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 178C": 1,
+        "HED 278C": 2,
+        "HED 378C": 3,
+        "HED 678C": 6
+      },
+      "level": "upper",
+      "description": "Undergraduate research and/or experience with a health agency in the field attempting to analyze or solve community health problems through education; students are supervised by the health agency and by the kinesiology and health education faculty. For each semester hour of credit earned, two laboratory hours a week for one semester. May be repeated for credit when the topics vary. Offered on the pass/fail basis only. Prerequisite: Upper-division standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 378D",
+      "codes": [
+        "HED 378D"
+      ],
+      "prefix": "HED",
+      "number": "378D",
+      "title": "Peer Health Leadership I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 378D": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in the University Health Services program. Literature and discussion of current and specific issues in health. One conference hour and eight hours of fieldwork a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Consent of instructor.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": "Restricted to students in the University Health Services program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "HED 178E",
+      "codes": [
+        "HED 178E"
+      ],
+      "prefix": "HED",
+      "number": "178E",
+      "title": "Peer Health Leadership II",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 178E": 1
+      },
+      "level": "upper",
+      "description": "Restricted to students in the University Health Services program. Literature and discussion of current and specific issues in health. One conference hour and two hours of fieldwork a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Consent of instructor.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": "Restricted to students in the University Health Services program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 178F",
+      "codes": [
+        "HED 178F"
+      ],
+      "prefix": "HED",
+      "number": "178F",
+      "title": "Peer Health Leadership III",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 178F": 1
+      },
+      "level": "upper",
+      "description": "Restricted to students in the University Health Services program. Literature and discussion of current and specific issues in health. One conference hour and two hours of fieldwork a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Consent of instructor.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": "Restricted to students in the University Health Services program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 178G",
+      "codes": [
+        "HED 178G"
+      ],
+      "prefix": "HED",
+      "number": "178G",
+      "title": "Applied Peer Education",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 178G": 1
+      },
+      "level": "upper",
+      "description": "Continue to examine concepts related to peer education, public health, and health promotion. Discuss campus resources and learn how to integrate that information in workshops, campus events, and public health initiatives. Work collaboratively in pods which aim to promote comprehensive health promotion strategies across campus. Explore group facilitation and peer-led discussion skills. One-and-one-half lecture hours and the equivalent of two service hours a week for one semester Only one of the following may be counted: Health Education 178E (Topic 1), 178E (Topic 2), 178G. Offered on the pass/fail basis only. Prerequisite: Health Education 378I and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Health Education 378I and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 378I",
+      "codes": [
+        "HED 378I"
+      ],
+      "prefix": "HED",
+      "number": "378I",
+      "title": "Foundations of Peer Health Leadership",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 378I": 3
+      },
+      "level": "upper",
+      "description": "As incoming peer educators, explore content related to health promotion among college students and examine how to effectively use that information in their role. Deliver workshops, attend Longhorn Wellness Center (LWC) events, represent the LWC at campus functions, and develop public health initiatives and projects. Three lecture hours and the equivalent of one service hour a week for one semester. Only one of the following may be counted: Health Education 378D (Topic 1), 378D (Topic 2), 378I. Offered on the letter-grade basis only. Prerequisite: Consent of instructor.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 178J",
+      "codes": [
+        "HED 178J"
+      ],
+      "prefix": "HED",
+      "number": "178J",
+      "title": "Fieldwork in Peer Education",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 178J": 1
+      },
+      "level": "upper",
+      "description": "Continue to explore the skills necessary to be effective public health promotion peer educators. Deliver workshops, serve as mentors to the new class of peer educators, attend Longhorn Wellness Center (LWC) events, represent the LWC at campus functions, and develop initiatives and projects in committees. Examine how peer educator skills apply to professional development skills. One-and-one-half lecture hours and the equivalent of two service hours a week for one semester. Only one of the following may be counted: Health Education 178E (Topic 1), 178E (Topic 2), 178J. Offered on the pass/fail basis only. Prerequisite: Health Education 178G and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Health Education 178G and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 386",
+      "codes": [
+        "HED 386"
+      ],
+      "prefix": "HED",
+      "number": "386",
+      "title": "Research Methodologies",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 386": 3
+      },
+      "level": "graduate",
+      "description": "Disciplines of research methods, research design, data-producing techniques, treatment and interpretation of data, reporting on research. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 395",
+      "codes": [
+        "HED 395"
+      ],
+      "prefix": "HED",
+      "number": "395",
+      "title": "Advanced Topical Studies",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 395": 3
+      },
+      "level": "graduate",
+      "description": "Group and individual studies of advanced topics; critique and synthesis of research findings and of literature. The equivalent of three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 196",
+      "codes": [
+        "HED 196",
+        "HED 296",
+        "HED 396"
+      ],
+      "prefix": "HED",
+      "number": "196",
+      "title": "Doctoral Seminar",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 196": 1,
+        "HED 296": 2,
+        "HED 396": 3
+      },
+      "level": "graduate",
+      "description": "Individual or shared project research with reports evaluated by seminar participants and the instructor. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Graduate standing and written consent form.",
+      "topics": [],
+      "prerequisites": "Graduate standing and written consent form.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 296T",
+      "codes": [
+        "HED 296T",
+        "HED 396T"
+      ],
+      "prefix": "HED",
+      "number": "296T",
+      "title": "Directed Research in Health Education",
+      "hours": {
+        "min": 2,
+        "max": 3,
+        "values": [
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 296T": 2,
+        "HED 396T": 3
+      },
+      "level": "graduate",
+      "description": "Investigation of assigned problems under the direction of a Graduate Studies Committee member; development and demonstration of competence in research design and execution; production of an acceptably written research report. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. May be repeated for credit. Prerequisite: Graduate standing and written consent form.",
+      "topics": [],
+      "prerequisites": "Graduate standing and written consent form.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 197",
+      "codes": [
+        "HED 197",
+        "HED 397"
+      ],
+      "prefix": "HED",
+      "number": "197",
+      "title": "Research Problems",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 197": 1,
+        "HED 397": 3
+      },
+      "level": "graduate",
+      "description": "Individual or group research in a specialized area of health education. The equivalent of one or three lecture hours a week for one semester. May be repeated for credit. Prerequisite: Graduate standing and written consent form.",
+      "topics": [],
+      "prerequisites": "Graduate standing and written consent form.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 397P",
+      "codes": [
+        "HED 397P",
+        "HED 697P"
+      ],
+      "prefix": "HED",
+      "number": "397P",
+      "title": "Graduate Internship",
+      "hours": {
+        "min": 3,
+        "max": 6,
+        "values": [
+          3,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 397P": 3,
+        "HED 697P": 6
+      },
+      "level": "graduate",
+      "description": "Supervised practice in a professional organization or institution. The equivalent of nine or eighteen laboratory hours a week for one semester. May be repeated for credit by doctoral students. Prerequisite: Graduate standing and admission by internship committee.",
+      "topics": [],
+      "prerequisites": "Graduate standing and admission by internship committee.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 698",
+      "codes": [
+        "HED 698"
+      ],
+      "prefix": "HED",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 698": 6
+      },
+      "level": "graduate",
+      "description": "The equivalent of three lecture hours a week for two semesters. Offered on the credit/no credit basis only. Prerequisite: For 698A, graduate standing in health education and written consent of the graduate adviser; for 698B, Health Education 698A and written consent of the graduate adviser.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in health education and written consent of the graduate adviser; for 698B, Health Education 698A and written consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 398T",
+      "codes": [
+        "HED 398T"
+      ],
+      "prefix": "HED",
+      "number": "398T",
+      "title": "Teaching in Higher Education",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 398T": 3
+      },
+      "level": "graduate",
+      "description": "Provides graduate students with the knowledge and ability to teach in higher education. An overview of diverse instructional strategies, common issues in teaching and learning, short- and long-term planning, practical aspects of course design and management, as well as assessment and grading practices. Reviews historical perspectives on the research in teaching and learning. Three lecture hours a week for one semester. May be repeated for credit. Offered on the letter-grade basis only. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "HED 399W",
+      "codes": [
+        "HED 399W",
+        "HED 699W",
+        "HED 999W"
+      ],
+      "prefix": "HED",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HED 399W": 3,
+        "HED 699W": 6,
+        "HED 999W": 9
+      },
+      "level": "graduate",
+      "description": "May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Admission to candidacy for the doctoral degree.",
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Education",
+      "departmentSlug": "hed",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/hed/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

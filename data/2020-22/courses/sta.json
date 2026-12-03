@@ -1,0 +1,757 @@
+{
+  "slug": "sta",
+  "prefix": "STA",
+  "name": "Statistics",
+  "file": "sta.json",
+  "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+  "courseCount": 18,
+  "format": "summary",
+  "catalog": "2020-21",
+  "courses": [
+    {
+      "code": "STA 301",
+      "codes": [
+        "STA 301"
+      ],
+      "prefix": "STA",
+      "number": "301",
+      "title": "Introduction to Data Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 301": 3
+      },
+      "level": "lower",
+      "description": "Restricted to students in the McCombs School of Business. An introduction to the principles and practice of data science for business applications. Explore tidying, summarizing, and visualizing data; statistical computing in R; linear regression; introduction to predictive modeling and out-of-sample model validation; uncertainty quantification using resampling methods; basic probability models, including the normal and binomial distributions; and statistical hypothesis testing. The equivalent of three lecture hours a week for one semester. Offered on the letter-grade basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "business-business-analytics-minor"
+      ]
+    },
+    {
+      "code": "STA 301H",
+      "codes": [
+        "STA 301H"
+      ],
+      "prefix": "STA",
+      "number": "301H",
+      "title": "Introduction to Data Science: Honors",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 301H": 3
+      },
+      "level": "lower",
+      "description": "Restricted to students in the McCombs School of Business Honors Program. An introduction to the principles and practice of data science for business applications. Explore tidying, summarizing, and visualizing data; statistical computing in R; linear regression; introduction to predictive modeling and out-of-sample model validation; uncertainty quantification using resampling methods; basic probability models, including the normal and binomial distributions; and statistical hypothesis testing. The equivalent of three lecture hours a week for one semester. Offered on the letter-grade basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "business-honors-program"
+      ]
+    },
+    {
+      "code": "STA 309",
+      "codes": [
+        "STA 309"
+      ],
+      "prefix": "STA",
+      "number": "309",
+      "title": "Elementary Business Statistics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 309": 3
+      },
+      "level": "lower",
+      "description": "Restricted to students in the McCombs School of Business. Training in the use of data to gain insight into business problems; describing distributions (center, spread, change, and relationships), producing data (experiments and sampling), probability and inference (means, proportions, differences, regression and correlation). Three lecture hours a week for one semester. Only one of the following may be counted: Educational Psychology 371, Mathematics 316, Statistics 309, 309H, or Statistics and Data Sciences 301. Offered on the letter-grade basis only. Prerequisite: Mathematics 408Q or credit or registration for Mathematics 408D, 408L, or 408S.",
+      "topics": [],
+      "prerequisites": "Mathematics 408Q or credit or registration for Mathematics 408D, 408L, or 408S.",
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "government",
+        "natural-sciences-applied-statistical-modeling-certificate"
+      ]
+    },
+    {
+      "code": "STA 309H",
+      "codes": [
+        "STA 309H"
+      ],
+      "prefix": "STA",
+      "number": "309H",
+      "title": "Elementary Business Statistics: Honors",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 309H": 3
+      },
+      "level": "lower",
+      "description": "Restricted to students admitted to the McCombs School of Business Honors Program. Training in the use of data to gain insight into business problems; describing distributions (center, spread, change, and relationships), producing data (experiments and sampling), probability and inference (means, proportions, differences, regression and correlation). Three lecture hours a week for one semester. Only one of the following may be counted: Educational Psychology 371, Mathematics 316, Statistics 309, 309H and Statistics and Data Sciences 301. Offered on the letter-grade basis only. Prerequisite: Twenty-four semester hours of college credit, including Mathematics 408Q, 408D, 408L, or 408S.",
+      "topics": [],
+      "prerequisites": "Twenty-four semester hours of college credit, including Mathematics 408Q, 408D, 408L, or 408S.",
+      "restrictions": "Restricted to students admitted to the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 235",
+      "codes": [
+        "STA 235"
+      ],
+      "prefix": "STA",
+      "number": "235",
+      "title": "Data Science for Business Applications",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 235": 2
+      },
+      "level": "upper",
+      "description": "Restricted to students in the McCombs School of Business. Examine data science for business applications at the intermediate level. Explore building and validating predictive models; advanced regression modeling, including an in-depth treatment of regression; models for binary outcomes; and causal inference. The equivalent of two lecture hours a week for one semester. Statistics 235 and 235H may not both be counted. Offered on the letter-grade basis only. Prerequisite: Statistics 301 or 301H, Mathematics 408Q or credit or registration for Mathematics 408D, 408L, or 408S.",
+      "topics": [],
+      "prerequisites": "Statistics 301 or 301H, Mathematics 408Q or credit or registration for Mathematics 408D, 408L, or 408S.",
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "business-business-analytics-minor"
+      ]
+    },
+    {
+      "code": "STA 235H",
+      "codes": [
+        "STA 235H"
+      ],
+      "prefix": "STA",
+      "number": "235H",
+      "title": "Data Science for Business Applications: Honors",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 235H": 2
+      },
+      "level": "upper",
+      "description": "Restricted to students in the McCombs School of Business Honors Program. Examine data science for business applications at the intermediate level. Explore building and validating predictive models; advanced regression modeling, including an in-depth treatment of regression; models for binary outcomes; and causal inference. The equivalent of two lecture hours a week for one semester. Statistics 235 and 235H may not both be counted. Offered on the letter-grade basis only. Prerequisite: Statistics 301 or 301H, Mathematics 408Q or credit or registration for Mathematics 408D, 408L, or 408S.",
+      "topics": [],
+      "prerequisites": "Statistics 301 or 301H, Mathematics 408Q or credit or registration for Mathematics 408D, 408L, or 408S.",
+      "restrictions": "Restricted to students in the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-computer-science",
+        "business-honors-program"
+      ]
+    },
+    {
+      "code": "STA 140S",
+      "codes": [
+        "STA 140S",
+        "STA 240S",
+        "STA 340S",
+        "STA 440S",
+        "STA 540S",
+        "STA 640S",
+        "STA 740S",
+        "STA 840S",
+        "STA 940S"
+      ],
+      "prefix": "STA",
+      "number": "140S",
+      "title": "Topics in Statistics",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 140S": 1,
+        "STA 240S": 2,
+        "STA 340S": 3,
+        "STA 440S": 4,
+        "STA 540S": 5,
+        "STA 640S": 6,
+        "STA 740S": 7,
+        "STA 840S": 8,
+        "STA 940S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office or the school's BBA Exchange Programs. Credit is recorded as assigned by the study abroad adviser in the Department of Information, Risk, and Operations Management. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 371G",
+      "codes": [
+        "STA 371G"
+      ],
+      "prefix": "STA",
+      "number": "371G",
+      "title": "Statistics and Modeling",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 371G": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in a business major. Focuses on methods used to model and analyze data. Explores multiple regression models and their application in the functional areas of business, time-series models, decision analysis and the value of information, and simulation-based methods. Three lecture hours a week for one semester. Only one of the following may be counted: Statistics 371G, 371H, 375, 375H. Offered on the letter-grade basis only. Prerequisite: Management Information Systems 301, 301H, or 310; Statistics 309 or 309H; and credit or registration for Business Administration 324 or 324H.",
+      "topics": [],
+      "prerequisites": "Management Information Systems 301, 301H, or 310; Statistics 309 or 309H; and credit or registration for Business Administration 324 or 324H.",
+      "restrictions": "Restricted to students in a business major.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "natural-sciences-applied-statistical-modeling-certificate"
+      ]
+    },
+    {
+      "code": "STA 371H",
+      "codes": [
+        "STA 371H"
+      ],
+      "prefix": "STA",
+      "number": "371H",
+      "title": "Statistics and Modeling: Honors",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 371H": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students admitted to the McCombs School of Business Honors Program. Focuses on methods used to model and analyze data. Explores multiple regression models and their application in the functional areas of business, time-series models, decision analysis and the value of information, and simulation-based methods. Three lecture hours a week for one semester. Only one of the following may be counted: Statistics 371G, 371H, 375, 375H. Offered on the letter-grade basis only. Prerequisite: Management Information Systems 301, 301H, or 310; Mathematics 408D, 408L, 408M or 408S; Statistics 309 or 309H; and credit or registration for Business Administration 324H.",
+      "topics": [],
+      "prerequisites": "Management Information Systems 301, 301H, or 310; Mathematics 408D, 408L, 408M or 408S; Statistics 309 or 309H; and credit or registration for Business Administration 324H.",
+      "restrictions": "Restricted to students admitted to the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "natural-sciences-applied-statistical-modeling-certificate"
+      ]
+    },
+    {
+      "code": "STA 172",
+      "codes": [
+        "STA 172",
+        "STA 272",
+        "STA 372"
+      ],
+      "prefix": "STA",
+      "number": "172",
+      "title": "Topics in Statistics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 172": 1,
+        "STA 272": 2,
+        "STA 372": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in the McCombs School of Business. For each semester hour of credit earned, one lecture hour a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Upper-division standing, and Statistics 301, 301H, 309 or 309H with a grade of at least C-; additional prerequisites vary with the topic.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, and Statistics 301, 301H, 309 or 309H with a grade of at least C-; additional prerequisites vary with the topic.",
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "business-business-analytics-minor",
+        "finance",
+        "natural-sciences-applied-statistical-modeling-certificate"
+      ]
+    },
+    {
+      "code": "STA 375",
+      "codes": [
+        "STA 375"
+      ],
+      "prefix": "STA",
+      "number": "375",
+      "title": "Statistics and Modeling for Finance",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 375": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in the McCombs School of Business. Methods used to model and analyze data, especially as applied to problems related to finance. Explores regression models, time-series models, decision analysis and simulation-based methods. Three lecture hours a week for one semester. Only one of the following may be counted: Statistics 371G, 371H, 375, 375H. Prerequisite: Management Information Systems 301, 301H, or 310; Mathematics 408D, 408L, 408M or 408S; Statistics 309 or 309H; and credit or registration for Business Administration 324 or 324H.",
+      "topics": [],
+      "prerequisites": "Management Information Systems 301, 301H, or 310; Mathematics 408D, 408L, 408M or 408S; Statistics 309 or 309H; and credit or registration for Business Administration 324 or 324H.",
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "natural-sciences-applied-statistical-modeling-certificate"
+      ]
+    },
+    {
+      "code": "STA 375H",
+      "codes": [
+        "STA 375H"
+      ],
+      "prefix": "STA",
+      "number": "375H",
+      "title": "Statistics and Modeling for Finance: Honors",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 375H": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students admitted to the McCombs School of Business Honors Program. Methods used to model and analyze data, especially as applied to problems related to finance. Explores regression models, time-series models, decision analysis and simulation-based methods. Three lecture hours a week for one semester. Only one of the following may be counted: Statistics 371G, 371H, 375, 375H. Offered on the letter-grade basis only. Prerequisite: Management Information Systems 301, 301H, or 310; Mathematics 408D, 408L, 408M or 408S; Statistics 309 or 309H; and credit or registration for Business Administration 324H.",
+      "topics": [],
+      "prerequisites": "Management Information Systems 301, 301H, or 310; Mathematics 408D, 408L, 408M or 408S; Statistics 309 or 309H; and credit or registration for Business Administration 324H.",
+      "restrictions": "Restricted to students admitted to the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "natural-sciences-applied-statistical-modeling-certificate"
+      ]
+    },
+    {
+      "code": "STA 376",
+      "codes": [
+        "STA 376"
+      ],
+      "prefix": "STA",
+      "number": "376",
+      "title": "Intermediate Statistics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 376": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in a business major. Analysis of forecasting techniques and theory; macroeconomic models; long-range and short-term forecasting; forecasting for the firm, using case material. Three lecture hours a week for one semester. Prerequisite: Statistics 301, 301H, 309 or 309H.",
+      "topics": [],
+      "prerequisites": "Statistics 301, 301H, 309 or 309H.",
+      "restrictions": "Restricted to students in a business major.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180",
+      "codes": [
+        "STA 180",
+        "STA 280",
+        "STA 380"
+      ],
+      "prefix": "STA",
+      "number": "180",
+      "title": "Seminar in Business Statistics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 180": 1,
+        "STA 280": 2,
+        "STA 380": 3
+      },
+      "level": "graduate",
+      "description": "Selected topics in the applications of statistical methods to business problems. For each semester hour of credit earned, one lecture hour a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing; additional prerequisites vary with the topic.",
+      "topics": [],
+      "prerequisites": "Graduate standing; additional prerequisites vary with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 280N",
+      "codes": [
+        "STA 280N"
+      ],
+      "prefix": "STA",
+      "number": "280N",
+      "title": "Topics in Statistics",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 280N": 2
+      },
+      "level": "graduate",
+      "description": "Two lecture hours a week for one semester. May be repeated for credit when the topics vary. Offered on the letter-grade basis only. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 381",
+      "codes": [
+        "STA 381"
+      ],
+      "prefix": "STA",
+      "number": "381",
+      "title": "Sampling",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 381": 3
+      },
+      "level": "graduate",
+      "description": "Theory of sampling; sample design, including stratified, systematic, and multistage sampling; nonsampling errors. Three lecture hours a week for one semester. Prerequisite: Graduate standing and Business Administration 386T.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Business Administration 386T.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 184N",
+      "codes": [
+        "STA 184N",
+        "STA 284N",
+        "STA 384N"
+      ],
+      "prefix": "STA",
+      "number": "184N",
+      "title": "Topics in Business Analytics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 184N": 1,
+        "STA 284N": 2,
+        "STA 384N": 3
+      },
+      "level": "graduate",
+      "description": "Restricted to students admitted to Master's of Science in Information, Risk, and Operations Management program. Selected topics in business analytics. May be repeated for credit when the topics vary. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "Restricted to students admitted to Master's of Science in Information, Risk, and Operations Management program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 287",
+      "codes": [
+        "STA 287",
+        "STA 387"
+      ],
+      "prefix": "STA",
+      "number": "287",
+      "title": "Business Analytics and Decision Modeling",
+      "hours": {
+        "min": 2,
+        "max": 3,
+        "values": [
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "STA 287": 2,
+        "STA 387": 3
+      },
+      "level": "graduate",
+      "description": "Introduction to some of the basic concepts in quantitative business analysis that are used to support organizational decision making over various time frames. Explores methods that apply to all areas of an organization, with emphasis on financial decision making. For 287, four lecture hours a week for a half a semester; for 387, three lecture hours a week for one semester. Prerequisite: Graduate standing and admission to the McCombs School of Business.",
+      "topics": [],
+      "prerequisites": "Graduate standing and admission to the McCombs School of Business.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "slug": "semiconductor-science-engineering-heterogeneous-integration-minor",
+  "name": "Semiconductor Science and Engineering: Heterogeneous Integration Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/semiconductor-science-engineering-heterogeneous-integration-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "SSE 360",
+                  "title": "Introduction to Semiconductor Science and Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 302",
+                  "title": "Introduction to Electrical Engineering (Required only for students without credit for ECE 302 or M E 340 or PHY 338K)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SSE 360S",
+                  "title": "Advanced Packaging Manufacturing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SSE 385C",
+                  "title": "Microelectronics Packaging and Thermal Management",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CH 367C",
+                      "title": "Materials Chemistry",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 367P",
+                      "title": "Introduction to Polymer Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 375P",
+                      "title": "Advanced Topics in Polymer Science (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CHE 323",
+                      "title": "Chemical Engineering for Micro- and Nanofabrication",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CHE 350",
+                      "title": "Chemical Engineering Materials",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 440",
+                      "title": "Integrated Circuit Nanomanufacturing Techniques",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SSE 385D",
+                      "title": "Materials for Packaging and Heterogeneous Integration",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "It is expected that students will start the minor in the second semester of their sophomore year.",
+    "Academic course requirements include a three-hour gateway course and 12 additional hours from one of four tracks, for a total of 15 semester credit hours. Students may select from one of four tracks: semiconductor manufacturing, circuits and systems, heterogeneous integration, or semiconductor devices.",
+    "All students must take Gateway class SSE 360 .",
+    "Students with credit for ECE 302 or M E 340 or PHY 338K will take 12 semester credit hours in their chosen track. Students who have not taken ECE 302 or M E 340 or PHY 338K are required to take ECE 302 as preparation for semiconductors-relevant courses in areas outside of their declared major and 9 semester credit hours in one of the four tracks.",
+    "At least nine of the hours required for the minor must include coursework not used to satisfy the requirements of the student’s major.",
+    "All courses must be taken on a letter-grade basis, with a combined grade point average of at least 2.00."
+  ],
+  "reviewCount": 6,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Semiconductor Science and Engineering: Heterogeneous Integration",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "SSE",
+  "deptLong": "Semiconductor Science and Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "CH 367C",
+    "CH 367P",
+    "CH 375P",
+    "CHE 323",
+    "CHE 350",
+    "ECE 302",
+    "ECE 440",
+    "SSE 360",
+    "SSE 360S",
+    "SSE 385C",
+    "SSE 385D"
+  ],
+  "unknownCourseCodes": []
+}

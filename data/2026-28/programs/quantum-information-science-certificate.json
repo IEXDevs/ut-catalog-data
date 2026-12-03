@@ -1,0 +1,265 @@
+{
+  "slug": "quantum-information-science-certificate",
+  "name": "Quantum Information Science Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/quantum-information-science-certificate/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "C S 109.1",
+                      "title": "Quantum Computing I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 178.1",
+                      "title": "Quantum Computing II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 358H",
+                      "title": "Introduction to Quantum Information Science: Honors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PHY 373",
+                      "title": "Quantum Physics I: Foundations",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 362K",
+                      "title": "Quantum Physics II: Atoms and Molecules",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 331",
+                      "title": "Algorithms and Complexity",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "C S 331H",
+                          "title": "Algorithms and Complexity: Honors",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 358H",
+                      "title": "Introduction to Quantum Information Science: Honors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 340L",
+                      "title": "Matrices and Matrix Calculations",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "M 341",
+                          "title": "Linear Algebra and Matrix Theory",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 346",
+                      "title": "Applied Linear Algebra",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Independent Research Project. This may be taken, for example, as one of the following courses:",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 371C",
+                      "title": "Individual Study in Physics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 370",
+                      "title": "Undergraduate Reading and Research",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 375C",
+                      "title": "Topics in Conference Course: Computer-Assisted",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "The student conducts independent research on some aspect of quantum information science and completes a final report describing their work. The topic must be approved by a university faculty or research staff member and will be conducted under their supervision.",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "C S 358H may only be counted toward one of the certificate requirements. With the approval of the certificate program faculty, other appropriate courses may be counted toward the certificate requirements.",
+    "A a grade of at least C- in each course is required.",
+    "Courses that appear in multiple approved course lists may be used to satisfy only one requirement."
+  ],
+  "reviewCount": 7,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Quantum Information Science",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "C S",
+  "deptLong": "Computer Science",
+  "deptSource": "courses",
+  "courseCodes": [
+    "C S 109.1",
+    "C S 178.1",
+    "C S 331",
+    "C S 331H",
+    "C S 358H",
+    "C S 370",
+    "M 340L",
+    "M 341",
+    "M 346",
+    "M 375C",
+    "PHY 362K",
+    "PHY 371C",
+    "PHY 373"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,719 @@
+{
+  "slug": "public-affairs-bapubaff",
+  "name": "Public Affairs (BAPubAff)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/public-affairs-bapubaff/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "P A 301",
+                  "title": "Foundations of Public Affairs",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "P A 305",
+                  "title": "Analysis of Policy Adoption and Implementation",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "P A 311L",
+                  "title": "Qualitative Methods for Public Affairs",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "P A 311N",
+                  "title": "Quantitative Methods for Public Affairs",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "P A 315",
+                  "title": "Economic Analysis for Public Affairs",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "P A 136",
+                  "title": "Professional Development",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "P A 137",
+                  "title": "Leadership Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "P A 168",
+                  "title": "Policy Simulation",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "P A 320",
+                  "title": "Communication for Public Affairs",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "P A 345",
+                  "title": "Advanced Topics in Policy (any topic)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304K",
+                  "title": "Introduction to Microeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 302F",
+                  "title": "Foundations of Data Analysis",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "SDS 320E",
+                      "title": "Elements of Statistics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "P A 309",
+                      "title": "Introductory Topics in Policy (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "P A 325",
+                      "title": "Topics in Policy (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "P A 345",
+                      "title": "Advanced Topics in Policy (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "P A 355",
+                      "title": "Advanced Topics in Policy Analysis Skills and Methods (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Minor or Certificate",
+          "subtotal": 30,
+          "hours": 15,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Transcript-recognized minor or certificate",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "or second major",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 30,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 33,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Subtotal",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Public Affairs",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "UGS 016"
+                ],
+                "title": "First-Year Interest Group Seminar",
+                "hours": 0,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "ECO 304K"
+                ],
+                "title": "Introduction to Microeconomics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "P A 301"
+                ],
+                "title": "Foundations of Public Affairs",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "P A 305"
+                ],
+                "title": "Analysis of Policy Adoption and Implementation",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "SDS 320E",
+                  "SDS 302F"
+                ],
+                "title": "Elements of Statistics or Foundations of Data Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "P A 309"
+                ],
+                "title": "Introductory Topics in Policy",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "P A 320"
+                ],
+                "title": "Communication for Public Affairs",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "P A 325"
+                ],
+                "title": "Topics in Policy",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "P A 311N"
+                ],
+                "title": "Quantitative Methods for Public Affairs",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "P A 311L"
+                ],
+                "title": "Qualitative Methods for Public Affairs",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "P A 315"
+                ],
+                "title": "Economic Analysis for Public Affairs",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "P A 325"
+                ],
+                "title": "Topics in Policy",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "P A 136"
+                ],
+                "title": "Professional Development",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "P A 325",
+                  "P A 355"
+                ],
+                "title": "Topics in Policy or Advanced Topics in Policy Analysis Skills and Methods",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "P A 137"
+                ],
+                "title": "Leadership Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "P A 345"
+                ],
+                "title": "Advanced Topics in Policy",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "P A 325"
+                    ],
+                    "title": "Topics in Policy"
+                  },
+                  {
+                    "codes": [
+                      "P A 345"
+                    ],
+                    "title": "Advanced Topics in Policy"
+                  },
+                  {
+                    "codes": [
+                      "P A 355"
+                    ],
+                    "title": "Advanced Topics in Policy Analysis Skills and Methods"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "P A 168"
+                ],
+                "title": "Policy Simulation",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Minor/Certificate course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Two writing courses beyond RHE 306 or its equivalent, including one upper-division course are required."
+  ],
+  "reviewCount": 9,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BAPubAff",
+      "title": "Bachelor of Arts in Public Affairs",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Public Affairs",
+  "option": null,
+  "honors": false,
+  "college": "LBJ School of Public Affairs",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "P A",
+  "deptLong": "Public Affairs",
+  "deptSource": "major",
+  "courseCodes": [
+    "ECO 304K",
+    "P A 136",
+    "P A 137",
+    "P A 168",
+    "P A 301",
+    "P A 305",
+    "P A 309",
+    "P A 311L",
+    "P A 311N",
+    "P A 315",
+    "P A 320",
+    "P A 325",
+    "P A 345",
+    "P A 355",
+    "SDS 302F",
+    "SDS 320E"
+  ],
+  "unknownCourseCodes": []
+}

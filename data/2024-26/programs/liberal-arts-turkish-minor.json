@@ -1,0 +1,132 @@
+{
+  "slug": "liberal-arts-turkish-minor",
+  "name": "Turkish Minor",
+  "kind": "minor",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Turkish Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "TUR 506",
+                  "title": "First-Year Turkish I and First-Year Turkish II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "with": [
+                    "TUR 507"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  },
+                  "withCourses": [
+                    {
+                      "code": "TUR 507",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 5,
+                        "max": 5
+                      },
+                      "title": "First-Year Turkish II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or TUR 601C",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "TUR 412K",
+                  "title": "Second-Year Turkish I and Second-Year Turkish II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "with": [
+                    "TUR 412L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  },
+                  "withCourses": [
+                    {
+                      "code": "TUR 412L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      },
+                      "title": "Second-Year Turkish II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or TUR 611C",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Three hours upper-division Turkish",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 4,
+  "suggestedArrangement": null,
+  "archiveEdition": "2025-26",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Turkish",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "TUR",
+  "deptLong": "Turkish",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "TUR 412K",
+    "TUR 412L",
+    "TUR 506",
+    "TUR 507"
+  ],
+  "unknownCourseCodes": []
+}

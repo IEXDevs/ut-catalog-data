@@ -1,0 +1,78 @@
+{
+  "slug": "educational-leadership-and-policy-studies-minor",
+  "name": "Educational Leadership and Policy Studies Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/educational-leadership-and-policy-studies-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: ELP coursework",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ELP 353N",
+                  "title": "Internship",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Education",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Educational Leadership and Policy Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Education",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "ELP",
+  "deptLong": "Educational Leadership and Policy",
+  "deptSource": "major",
+  "courseCodes": [
+    "ELP 353N"
+  ],
+  "unknownCourseCodes": []
+}

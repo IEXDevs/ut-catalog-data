@@ -1,0 +1,101 @@
+{
+  "slug": "management-minor-business-majors",
+  "name": "Management for Business Majors Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/management-minor-business-majors/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "B A 324",
+                  "title": "Business Communication: Oral and Written",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "B A 324H",
+                      "title": "Business Communication: Oral and Written: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 336",
+                  "title": "Organizational Behavior",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "MAN 336H",
+                      "title": "Organizational Behavior: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: upper-division management",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 1,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Management for Business Majors",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "MAN",
+  "deptLong": "Management",
+  "deptSource": "major",
+  "courseCodes": [
+    "B A 324",
+    "B A 324H",
+    "MAN 336",
+    "MAN 336H"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,524 @@
+{
+  "slug": "evs",
+  "prefix": "EVS",
+  "name": "Environmental Science",
+  "file": "evs.json",
+  "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+  "courseCount": 11,
+  "format": "summary",
+  "catalog": "2025-26",
+  "courses": [
+    {
+      "code": "EVS 301",
+      "codes": [
+        "EVS 301"
+      ],
+      "prefix": "EVS",
+      "number": "301",
+      "title": "Introduction to Environmental Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 301": 3
+      },
+      "level": "lower",
+      "description": "Restricted to Environmental Science majors. Introduction to the field of environmental science, with a focus on the contributions from the three disciplinary areas of the biology, geography, and geological sciences. Examine historical and current perspectives as well as problems in environmental science including climate and climate change, the science of sustainability, ecosystem stability and change, pollution, water resources, and environmental ethics. Discuss what it means to be an environmental professional. Three lecture hours a week for one semester. May be taken two times for credit. May be repeated for credit. Offered on the letter-grade basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to Environmental Science majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "EVS 311",
+      "codes": [
+        "EVS 311"
+      ],
+      "prefix": "EVS",
+      "number": "311",
+      "title": "Field Seminar in Sustainability",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 311": 3
+      },
+      "level": "lower",
+      "description": "Restricted to environmental science majors. Introduces field observation and analysis of environmental processes and sustainability issues. Subjects include ecology, hydrogeology, marine science, climate science, energy, and campus sustainability. Two lecture hours and four laboratory or field laboratory hours a week for one semester. Prerequisite: Consent of instructor.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": "Restricted to environmental science majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "EVS 119S",
+      "codes": [
+        "EVS 119S",
+        "EVS 219S",
+        "EVS 319S",
+        "EVS 419S",
+        "EVS 519S",
+        "EVS 619S",
+        "EVS 719S",
+        "EVS 819S",
+        "EVS 919S"
+      ],
+      "prefix": "EVS",
+      "number": "119S",
+      "title": "Topics in Environmental Science",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 119S": 1,
+        "EVS 219S": 2,
+        "EVS 319S": 3,
+        "EVS 419S": 4,
+        "EVS 519S": 5,
+        "EVS 619S": 6,
+        "EVS 719S": 7,
+        "EVS 819S": 8,
+        "EVS 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Earth and Planetary Sciences. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVS 121",
+      "codes": [
+        "EVS 121"
+      ],
+      "prefix": "EVS",
+      "number": "121",
+      "title": "Research Methods",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 121": 1
+      },
+      "level": "upper",
+      "description": "Restricted to students pursuing a Bachelor of Science in Environmental Science. Overview of the methods involved in research projects designed to help prepare students in independent research projects or internships. One lecture hour and one workshop hour a week for one semester. Offered on the letter-grade basis only. Prerequisite: Environmental Science 311 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Environmental Science 311 with a grade of at least C-.",
+      "restrictions": "Restricted to students pursuing a Bachelor of Science in Environmental Science.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVS 129S",
+      "codes": [
+        "EVS 129S",
+        "EVS 229S",
+        "EVS 329S",
+        "EVS 429S",
+        "EVS 529S",
+        "EVS 629S",
+        "EVS 729S",
+        "EVS 829S",
+        "EVS 929S"
+      ],
+      "prefix": "EVS",
+      "number": "129S",
+      "title": "Topics in Environmental Science",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 129S": 1,
+        "EVS 229S": 2,
+        "EVS 329S": 3,
+        "EVS 429S": 4,
+        "EVS 529S": 5,
+        "EVS 629S": 6,
+        "EVS 729S": 7,
+        "EVS 829S": 8,
+        "EVS 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Earth and Planetary Sciences. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVS 331",
+      "codes": [
+        "EVS 331"
+      ],
+      "prefix": "EVS",
+      "number": "331",
+      "title": "Research Methods for the Environmental Sciences",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 331": 3
+      },
+      "level": "upper",
+      "description": "Restricted to environmental science majors. Subjects include experimental design, statistical analysis and modeling, and ethics. Students develop and conduct an independent research project during the laboratory portion of the course. Two lecture hours and four laboratory or field laboratory hours a week for one semester. Prerequisite: Environmental Science 311 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Environmental Science 311 with a grade of at least C-.",
+      "restrictions": "Restricted to environmental science majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVS 141",
+      "codes": [
+        "EVS 141"
+      ],
+      "prefix": "EVS",
+      "number": "141",
+      "title": "Environmental Science Professionalism I",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 141": 1
+      },
+      "level": "upper",
+      "description": "Restricted to environmental science majors. Examines the fundamental, nontechnical aspects of environmental science and sustainability practices through the use of case studies and projects that use interdisciplinary approaches. Subjects may include the importance of interdisciplinary collaboration in addressing and assessing environmental science processes, the development of professional opportunities across disciplines, understanding professional responsibilities, applying ethical principles, the balance of multidisciplinary demands in professional practice, and the need for lifelong learning. One lecture hour a week for one semester. Prerequisite: Senior standing, Environmental Science 311, and 121 with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Senior standing, Environmental Science 311, and 121 with a grade of at least C- in each.",
+      "restrictions": "Restricted to environmental science majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVS 151",
+      "codes": [
+        "EVS 151"
+      ],
+      "prefix": "EVS",
+      "number": "151",
+      "title": "Environmental Science Professionalism II",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 151": 1
+      },
+      "level": "upper",
+      "description": "Restricted to environmental science majors. Examines the fundamental, nontechnical aspects of environmental science and sustainability practices. Focuses on the use of interdisciplinary communication for addressing and assessing environmental science processes, the challenges posed by communicating across disciplines, the development of professional communication and public speaking skills, effective presentation of research, the ethics and practices of peer research review, and effective communication of the effects of environmental science in a global society. One lecture hour a week for one semester. Prerequisite: Environmental Science 141.",
+      "topics": [],
+      "prerequisites": "Environmental Science 141.",
+      "restrictions": "Restricted to environmental science majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVS 171",
+      "codes": [
+        "EVS 171",
+        "EVS 271",
+        "EVS 371",
+        "EVS 471"
+      ],
+      "prefix": "EVS",
+      "number": "171",
+      "title": "Topics in Research Experience",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 171": 1,
+        "EVS 271": 2,
+        "EVS 371": 3,
+        "EVS 471": 4
+      },
+      "level": "upper",
+      "description": "Restricted to environmental science majors. Supervised study of selected topics in environmental science by individual arrangement with the instructor. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Consent of instructor.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": "Restricted to environmental science majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "EVS 172C",
+      "codes": [
+        "EVS 172C",
+        "EVS 272C",
+        "EVS 372C",
+        "EVS 472C"
+      ],
+      "prefix": "EVS",
+      "number": "172C",
+      "title": "Senior Research Proposal in Environmental Science",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 172C": 1,
+        "EVS 272C": 2,
+        "EVS 372C": 3,
+        "EVS 472C": 4
+      },
+      "level": "upper",
+      "description": "Restricted to seniors in the Bachelor of Science in Environmental Science degree program. Work towards an understanding of the broader literature on a topic, identify hypothesis of interest, design an experiment to test the hypothesis, develop a budget, and write a research proposal. For each semester hour of credit earned, one lecture hour a week for one semester, with additional hours to be arranged as needed. Offered on the letter-grade basis only. Prerequisite: Upper-division standing, Biology 373, 373L, and Environmental Science 121, with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, Biology 373, 373L, and Environmental Science 121, with a grade of at least C- in each.",
+      "restrictions": "Restricted to seniors in the Bachelor of Science in Environmental Science degree program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences"
+      ]
+    },
+    {
+      "code": "EVS 172D",
+      "codes": [
+        "EVS 172D",
+        "EVS 272D",
+        "EVS 372D",
+        "EVS 472D"
+      ],
+      "prefix": "EVS",
+      "number": "172D",
+      "title": "Senior Research in Environmental Science",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "EVS 172D": 1,
+        "EVS 272D": 2,
+        "EVS 372D": 3,
+        "EVS 472D": 4
+      },
+      "level": "upper",
+      "description": "Restricted to seniors pursuing the Bachelor of Science in Environmental Science degree. Continuation of Environmental Science 172C, 272C, 373C, or 472C. Perform proposed experiment, collect and analyze data, present results, and write a final report. For each semester hour of credit earned, one hour of field work and one and one-half laboratory hours a week for one semester. Offered on the letter-grade basis only. Prerequisite: Environmental Science 172C, 272C, 372C, or 472C with a grade of at least C- and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Environmental Science 172C, 272C, 372C, or 472C with a grade of at least C- and consent of instructor.",
+      "restrictions": "Restricted to seniors pursuing the Bachelor of Science in Environmental Science degree.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Environmental Science",
+      "departmentSlug": "evs",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/evs/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences"
+      ]
+    }
+  ]
+}

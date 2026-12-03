@@ -1,0 +1,153 @@
+{
+  "slug": "liberal-arts-economics-minor",
+  "name": "Economics Minor",
+  "kind": "minor",
+  "catalog": "2020-22",
+  "source": "https://catalog.utexas.edu/archive/2020-21/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Economics Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304K",
+                  "title": "Introduction to Microeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304L",
+                  "title": "Introduction to Macroeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "One of the following:",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 420K",
+                  "title": "Microeconomic Theory",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or ECO 421K",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "One upper-division economics course with a pre-requisite of ECO 420K or 421K",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Two additional upper-division economics courses, excluding ECO 420K and 421K",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Economics Minor",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": null,
+                  "text": "To fulfill the requirements of the transcript-recognized minor in economics, students must complete at least 15 semester hours of coursework as described below. All of the upper-division economics courses must be taken in residence at The University of Texas at Austin. All courses must be taken on a letter-grade basis. Up to three of the upper-division hours may be from an approved list of courses offered by a different department at The University of Texas at Austin. A substitute for Economics 329 may satisfy the prerequisite for Economics 420K but may not count toward upper-division economics hours applied to the minor in economics.",
+                  "codes": [
+                    "ECO 329",
+                    "ECO 420K"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 6,
+  "suggestedArrangement": null,
+  "archiveEdition": "2020-21",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Economics",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "ECO",
+  "deptLong": "Economics",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "ECO 304K",
+    "ECO 304L",
+    "ECO 329",
+    "ECO 420K"
+  ],
+  "unknownCourseCodes": []
+}

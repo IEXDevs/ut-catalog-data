@@ -1,0 +1,184 @@
+{
+  "slug": "astronomy",
+  "name": "Astronomy",
+  "kind": "degree",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-arts-plan-i/astronomy/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Major",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": 1,
+                  "text": "Physics 301 and 101L",
+                  "codes": [
+                    "PHY 301",
+                    "PHY 101L"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 2,
+                  "text": "Physics 316 and 116L (Prerequisites: Physics 301 and 101L)",
+                  "codes": [
+                    "PHY 316",
+                    "PHY 116L",
+                    "PHY 301",
+                    "PHY 101L"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 3,
+                  "text": "Physics 315 and 115L (Prerequisites: Physics 316 and 116L)",
+                  "codes": [
+                    "PHY 315",
+                    "PHY 115L",
+                    "PHY 316",
+                    "PHY 116L"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 4,
+                  "text": "Nine semester hours of upper-division coursework in astronomy, including at least two of the following courses: Astronomy 352K, 352L, 353, 358, 364P.",
+                  "codes": [
+                    "AST 352K",
+                    "AST 352L",
+                    "AST 353",
+                    "AST 358",
+                    "AST 364P"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 5,
+                  "text": "Six additional upper-division hours in astronomy and/or physics",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Additional Coursework",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": 1,
+                  "text": "Six hours of coursework (other than astronomy, lower-division physics, lower-division mathematics, and Mathematics 427J or 427K) approved by the undergraduate advisor;",
+                  "codes": [
+                    "M 427J",
+                    "M 427K"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": 2,
+                  "text": "Six additional hours of upper-division physics, or six hours of upper-division coursework approved by the undergraduate advisor.",
+                  "codes": [],
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "number": null,
+                  "text": "All astronomy majors should consult the astronomy undergraduate advisor regularly about the choice of appropriate courses in both the major and the additional coursework. Qualified students are encouraged to carry out a supervised research project by taking a conference course, such as Astronomy 375 or 379H. No more than six of the hours counted toward the major requirement may be earned in conference courses.",
+                  "codes": [
+                    "AST 375",
+                    "AST 379H"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 8,
+  "suggestedArrangement": {
+    "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/natural-sciences/degrees-and-programs/bachelor-of-arts-plan-i/astronomy/sugg-astronomy-ba/",
+    "courseLists": []
+  },
+  "archiveEdition": "2023-24",
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BA",
+      "title": "Bachelor of Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Astronomy",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "AST",
+  "deptLong": "Astronomy",
+  "deptSource": "major",
+  "degreesSource": "parent-page",
+  "courseCodes": [
+    "AST 352K",
+    "AST 352L",
+    "AST 353",
+    "AST 358",
+    "AST 364P",
+    "AST 375",
+    "AST 379H",
+    "M 427J",
+    "M 427K",
+    "PHY 101L",
+    "PHY 115L",
+    "PHY 116L",
+    "PHY 301",
+    "PHY 315",
+    "PHY 316"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,371 @@
+{
+  "slug": "yid",
+  "prefix": "YID",
+  "name": "Yiddish",
+  "file": "yid.json",
+  "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/yid/",
+  "courseCount": 8,
+  "format": "summary",
+  "catalog": "2020-21",
+  "courses": [
+    {
+      "code": "YID 604",
+      "codes": [
+        "YID 604"
+      ],
+      "prefix": "YID",
+      "number": "604",
+      "title": "Accelerated First-Year Yiddish",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "YID 604": 6
+      },
+      "level": "lower",
+      "description": "Six lecture hours a week for one semester, with optional laboratory available.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Yiddish",
+      "departmentSlug": "yid",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/yid/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "YID 612",
+      "codes": [
+        "YID 612"
+      ],
+      "prefix": "YID",
+      "number": "612",
+      "title": "Accelerated Second-Year Yiddish",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "YID 612": 6
+      },
+      "level": "lower",
+      "description": "Six lecture hours a week for one semester, with optional laboratory available. Prerequisite: Yiddish 604.",
+      "topics": [],
+      "prerequisites": "Yiddish 604.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Yiddish",
+      "departmentSlug": "yid",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/yid/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-arts-plan-i",
+        "bachelor-of-arts-plan-ii"
+      ]
+    },
+    {
+      "code": "YID 119S",
+      "codes": [
+        "YID 119S",
+        "YID 219S",
+        "YID 319S",
+        "YID 419S",
+        "YID 519S",
+        "YID 619S",
+        "YID 719S",
+        "YID 819S",
+        "YID 919S"
+      ],
+      "prefix": "YID",
+      "number": "119S",
+      "title": "Topics in Yiddish",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "YID 119S": 1,
+        "YID 219S": 2,
+        "YID 319S": 3,
+        "YID 419S": 4,
+        "YID 519S": 5,
+        "YID 619S": 6,
+        "YID 719S": 7,
+        "YID 819S": 8,
+        "YID 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Yiddish",
+      "departmentSlug": "yid",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/yid/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "YID 327",
+      "codes": [
+        "YID 327"
+      ],
+      "prefix": "YID",
+      "number": "327",
+      "title": "Advanced Yiddish I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "YID 327": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester. Prerequisite: Yiddish 612 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Yiddish 612 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Yiddish",
+      "departmentSlug": "yid",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/yid/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "YID 328",
+      "codes": [
+        "YID 328"
+      ],
+      "prefix": "YID",
+      "number": "328",
+      "title": "Advanced Yiddish II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "YID 328": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester. Prerequisite: Yiddish 327 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Yiddish 327 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Yiddish",
+      "departmentSlug": "yid",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/yid/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "YID 129S",
+      "codes": [
+        "YID 129S",
+        "YID 229S",
+        "YID 329S",
+        "YID 429S",
+        "YID 529S",
+        "YID 629S",
+        "YID 729S",
+        "YID 829S",
+        "YID 929S"
+      ],
+      "prefix": "YID",
+      "number": "129S",
+      "title": "Topics in Yiddish",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "YID 129S": 1,
+        "YID 229S": 2,
+        "YID 329S": 3,
+        "YID 429S": 4,
+        "YID 529S": 5,
+        "YID 629S": 6,
+        "YID 729S": 7,
+        "YID 829S": 8,
+        "YID 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Yiddish",
+      "departmentSlug": "yid",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/yid/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "YID 130D",
+      "codes": [
+        "YID 130D"
+      ],
+      "prefix": "YID",
+      "number": "130D",
+      "title": "Yiddish across Disciplines",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "YID 130D": 1
+      },
+      "level": "upper",
+      "description": "Read and discuss Yiddish language materials related to the subject matter of another designated course. One lecture hour per week for one semester. May be repeated for credit. Prerequisite: Three semester hours of upper-division coursework in Yiddish with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in Yiddish with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Yiddish",
+      "departmentSlug": "yid",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/yid/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "YID 179",
+      "codes": [
+        "YID 179",
+        "YID 279",
+        "YID 379"
+      ],
+      "prefix": "YID",
+      "number": "179",
+      "title": "Conference Course in Yiddish Language or Literature",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "YID 179": 1,
+        "YID 279": 2,
+        "YID 379": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual instruction course in which students engage in special studies necessary to expand their acquaintance with any subject in Yiddish language or literature. Conference course. May be repeated for credit. Prerequisite: Upper-division standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Yiddish",
+      "departmentSlug": "yid",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/yid/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

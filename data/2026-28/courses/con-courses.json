@@ -1,0 +1,387 @@
+{
+  "slug": "con",
+  "prefix": "CON",
+  "name": "Conducting",
+  "file": "con-courses.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/con/",
+  "courseCount": 8,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "CON 280",
+      "codes": [
+        "CON 280",
+        "CON 380",
+        "CON 480"
+      ],
+      "prefix": "CON",
+      "number": "280",
+      "title": "Graduate Course in Performance: Advanced Conducting",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": null,
+        "text": "2-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CON 280": 2,
+        "CON 380": 3,
+        "CON 480": 4
+      },
+      "level": "doctoral",
+      "description": "One lesson and two laboratory hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Orchestra",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Band",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Chorus",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Opera",
+          "description": null
+        }
+      ],
+      "prerequisites": "Graduate standing; and Music 262 (for instrumental conductors) or 263K (for choral conductors), or conducting experience and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Conducting",
+      "departmentSlug": "con",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/con/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CON 280K",
+      "codes": [
+        "CON 280K",
+        "CON 380K",
+        "CON 480K"
+      ],
+      "prefix": "CON",
+      "number": "280K",
+      "title": "Master's Conducting: Chorus",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": null,
+        "text": "2-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CON 280K": 2,
+        "CON 380K": 3,
+        "CON 480K": 4
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and intermediate-level conducting experience, or consent of instructor.",
+      "restrictions": "Restricted to graduate music majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Conducting",
+      "departmentSlug": "con",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/con/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CON 280S",
+      "codes": [
+        "CON 280S",
+        "CON 380S",
+        "CON 480S"
+      ],
+      "prefix": "CON",
+      "number": "280S",
+      "title": "Master's Conducting: Orchestra",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": null,
+        "text": "2-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CON 280S": 2,
+        "CON 380S": 3,
+        "CON 480S": 4
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and intermediate-level conducting experience, or consent of instructor.",
+      "restrictions": "Restricted to graduate music majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Conducting",
+      "departmentSlug": "con",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/con/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CON 280W",
+      "codes": [
+        "CON 280W",
+        "CON 380W",
+        "CON 480W"
+      ],
+      "prefix": "CON",
+      "number": "280W",
+      "title": "Master's Conducting: Band",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": null,
+        "text": "2-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CON 280W": 2,
+        "CON 380W": 3,
+        "CON 480W": 4
+      },
+      "level": "Master's",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and intermediate-level conducting experience, or consent of instructor.",
+      "restrictions": "Restricted to graduate music majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Conducting",
+      "departmentSlug": "con",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/con/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CON 290",
+      "codes": [
+        "CON 290",
+        "CON 490"
+      ],
+      "prefix": "CON",
+      "number": "290",
+      "title": "Advanced Graduate Course in Performance: Advanced Conducting",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": [
+          2,
+          4
+        ],
+        "text": "2,4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CON 290": 2,
+        "CON 490": 4
+      },
+      "level": "doctoral",
+      "description": "Two half-hour lessons or one one-hour lesson and at least twelve practice hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Orchestra",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Band",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Chorus",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Opera",
+          "description": null
+        }
+      ],
+      "prerequisites": "Admission to a Doctor of Musical Arts degree program in performance and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Conducting",
+      "departmentSlug": "con",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/con/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CON 290K",
+      "codes": [
+        "CON 290K",
+        "CON 490K"
+      ],
+      "prefix": "CON",
+      "number": "290K",
+      "title": "Doctoral Conducting: Chorus",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": [
+          2,
+          4
+        ],
+        "text": "2,4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CON 290K": 2,
+        "CON 490K": 4
+      },
+      "level": "doctoral",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "Restricted to students pursuing a Doctor of Musical Arts in choral conducting.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Conducting",
+      "departmentSlug": "con",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/con/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CON 290S",
+      "codes": [
+        "CON 290S",
+        "CON 490S"
+      ],
+      "prefix": "CON",
+      "number": "290S",
+      "title": "Doctoral Conducting: Orchestra",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": [
+          2,
+          4
+        ],
+        "text": "2,4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CON 290S": 2,
+        "CON 490S": 4
+      },
+      "level": "doctoral",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "Restricted to students pursuing a Doctor of Musical Arts in orchestral conducting.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Conducting",
+      "departmentSlug": "con",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/con/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CON 290W",
+      "codes": [
+        "CON 290W",
+        "CON 490W"
+      ],
+      "prefix": "CON",
+      "number": "290W",
+      "title": "Doctoral Conducting: Band",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": [
+          2,
+          4
+        ],
+        "text": "2,4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "CON 290W": 2,
+        "CON 490W": 4
+      },
+      "level": "doctoral",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "Restricted to students pursuing the Doctor of Musical Arts in band conducting.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Conducting",
+      "departmentSlug": "con",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/con/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

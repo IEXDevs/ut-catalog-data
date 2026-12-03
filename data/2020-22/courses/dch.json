@@ -1,0 +1,400 @@
+{
+  "slug": "dch",
+  "prefix": "DCH",
+  "name": "Dutch",
+  "file": "dch.json",
+  "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dch/",
+  "courseCount": 9,
+  "format": "summary",
+  "catalog": "2020-21",
+  "courses": [
+    {
+      "code": "DCH 604",
+      "codes": [
+        "DCH 604"
+      ],
+      "prefix": "DCH",
+      "number": "604",
+      "title": "Accelerated First-Year Dutch",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DCH 604": 6
+      },
+      "level": "lower",
+      "description": "Six lecture hours a week for one semester, with optional laboratory available.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Dutch",
+      "departmentSlug": "dch",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DCH 612",
+      "codes": [
+        "DCH 612"
+      ],
+      "prefix": "DCH",
+      "number": "612",
+      "title": "Accelerated Second-Year Dutch",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DCH 612": 6
+      },
+      "level": "lower",
+      "description": "Six lecture hours a week for one semester, with optional laboratory available. Prerequisite: Dutch 604.",
+      "topics": [],
+      "prerequisites": "Dutch 604.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Dutch",
+      "departmentSlug": "dch",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-arts-plan-i",
+        "bachelor-of-arts-plan-ii"
+      ]
+    },
+    {
+      "code": "DCH 119S",
+      "codes": [
+        "DCH 119S",
+        "DCH 219S",
+        "DCH 319S",
+        "DCH 419S",
+        "DCH 519S",
+        "DCH 619S",
+        "DCH 719S",
+        "DCH 819S",
+        "DCH 919S"
+      ],
+      "prefix": "DCH",
+      "number": "119S",
+      "title": "Topics in Dutch",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DCH 119S": 1,
+        "DCH 219S": 2,
+        "DCH 319S": 3,
+        "DCH 419S": 4,
+        "DCH 519S": 5,
+        "DCH 619S": 6,
+        "DCH 719S": 7,
+        "DCH 819S": 8,
+        "DCH 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded for work in an exchange program; may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Dutch",
+      "departmentSlug": "dch",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DCH 327",
+      "codes": [
+        "DCH 327"
+      ],
+      "prefix": "DCH",
+      "number": "327",
+      "title": "Advanced Dutch I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DCH 327": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester. Prerequisite: Dutch 612 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Dutch 612 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Dutch",
+      "departmentSlug": "dch",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DCH 328",
+      "codes": [
+        "DCH 328"
+      ],
+      "prefix": "DCH",
+      "number": "328",
+      "title": "Advanced Dutch II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DCH 328": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester. Prerequisite: Dutch 327 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Dutch 327 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Dutch",
+      "departmentSlug": "dch",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DCH 129S",
+      "codes": [
+        "DCH 129S",
+        "DCH 229S",
+        "DCH 329S",
+        "DCH 429S",
+        "DCH 529S",
+        "DCH 629S",
+        "DCH 729S",
+        "DCH 829S",
+        "DCH 929S"
+      ],
+      "prefix": "DCH",
+      "number": "129S",
+      "title": "Topics in Dutch",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DCH 129S": 1,
+        "DCH 229S": 2,
+        "DCH 329S": 3,
+        "DCH 429S": 4,
+        "DCH 529S": 5,
+        "DCH 629S": 6,
+        "DCH 729S": 7,
+        "DCH 829S": 8,
+        "DCH 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Dutch",
+      "departmentSlug": "dch",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DCH 130D",
+      "codes": [
+        "DCH 130D"
+      ],
+      "prefix": "DCH",
+      "number": "130D",
+      "title": "Dutch across Disciplines",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DCH 130D": 1
+      },
+      "level": "upper",
+      "description": "Read and discuss Dutch language materials related to the subject matter of another designated course. One lecture hour per week for one semester. May be repeated for credit. Prerequisite: Three semester hours of upper-division coursework in Dutch with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in Dutch with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Dutch",
+      "departmentSlug": "dch",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DCH 375",
+      "codes": [
+        "DCH 375"
+      ],
+      "prefix": "DCH",
+      "number": "375",
+      "title": "Studies in Dutch Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DCH 375": 3
+      },
+      "level": "upper",
+      "description": "Selected topics in Dutch and Flemish literature. Conducted in Dutch. Three lecture hours a week for one semester. May be repeated for credit. Prerequisite: Dutch 612 or the equivalent, and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Dutch 612 or the equivalent, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Dutch",
+      "departmentSlug": "dch",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DCH 379",
+      "codes": [
+        "DCH 379"
+      ],
+      "prefix": "DCH",
+      "number": "379",
+      "title": "Conference Course in Dutch Language or Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DCH 379": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual study of selected problems in Dutch language or literature. Conference course. May be repeated for credit. Prerequisite: Upper-division standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Dutch",
+      "departmentSlug": "dch",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

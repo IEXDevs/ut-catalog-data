@@ -1,0 +1,89 @@
+{
+  "slug": "civics-minor",
+  "name": "Civic Leadership Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/civics-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "CIV 303J",
+                  "title": "Origins of American Institutions",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CIV 303C",
+                      "title": "Foundations of American Civics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: CIV",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Civic Leadership",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Civic Leadership",
+  "option": null,
+  "honors": false,
+  "college": "School of Civic Leadership",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "CIV",
+  "deptLong": "Civics",
+  "deptSource": "courses",
+  "courseCodes": [
+    "CIV 303C",
+    "CIV 303J"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "elements-business-certificate",
+  "name": "Elements of Business Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/elements-business-certificate/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 18,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ACC 310F",
+                      "title": "Foundations of Accounting",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MIS 302F",
+                      "title": "Foundations of Information Technology Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "B A 320F",
+                      "title": "Foundations of Entrepreneurship",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BAX 320F",
+                      "title": "Foundations of Business Analytics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FIN 320F",
+                      "title": "Foundations of Finance",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FIN 322F",
+                      "title": "Foundations of Personal Finance",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "I B 320F",
+                      "title": "Foundations of International Business",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "LEB 320F",
+                      "title": "Foundations of Business Law and Ethics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 320F",
+                      "title": "Foundations of Management and Organizational Behavior",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MKT 320F",
+                      "title": "Foundations of Marketing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "O M 320F",
+                      "title": "Foundations of Operations and Supply Chain Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "For a full list of pre-approved MIS 302F equivalents, please see the Business Minors and Certificate website.",
+    "Students can pursue either the Business Foundations Minor or the Elements of Business Certificate, but not both.",
+    "Other courses may be considered for substitution, as approved by the Business Minors and Certificate Committee."
+  ],
+  "reviewCount": 3,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Elements of Business",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "FIN",
+  "deptLong": "Finance",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ACC 310F",
+    "B A 320F",
+    "BAX 320F",
+    "FIN 320F",
+    "FIN 322F",
+    "I B 320F",
+    "LEB 320F",
+    "MAN 320F",
+    "MIS 302F",
+    "MKT 320F",
+    "O M 320F"
+  ],
+  "unknownCourseCodes": []
+}

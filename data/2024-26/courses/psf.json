@@ -1,0 +1,90 @@
+{
+  "slug": "psf",
+  "prefix": "PSF",
+  "name": "Public Safety",
+  "file": "psf.json",
+  "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/psf/",
+  "courseCount": 2,
+  "format": "summary",
+  "catalog": "2025-26",
+  "courses": [
+    {
+      "code": "PSF 311",
+      "codes": [
+        "PSF 311"
+      ],
+      "prefix": "PSF",
+      "number": "311",
+      "title": "Social Work and Public Safety",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PSF 311": 3
+      },
+      "level": "lower",
+      "description": "Restricted to social work majors and pre-majors. Focuses on the intersection between social work, public safety, law, and human services. Three lecture hours a week for one semester. Offered on the letter-grade basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to social work majors and pre-majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Safety",
+      "departmentSlug": "psf",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/psf/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "social-work-certificate-requirements"
+      ]
+    },
+    {
+      "code": "PSF 360K",
+      "codes": [
+        "PSF 360K"
+      ],
+      "prefix": "PSF",
+      "number": "360K",
+      "title": "Public Safety Field Immersion",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PSF 360K": 3
+      },
+      "level": "upper",
+      "description": "Restricted to social work majors and pre-majors. Explores the intersection of social work and public safety. Experiential learning in approved public safety-related settings and a weekly one-hour seminar. One lecture hour a week and completion of 120 hours of service learning for one semester. Offered on the pass/fail basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to social work majors and pre-majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Safety",
+      "departmentSlug": "psf",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/psf/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "social-work-certificate-requirements"
+      ]
+    }
+  ]
+}

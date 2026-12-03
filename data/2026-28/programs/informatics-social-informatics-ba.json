@@ -1,0 +1,696 @@
+{
+  "slug": "informatics-social-informatics-ba",
+  "name": "Informatics, Social Informatics (BA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/informatics-social-informatics-ba/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": 24,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "I 301",
+                  "title": "Introduction to Informatics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "I 310S",
+                  "title": "Introduction to Social Informatics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "I 310C",
+                      "title": "Introduction to Cultural Heritage Informatics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "I 310D",
+                      "title": "Introduction to Human-Centered Data Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "I 310J",
+                      "title": "Introduction to Social Justice Informatics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "I 310M",
+                      "title": "Introduction to Health Informatics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "I 310U",
+                      "title": "Introduction to User Experience Design",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: (advanced topics)",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "I 320S",
+                      "title": "Topics in Social Informatics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "I 379C",
+                  "title": "Capstone (Students pursuing the School of Information Honors distinction may substitute I 679H)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Informatics Elective",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Informatics elective coursework",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Major",
+          "subtotal": 24,
+          "hours": 24,
+          "groups": []
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 30,
+          "hours": 24,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 6,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "#INFO",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Arts in Informatics (BA)",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "I 302",
+                  "title": "Academic Success in the Digital University",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "I 303",
+                  "title": "Ethical Foundations for Informatics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "I 304",
+                  "title": "Programming for Informatics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "I 305",
+                  "title": "Research Methods for Informatics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "I 306",
+                  "title": "Statistics for Informatics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Select six credits of additional Liberal Arts coursework or equivalent beyond the University’s Core Curriculum from the College of Liberal Arts",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "I 372",
+                  "title": "Career Success in the Digital Organization",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 24
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "I 301"
+                ],
+                "title": "Introduction to Informatics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "I 302"
+                ],
+                "title": "Academic Success in the Digital University",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "I 303"
+                ],
+                "title": "Ethical Foundations for Informatics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "I 304"
+                ],
+                "title": "Programming for Informatics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Mathematics (020)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "I 310J"
+                ],
+                "title": "Introduction to Social Justice Informatics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "I 305"
+                ],
+                "title": "Research Methods for Informatics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "I 306"
+                ],
+                "title": "Statistics for Informatics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "E 316M"
+                ],
+                "title": "American Literature",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "I 310S"
+                ],
+                "title": "Introduction to Social Informatics",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Liberal Arts",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language other than English, Beginning Proficiency",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "I 320S"
+                ],
+                "title": "Topics in Social Informatics",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "I 372"
+                ],
+                "title": "Career Success in the Digital Organization",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Liberal Arts",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Free Elective",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "I 320S"
+                ],
+                "title": "Topics in Social Informatics",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "I 379C"
+                ],
+                "title": "Capstone",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective (informatics)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "I 320S"
+                ],
+                "title": "Topics in Social Informatics",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Thirty-six hours must be in upper-division courses. At least 60 hours, including 21 hours of upper-division coursework, must be completed in residence at the University. Provided residence rules are met, credit may be earned with the approval of the dean by examination, by extension, by correspondence, or by work transferred from another institution. Up to 12 semester hours of classroom and/or correspondence coursework may be taken on the pass/fail basis; this coursework may be counted only as electives.",
+    "The specific requirements for the Bachelor of Arts with a major in Informatics consist of prescribed work, the major, and electives. Only in the following cases may a single course be counted toward more than one requirement:",
+    "A course that fulfills a core curriculum requirement may also be counted toward any specific requirement of the Informatics major unless otherwise stated below.",
+    "Courses counted toward the prescribed work may also be counted toward the Informatics major.",
+    "In addition, the student must earn a grade point average of at least 2.00 in Informatics courses taken at the University and counted toward the degree and major requirements. The student must earn a grade of at least C- in each course used to fulfill any of the requirements for the degree and major.",
+    "In addition to the core curriculum, prescribed work, and major, students must complete enough elective coursework to provide the 120 semester hours required for the degree. These 120 hours may include no more than 12 hours of designated coursework in air force science, military science, or naval science; 12 hours completed on the pass/fail basis; and 36 hours in any other single college or school of the University.",
+    "Students may choose to pursue a minor and/or certificate to offset elective credit. The minor or certificate consists of a specific number of semester hours of coursework completed outside the student’s major field. The requirements of the minor or certificate are established by the offering department. Only one minor may be declared per major. Before planning to use a course to fulfill the minor or certificate requirement, the student should consult the department that offers the course.",
+    "Physical Activity Courses",
+    "Physical activity (PED) courses are offered by the Department of Kinesiology and Health Education. Up to three semester hours of physical activity coursework may be counted as electives toward any Department of Information degree. All physical activity courses are counted among courses for which the student is enrolled, and the grades are included in the grade point average.",
+    "ROTC Courses",
+    "The Departments of Air Force Science, Military Science, and Naval Science maintain ROTC units on campus. Information about each program is available from the chair of the department concerned.",
+    "Twelve semester hours of coursework in air force science, military science, or naval science may be counted toward any degree in the Department of Information. Such credit may be used only as electives or to fulfill the writing requirement, and only by students who are commissioned by the University ROTC program.",
+    "Courses Taken on the Pass/Fail Basis",
+    "No more than 12 semester hours taken on the pass/fail basis may be counted toward Department of Information degrees. In general, courses taken on the pass/fail basis will count as general electives. Coursework required for Department of Information major requirements cannot be taken pass/fail. Complete rules on registration on the pass/fail basis are given in the General Information Catalog .",
+    "Correspondence and Extension Courses",
+    "Credit that a University student in residence earns simultaneously by correspondence or extension from the University or elsewhere or in residence at another school will not be counted toward a degree in the Department of Information unless specifically approved in advance by the dean. For additional information about correspondence work by resident students, see the General Information Catalog .",
+    "In the semester they plan to graduate, students may not take any course to be counted toward the degree at another institution or through University Extension; students who plan to graduate at the end of the summer semester may request approval to take transfer work only in the first summer term.",
+    "Bible Courses",
+    "Bible courses may be counted as lower-division electives in Department of Information degree programs that have room for such electives. No more than 12 semester hours of such work may be counted toward any degree offered by the University."
+  ],
+  "reviewCount": 26,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BA",
+      "title": "Bachelor of Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Informatics",
+  "option": "Social Informatics",
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "Department of Information",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "I",
+  "deptLong": "Informatics",
+  "deptSource": "major",
+  "courseCodes": [
+    "I 301",
+    "I 302",
+    "I 303",
+    "I 304",
+    "I 305",
+    "I 306",
+    "I 310C",
+    "I 310D",
+    "I 310J",
+    "I 310M",
+    "I 310S",
+    "I 310U",
+    "I 320S",
+    "I 372",
+    "I 379C"
+  ],
+  "unknownCourseCodes": []
+}

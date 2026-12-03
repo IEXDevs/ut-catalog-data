@@ -1,0 +1,360 @@
+{
+  "slug": "business-the-business-minor",
+  "name": "The Business Minor",
+  "kind": "minor",
+  "catalog": "2020-22",
+  "source": "https://catalog.utexas.edu/archive/2020-21/undergraduate/business/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "The Business Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Accounting Requirement",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ACC 310F",
+                  "title": "Foundations of Accounting",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ACC 311",
+                  "title": "Fundamentals of Financial Accounting and Fundamentals of Managerial Accounting 1",
+                  "hours": null,
+                  "alternatives": [],
+                  "with": [
+                    "ACC 312"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  },
+                  "withCourses": [
+                    {
+                      "code": "ACC 312",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "title": "Fundamentals of Managerial Accounting"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Management Information Systems Requirement",
+          "subtotal": null,
+          "hours": 3,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MIS 302F",
+                  "title": "Foundations of Information Technology Management (or equivalent) 2",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Finance Requirement",
+          "subtotal": null,
+          "hours": 3,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "FIN 320F",
+                  "title": "Foundations of Finance",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "FIN 357",
+                  "title": "Business Finance 1",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Management Requirement",
+          "subtotal": null,
+          "hours": 3,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MAN 320F",
+                  "title": "Foundations of Management and Organizational Behavior 3",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 336",
+                  "title": "Organizational Behavior 1",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Legal Environment of Business Requirement",
+          "subtotal": null,
+          "hours": 3,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "LEB 320F",
+                  "title": "Foundations of Business Law and Ethics 3",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "LEB 323",
+                  "title": "Business Law and Ethics 1",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Marketing Requirement",
+          "subtotal": null,
+          "hours": 3,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MKT 320F",
+                  "title": "Foundations of Marketing 3",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "or",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "MKT 337",
+                  "title": "Principles of Marketing 1",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Please Note:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "No more than nine of the required 18 hours may be taken on an approved study abroad program. A list of approved programs is available in the University Study Abroad Office. LEB 320F or LEB 323 cannot be taken abroad.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "The student must satisfy the courses used to fulfill minor requirements on the letter-grade basis, except for credit by exam. The student must earn a combined grade point average of at least 2.00 in these courses.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "---",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "1. Available to non-business students only in the summer; restricted to business majors during fall and spring.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "2. For a full list of pre-approved equivalents, please see the Business Minor website.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "3. One course only of I B 320F Foundations of International Business, B A 320F Foundations of Entrepreneurship, or ECO 304K Introduction to Microeconomics, may substitute for one of LEB 320F, MAN 320F, or MKT 320F.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 13,
+  "suggestedArrangement": null,
+  "archiveEdition": "2020-21",
+  "credential": "minor",
+  "degrees": [],
+  "major": "The Business",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "ACC",
+  "deptLong": "Accounting",
+  "deptSource": "courses",
+  "degreesSource": null,
+  "courseCodes": [
+    "ACC 310F",
+    "ACC 311",
+    "ACC 312",
+    "FIN 320F",
+    "FIN 357",
+    "LEB 320F",
+    "LEB 323",
+    "MAN 320F",
+    "MAN 336",
+    "MIS 302F",
+    "MKT 320F",
+    "MKT 337"
+  ],
+  "unknownCourseCodes": []
+}

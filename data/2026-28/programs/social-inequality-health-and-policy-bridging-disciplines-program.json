@@ -1,0 +1,505 @@
+{
+  "slug": "social-inequality-health-and-policy-bridging-disciplines-program",
+  "name": "Social Inequality, Health, and Policy Bridging Disciplines Program Certificate",
+  "kind": "bridging-disciplines",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/social-inequality-health-and-policy-bridging-disciplines-program/",
+  "totalHours": 19,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Forum Seminars",
+                  "hours": 1,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "BDP 101.13",
+                      "title": "Social Inequality, Health, and Policy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BDP X01.13"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BDP 101.4",
+                      "title": "Health Inequality in Childhood and Adolescence",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BDP X01.4"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Population and Other Macro Approaches",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "GRG 322D",
+                      "title": "Human Health and the Environment",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 334E",
+                      "title": "Children's Environmental Health",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "N 309",
+                      "title": "Global Health",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "H S 301",
+                      "title": "Introduction to Health and Society",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 319",
+                      "title": "Introduction to Social Demography",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 341C",
+                      "title": "Medical Sociology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 342N",
+                      "title": "Social Inequality and Health in the United States",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 369K",
+                      "title": "Population and Society",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Methods",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "EDP 371",
+                      "title": "Introduction to Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HED 343",
+                      "title": "Foundations of Epidemiology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 420M",
+                      "title": "Psychological Methods and Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "S W 313",
+                      "title": "Social Work Research Methods",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "S W 318",
+                      "title": "Social Work Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SDS 301",
+                      "title": "Elementary Statistical Methods",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SDS 302F",
+                      "title": "Foundations of Data Analysis",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SDS 320E",
+                      "title": "Elements of Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 317L",
+                      "title": "Introduction to Social Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: One Strand below (requires at least one upper-division course)",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Social Inequality",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "H S 340.5",
+                  "title": "Health Disparities",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Public Health",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "HED 350",
+                  "title": "Theories of Health Promotion Behavioral Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Family, Fertility, and the Life Course",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "SOC 307K",
+                  "title": "Fertility and Reproduction",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Migration and Diaspora",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "LAS 322E",
+                  "title": "Latino Migrations and Asylum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Approved Hours chosen from",
+                      "hours": 6,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "BDP 320K",
+                          "title": "Connecting Research Experience",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BDP X20K"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BDP 320L",
+                          "title": "Connecting Research Experience",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BDP X20L"
+                          ]
+                        },
+                        {
+                          "kind": "course",
+                          "code": "BDP 325K",
+                          "title": "Connecting Internship Experience",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": null,
+                            "max": null
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "BDP X25K"
+                          ]
+                        }
+                      ],
+                      "note": "Research or internship Connecting Experiences (see advisor)"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 19
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "A three to four page essay in which students reflect on what they have learned and accomplished through their experience is required. The essay is reviewed and must be approved by a member of the faculty panel in order to complete the certificate requirements",
+    "To create an interdisciplinary experience, students must choose courses from a variety of disciplines. Only one of the strand courses may come from the student's major department(s) or from same as with the student's major department(s). The certificate as a whole must represent a variety of disciplines; the advisor can help ensure that the coursework will meet the certificate requirements for interdisciplinarity.",
+    "In courses taken for a letter grade, the student must obtain a grade of at least C- .",
+    "A cumulative certificate GPA of at least 2.0 is required.",
+    "Only one BDP course, including connecting experience, may be taken pass/fail. Any exceptions will be considered by the faculty panel on an individual basis.",
+    "The student may be able to count courses toward the certificate that are not listed, if enough of the course content relates to the BDP topic. Consult with the advisor to petition a course to count towards the certificate."
+  ],
+  "reviewCount": 15,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "Social Inequality",
+  "option": "Health, and Policy",
+  "honors": false,
+  "college": "Undergraduate Studies",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "SOC",
+  "deptLong": "Sociology",
+  "deptSource": "courses",
+  "courseCodes": [
+    "BDP 101.13",
+    "BDP 101.4",
+    "BDP 320K",
+    "BDP 320L",
+    "BDP 325K",
+    "EDP 371",
+    "GRG 322D",
+    "GRG 334E",
+    "H S 301",
+    "H S 340.5",
+    "HED 343",
+    "HED 350",
+    "LAS 322E",
+    "N 309",
+    "PSY 420M",
+    "S W 313",
+    "S W 318",
+    "SDS 301",
+    "SDS 302F",
+    "SDS 320E",
+    "SOC 307K",
+    "SOC 317L",
+    "SOC 319",
+    "SOC 341C",
+    "SOC 342N",
+    "SOC 369K"
+  ],
+  "unknownCourseCodes": []
+}

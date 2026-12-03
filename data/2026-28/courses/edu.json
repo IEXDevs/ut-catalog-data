@@ -1,0 +1,828 @@
+{
+  "slug": "edu",
+  "prefix": "EDU",
+  "name": "Education",
+  "file": "edu.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+  "courseCount": 19,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "EDU 301C",
+      "codes": [
+        "EDU 301C"
+      ],
+      "prefix": "EDU",
+      "number": "301C",
+      "title": "Connecting Research Experience",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 301C": 3
+      },
+      "level": "lower",
+      "description": "Perform supervised research in the field of education. Applied Learning and Development 301D and Education 301C may not both be counted. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EDU 118C",
+      "codes": [
+        "EDU 118C",
+        "EDU 218C",
+        "EDU 318C"
+      ],
+      "prefix": "EDU",
+      "number": "118C",
+      "title": "Topics in Student Success",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 118C": 1,
+        "EDU 218C": 2,
+        "EDU 318C": 3
+      },
+      "level": "lower",
+      "description": "Discuss various contemporary issues with an emphasis on multidisciplinary perspectives and critical discourse. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to freshmen and sophomores.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EDU 119",
+      "codes": [
+        "EDU 119",
+        "EDU 219",
+        "EDU 319",
+        "EDU 419",
+        "EDU 519",
+        "EDU 619"
+      ],
+      "prefix": "EDU",
+      "number": "119",
+      "title": "Topics in International Learning Seminars",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": null,
+        "text": "1-6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 119": 1,
+        "EDU 219": 2,
+        "EDU 319": 3,
+        "EDU 419": 4,
+        "EDU 519": 5,
+        "EDU 619": 6
+      },
+      "level": "lower",
+      "description": "Discuss various issues related to the academic, cultural, and personal aspects of completing academic work in international locations. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EDU 119S",
+      "codes": [
+        "EDU 119S",
+        "EDU 219S",
+        "EDU 319S",
+        "EDU 419S",
+        "EDU 519S",
+        "EDU 619S",
+        "EDU 719S",
+        "EDU 819S",
+        "EDU 919S"
+      ],
+      "prefix": "EDU",
+      "number": "119S",
+      "title": "Topics in Education",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 119S": 1,
+        "EDU 219S": 2,
+        "EDU 319S": 3,
+        "EDU 419S": 4,
+        "EDU 519S": 5,
+        "EDU 619S": 6,
+        "EDU 719S": 7,
+        "EDU 819S": 8,
+        "EDU 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the College of Education. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EDU 320C",
+      "codes": [
+        "EDU 320C"
+      ],
+      "prefix": "EDU",
+      "number": "320C",
+      "title": "Connecting Research Experience",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 320C": 3
+      },
+      "level": "upper",
+      "description": "Perform supervised research in the field of education. Applied Learning and Development 320C and Education 320C may not both be counted. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EDU 321",
+      "codes": [
+        "EDU 321"
+      ],
+      "prefix": "EDU",
+      "number": "321",
+      "title": "Play in Early Childhood Development",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 321": 3
+      },
+      "level": "upper",
+      "description": "Examine the theoretical and empirical bases for observing children in play; cognitive, social, and communicative stages related to developmental theory; children's adjustment related to social and emotional theories; and motivational value of play. Applied Learning and Development 321 and Education 321 may not both be counted. Three lecture hours a week for one semester, with field hours to be arranged.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "children-and-society-bridging-disciplines-program-certificate",
+        "education-early-childhood-through-grade-six-esl-bilingual-generalist-bsed",
+        "education-early-childhood-through-grade-six-esl-generalist-bsed",
+        "youth-community-studies-coaching--bsed",
+        "youth-community-studies-early-childhood-bsed",
+        "youth-community-studies-educational-leadership-policy-bsed",
+        "youth-community-studies-physical-education-bsed",
+        "youth-community-studies-special-populations-bsed",
+        "youth-community-studies-uteach-urban-teachers-english-language-arts-reading-bsed",
+        "youth-community-studies-uteach-urban-teachers-social-studies-bsed",
+        "youth-community-studies-youth-social-services-bsed"
+      ]
+    },
+    {
+      "code": "EDU 325",
+      "codes": [
+        "EDU 325"
+      ],
+      "prefix": "EDU",
+      "number": "325",
+      "title": "Second Language Acquisition",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 325": 3
+      },
+      "level": "upper",
+      "description": "Examine children or adults' acquisition of English as a second language. Discuss simultaneous acquisition of two languages, adding a second language, language processing, order of acquisition, and the role of the first language. Only one of the following may be counted: Applied Learning and Development 325, 329, Education 325, 329. Three lecture hours a week for one semester, with field hours to be arranged.",
+      "topics": [],
+      "prerequisites": "Three semester hours of coursework in psychology.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "education-early-childhood-through-grade-six-esl-bilingual-generalist-bsed"
+      ]
+    },
+    {
+      "code": "EDU 327",
+      "codes": [
+        "EDU 327"
+      ],
+      "prefix": "EDU",
+      "number": "327",
+      "title": "Sociocultural Influences on Learning",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 327": 3
+      },
+      "level": "upper",
+      "description": "Discuss human learning in multisocial, multilingual, and multicultural contexts; realities of society and their impact on learning; and social concerns such as prejudice, stereotyping, cross-cultural attitudes, bilingual issues, and parent and community involvement. Only one of the following may be counted: African and African Diaspora Studies 352F, 372D (Topic 2), Applied Learning and Development 327, Education 327, Mexican American Studies 374 (Topic: Sociocultural Influences on Learning), Special Education 327. Three lecture hours a week for one semester, with field hours to be arranged.",
+      "topics": [],
+      "prerequisites": "Three semester hours of coursework in psychology.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "communication-leadership-bscommlead",
+        "education-all-level-generic-special-education-bsed",
+        "education-early-childhood-through-grade-six-esl-bilingual-generalist-bsed",
+        "education-early-childhood-through-grade-six-esl-generalist-bsed",
+        "urban-teachers-minor",
+        "youth-community-studies-coaching--bsed",
+        "youth-community-studies-early-childhood-bsed",
+        "youth-community-studies-educational-leadership-policy-bsed",
+        "youth-community-studies-physical-education-bsed",
+        "youth-community-studies-special-populations-bsed",
+        "youth-community-studies-uteach-urban-teachers-english-language-arts-reading-bsed",
+        "youth-community-studies-uteach-urban-teachers-social-studies-bsed",
+        "youth-community-studies-youth-social-services-bsed"
+      ]
+    },
+    {
+      "code": "EDU 327G",
+      "codes": [
+        "EDU 327G"
+      ],
+      "prefix": "EDU",
+      "number": "327G",
+      "title": "Education, Culture and Diversity",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 327G": 3
+      },
+      "level": "upper",
+      "description": "Explore a comparative analysis of human learning in multisocial, multilingual, and multicultural contexts in the United States and Latin America. Discuss social concerns such as prejudice, stereotyping, cross-cultural attitudes, bilingual issues, and parent and community involvement. Examine transnationalism and immigration in the United States from Central America and Mexico. Applied Learning and Development 327G and Education 327G may not both be counted. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EDU 328",
+      "codes": [
+        "EDU 328"
+      ],
+      "prefix": "EDU",
+      "number": "328",
+      "title": "Applied Human Learning",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 328": 3
+      },
+      "level": "upper",
+      "description": "Explore development, cognition, language, and sociocultural influences in learning contexts, child assessment, identification of learning styles, and tests and measurements. Utilize fieldwork to provide a theoretical basis for professional assessment, referral, and placement. Applied Learning and Development 328 and Education 328 may not both be counted. Three lecture hours a week for one semester, with fieldwork to be arranged.",
+      "topics": [],
+      "prerequisites": "Admission to the professional development sequence of the Bachelor of Science in Education degree program.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "education-early-childhood-through-grade-six-esl-bilingual-generalist-bsed"
+      ]
+    },
+    {
+      "code": "EDU 329",
+      "codes": [
+        "EDU 329"
+      ],
+      "prefix": "EDU",
+      "number": "329",
+      "title": "Acquisition of Language and Literacies",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 329": 3
+      },
+      "level": "upper",
+      "description": "Discuss initial language and literacy acquisition theory; second language acquisition theory; relations among first and additional languages in literacy and language acquisition; home, school, and learners' perspectives; and current issues in literacy and multilingual classrooms. Only one of the following may be counted: Applied Learning and Development 325, 329, Education 325, 329. Three lecture hours a week for one semester. Additional fieldwork hours may be required.",
+      "topics": [],
+      "prerequisites": "Education 327 or 327G.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "education-early-childhood-through-grade-six-esl-generalist-bsed"
+      ]
+    },
+    {
+      "code": "EDU 329G",
+      "codes": [
+        "EDU 329G"
+      ],
+      "prefix": "EDU",
+      "number": "329G",
+      "title": "Acquisition of Language and Literacies in the United States and Latin America",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 329G": 3
+      },
+      "level": "upper",
+      "description": "Explore the theory and practice of language acquisition in cross-cultural contexts in Latin America and the United States. Discuss the instruction of English as a second language, social justice for bilingual learners and speakers of minority languages, and connections to multilingual communities. Examine language and immigration issues in the United States and Latin America. Applied Learning and Development 329G and Education 329G may not both be counted. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EDU 329R",
+      "codes": [
+        "EDU 329R"
+      ],
+      "prefix": "EDU",
+      "number": "329R",
+      "title": "Language and Literacies Acquisition in Bilingual Classrooms",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 329R": 3
+      },
+      "level": "upper",
+      "description": "Discuss and examine foundations and linguistic features of second language development. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to pre-service teachers seeking the bilingual generalist certification.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EDU 129S",
+      "codes": [
+        "EDU 129S",
+        "EDU 229S",
+        "EDU 329S",
+        "EDU 429S",
+        "EDU 529S",
+        "EDU 629S",
+        "EDU 729S",
+        "EDU 829S",
+        "EDU 929S"
+      ],
+      "prefix": "EDU",
+      "number": "129S",
+      "title": "Topics in Education",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 129S": 1,
+        "EDU 229S": 2,
+        "EDU 329S": 3,
+        "EDU 429S": 4,
+        "EDU 529S": 5,
+        "EDU 629S": 6,
+        "EDU 729S": 7,
+        "EDU 829S": 8,
+        "EDU 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the College of Education. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EDU 330",
+      "codes": [
+        "EDU 330"
+      ],
+      "prefix": "EDU",
+      "number": "330",
+      "title": "Language in Education",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 330": 3
+      },
+      "level": "upper",
+      "description": "Explore theoretical and practical perspectives on the nature of language in education, with a focus on implications for English language learners in classroom settings; linguistic structures and functions; discourse, phonology, morphology, syntax, and semantics across languages and throughout development; and language varieties. Applied Learning and Development 330 and Education 330 may not both be counted. Three lecture hours a week for one semester. Additional fieldwork hours may be required.",
+      "topics": [],
+      "prerequisites": "Three semester hours of coursework in psychology.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": "010",
+      "coreCurriculumText": "Communication",
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "education-early-childhood-through-grade-six-esl-bilingual-generalist-bsed"
+      ]
+    },
+    {
+      "code": "EDU 331",
+      "codes": [
+        "EDU 331"
+      ],
+      "prefix": "EDU",
+      "number": "331",
+      "title": "Restorative Practices",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 331": 3
+      },
+      "level": "upper",
+      "description": "Focus on community engagement and social justice issues related to schooling access and equity. Applied Learning and Development 331 and Education 331 may not both be counted. Three lecture hours per week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "conflict-prevention-management-and-resolution-bridging-disciplines-program-certificate",
+        "youth-community-studies-coaching--bsed",
+        "youth-community-studies-early-childhood-bsed",
+        "youth-community-studies-educational-leadership-policy-bsed",
+        "youth-community-studies-physical-education-bsed",
+        "youth-community-studies-special-populations-bsed",
+        "youth-community-studies-uteach-urban-teachers-english-language-arts-reading-bsed",
+        "youth-community-studies-uteach-urban-teachers-social-studies-bsed",
+        "youth-community-studies-youth-social-services-bsed"
+      ]
+    },
+    {
+      "code": "EDU 333",
+      "codes": [
+        "EDU 333"
+      ],
+      "prefix": "EDU",
+      "number": "333",
+      "title": "Children's Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 333": 3
+      },
+      "level": "upper",
+      "description": "Introduction to ways of bringing literature to children, facilitated by extensive discussion. Discuss literature written for children from early childhood through age twelve. Explore genres, authors, themes, and forms. Applied Learning and Development 333 and Education 333 may not both be counted. Three lecture hours a week for one semester, with field hours to be arranged.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "education-early-childhood-through-grade-six-esl-generalist-bsed",
+        "youth-community-studies-coaching--bsed",
+        "youth-community-studies-early-childhood-bsed",
+        "youth-community-studies-educational-leadership-policy-bsed",
+        "youth-community-studies-physical-education-bsed",
+        "youth-community-studies-special-populations-bsed",
+        "youth-community-studies-uteach-urban-teachers-english-language-arts-reading-bsed",
+        "youth-community-studies-uteach-urban-teachers-social-studies-bsed",
+        "youth-community-studies-youth-social-services-bsed"
+      ]
+    },
+    {
+      "code": "EDU 377",
+      "codes": [
+        "EDU 377"
+      ],
+      "prefix": "EDU",
+      "number": "377",
+      "title": "Conference Course in Curriculum and Instruction",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 377": 3
+      },
+      "level": "upper",
+      "description": "Independent studies in instructional methodology and curriculum. Conference course.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [
+        "EDC 377"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EDU 179",
+      "codes": [
+        "EDU 179",
+        "EDU 279",
+        "EDU 379",
+        "EDU 479",
+        "EDU 579",
+        "EDU 679"
+      ],
+      "prefix": "EDU",
+      "number": "179",
+      "title": "Topics in International Learning Seminars",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": null,
+        "text": "1-6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EDU 179": 1,
+        "EDU 279": 2,
+        "EDU 379": 3,
+        "EDU 479": 4,
+        "EDU 579": 5,
+        "EDU 679": 6
+      },
+      "level": "upper",
+      "description": "Discuss various issues related to the academic, cultural, and personal aspects of completing academic work in international locations. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Upper-division standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Education",
+      "departmentSlug": "edu",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/edu/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

@@ -1,0 +1,1026 @@
+{
+  "slug": "human-development-family-sciences-bsa",
+  "name": "Human Development and Family Sciences (BSA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/human-development-family-sciences-bsa/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Major",
+          "subtotal": null,
+          "hours": null,
+          "groups": []
+        },
+        {
+          "title": "Mathematics",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "SDS 302F",
+                  "title": "Foundations of Data Analysis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 408C",
+                      "title": "Differential and Integral Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408N",
+                      "title": "Differential Calculus for Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408R",
+                      "title": "Differential and Integral Calculus for the Sciences",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SDS 324E",
+                      "title": "Elements of Regression Analysis",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Primary Science",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "HDF 304",
+                  "title": "Family Relationships",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "HDF 304H",
+                      "title": "Family Relationships: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HDF 313",
+                  "title": "Child Development",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "HDF 313H",
+                      "title": "Child Development: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HDF 113L",
+                  "title": "Child Development Laboratory",
+                  "hours": 1,
+                  "alternatives": [
+                    {
+                      "code": "HDF 114H",
+                      "title": "Child Development Laboratory: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HDF 305",
+                  "title": "Health and Development Across the Lifespan",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "HDF 306",
+                      "title": "Introduction to Gender and Sexuality",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HDF 315L",
+                  "title": "Research Methods in Human Development and Family Sciences",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division HDF (excluding HDF 322, HDF 357, HDF 359, HDF 352, HDF 652F, HDF 352L, HDF 652P, HDF 355H, and HDF 355R)",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "HDF 352",
+                      "title": "Field Experience: Community",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 652F",
+                      "title": "Field Practicum: Community",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 6,
+                        "max": 6
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 352L",
+                      "title": "Field Experience: Early Childhood",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 652P",
+                      "title": "Field Practicum: Early Childhood",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 6,
+                        "max": 6
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 359",
+                      "title": "Advanced Applied Research Experience",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 6
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HDF 355R",
+                      "title": "Problems Course: Research Practicum",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "HDF 355H",
+                          "title": "Problems Course: Honors",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 6
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 6
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Registration for Human Development and Family Sciences 352 , 652F, 352L, 652P, 359 and 355R or 355H is restricted to students whose practicum applications have been approved. Applications, as well as application deadlines, are available online and through the practicum coordinator.",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "H E 101P",
+                      "title": "Professional Development I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "H E 102P",
+                      "title": "Ethics Across Life",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "H E 103P",
+                      "title": "Professional Development II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "NTR 306",
+                      "title": "Fundamentals of Nutrition",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "PBH 317",
+                          "title": "Introduction to Public Health",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Secondary Science",
+          "subtotal": 52,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "CH 301",
+                  "title": "Principles of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CH 301C",
+                      "title": "Foundations of Chemistry I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311C",
+                  "title": "Introductory Biology I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11C"
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "BIO 311D",
+                      "title": "Introductory Biology II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": null,
+                        "max": null
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BIO X11D"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 302",
+                      "title": "Principles of Chemistry II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 302C",
+                      "title": "Foundations of Chemistry II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 27,
+          "hours": 27,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 41,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 41,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Science and Arts (BSA)",
+      "sections": [
+        {
+          "title": "Language, Arts, and Culture",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours selected from at least two of the following four areas:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Fine arts",
+                      "hours": null,
+                      "courses": [],
+                      "note": "courses chosen from design, ensemble, fine arts, music, studio art, performance, visual art studies, art history, and theatre and dance"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Humanities",
+                      "hours": null,
+                      "courses": [],
+                      "note": "courses chosen from American studies, ancient history and classical civilization, classical civilization, comparative literature, creative writing, English, humanities, philosophy, religious studies, and rhetoric and writing"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Social and behavioral sciences",
+                      "hours": null,
+                      "courses": [],
+                      "note": "courses chosen from anthropology, economics, geography, government, history, linguistics, psychology, and sociology"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Foreign language and culture",
+                      "hours": null,
+                      "courses": [],
+                      "note": "foreign language courses or culture courses chosen from an approved list available in the college advising centers. Students who elect to pursue a foreign language must complete a beginning level competency. Students who complete intermediate or advanced level foreign language courses rather than courses equivalent to beginning level competency may count only one intermediate or advanced course toward the language, arts, and culture requirement (a maximum of six hours earned through credit by examination may count toward the language arts and culture requirment)"
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Requirements",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Completion of one of the following:",
+                  "hours": 15,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Transcript-recognized minor or certificate (minor outside the College of Pharmacy, Cockrell School of Engineering, Jackson School of Geosciences, and School of Nursing)",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Fifteen hours in a single field of study (outside the College of Natural Sciences, College of Pharmacy, Cockrell School of Engineering, Jackson School of Geosciences, and School of Nursing)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 27
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "HDF 304"
+                ],
+                "title": "Family Relationships",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "SDS 302F"
+                ],
+                "title": "Foundations of Data Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "BIO 311C"
+                ],
+                "title": "Introductory Biology I",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "HDF 313"
+                ],
+                "title": "Child Development",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "HDF 113L"
+                ],
+                "title": "Child Development Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 311D"
+                ],
+                "title": "Introductory Biology II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "H E 101P"
+                ],
+                "title": "Professional Development I",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "HDF 315L"
+                ],
+                "title": "Research Methods in Human Development and Family Sciences",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Language, Arts, and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "HDF 352"
+                ],
+                "title": "Field Experience: Community",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "H E 102P"
+                ],
+                "title": "Ethics Across Life",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Language, Arts, and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "HDF 305"
+                ],
+                "title": "Health and Development Across the Lifespan",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division HDF",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "HDF 355R"
+                ],
+                "title": "Problems Course: Research Practicum",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Language, Arts, and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "NTR 306"
+                ],
+                "title": "Fundamentals of Nutrition",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division HDF",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "HDF 355R"
+                ],
+                "title": "Problems Course: Research Practicum",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division HDF",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "H E 103P"
+                ],
+                "title": "Professional Development II",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Language, Arts, and Culture",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "comment": "Hours chosen from: Upper-division HDF",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 4,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Students may not use a course counting toward one area of prescribed work to fulfill the requirements of another area of prescribed work unless expressly permitted as follows: Courses counting toward the university core curriculum may also count toward the major requirements, the additional requirement, and electives.",
+    "Per university policy, a minimum of nine hours of the transcript-recognized minor may not be also used to satisfy the major.",
+    "Per university policy, a minimum of one course taken in a transcript-recognized certificate to satisfy the additional requirement may not also count toward the major.",
+    "Students who seek a transcript-recognized minor or transcript-recognized certificate must meet the minimum grade requirements and grade point average requirements of the program.",
+    "Students must earn a University grade point average of at least 2.00 in all courses taken at the University (including credit by examination, correspondence, and extension), a grade of at least C- in each mathematics and science course counted toward the major, and a grade point average of at least 2.00 in the courses fulfilling the major.",
+    "Students must complete a minimum of 60 hours in residence at the University, including at least 18 hours of the major. The 18 hours of the major in residence must include at least nine hours of advanced coursework."
+  ],
+  "reviewCount": 17,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSA",
+      "title": "Bachelor of Science and Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Human Development and Family Sciences",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "Department of Human Development and Family Sciences",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "HDF",
+  "deptLong": "Human Development and Family Sciences",
+  "deptSource": "major",
+  "courseCodes": [
+    "BIO 311C",
+    "BIO 311D",
+    "CH 301",
+    "CH 301C",
+    "CH 302",
+    "CH 302C",
+    "H E 101P",
+    "H E 102P",
+    "H E 103P",
+    "HDF 113L",
+    "HDF 114H",
+    "HDF 304",
+    "HDF 304H",
+    "HDF 305",
+    "HDF 306",
+    "HDF 313",
+    "HDF 313H",
+    "HDF 315L",
+    "HDF 352",
+    "HDF 352L",
+    "HDF 355H",
+    "HDF 355R",
+    "HDF 359",
+    "HDF 652F",
+    "HDF 652P",
+    "M 408C",
+    "M 408N",
+    "M 408R",
+    "NTR 306",
+    "PBH 317",
+    "SDS 302F",
+    "SDS 324E"
+  ],
+  "unknownCourseCodes": []
+}

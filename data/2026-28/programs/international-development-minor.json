@@ -1,0 +1,145 @@
+{
+  "slug": "international-development-minor",
+  "name": "International Development Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/international-development-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "GPS 301",
+                  "title": "Introduction to International Development",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GPS 311D",
+                  "title": "Empirical Methods for Global Development",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved upper-division electives",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECO 333L",
+                      "title": "Development and Population",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GOV 345C",
+                      "title": "Gender and Politics in a Comparative Perspective",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GRG 342C",
+                      "title": "Sustainable Development",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 324K",
+                      "title": "Social Change in Developing Nations",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Public Affairs",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Courses from the UT undergraduate catalog may on a case-by-case basis satisfy the elective requirements for this minor. All courses must be taken on a letter-grade basis and in residence at The University of Texas at Austin."
+  ],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "International Development",
+  "option": null,
+  "honors": false,
+  "college": "LBJ School of Public Affairs",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "GPS",
+  "deptLong": "Global Policy Studies",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ECO 333L",
+    "GOV 345C",
+    "GPS 301",
+    "GPS 311D",
+    "GRG 342C",
+    "SOC 324K"
+  ],
+  "unknownCourseCodes": []
+}

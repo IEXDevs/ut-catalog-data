@@ -1,0 +1,1241 @@
+{
+  "slug": "chemical-engineering-honors-bsche",
+  "name": "Chemical Engineering, Honors (BSChE)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/chemical-engineering-honors-bsche/",
+  "totalHours": 129,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": 12,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "CHE 679H",
+                  "title": "Undergraduate Honors Thesis",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: one of the following:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Approved technical focus area electives in engineering (see Course Lists tab)",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Approved technical focus area electives (see Course Lists tab)",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 24,
+          "hours": 93,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "General Education",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 24,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Engineering",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 129
+    },
+    {
+      "heading": "Degree-Chemical Engineering (BSChE)",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "CHE 210",
+                  "title": "Introduction to Computing",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 253K",
+                  "title": "Applied Statistics",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 253M",
+                  "title": "Measurement, Control, and Data Analysis Laboratory",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 264",
+                  "title": "Chemical Engineering Process and Projects Laboratory",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 317",
+                  "title": "Introduction to Chemical Engineering Analysis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 319",
+                  "title": "Transport Phenomena",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 322",
+                  "title": "Thermodynamics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 338",
+                  "title": "Biochemical Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 348",
+                  "title": "Numerical Methods in Chemical Engineering and Problem Solving",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 350",
+                  "title": "Chemical Engineering Materials",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 354",
+                  "title": "Transport Processes",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 360",
+                  "title": "Process Control",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 363",
+                  "title": "Separation Processes and Mass Transfer",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 372",
+                  "title": "Chemical Reactor Analysis and Design",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CHE 473K",
+                  "title": "Process Design and Operations",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302",
+                  "title": "Principles of Chemistry II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 204",
+                  "title": "Introduction to Chemical Practice",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 128K",
+                  "title": "Organic Chemistry Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 328M",
+                  "title": "Organic Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 128L",
+                  "title": "Organic Chemistry Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 328N",
+                  "title": "Organic Chemistry II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 153K",
+                  "title": "Physical Chemistry Laboratory",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 353",
+                  "title": "Physical Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408C",
+                  "title": "Differential and Integral Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408D",
+                  "title": "Sequences, Series, and Multivariable Calculus",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427J",
+                  "title": "Differential Equations with Linear Algebra",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M 427L",
+                  "title": "Advanced Calculus for Applications II",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105M",
+                  "title": "Laboratory For Physics 302K, 303K, and 317K",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 105N",
+                  "title": "Laboratory For Physics 302L, 303L, and 317L",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303K",
+                  "title": "Engineering Physics I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303L",
+                  "title": "Engineering Physics II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "RHE 306",
+                  "title": "Rhetoric and Writing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E S 333T",
+                  "title": "Engineering Communication",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CH 431",
+                      "title": "Inorganic Chemistry",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH X54",
+                      "title": "Quantum Chemistry and Spectroscopy and Physical Chemistry Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "CH X54K"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "CH 354"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "CH X54K",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "CH 154K"
+                          ],
+                          "title": "Physical Chemistry Laboratory"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH X54L",
+                      "title": "Physical Chemistry II and Physical Chemistry Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "CH X54K"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "CH 354L"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "CH X54K",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 1
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "CH 154K"
+                          ],
+                          "title": "Physical Chemistry Laboratory"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 455",
+                      "title": "Fundamentals of Analytical Chemistry",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BCH X69",
+                      "title": "Fundamentals of Biochemistry and Undergraduate Research Project",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "CHE X77K"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BCH 369"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "CHE X77K",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "CHE 177K"
+                          ],
+                          "title": "Undergraduate Research Project"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BCH X69",
+                      "title": "Fundamentals of Biochemistry and Undergraduate Research Project",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "CHE X77L"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "BCH 369"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "CHE X77L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "CHE 177L"
+                          ],
+                          "title": "Undergraduate Research Project"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH X54",
+                      "title": "Quantum Chemistry and Spectroscopy and Undergraduate Research Project",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "CHE X77K"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "CH 354"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "CHE X77K",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "CHE 177K"
+                          ],
+                          "title": "Undergraduate Research Project"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH X54",
+                      "title": "Quantum Chemistry and Spectroscopy and Undergraduate Research Project",
+                      "hours": null,
+                      "alternatives": [],
+                      "with": [
+                        "CHE X77L"
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "catalogMatch": "variable-hours",
+                      "catalogCodes": [
+                        "CH 354"
+                      ],
+                      "withCourses": [
+                        {
+                          "code": "CHE X77L",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 1,
+                            "max": 3
+                          },
+                          "catalogMatch": "variable-hours",
+                          "catalogCodes": [
+                            "CHE 177L"
+                          ],
+                          "title": "Undergraduate Research Project"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 93
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "CH 302"
+                ],
+                "title": "Principles of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 210"
+                ],
+                "title": "Introduction to Computing",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "CH 204"
+                ],
+                "title": "Introduction to Chemical Practice",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303K"
+                ],
+                "title": "Engineering Physics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105M"
+                ],
+                "title": "Laboratory For Physics 302K, 303K, and 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "CH 328M"
+                ],
+                "title": "Organic Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 128K"
+                ],
+                "title": "Organic Chemistry Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 317"
+                ],
+                "title": "Introduction to Chemical Engineering Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427J"
+                ],
+                "title": "Differential Equations with Linear Algebra",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 303L"
+                ],
+                "title": "Engineering Physics II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105N"
+                ],
+                "title": "Laboratory For Physics 302L, 303L, and 317L",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "CH 328N"
+                ],
+                "title": "Organic Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 128L"
+                ],
+                "title": "Organic Chemistry Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 353"
+                ],
+                "title": "Physical Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 319"
+                ],
+                "title": "Transport Phenomena",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 427L"
+                ],
+                "title": "Advanced Calculus for Applications II",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "CH 153K"
+                ],
+                "title": "Physical Chemistry Laboratory",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 322"
+                ],
+                "title": "Thermodynamics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "E S 333T"
+                ],
+                "title": "Engineering Communication",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 253K"
+                ],
+                "title": "Applied Statistics",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 354"
+                ],
+                "title": "Transport Processes",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Chemistry Elective",
+                "hours": 4,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "CHE 253M"
+                ],
+                "title": "Measurement, Control, and Data Analysis Laboratory",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 363"
+                ],
+                "title": "Separation Processes and Mass Transfer",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 348"
+                ],
+                "title": "Numerical Methods in Chemical Engineering and Problem Solving",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 338"
+                ],
+                "title": "Biochemical Engineering",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "CHE 350"
+                ],
+                "title": "Chemical Engineering Materials",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 264"
+                ],
+                "title": "Chemical Engineering Process and Projects Laboratory",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 372"
+                ],
+                "title": "Chemical Reactor Analysis and Design",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "CHE 679H"
+                    ],
+                    "title": "Undergraduate Honors Thesis"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Approved Technical Area Course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "CHE 360"
+                ],
+                "title": "Process Control",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CHE 473K"
+                ],
+                "title": "Process Design and Operations",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "CHE 679H"
+                    ],
+                    "title": "Undergraduate Honors Thesis"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Approved Technical Area Course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 129
+  },
+  "policies": [
+    "Chemical engineering students who are in the Engineering Honors Program and maintain a grade point average of at least 3.50 may take the honors research course, CHE 679H . In this course the student performs research over two consecutive semesters under the supervision of a faculty member, makes two oral presentations, and writes a thesis. CHE 679H may be used to fulfill either the approved area electives requirement or the approved area electives in chemical engineering requirement."
+  ],
+  "reviewCount": 9,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSChE",
+      "title": "Bachelor of Science in Chemical Engineering",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Chemical Engineering",
+  "option": "Honors",
+  "honors": true,
+  "college": "Cockrell School of Engineering",
+  "department": "John J. McKetta Jr. Department of Chemical Engineering",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "CHE",
+  "deptLong": "Chemical Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "BCH X69",
+    "CH 128K",
+    "CH 128L",
+    "CH 153K",
+    "CH 204",
+    "CH 302",
+    "CH 328M",
+    "CH 328N",
+    "CH 353",
+    "CH 431",
+    "CH 455",
+    "CH X54",
+    "CH X54K",
+    "CH X54L",
+    "CHE 210",
+    "CHE 253K",
+    "CHE 253M",
+    "CHE 264",
+    "CHE 317",
+    "CHE 319",
+    "CHE 322",
+    "CHE 338",
+    "CHE 348",
+    "CHE 350",
+    "CHE 354",
+    "CHE 360",
+    "CHE 363",
+    "CHE 372",
+    "CHE 473K",
+    "CHE 679H",
+    "CHE X77K",
+    "CHE X77L",
+    "E S 333T",
+    "M 408C",
+    "M 408D",
+    "M 427J",
+    "M 427L",
+    "PHY 105M",
+    "PHY 105N",
+    "PHY 303K",
+    "PHY 303L",
+    "RHE 306"
+  ],
+  "unknownCourseCodes": []
+}

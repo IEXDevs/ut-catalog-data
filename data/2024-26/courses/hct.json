@@ -1,0 +1,57 @@
+{
+  "slug": "hct",
+  "prefix": "HCT",
+  "name": "Health Care Transformation",
+  "file": "hct.json",
+  "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/hct/",
+  "courseCount": 1,
+  "format": "summary",
+  "catalog": "2025-26",
+  "courses": [
+    {
+      "code": "HCT 180C",
+      "codes": [
+        "HCT 180C",
+        "HCT 280C",
+        "HCT 380C"
+      ],
+      "prefix": "HCT",
+      "number": "180C",
+      "title": "Independent Study",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "HCT 180C": 1,
+        "HCT 280C": 2,
+        "HCT 380C": 3
+      },
+      "level": "graduate",
+      "description": "Restricted to students pursuing a Master of Science in Health Care Transformation. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. May be repeated for credit. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": "Restricted to students pursuing a Master of Science in Health Care Transformation.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Health Care Transformation",
+      "departmentSlug": "hct",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/hct/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

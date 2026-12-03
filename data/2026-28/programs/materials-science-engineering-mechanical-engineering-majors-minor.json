@@ -1,0 +1,172 @@
+{
+  "slug": "materials-science-engineering-mechanical-engineering-majors-minor",
+  "name": "Materials Science and Engineering for Mechanical Engineering Majors Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/materials-science-engineering-mechanical-engineering-majors-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MSE 360M",
+                  "title": "Experiments in Materials Science and Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 316T",
+                  "title": "Thermodynamics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PHY 355",
+                      "title": "Modern Physics and Thermodynamics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 375S",
+                      "title": "Introductory Solid-State Physics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 369",
+                      "title": "Thermodynamics and Statistical Mechanics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 353",
+                      "title": "Physical Chemistry I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 378K",
+                  "title": "Mechanical Behavior of Materials",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "M E 349",
+                  "title": "Corrosion Engineering",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ASE 357",
+                      "title": "Mechanics of Composite Materials",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "All students who are pursuing a minor in Materials Science and Engineering will be required to take a three-credit hour, laboratory-based bridge course ( MSE 360M ). The remainder of the required courses will be specific to the major degree.",
+    "If students are interested in additional coursework, they can see http://tmi.utexas.edu/academics/undergraduate-minor-materials-science-engineering/ for a complete list of courses that would serve as optional electives. Courses beyond 15 hours are not required for the completion of the minor.",
+    "All classes must be taken on the letter-grade basis. The student must earn a combined grade point average of at least 2.00 in these courses."
+  ],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Materials Science and Engineering for Mechanical Engineering Majors",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "MSE",
+  "deptLong": "Materials Science and Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "ASE 357",
+    "CH 353",
+    "M E 316T",
+    "M E 349",
+    "M E 378K",
+    "MSE 360M",
+    "PHY 355",
+    "PHY 369",
+    "PHY 375S"
+  ],
+  "unknownCourseCodes": []
+}

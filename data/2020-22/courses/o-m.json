@@ -1,0 +1,622 @@
+{
+  "slug": "o-m",
+  "prefix": "O M",
+  "name": "Operations Management",
+  "file": "o-m.json",
+  "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+  "courseCount": 14,
+  "format": "summary",
+  "catalog": "2020-21",
+  "courses": [
+    {
+      "code": "O M 334M",
+      "codes": [
+        "O M 334M"
+      ],
+      "prefix": "O M",
+      "number": "334M",
+      "title": "Healthcare Operations Management",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 334M": 3
+      },
+      "level": "upper",
+      "description": "Overview of healthcare operations management. Focus on process diagramming, vocabulary, and analysis of effects of variability on healthcare operations in terms of increasing waiting lines, inventory, and patient safety issues. Focus on modern process improvement methodologies. Three lecture hours a week for one semester. Only one of the following may be counted: Operations Management 334M, 335, 335H, and 337 (Topic: Healthcare Operations). Offered on the letter-grade basis only. Prerequisite: Upper-division standing, and credit or registration for one of the following: Biomedical Engineering 335, Economics 329, Educational Psychology 371, Mathematics 316, 358K, Statistics 309, 309H, Statistics and Data Sciences 302, 304, 306, 328M.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, and credit or registration for one of the following: Biomedical Engineering 335, Economics 329, Educational Psychology 371, Mathematics 316, 358K, Statistics 309, 309H, Statistics and Data Sciences 302, 304, 306, 328M.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "business-health-care-reform-and-innovation-minor"
+      ]
+    },
+    {
+      "code": "O M 135",
+      "codes": [
+        "O M 135",
+        "O M 235",
+        "O M 335"
+      ],
+      "prefix": "O M",
+      "number": "135",
+      "title": "Operations Management",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 135": 1,
+        "O M 235": 2,
+        "O M 335": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in the McCombs School of Business. The operations or production function and the skills required for analyzing and solving related problems. For each semester hour of credit earned, one lecture hour a week for one semester. Only one of the following may be counted: Operations Management 334M, 235, 235H, and 337 (Topic: Healthcare Operations) Offered on the letter-grade basis only. Prerequisite: Credit or registration for Business Administration 324 or 324H and credit or registration for Statistics 301, 301H, 309 or 309H.",
+      "topics": [],
+      "prerequisites": "Credit or registration for Business Administration 324 or 324H and credit or registration for Statistics 301, 301H, 309 or 309H.",
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "business-supply-chain-management-minor-for-business-majors"
+      ]
+    },
+    {
+      "code": "O M 235H",
+      "codes": [
+        "O M 235H",
+        "O M 335H"
+      ],
+      "prefix": "O M",
+      "number": "235H",
+      "title": "Operations Management: Honors",
+      "hours": {
+        "min": 2,
+        "max": 3,
+        "values": [
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 235H": 2,
+        "O M 335H": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in the McCombs School of Business Honors Program. An investigation of the operations or production function, and the skills required for analyzing and solving related problems. The equivalent of one lecture hour a week for one semester. Only one of the following may be counted: Operations Management 334M, 235, 235H, and 337 (Topic: Healthcare Operations). Offered on the letter-grade basis only. Prerequisite: Business Administration 324H, Economics 304K and 304L, and Statistics 301, 301H, 309 or 309H.",
+      "topics": [],
+      "prerequisites": "Business Administration 324H, Economics 304K and 304L, and Statistics 301, 301H, 309 or 309H.",
+      "restrictions": "Restricted to students in the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-computer-science",
+        "business-honors-program"
+      ]
+    },
+    {
+      "code": "O M 137",
+      "codes": [
+        "O M 137",
+        "O M 237",
+        "O M 337"
+      ],
+      "prefix": "O M",
+      "number": "137",
+      "title": "Special Topics in Operations Management",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 137": 1,
+        "O M 237": 2,
+        "O M 337": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in a business major. Analysis of contemporary management problems. For each semester hour of credit earned, one lecture hour a week for one semester. May be repeated for credit when the topics vary. Offered on the letter-grade basis only. Prerequisite: Varies with the topic.",
+      "topics": [],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": "Restricted to students in a business major.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bba-in-science-and-technology-management",
+        "business-business-analytics-minor",
+        "business-entrepreneurship-minor",
+        "business-health-care-reform-and-innovation-minor",
+        "finance",
+        "management",
+        "supply-chain-management"
+      ]
+    },
+    {
+      "code": "O M 338",
+      "codes": [
+        "O M 338"
+      ],
+      "prefix": "O M",
+      "number": "338",
+      "title": "Supply Chain Modeling and Optimization",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 338": 3
+      },
+      "level": "upper",
+      "description": "Same as Business Analytics 338. Restricted to students in a business major. Framing, formulating, and applying quantitative optimization and descriptive models to support supply chain and operations management decisions, using spreadsheets and other software. Requires familiarity with spreadsheets. Three lecture hours a week for one semester. Only one of the following may be counted: Operations Management 337 (Topic 2), 338, Business Analytics 338. Offered on the letter-grade basis only. Prerequisite: Operations Management 334M, 235, or 235H.",
+      "topics": [],
+      "prerequisites": "Operations Management 334M, 235, or 235H.",
+      "restrictions": "Restricted to students in a business major.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bba-in-science-and-technology-management",
+        "supply-chain-management"
+      ]
+    },
+    {
+      "code": "O M 140S",
+      "codes": [
+        "O M 140S",
+        "O M 240S",
+        "O M 340S",
+        "O M 440S",
+        "O M 540S",
+        "O M 640S",
+        "O M 740S",
+        "O M 840S",
+        "O M 940S"
+      ],
+      "prefix": "O M",
+      "number": "140S",
+      "title": "Topics in Operations Management",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 140S": 1,
+        "O M 240S": 2,
+        "O M 340S": 3,
+        "O M 440S": 4,
+        "O M 540S": 5,
+        "O M 640S": 6,
+        "O M 740S": 7,
+        "O M 840S": 8,
+        "O M 940S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office or the school's BBA Exchange Programs. Credit is recorded as assigned by the study abroad adviser in the Department of Information, Risk, and Operations Management. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "O M 366P",
+      "codes": [
+        "O M 366P"
+      ],
+      "prefix": "O M",
+      "number": "366P",
+      "title": "Operations Management Practicum",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 366P": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in a business major. Students apply skills in their major area and focus on additional project management skills through group projects conducted in a professional setting. Students may work with a private or a public enterprise. The equivalent of three lecture hours a week for one semester. Offered on the letter-grade basis only. Prerequisite: Completion of at least forty-five semester hours of college coursework, and credit or registration for Operations Management 334M, 235, or 235H.",
+      "topics": [],
+      "prerequisites": "Completion of at least forty-five semester hours of college coursework, and credit or registration for Operations Management 334M, 235, or 235H.",
+      "restrictions": "Restricted to students in a business major.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "O M 367",
+      "codes": [
+        "O M 367"
+      ],
+      "prefix": "O M",
+      "number": "367",
+      "title": "Strategic Supply Chain Management",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 367": 3
+      },
+      "level": "upper",
+      "description": "Same as International Business 367. Restricted to students in a business major. Management of manufacturing process technology in international competition. Three lecture hours a week for one semester. International Business 367 and Operations Management 367 may not both be counted. Offered on the letter-grade basis only. Prerequisite: Operations Management 334M, 235, or 235H with a grade of at least C-; Operations Management 338; and credit or registration for Operations Management 368.",
+      "topics": [],
+      "prerequisites": "Operations Management 334M, 235, or 235H with a grade of at least C-; Operations Management 338; and credit or registration for Operations Management 368.",
+      "restrictions": "Restricted to students in a business major.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "international-business",
+        "supply-chain-management"
+      ]
+    },
+    {
+      "code": "O M 368",
+      "codes": [
+        "O M 368"
+      ],
+      "prefix": "O M",
+      "number": "368",
+      "title": "Logistics and Inventory Management",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 368": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in a business major. Analysis of the entire flow of information, materials, and services from suppliers through factories and warehouses to the end customer. Includes logistics, supplier selection, and inventory management, using case studies, optimization, and simulation. Three lecture hours a week for one semester. Offered on the letter-grade basis only. Prerequisite: Operations Management 334M or 235 or 235H, with a grade of at least C-; and credit or registration for 338.",
+      "topics": [],
+      "prerequisites": "Operations Management 334M or 235 or 235H, with a grade of at least C-; and credit or registration for 338.",
+      "restrictions": "Restricted to students in a business major.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bba-in-science-and-technology-management",
+        "supply-chain-management"
+      ]
+    },
+    {
+      "code": "O M 179",
+      "codes": [
+        "O M 179",
+        "O M 379"
+      ],
+      "prefix": "O M",
+      "number": "179",
+      "title": "Independent Research in Operations Management",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 179": 1,
+        "O M 379": 3
+      },
+      "level": "upper",
+      "description": "Restricted to students in a business major. Conference course. Only one of the following may be counted: Accounting 179C, 379C, Business, Government, and Society 179, 379, Finance 179C, 379C, International Business 179C, 379C, Legal Environment of Business 179, 379, Management 179C, 379C, Management Information Systems 179, 379, Marketing 179C, 379C, Operations Management 179, 379, Risk Management 179, 379. Prerequisite: Eighteen semester hours of coursework in business and economics, six of which must be upper-division; Management 336 or 336H, Operations Management 334M or 235 or 235H with a grade of at least C-; consent of instructor; and written approval before the first meeting of the course from the department chair's office on forms available for that purpose.",
+      "topics": [],
+      "prerequisites": "Eighteen semester hours of coursework in business and economics, six of which must be upper-division; Management 336 or 336H, Operations Management 334M or 235 or 235H with a grade of at least C-; consent of instructor; and written approval before the first meeting of the course from the department chair's office on forms available for that purpose.",
+      "restrictions": "Restricted to students in a business major.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "O M 380",
+      "codes": [
+        "O M 380"
+      ],
+      "prefix": "O M",
+      "number": "380",
+      "title": "Seminar in Operations Management",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 380": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing; additional prerequisites vary with the topic.",
+      "topics": [],
+      "prerequisites": "Graduate standing; additional prerequisites vary with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "O M 184",
+      "codes": [
+        "O M 184",
+        "O M 284",
+        "O M 384"
+      ],
+      "prefix": "O M",
+      "number": "184",
+      "title": "Topics in Business Analytics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 184": 1,
+        "O M 284": 2,
+        "O M 384": 3
+      },
+      "level": "graduate",
+      "description": "Restricted to students admitted to the Master of Science in Information, Risk, and Operations Management (MSIROM) program. Selected topics in business analytics. May be repeated for credit when the topics vary. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "Restricted to students admitted to the Master of Science in Information, Risk, and Operations Management (MSIROM) program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "O M 186",
+      "codes": [
+        "O M 186",
+        "O M 286",
+        "O M 386"
+      ],
+      "prefix": "O M",
+      "number": "186",
+      "title": "Current Issues in Operations Management",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 186": 1,
+        "O M 286": 2,
+        "O M 386": 3
+      },
+      "level": "graduate",
+      "description": "Strategic problems, policies, models, and concepts for the design and control of new or existing operations systems. For each semester hour of credit earned, one lecture hour a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "O M 392",
+      "codes": [
+        "O M 392"
+      ],
+      "prefix": "O M",
+      "number": "392",
+      "title": "Seminar: Operations Management",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "O M 392": 3
+      },
+      "level": "graduate",
+      "description": "Intensive analysis of operations management issues. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Admission to the doctoral degree program and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Admission to the doctoral degree program and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Operations Management",
+      "departmentSlug": "o-m",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/o-m/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

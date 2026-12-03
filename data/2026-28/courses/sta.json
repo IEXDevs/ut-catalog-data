@@ -1,0 +1,1943 @@
+{
+  "slug": "sta",
+  "prefix": "STA",
+  "name": "Statistics",
+  "file": "sta.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+  "courseCount": 44,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "STA 301",
+      "codes": [
+        "STA 301"
+      ],
+      "prefix": "STA",
+      "number": "301",
+      "title": "Introduction to Data Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 301": 3
+      },
+      "level": "lower",
+      "description": "An introduction to the principles and practice of data science for business applications. Explore tidying, summarizing, and visualizing data; statistical computing in R; linear regression; introduction to predictive modeling and out-of-sample model validation; uncertainty quantification using resampling methods; basic probability models, including the normal and binomial distributions; and statistical hypothesis testing. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "accounting-bba",
+        "accounting-bba-mpa",
+        "analytics-business-sports-minor",
+        "applied-statistical-modeling-certificate",
+        "business-analytics-bba",
+        "finance-bba",
+        "international-business-bba",
+        "management-bba",
+        "management-information-systems-bba",
+        "marketing-bba",
+        "supply-chain-management-bba"
+      ]
+    },
+    {
+      "code": "STA 301H",
+      "codes": [
+        "STA 301H"
+      ],
+      "prefix": "STA",
+      "number": "301H",
+      "title": "Introduction to Data Science: Honors",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 301H": 3
+      },
+      "level": "lower",
+      "description": "An introduction to the principles and practice of data science for business applications. Explore tidying, summarizing, and visualizing data; statistical computing in R; linear regression; introduction to predictive modeling and out-of-sample model validation; uncertainty quantification using resampling methods; basic probability models, including the normal and binomial distributions; and statistical hypothesis testing. The equivalent of three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "applied-statistical-modeling-certificate",
+        "business-administration-honors-bba",
+        "electrical-computer-engineering-business-honors-bsece-bba"
+      ]
+    },
+    {
+      "code": "STA 309",
+      "codes": [
+        "STA 309"
+      ],
+      "prefix": "STA",
+      "number": "309",
+      "title": "Elementary Business Statistics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 309": 3
+      },
+      "level": "lower",
+      "description": "Training in the use of data to gain insight into business problems; describing distributions (center, spread, change, and relationships), producing data (experiments and sampling), probability and inference (means, proportions, differences, regression and correlation). Only one of the following may be counted: Educational Psychology 308, Statistics 309, 309H or Statistics and Data Sciences 301. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Mathematics 408Q or credit or registration for Mathematics 408D, 408L, or 408S.",
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "government-ba"
+      ]
+    },
+    {
+      "code": "STA 309H",
+      "codes": [
+        "STA 309H"
+      ],
+      "prefix": "STA",
+      "number": "309H",
+      "title": "Elementary Business Statistics: Honors",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 309H": 3
+      },
+      "level": "lower",
+      "description": "Training in the use of data to gain insight into business problems; describing distributions (center, spread, change, and relationships), producing data (experiments and sampling), probability and inference (means, proportions, differences, regression and correlation). Only one of the following may be counted: Educational Psychology 308, Statistics 309, 309H or Statistics and Data Sciences 301. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Twenty-four semester hours of college credit, including Mathematics 408Q, 408D, 408L, or 408S.",
+      "restrictions": "Restricted to students admitted to the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 119S",
+      "codes": [
+        "STA 119S",
+        "STA 219S",
+        "STA 319S",
+        "STA 419S",
+        "STA 519S",
+        "STA 619S",
+        "STA 719S",
+        "STA 819S",
+        "STA 919S"
+      ],
+      "prefix": "STA",
+      "number": "119S",
+      "title": "Topics in Statistics",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 119S": 1,
+        "STA 219S": 2,
+        "STA 319S": 3,
+        "STA 419S": 4,
+        "STA 519S": 5,
+        "STA 619S": 6,
+        "STA 719S": 7,
+        "STA 819S": 8,
+        "STA 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Information, Risk, and Operations Management. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 129S",
+      "codes": [
+        "STA 129S",
+        "STA 229S",
+        "STA 329S",
+        "STA 429S",
+        "STA 529S",
+        "STA 629S",
+        "STA 729S",
+        "STA 829S",
+        "STA 929S"
+      ],
+      "prefix": "STA",
+      "number": "129S",
+      "title": "Topics in Statistics",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 129S": 1,
+        "STA 229S": 2,
+        "STA 329S": 3,
+        "STA 429S": 4,
+        "STA 529S": 5,
+        "STA 629S": 6,
+        "STA 729S": 7,
+        "STA 829S": 8,
+        "STA 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Information, Risk, and Operations Management. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 235",
+      "codes": [
+        "STA 235"
+      ],
+      "prefix": "STA",
+      "number": "235",
+      "title": "Data Science for Business Applications",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 235": 2
+      },
+      "level": "upper",
+      "description": "Examine data science for business applications at the intermediate level. Explore building and validating predictive models; advanced regression modeling, including an in-depth treatment of regression; models for binary outcomes; and causal inference. Statistics 235 and 235H may not both be counted. The equivalent of two lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Statistics 301 or 301H, Mathematics 408Q or credit or registration for Mathematics 408D, 408L, or 408S.",
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "accounting-bba",
+        "accounting-bba-mpa",
+        "applied-statistical-modeling-certificate",
+        "business-analytics-bba",
+        "business-analytics-minor",
+        "finance-bba",
+        "international-business-bba",
+        "management-bba",
+        "management-information-systems-bba",
+        "marketing-bba",
+        "supply-chain-management-bba"
+      ]
+    },
+    {
+      "code": "STA 235H",
+      "codes": [
+        "STA 235H"
+      ],
+      "prefix": "STA",
+      "number": "235H",
+      "title": "Data Science for Business Applications: Honors",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 235H": 2
+      },
+      "level": "upper",
+      "description": "Examine data science for business applications at the intermediate level. Explore building and validating predictive models; advanced regression modeling, including an in-depth treatment of regression; models for binary outcomes; and causal inference. Statistics 235 and 235H may not both be counted. The equivalent of two lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Statistics 301, 301H, or Statistics and Data Sciences 321; Mathematics 408Q or credit or registration for Mathematics 408D, 408L, or 408S.",
+      "restrictions": "Restricted to students in the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "applied-statistical-modeling-certificate",
+        "business-administration-honors-bba",
+        "business-administration-honors-bba-computer-science-bscompsci",
+        "business-analytics-minor",
+        "electrical-computer-engineering-business-honors-bsece-bba"
+      ]
+    },
+    {
+      "code": "STA 140S",
+      "codes": [
+        "STA 140S",
+        "STA 240S",
+        "STA 340S",
+        "STA 440S",
+        "STA 540S",
+        "STA 640S",
+        "STA 740S",
+        "STA 840S",
+        "STA 940S"
+      ],
+      "prefix": "STA",
+      "number": "140S",
+      "title": "Topics in Statistics",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 140S": 1,
+        "STA 240S": 2,
+        "STA 340S": 3,
+        "STA 440S": 4,
+        "STA 540S": 5,
+        "STA 640S": 6,
+        "STA 740S": 7,
+        "STA 840S": 8,
+        "STA 940S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office or the school's BBA Exchange Programs. Credit is recorded as assigned by the study abroad adviser in the Department of Information, Risk, and Operations Management. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 371G",
+      "codes": [
+        "STA 371G"
+      ],
+      "prefix": "STA",
+      "number": "371G",
+      "title": "Statistics and Modeling",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 371G": 3
+      },
+      "level": "upper",
+      "description": "Focuses on methods used to model and analyze data. Explores multiple regression models and their application in the functional areas of business, time-series models, decision analysis and the value of information, and simulation-based methods. Only one of the following may be counted: Statistics 371G, 371H, 375, 375H. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Management Information Systems 301, 301H, or 310; Statistics 309 or 309H; and credit or registration for Business Administration 324 or 324H.",
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 371H",
+      "codes": [
+        "STA 371H"
+      ],
+      "prefix": "STA",
+      "number": "371H",
+      "title": "Statistics and Modeling: Honors",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 371H": 3
+      },
+      "level": "upper",
+      "description": "Focuses on methods used to model and analyze data. Explores multiple regression models and their application in the functional areas of business, time-series models, decision analysis and the value of information, and simulation-based methods. Only one of the following may be counted: Statistics 371G, 371H, 375, 375H. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Management Information Systems 301, 301H, or 310; Mathematics 408D, 408L, 408M or 408S; Statistics 309 or 309H; and credit or registration for Business Administration 324H.",
+      "restrictions": "Restricted to students admitted to the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 372T",
+      "codes": [
+        "STA 372T"
+      ],
+      "prefix": "STA",
+      "number": "372T",
+      "title": "Topics in Statistics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 372T": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 11,
+          "title": "Computational Finance",
+          "description": "Introduction to the analysis and implementation of numerical methods used in finance. Explore numerical techniques in derivative pricing and optimal asset allocation, such as Monte Carlo and quasi-Monte Carlo simulation, methods for solving partial differential equations, and dynamic programming. Only one of the following may be counted: Decision Science 372 (Topic 7), 372T (Topic 11), Statistics 372 (Topic 7), 372T (Topic 11). Same as: D S 372T.11"
+        },
+        {
+          "number": 16,
+          "title": "Optimization Method in Finance",
+          "description": "Explore quantitative methods and techniques in optimization and simulation, and their use in financial decision making. Discuss theory and application in portfolio selection, options and other derivative pricing, index tracking, risk measures, volatility estimating. Examine linear, quadratic, nonlinear, and integer programming; dynamic programming; robust optimization; Monte Carlo methods and variance reduction techniques. Emphasis will be placed on problem solving with advanced computational programming languages. Only one of the following may be counted: Business Analytics 372 (Topic 6), 372T (Topic 16), Decision Science 372 (Topic 6), 372T (Topic 16), Finance 372 (Topic: Optimization Method Finance), 372 (Topic 6), 372T (Topic 16), Statistics 372 (Topic 6), 372T (Topic 16). Same as: BAX 372T.16, D S 372T.16, FIN 372T.16"
+        },
+        {
+          "number": 21,
+          "title": "Time Series Forecasting",
+          "description": "Examine statistical forecasting methods used in business. Discuss Box-Jenkins models; exponential smoothing models; ARCH/GARCH models for varying volatility in financial returns; seasonal adjustment of time series; tests for nonstationary of time series; and modeling multiple time series. Only one of the following may be counted: Business Analytics 372 (Topic 21), 372T (Topic 21), Operations Management 372T (Topic: Time Series Forecasting), 372T (Topic 21), Statistics 372 (Topic 9), 372T (Topic 21). Same as: BAX 372T.21, O M 372T.21 Additional prerequisite: Statistics 235, 235H, Statistics and Data Sciences 358, Economics 341K, or other course with basic knowledge about regression."
+        }
+      ],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 372T.11",
+      "codes": [
+        "STA 372T.11"
+      ],
+      "prefix": "STA",
+      "number": "372T.11",
+      "title": "Computational Finance",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 372T.11": 3
+      },
+      "level": "upper",
+      "description": "Introduction to the analysis and implementation of numerical methods used in finance. Explore numerical techniques in derivative pricing and optimal asset allocation, such as Monte Carlo and quasi-Monte Carlo simulation, methods for solving partial differential equations, and dynamic programming. Only one of the following may be counted: Decision Science 372 (Topic 7), 372T (Topic 11), Statistics 372 (Topic 7), 372T (Topic 11).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [
+        "D S 372T.11"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 372T.16",
+      "codes": [
+        "STA 372T.16"
+      ],
+      "prefix": "STA",
+      "number": "372T.16",
+      "title": "Optimization Method in Finance",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 372T.16": 3
+      },
+      "level": "upper",
+      "description": "Explore quantitative methods and techniques in optimization and simulation, and their use in financial decision making. Discuss theory and application in portfolio selection, options and other derivative pricing, index tracking, risk measures, volatility estimating. Examine linear, quadratic, nonlinear, and integer programming; dynamic programming; robust optimization; Monte Carlo methods and variance reduction techniques. Emphasis will be placed on problem solving with advanced computational programming languages. Only one of the following may be counted: Business Analytics 372 (Topic 6), 372T (Topic 16), Decision Science 372 (Topic 6), 372T (Topic 16), Finance 372 (Topic: Optimization Method Finance), 372 (Topic 6), 372T (Topic 16), Statistics 372 (Topic 6), 372T (Topic 16).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [
+        "BAX 372T.16",
+        "D S 372T.16",
+        "FIN 372T.16"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 372T.21",
+      "codes": [
+        "STA 372T.21"
+      ],
+      "prefix": "STA",
+      "number": "372T.21",
+      "title": "Time Series Forecasting",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 372T.21": 3
+      },
+      "level": "upper",
+      "description": "Examine statistical forecasting methods used in business. Discuss Box-Jenkins models; exponential smoothing models; ARCH/GARCH models for varying volatility in financial returns; seasonal adjustment of time series; tests for nonstationary of time series; and modeling multiple time series. Only one of the following may be counted: Business Analytics 372 (Topic 21), 372T (Topic 21), Operations Management 372T (Topic: Time Series Forecasting), 372T (Topic 21), Statistics 372 (Topic 9), 372T (Topic 21).",
+      "topics": [],
+      "prerequisites": "Statistics 235, 235H, Statistics and Data Sciences 358, Economics 341K, or other course with basic knowledge about regression.",
+      "restrictions": null,
+      "crossListings": [
+        "BAX 372T.21",
+        "O M 372T.21"
+      ],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "applied-statistical-modeling-certificate",
+        "statistics-and-data-science-honors-bssds",
+        "statistics-data-science-bssds",
+        "statistics-data-science-minor"
+      ]
+    },
+    {
+      "code": "STA 375",
+      "codes": [
+        "STA 375"
+      ],
+      "prefix": "STA",
+      "number": "375",
+      "title": "Statistics and Modeling for Finance",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 375": 3
+      },
+      "level": "upper",
+      "description": "Methods used to model and analyze data, especially as applied to problems related to finance. Explores regression models, time-series models, decision analysis and simulation-based methods. Only one of the following may be counted: Statistics 371G, 371H, 375, 375H. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Management Information Systems 301, 301H, or 310; Mathematics 408D, 408L, 408M or 408S; Statistics 309 or 309H; and credit or registration for Business Administration 324 or 324H.",
+      "restrictions": "Restricted to students in the McCombs School of Business.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 375H",
+      "codes": [
+        "STA 375H"
+      ],
+      "prefix": "STA",
+      "number": "375H",
+      "title": "Statistics and Modeling for Finance: Honors",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 375H": 3
+      },
+      "level": "upper",
+      "description": "Methods used to model and analyze data, especially as applied to problems related to finance. Explores regression models, time-series models, decision analysis and simulation-based methods. Only one of the following may be counted: Statistics 371G, 371H, 375, 375H. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Management Information Systems 301, 301H, or 310; Mathematics 408D, 408L, 408M or 408S; Statistics 309 or 309H; and credit or registration for Business Administration 324H.",
+      "restrictions": "Restricted to students admitted to the McCombs School of Business Honors Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 376",
+      "codes": [
+        "STA 376"
+      ],
+      "prefix": "STA",
+      "number": "376",
+      "title": "Intermediate Statistics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 376": 3
+      },
+      "level": "upper",
+      "description": "Analysis of forecasting techniques and theory; macroeconomic models; long-range and short-term forecasting; forecasting for the firm, using case material. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Statistics 301, 301H, 309 or 309H.",
+      "restrictions": "Restricted to students in a business major.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180",
+      "codes": [
+        "STA 180",
+        "STA 280",
+        "STA 380"
+      ],
+      "prefix": "STA",
+      "number": "180",
+      "title": "Topics in Seminar in Business Statistics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180": 1,
+        "STA 280": 2,
+        "STA 380": 3
+      },
+      "level": "doctoral",
+      "description": "Selected topics in the applications of statistical methods to business problems. For each semester hour of credit earned, one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Correlation and Regression Analysis",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Design of Experiments",
+          "description": null
+        },
+        {
+          "number": 3,
+          "title": "Statistical Computing with SAS",
+          "description": null
+        },
+        {
+          "number": 4,
+          "title": "Nonparametric Methods",
+          "description": null
+        },
+        {
+          "number": 5,
+          "title": "Statistical Consulting",
+          "description": "Additional prerequisite: Coursework in mathematical statistics and regression."
+        },
+        {
+          "number": 6,
+          "title": "Survey Research Methods",
+          "description": null
+        },
+        {
+          "number": 7,
+          "title": "Forecasting",
+          "description": "Development of forecasting techniques for use in business applications. Additional prerequisite: Business Administration 386T or the equivalent."
+        },
+        {
+          "number": 8,
+          "title": "Cybernetics and the Law: Societal, Economic, and Other Problems",
+          "description": null
+        },
+        {
+          "number": 9,
+          "title": "Applied Linear Models",
+          "description": "Theory and application of linear models in empirically oriented research in business. Additional prerequisite: Business Administration 386T or the equivalent."
+        },
+        {
+          "number": 10,
+          "title": "Mathematical Statistics for Applications",
+          "description": "Applications-oriented treatment of mathematical statistics for graduate students who plan to use statistical methods in their research but do not need a highly mathematical development of the subject. Major focus on regression models and related methods. Extensive use of statistical software for data analysis and modeling. Emphasis on understanding how the mathematics of probability and statistics both enables and limits the data analysis that can be done. Additional prerequisite: Differential and integral calculus; familiarity with basic statistics through linear regression."
+        },
+        {
+          "number": 11,
+          "title": "Analysis of Variance",
+          "description": "Additional prerequisite: Business Administration 386T or the equivalent."
+        },
+        {
+          "number": 12,
+          "title": "Applied Multivariate Methods",
+          "description": "Additional prerequisite: Business Administration 386T or the equivalent, and familiarity with statistical software."
+        },
+        {
+          "number": 13,
+          "title": "Statistical Decision Theory",
+          "description": "Development of the mathematical basis of statistical decision theory from both the Bayesian and the frequentist point of view. Additional prerequisite: A calculus-level course in statistics."
+        },
+        {
+          "number": 14,
+          "title": "Risk Analysis and Management",
+          "description": "The quantification and analysis of risk, considered from several perspectives: financial risk measures, strategic risk measures, stochastic dominance rules, chance constrained programming, and safety-first approaches."
+        },
+        {
+          "number": 15,
+          "title": "Research on Probabilistic Judgment",
+          "description": "Research training and experience for graduate students and advanced Canfield Business Honors Program undergraduate students who are interested in probabilistic judgment. Additional prerequisite: Statistics 309H or the equivalent and consent of instructor."
+        },
+        {
+          "number": 16,
+          "title": "Probability and Science in the Courtroom",
+          "description": "The role of probability and scientific reasoning in legal judgments: differences between probability evidence and other types of evidence; legal and psychological implications of these differences; the role of statistics, formal analyses, and expert opinions in legal decisions; their impact on judges and jurors. Management Science 380 (Topic 20) and Statistics 380 (Topic 16) may not both be counted."
+        },
+        {
+          "number": 17,
+          "title": "Predictive Modeling",
+          "description": "Introduction to statistical methods for prediction including regression analysis, logistic and multinominal regression, classification and regression trees, bias-variance trade-off, cross validation, variable selection, principal component regression and partial least squares regression. Additional prerequisite: Consent of instructor."
+        },
+        {
+          "number": 18,
+          "title": "Learning Structures and Time Series",
+          "description": "Introduction to exploring data analysis, clustering, dimension reduction, networks, text timing, and time series. Additional prerequisite: Consent of instructor."
+        },
+        {
+          "number": 19,
+          "title": "Time Series",
+          "description": "Statistics 280 (Topic: Time Series Analysis) and 380 (Topic 19) may not both be counted. Restrictions: Restricted to students in the Master of Science in Business Analytics program."
+        }
+      ],
+      "prerequisites": "Graduate standing; additional prerequisites vary with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.1",
+      "codes": [
+        "STA 180.1",
+        "STA 280.1",
+        "STA 380.1"
+      ],
+      "prefix": "STA",
+      "number": "180.1",
+      "title": "Correlation and Regression Analysis",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.1": 1,
+        "STA 280.1": 2,
+        "STA 380.1": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.10",
+      "codes": [
+        "STA 180.10",
+        "STA 280.10",
+        "STA 380.10"
+      ],
+      "prefix": "STA",
+      "number": "180.10",
+      "title": "Mathematical Statistics for Applications",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.10": 1,
+        "STA 280.10": 2,
+        "STA 380.10": 3
+      },
+      "level": "doctoral",
+      "description": "Applications-oriented treatment of mathematical statistics for graduate students who plan to use statistical methods in their research but do not need a highly mathematical development of the subject. Major focus on regression models and related methods. Extensive use of statistical software for data analysis and modeling. Emphasis on understanding how the mathematics of probability and statistics both enables and limits the data analysis that can be done.",
+      "topics": [],
+      "prerequisites": "Differential and integral calculus; familiarity with basic statistics through linear regression.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.11",
+      "codes": [
+        "STA 180.11",
+        "STA 280.11",
+        "STA 380.11"
+      ],
+      "prefix": "STA",
+      "number": "180.11",
+      "title": "Analysis of Variance",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.11": 1,
+        "STA 280.11": 2,
+        "STA 380.11": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Business Administration 386T or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.12",
+      "codes": [
+        "STA 180.12",
+        "STA 280.12",
+        "STA 380.12"
+      ],
+      "prefix": "STA",
+      "number": "180.12",
+      "title": "Applied Multivariate Methods",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.12": 1,
+        "STA 280.12": 2,
+        "STA 380.12": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Business Administration 386T or the equivalent, and familiarity with statistical software.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.13",
+      "codes": [
+        "STA 180.13",
+        "STA 280.13",
+        "STA 380.13"
+      ],
+      "prefix": "STA",
+      "number": "180.13",
+      "title": "Statistical Decision Theory",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.13": 1,
+        "STA 280.13": 2,
+        "STA 380.13": 3
+      },
+      "level": "doctoral",
+      "description": "Development of the mathematical basis of statistical decision theory from both the Bayesian and the frequentist point of view.",
+      "topics": [],
+      "prerequisites": "A calculus-level course in statistics.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.14",
+      "codes": [
+        "STA 180.14",
+        "STA 280.14",
+        "STA 380.14"
+      ],
+      "prefix": "STA",
+      "number": "180.14",
+      "title": "Risk Analysis and Management",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.14": 1,
+        "STA 280.14": 2,
+        "STA 380.14": 3
+      },
+      "level": "doctoral",
+      "description": "The quantification and analysis of risk, considered from several perspectives: financial risk measures, strategic risk measures, stochastic dominance rules, chance constrained programming, and safety-first approaches.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.15",
+      "codes": [
+        "STA 180.15",
+        "STA 280.15",
+        "STA 380.15"
+      ],
+      "prefix": "STA",
+      "number": "180.15",
+      "title": "Research on Probabilistic Judgment",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.15": 1,
+        "STA 280.15": 2,
+        "STA 380.15": 3
+      },
+      "level": "doctoral",
+      "description": "Research training and experience for graduate students and advanced Canfield Business Honors Program undergraduate students who are interested in probabilistic judgment.",
+      "topics": [],
+      "prerequisites": "Statistics 309H or the equivalent and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.16",
+      "codes": [
+        "STA 180.16",
+        "STA 280.16",
+        "STA 380.16"
+      ],
+      "prefix": "STA",
+      "number": "180.16",
+      "title": "Probability and Science in the Courtroom",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.16": 1,
+        "STA 280.16": 2,
+        "STA 380.16": 3
+      },
+      "level": "doctoral",
+      "description": "The role of probability and scientific reasoning in legal judgments: differences between probability evidence and other types of evidence; legal and psychological implications of these differences; the role of statistics, formal analyses, and expert opinions in legal decisions; their impact on judges and jurors. Management Science 380 (Topic 20) and Statistics 380 (Topic 16) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.17",
+      "codes": [
+        "STA 180.17",
+        "STA 280.17",
+        "STA 380.17"
+      ],
+      "prefix": "STA",
+      "number": "180.17",
+      "title": "Predictive Modeling",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.17": 1,
+        "STA 280.17": 2,
+        "STA 380.17": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction to statistical methods for prediction including regression analysis, logistic and multinominal regression, classification and regression trees, bias-variance trade-off, cross validation, variable selection, principal component regression and partial least squares regression.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.18",
+      "codes": [
+        "STA 180.18",
+        "STA 280.18",
+        "STA 380.18"
+      ],
+      "prefix": "STA",
+      "number": "180.18",
+      "title": "Learning Structures and Time Series",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.18": 1,
+        "STA 280.18": 2,
+        "STA 380.18": 3
+      },
+      "level": "doctoral",
+      "description": "Introduction to exploring data analysis, clustering, dimension reduction, networks, text timing, and time series.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.19",
+      "codes": [
+        "STA 180.19",
+        "STA 280.19",
+        "STA 380.19"
+      ],
+      "prefix": "STA",
+      "number": "180.19",
+      "title": "Time Series",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.19": 1,
+        "STA 280.19": 2,
+        "STA 380.19": 3
+      },
+      "level": "doctoral",
+      "description": "Statistics 280 (Topic: Time Series Analysis) and 380 (Topic 19) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to students in the Master of Science in Business Analytics program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.2",
+      "codes": [
+        "STA 180.2",
+        "STA 280.2",
+        "STA 380.2"
+      ],
+      "prefix": "STA",
+      "number": "180.2",
+      "title": "Design of Experiments",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.2": 1,
+        "STA 280.2": 2,
+        "STA 380.2": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.3",
+      "codes": [
+        "STA 180.3",
+        "STA 280.3",
+        "STA 380.3"
+      ],
+      "prefix": "STA",
+      "number": "180.3",
+      "title": "Statistical Computing with SAS",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.3": 1,
+        "STA 280.3": 2,
+        "STA 380.3": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.4",
+      "codes": [
+        "STA 180.4",
+        "STA 280.4",
+        "STA 380.4"
+      ],
+      "prefix": "STA",
+      "number": "180.4",
+      "title": "Nonparametric Methods",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.4": 1,
+        "STA 280.4": 2,
+        "STA 380.4": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.5",
+      "codes": [
+        "STA 180.5",
+        "STA 280.5",
+        "STA 380.5"
+      ],
+      "prefix": "STA",
+      "number": "180.5",
+      "title": "Statistical Consulting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.5": 1,
+        "STA 280.5": 2,
+        "STA 380.5": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Coursework in mathematical statistics and regression.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.6",
+      "codes": [
+        "STA 180.6",
+        "STA 280.6",
+        "STA 380.6"
+      ],
+      "prefix": "STA",
+      "number": "180.6",
+      "title": "Survey Research Methods",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.6": 1,
+        "STA 280.6": 2,
+        "STA 380.6": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.7",
+      "codes": [
+        "STA 180.7",
+        "STA 280.7",
+        "STA 380.7"
+      ],
+      "prefix": "STA",
+      "number": "180.7",
+      "title": "Forecasting",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.7": 1,
+        "STA 280.7": 2,
+        "STA 380.7": 3
+      },
+      "level": "doctoral",
+      "description": "Development of forecasting techniques for use in business applications.",
+      "topics": [],
+      "prerequisites": "Business Administration 386T or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.8",
+      "codes": [
+        "STA 180.8",
+        "STA 280.8",
+        "STA 380.8"
+      ],
+      "prefix": "STA",
+      "number": "180.8",
+      "title": "Cybernetics and the Law: Societal, Economic, and Other Problems",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.8": 1,
+        "STA 280.8": 2,
+        "STA 380.8": 3
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 180.9",
+      "codes": [
+        "STA 180.9",
+        "STA 280.9",
+        "STA 380.9"
+      ],
+      "prefix": "STA",
+      "number": "180.9",
+      "title": "Applied Linear Models",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 180.9": 1,
+        "STA 280.9": 2,
+        "STA 380.9": 3
+      },
+      "level": "doctoral",
+      "description": "Theory and application of linear models in empirically oriented research in business.",
+      "topics": [],
+      "prerequisites": "Business Administration 386T or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 280N",
+      "codes": [
+        "STA 280N"
+      ],
+      "prefix": "STA",
+      "number": "280N",
+      "title": "Topics in Statistics",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 280N": 2
+      },
+      "level": "Master's",
+      "description": "Two lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Advanced Statistics and Econometrics with R",
+          "description": "Statistics 280N (Topic 1) and 284N (Topic: Advanced Statistics And Econom) may not both be counted."
+        }
+      ],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 280N.1",
+      "codes": [
+        "STA 280N.1"
+      ],
+      "prefix": "STA",
+      "number": "280N.1",
+      "title": "Advanced Statistics and Econometrics with R",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 280N.1": 2
+      },
+      "level": "Master's",
+      "description": "Statistics 280N (Topic 1) and 284N (Topic: Advanced Statistics And Econom) may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 381",
+      "codes": [
+        "STA 381"
+      ],
+      "prefix": "STA",
+      "number": "381",
+      "title": "Sampling",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 381": 3
+      },
+      "level": "doctoral",
+      "description": "Theory of sampling; sample design, including stratified, systematic, and multistage sampling; nonsampling errors. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Business Administration 386T.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 184N",
+      "codes": [
+        "STA 184N",
+        "STA 284N",
+        "STA 384N"
+      ],
+      "prefix": "STA",
+      "number": "184N",
+      "title": "Topics in Business Analytics",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 184N": 1,
+        "STA 284N": 2,
+        "STA 384N": 3
+      },
+      "level": "Master's",
+      "description": "Selected topics in business analytics.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "Restricted to students admitted to Master's of Science in Information, Risk, and Operations Management program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "STA 287",
+      "codes": [
+        "STA 287",
+        "STA 387"
+      ],
+      "prefix": "STA",
+      "number": "287",
+      "title": "Business Analytics and Decision Modeling",
+      "hours": {
+        "min": 2,
+        "max": 3,
+        "values": null,
+        "text": "2-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 287": 2,
+        "STA 387": 3
+      },
+      "level": "graduate",
+      "description": "Introduction to some of the basic concepts in quantitative business analysis that are used to support organizational decision making over various time frames. Explores methods that apply to all areas of an organization, with emphasis on financial decision making. For 287, four lecture hours a week for a half a semester; for 387, three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and admission to the McCombs School of Business.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "course-number",
+      "usedBy": []
+    },
+    {
+      "code": "STA 287C",
+      "codes": [
+        "STA 287C"
+      ],
+      "prefix": "STA",
+      "number": "287C",
+      "title": "Business Analytics and Decision Modelling for Executives",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "STA 287C": 2
+      },
+      "level": "Master's",
+      "description": "Examine risky decision-making with an emphasis on case studies that show how Excel models can be used to improve decision-making. Two lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "Restricted to students in the Executive MBA Program.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter Grade",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Statistics",
+      "departmentSlug": "sta",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/sta/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

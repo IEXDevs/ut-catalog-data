@@ -1,0 +1,1098 @@
+{
+  "slug": "marketing-bba",
+  "name": "Marketing (BBA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/marketing-bba/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Major",
+          "subtotal": 18,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Required hours that may also count towards this BBA major's in residence requirement:",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MKT 360",
+                  "title": "Information and Analysis",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MKT 370",
+                  "title": "Marketing Policies",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": []
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Upper-Division MKT Elective",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "I B 350",
+                          "title": "International Trade",
+                          "hours": null,
+                          "alternatives": [],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Upper-Division MKT Elective",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 72,
+          "hours": 57,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 15,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 30,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 30,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Business",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Business Administration (BBA)",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 6,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Mathematics (may also count toward Mathematics (020) )",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408R",
+                          "title": "Differential and Integral Calculus for the Sciences (must be taken in residence)",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 408Q",
+                              "title": "Differential and Integral Calculus for Business",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 4,
+                                "max": 4
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "M 408C",
+                          "title": "Differential and Integral Calculus",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "M 408D",
+                              "title": "Sequences, Series, and Multivariable Calculus",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 4,
+                                "max": 4
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ],
+                      "note": "(required for Computer Science and Business (CSB) dual degree and Science and Technology Management majors)"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 3",
+                      "hours": null,
+                      "courses": []
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Any successfully completed two-course calculus sequence",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Economics (may also count towards Social and Behavioral Sciences (080) )",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECO 304K",
+                  "title": "Introduction to Microeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304L",
+                  "title": "Introduction to Macroeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Social Science",
+          "subtotal": 24,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [
+                        {
+                          "kind": "course",
+                          "code": "S S 302C",
+                          "title": "Honors Social Science: Methods and Theory",
+                          "hours": null,
+                          "alternatives": [
+                            {
+                              "code": "S S 302D",
+                              "title": "Honors Social Science: Psychology",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            },
+                            {
+                              "code": "S S 302E",
+                              "title": "Honors Social Science: Anthropology",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            },
+                            {
+                              "code": "S S 302F",
+                              "title": "Honors Social Science: Economics",
+                              "inCatalog": true,
+                              "catalogHours": {
+                                "min": 3,
+                                "max": 3
+                              }
+                            }
+                          ],
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "note": "Plan II Honors dual majors only"
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [],
+                      "note": "Other Programs"
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Anthropology, psychology, educational psychology, or sociology (courses dealing primarily with statistics or data processing may not be used to fulfill this requirement)",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Upper-division Nonbusiness",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Choose a sequence below:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 1",
+                      "hours": null,
+                      "courses": [],
+                      "note": "Management majors"
+                    }
+                  ],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division social science (anthropology, economics, educational psychology, government, history, linguistics, geography, psychology, sociology)",
+                  "hours": null,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Sequence 2",
+                      "hours": null,
+                      "courses": [],
+                      "note": "Other Majors"
+                    }
+                  ],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division coursework outside of McCombs School of Business",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Professional Growth",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "B A 110G",
+                  "title": "Topics in Professional Growth I",
+                  "hours": 1,
+                  "alternatives": [
+                    {
+                      "code": "BAH 110G",
+                      "title": "Topics in Professional Growth I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 111G",
+                  "title": "Topics in Professional Growth II",
+                  "hours": 1,
+                  "alternatives": [
+                    {
+                      "code": "BAH 111G",
+                      "title": "Topics in Professional Growth II",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 120G",
+                  "title": "Topics in Professional Growth III",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 130G",
+                  "title": "Topics in Professional Growth IV ( a professional, business-related experiential learning course; only one of the following may be counted toward the degree: Business Administration 130G, 353, or 653.)",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 140G",
+                  "title": "Topics in Professional Growth V",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Analytics",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "STA 301",
+                  "title": "Introduction to Data Science",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STA 235",
+                  "title": "Data Science for Business Applications",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "D S 235",
+                  "title": "Introduction to Decision Science",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "O M 235",
+                  "title": "Operations Management",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "OR",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "O M 334M",
+                  "title": "Healthcare Operations Management",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Business",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ACC 311",
+                  "title": "Fundamentals of Financial Accounting",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ACC 312",
+                  "title": "Fundamentals of Managerial Accounting",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 324",
+                  "title": "Business Communication: Oral and Written (may also count towards Communication (010) )",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FIN 357",
+                  "title": "Business Finance",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "LEB 323",
+                  "title": "Business Law and Ethics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "BGS 337",
+                      "title": "Strategy Beyond Markets",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MIS 301",
+                  "title": "Introduction to Information Technology Management (may also count towards Natural Science and Technology, Part II (093) )",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 336",
+                  "title": "Organizational Behavior",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MKT 337",
+                  "title": "Principles of Marketing",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "MKT 337N",
+                      "title": "Introduction to Marketing in New York",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 57
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "B A 110G"
+                ],
+                "title": "Topics in Professional Growth I",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408Q"
+                ],
+                "title": "Differential and Integral Calculus for Business",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECO 304K"
+                ],
+                "title": "Introduction to Microeconomics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "B A 111G"
+                ],
+                "title": "Topics in Professional Growth II",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "STA 301"
+                ],
+                "title": "Introduction to Data Science",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECO 304L"
+                ],
+                "title": "Introduction to Macroeconomics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MIS 301"
+                ],
+                "title": "Introduction to Information Technology Management",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "PSY, SOC, ANT, or EDP course",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "ACC 311"
+                ],
+                "title": "Fundamentals of Financial Accounting",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "STA 235"
+                ],
+                "title": "Data Science for Business Applications",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "D S 235"
+                ],
+                "title": "Introduction to Decision Science",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "B A 324"
+                ],
+                "title": "Business Communication: Oral and Written",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "B A 120G"
+                ],
+                "title": "Topics in Professional Growth III",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ACC 312"
+                ],
+                "title": "Fundamentals of Managerial Accounting",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MKT 337"
+                ],
+                "title": "Principles of Marketing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "O M 235"
+                ],
+                "title": "Operations Management",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "MKT 360"
+                ],
+                "title": "Information and Analysis",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division MKT Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "FIN 357"
+                ],
+                "title": "Business Finance",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Upper-division MKT Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division MKT Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "MAN 336"
+                ],
+                "title": "Organizational Behavior",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "B A 130G"
+                ],
+                "title": "Topics in Professional Growth IV",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division MKT Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "LEB 323",
+                  "BGS 337"
+                ],
+                "title": "Business Law and Ethics or Strategy Beyond Markets",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division Non-business Elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "B A 140G"
+                ],
+                "title": "Topics in Professional Growth V",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MKT 370"
+                ],
+                "title": "Marketing Policies",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division Non-business",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 9,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Practicum course MKT 366P may be used to satisfy a marketing elective or the BBA experiential learning requirement, but not both.",
+    "A maximum of three hours MKT 178 / MKT 278 / MKT 378 can be counted towards marketing electives for a Marketing major.",
+    "For course planning, Marketing majors should carefully consider the prerequisites for MKT 370 : 90 semester hours of college coursework, including MKT 360 ; credit or registration for an approved experiential learning course; and three additional semester hours of elective coursework in marketing."
+  ],
+  "reviewCount": 16,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BBA",
+      "title": "Bachelor of Business Administration",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Marketing",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": "Department of Marketing",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "MKT",
+  "deptLong": "Marketing",
+  "deptSource": "major",
+  "courseCodes": [
+    "ACC 311",
+    "ACC 312",
+    "B A 110G",
+    "B A 111G",
+    "B A 120G",
+    "B A 130G",
+    "B A 140G",
+    "B A 324",
+    "BAH 110G",
+    "BAH 111G",
+    "BGS 337",
+    "D S 235",
+    "ECO 304K",
+    "ECO 304L",
+    "FIN 357",
+    "I B 350",
+    "LEB 323",
+    "M 408C",
+    "M 408D",
+    "M 408Q",
+    "M 408R",
+    "MAN 336",
+    "MIS 301",
+    "MKT 337",
+    "MKT 337N",
+    "MKT 360",
+    "MKT 370",
+    "O M 235",
+    "O M 334M",
+    "S S 302C",
+    "S S 302D",
+    "S S 302E",
+    "S S 302F",
+    "STA 235",
+    "STA 301"
+  ],
+  "unknownCourseCodes": []
+}

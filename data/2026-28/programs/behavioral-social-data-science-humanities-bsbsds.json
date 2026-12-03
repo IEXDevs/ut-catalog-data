@@ -1,0 +1,1365 @@
+{
+  "slug": "behavioral-social-data-science-humanities-bsbsds",
+  "name": "Behavioral and Social Data Science, Humanities (BSBSDS)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/behavioral-social-data-science-humanities-bsbsds/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration",
+          "subtotal": 57,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "BHD 319",
+                  "title": "Gateway to Humanities Data Science",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            },
+            {
+              "title": "Humanities",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Lower-division humanities",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division humanities",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Hours chosen from: Methods",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "AMS 370.66",
+                  "title": "Art and Data in the Digital Age",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GRG 410C",
+                  "title": "Spatial Data and Analysis",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E 310D",
+                  "title": "Introduction to Digital Studies",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "GSD 351D",
+                  "title": "Identity, Codes, and Culture",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Hours chosen from: Applied Digital Studies I",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "GRG 324E",
+                  "title": "Applications and Ethics of Digital Spatial Technologies",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "RHE 312",
+                  "title": "Writing in Digital Environments",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "E 341T",
+                  "title": "Digital Theatres",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Hours chosen from: Applied Digital Studies II",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "C C 370",
+                  "title": "Quantitative Criticism",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "RHE 330C.14",
+                  "title": "Rhetorical Metrics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "AFR 353C",
+                  "title": "Mapping Urban Destruction",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "HIS 324C",
+                  "title": "Mapping Urban Destruction",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Hours chosen from: Capstone",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "GOV 362L",
+                  "title": "Government Research Internship",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "L A 320D",
+                  "title": "Digital Humanities Internship",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Approved hours (see advisor)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Degree (see details below)",
+                  "hours": 57,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 0,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 21,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 21,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree-Bachelor of Science in Behavioral and Social Data Science (BSBSDS)",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": 30,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Degree",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BHD 301",
+                  "title": "Introduction to Humanities Data Science",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Statistics",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PSY 317L",
+                      "title": "Introduction to Statistics for the Behavioral Sciences",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 317L",
+                      "title": "Introduction to Statistics for the Behavioral Sciences",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BME 335",
+                      "title": "Engineering Probability and Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECO 329",
+                      "title": "Economic Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 351K",
+                      "title": "Probability and Random Processes",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 358K",
+                      "title": "Applied Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 378K",
+                      "title": "Introduction to Mathematical Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M E 335",
+                      "title": "Engineering Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SDS 320E",
+                      "title": "Elements of Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Programming",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PSY 371E",
+                      "title": "Psychological Data Science Foundations I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SDS 313",
+                      "title": "Introduction to Data Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "RHE 314",
+                      "title": "Computer Programming for the Humanities",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Research design and methods",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PSY 420M",
+                      "title": "Psychological Methods and Statistics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SOC 320T",
+                      "title": "Qualitative Methods for Social Research",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "URB 315",
+                      "title": "Urban Studies Research Methods",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "WGS 356",
+                      "title": "Introduction to Feminist Research Methods",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Data science fundamentals",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECO 342M",
+                      "title": "Applied Econometrics and Data Analysis",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "LIN 350.12",
+                      "title": "Analyzing Text Data: A Statistics Toolkit for Linguists",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 371F",
+                      "title": "Psychological Data Science Foundations II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 303E",
+                  "title": "Elements of Computers and Programming",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 313E",
+                  "title": "Elements of Software Design",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "C S 323E",
+                      "title": "Elements of Scientific Computing",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 324E",
+                      "title": "Elements of Graphics and Visualization",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 326E",
+                      "title": "Elements of Networking",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 327E",
+                      "title": "Elements of Databases",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "C S 329E",
+                      "title": "Advanced Topics in Elements of Computing (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": null,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Research Project Management/Research Data Management/Legal Aspects",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "BHD 350",
+                      "title": "Project Management for Humanities Data Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 341K",
+                      "title": "Selected Topics in Psychology (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PSY 371Q",
+                      "title": "Ethics in Behavioral Data Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Literature and Writing",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "RHE 306",
+                  "title": "Rhetoric and Writing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Writing intensive coursework-see course list (may also be counted toward Core Curriculum; Plan II honors requires a minimum grade of C-)",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division Writing intensive coursework-see course list (may also be counted toward Core Curriculum; Plan II honors requires a minimum grade of C-)",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "E 316L",
+                  "title": "British Literature",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "E 316M",
+                      "title": "American Literature",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "E 316N",
+                      "title": "World Literature",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "E 316P",
+                      "title": "Masterworks of Literature",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Intermediate Proficiency",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Additional Social Science (may not also be counted toward Core Curriculum)",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Cultural Expression, Human Experience, and Thought (may not also be counted toward Core Curriculum)",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 57
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BHD 301"
+                ],
+                "title": "Introduction to Humanities Data Science",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "SDS 302F"
+                ],
+                "title": "Foundations of Data Analysis ( (or Hours chosen from: Approved list) )",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Cultural Expression, Human Experience, and Thought (may not also be counted toward Core Curriculum)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "C S 303E"
+                ],
+                "title": "Elements of Computers and Programming",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BHD 315"
+                ],
+                "title": "Programming for Humanities Data Science",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "C S 313E"
+                ],
+                "title": "Elements of Software Design",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "BHD 319",
+                  "E 310D"
+                ],
+                "title": "Gateway to Humanities Data Science or Introduction to Digital Studies",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Foreign Language other than English, Intermediate Proficiency",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Research and design methods",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "PSY 420M"
+                    ],
+                    "title": "Psychological Methods and Statistics"
+                  },
+                  {
+                    "codes": [
+                      "SOC 320T",
+                      "URB 315",
+                      "WGS 356"
+                    ],
+                    "title": "Qualitative Methods for Social Research or Urban Studies Research Methods or Introduction to Feminist Research Methods"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Approved list",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language other than English, Intermediate Proficiency",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Lower-division humanities",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Lower-division humanities",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "BHD 321"
+                ],
+                "title": "Research Methods for Humanities Data Science",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from: Data science fundamentals",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "ECO 342M",
+                      "LIN 350.12",
+                      "PSY 371F"
+                    ],
+                    "title": "Applied Econometrics and Data Analysis or Analyzing Text Data: A Statistics Toolkit for Linguists or Psychological Data Science Foundations II"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Approved list",
+                "hours": null,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Data science fundamentals",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "ECO 342M",
+                      "LIN 350.12",
+                      "PSY 371F"
+                    ],
+                    "title": "Applied Econometrics and Data Analysis or Analyzing Text Data: A Statistics Toolkit for Linguists or Psychological Data Science Foundations II"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Approved list",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Computer science",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "C S 323E",
+                      "C S 324E",
+                      "C S 326E",
+                      "C S 327E",
+                      "C S 329E"
+                    ],
+                    "title": "Elements of Scientific Computing or Elements of Graphics and Visualization or Elements of Networking or Elements of Databases or Advanced Topics in Elements of Computing"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Approved list",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "BHD 350"
+                ],
+                "title": "Project Management for Humanities Data Science",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Methods",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "AMS 370.66",
+                      "GRG 310C",
+                      "E 310D",
+                      "GSD 351D"
+                    ],
+                    "title": "Art and Data in the Digital Age or Spatial Data and Analysis or Introduction to Digital Studies or Identity, Codes, and Culture"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Approved list",
+                "hours": null,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Methods",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "AMS 370.66",
+                      "GRG 310C",
+                      "E 310D",
+                      "GSD 351D"
+                    ],
+                    "title": "Art and Data in the Digital Age or Spatial Data and Analysis or Introduction to Digital Studies or Identity, Codes, and Culture"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Additional Social Science (may not also be counted toward Core Curriculum)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Applied digital studies I",
+                "hours": 6,
+                "options": [
+                  {
+                    "codes": [
+                      "GRG 324E",
+                      "RHE 312",
+                      "E 341T"
+                    ],
+                    "title": "Applications and Ethics of Digital Spatial Technologies or Writing in Digital Environments or Digital Theatres"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Approved list",
+                "hours": null,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Applied digital studies I",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "GRG 324E",
+                      "RHE 312",
+                      "E 341T"
+                    ],
+                    "title": "Applications and Ethics of Digital Spatial Technologies or Writing in Digital Environments or Digital Theatres"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Approved list",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Applied digital studies II",
+                "hours": 9,
+                "options": [
+                  {
+                    "codes": [
+                      "C C 370",
+                      "RHE 330C.14",
+                      "AFR 353C",
+                      "HIS 324C"
+                    ],
+                    "title": "Quantitative Criticism or Rhetorical Metrics or Mapping Urban Destruction or Mapping Urban Destruction"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Approved list",
+                "hours": null,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "GOV 362L",
+                  "L A 320D"
+                ],
+                "title": "Government Research Internship or Digital Humanities Internship",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "At least:",
+    "39 upper-division hours are required.",
+    "36 lower- or upper-division hours must be completed in residence",
+    "24 upper-division hours must be completed in residence.",
+    "Students in this program may pursue any Bachelor of Arts honors program in the college except for Plan II Honors.",
+    "Hours may be counted toward more than one requirement only in the following cases:",
+    "Hours that fulfill Core Curriculum may also be counted toward specific degree requirements unless otherwise stated.",
+    "Up to 3 hours counted toward the degree or Core Curriculum may also be counted toward a minor or certificate. Completion of a transcript-recognized minor or certificate is not a requirement of the degree, but may be earned."
+  ],
+  "reviewCount": 30,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSBSDS",
+      "title": "Bachelor of Science in Behavioral and Social Data Science",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Behavioral and Social Data Science",
+  "option": "Humanities",
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "HMN",
+  "deptLong": "Humanities",
+  "deptSource": "option",
+  "courseCodes": [
+    "AFR 353C",
+    "AMS 370.66",
+    "BHD 301",
+    "BHD 319",
+    "BHD 350",
+    "BME 335",
+    "C C 370",
+    "C S 303E",
+    "C S 313E",
+    "C S 323E",
+    "C S 324E",
+    "C S 326E",
+    "C S 327E",
+    "C S 329E",
+    "E 310D",
+    "E 316L",
+    "E 316M",
+    "E 316N",
+    "E 316P",
+    "E 341T",
+    "ECE 351K",
+    "ECO 329",
+    "ECO 342M",
+    "GOV 362L",
+    "GRG 324E",
+    "GRG 410C",
+    "GSD 351D",
+    "HIS 324C",
+    "L A 320D",
+    "LIN 350.12",
+    "M 358K",
+    "M 378K",
+    "M E 335",
+    "PSY 317L",
+    "PSY 341K",
+    "PSY 371E",
+    "PSY 371F",
+    "PSY 371Q",
+    "PSY 420M",
+    "RHE 306",
+    "RHE 312",
+    "RHE 314",
+    "RHE 330C.14",
+    "SDS 313",
+    "SDS 320E",
+    "SOC 320T",
+    "URB 315",
+    "WGS 356"
+  ],
+  "unknownCourseCodes": []
+}

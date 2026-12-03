@@ -1,0 +1,272 @@
+{
+  "slug": "urban-teachers-minor",
+  "name": "Urban Teachers Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/urban-teachers-minor/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "EDU 327",
+                  "title": "Sociocultural Influences on Learning",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 350.3",
+                  "title": "Teaching Secondary Social Studies",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "EDC 339F",
+                      "title": "Adolescent Literacy",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 370S.1",
+                  "title": "Advanced Methods in English, Language Arts, and Reading",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "EDC 370S.3",
+                      "title": "Advanced Methods in Social Studies",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "EDC 351S.1",
+                      "title": "Secondary School Teaching Practicum: English",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 9
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "and",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EDC 671S.1",
+                      "title": "Secondary English",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 9
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "OR",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 371S.1",
+                  "title": "Secondary English",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "and",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 651S.1",
+                  "title": "Secondary School Teaching Practicum: English",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "OR",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 351S.2",
+                  "title": "Secondary School Teaching Practicum: Social Studies",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "and",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 671S.4",
+                  "title": "Secondary Social Studies",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "OR",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 371S.4",
+                  "title": "Secondary Social Studies",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "and",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "EDC 651S.2",
+                  "title": "Secondary School Teaching Practicum: Social Studies",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Education",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 9,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Urban Teachers",
+  "option": null,
+  "honors": false,
+  "college": "College of Education",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "EDC",
+  "deptLong": "Curriculum and Instruction",
+  "deptSource": "courses",
+  "courseCodes": [
+    "EDC 339F",
+    "EDC 350.3",
+    "EDC 351S.1",
+    "EDC 351S.2",
+    "EDC 370S.1",
+    "EDC 370S.3",
+    "EDC 371S.1",
+    "EDC 371S.4",
+    "EDC 651S.1",
+    "EDC 651S.2",
+    "EDC 671S.1",
+    "EDC 671S.4",
+    "EDU 327"
+  ],
+  "unknownCourseCodes": []
+}

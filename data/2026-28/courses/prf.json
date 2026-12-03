@@ -1,0 +1,638 @@
+{
+  "slug": "prf",
+  "prefix": "PRF",
+  "name": "Performance",
+  "file": "prf.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+  "courseCount": 15,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "PRF 201",
+      "codes": [
+        "PRF 201"
+      ],
+      "prefix": "PRF",
+      "number": "201",
+      "title": "Lower-Division Music Performance: Secondary",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 201": 2
+      },
+      "level": "lower",
+      "description": "Music performance for nonmusic majors and music majors studying a secondary instrument. This course is offered in the following instruments: bassoon, clarinet, double bass, euphonium, flute, French horn, guitar, harp, oboe, organ, percussion, piano, recorder, saxophone, trombone, trumpet, tuba, viola, violin, violoncello, and voice. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "The ability to read music, and, for most instruments, an audition. For Guitar 201, at least two years of classical guitar lessons. For Piano 201, at least one year of piano lessons.",
+      "restrictions": "Restricted to nonmusic majors and music majors studying a secondary instrument.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "music-minor"
+      ]
+    },
+    {
+      "code": "PRF 202",
+      "codes": [
+        "PRF 202"
+      ],
+      "prefix": "PRF",
+      "number": "202",
+      "title": "Topics in Lower Division Piano: Secondary",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 202": 2
+      },
+      "level": "lower",
+      "description": "Two lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "Functional Piano Skills I",
+          "description": null
+        },
+        {
+          "number": 2,
+          "title": "Functional Piano Skills II",
+          "description": null
+        }
+      ],
+      "prerequisites": "Consent by audition.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "composition-bmusic"
+      ]
+    },
+    {
+      "code": "PRF 210",
+      "codes": [
+        "PRF 210"
+      ],
+      "prefix": "PRF",
+      "number": "210",
+      "title": "Lower-Division Music Performance: Principal",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 210": 2
+      },
+      "level": "lower",
+      "description": "Principal instrument performance. This course is offered in the following instruments: bassoon, clarinet, double bass, euphonium, flute, French horn, guitar, harp, oboe, organ, percussion, piano, saxophone, trombone, trumpet, tuba, viola, violin, violoncello, and voice. Two lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "For Organ 210, Piano 201 or the equivalent.",
+      "restrictions": "Restricted to students pursuing a Bachelor of Arts in Music or Bachelor of Music with a major in music studies, music theory, composition, music literature, or music performance.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "composition-bmusic"
+      ]
+    },
+    {
+      "code": "PRF 212",
+      "codes": [
+        "PRF 212",
+        "PRF 312",
+        "PRF 412"
+      ],
+      "prefix": "PRF",
+      "number": "212",
+      "title": "Lower-Division Music Performance: Major",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": null,
+        "text": "2-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 212": 2,
+        "PRF 312": 3,
+        "PRF 412": 4
+      },
+      "level": "lower",
+      "description": "Music performance for music performance or music performance pedagogy majors. This course is offered in the following instruments: bassoon, clarinet, double bass, euphonium, flute, French horn, guitar, harp, oboe, organ, percussion, piano, saxophone, trombone, trumpet, tuba, viola, violin, and violoncello. For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to music performance or music performance pedagogy majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "piano-performance-bmusic"
+      ]
+    },
+    {
+      "code": "PRF 212J",
+      "codes": [
+        "PRF 212J",
+        "PRF 312J",
+        "PRF 412J"
+      ],
+      "prefix": "PRF",
+      "number": "212J",
+      "title": "Lower-Division Music Performance: Improvisation",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": null,
+        "text": "2-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 212J": 2,
+        "PRF 312J": 3,
+        "PRF 412J": 4
+      },
+      "level": "lower",
+      "description": "This course is offered in the following instruments: double bass, drum set, guitar, piano, saxophone, trombone, trumpet, and vibraphone. For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to jazz composition or jazz performance majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PRF 251",
+      "codes": [
+        "PRF 251"
+      ],
+      "prefix": "PRF",
+      "number": "251",
+      "title": "Upper-Division Music Performance: Secondary",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 251": 2
+      },
+      "level": "upper",
+      "description": "Music performance for nonmusic majors and for music majors studying a secondary instrument. This course is offered in the following instruments: bassoon, clarinet, double bass, euphonium, flute, French horn, guitar, harp, harpsichord, oboe, organ, percussion, piano, recorder, saxophone, trombone, trumpet, tuba, viola, violin, violoncello, and voice. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Course 201 in the secondary instrument for four semesters, or the equivalent, and approval of the area faculty.",
+      "restrictions": "Restricted to nonmusic majors and music majors studying a secondary instrument.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "music-minor"
+      ]
+    },
+    {
+      "code": "PRF 260",
+      "codes": [
+        "PRF 260"
+      ],
+      "prefix": "PRF",
+      "number": "260",
+      "title": "Upper-Division Music Performance: Principal",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": "2"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 260": 2
+      },
+      "level": "upper",
+      "description": "Principal instrument performance. This course is offered in the following instruments: bassoon, clarinet, double bass, euphonium, flute, French horn, guitar, harp, harpsichord, oboe, organ, percussion, piano, saxophone, trombone, trumpet, tuba, viola, violin, violoncello, and voice. Two lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Course 210 in the principal instrument for four semesters, or the equivalent, and approval of the music faculty.",
+      "restrictions": "Restricted to students pursuing a Bachelor of Arts in Music or Bachelor of Music with a major in music studies, music theory, composition, music literature, or music performance.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "piano-performance-bmusic"
+      ]
+    },
+    {
+      "code": "PRF 262",
+      "codes": [
+        "PRF 262",
+        "PRF 362",
+        "PRF 462"
+      ],
+      "prefix": "PRF",
+      "number": "262",
+      "title": "Upper-Division Music Performance: Major",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": null,
+        "text": "2-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 262": 2,
+        "PRF 362": 3,
+        "PRF 462": 4
+      },
+      "level": "upper",
+      "description": "Music performance for music performance majors. This course is offered in the following instruments: bassoon, clarinet, double bass, euphonium, flute, French horn, guitar, harp, oboe, organ, percussion, piano, saxophone, trombone, trumpet, tuba, viola, violin, violoncello, and voice. For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "For Voice 462, Voice 210 for four semesters, or the equivalent, and approval of the music faculty; for other instruments, course 412 in the major instrument for four semesters, or the equivalent, and approval of the music faculty.",
+      "restrictions": "Restricted to music performance majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "piano-performance-bmusic"
+      ]
+    },
+    {
+      "code": "PRF 262J",
+      "codes": [
+        "PRF 262J",
+        "PRF 362J",
+        "PRF 462J"
+      ],
+      "prefix": "PRF",
+      "number": "262J",
+      "title": "Upper-Division Music Performance: Improvisation",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": null,
+        "text": "2-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 262J": 2,
+        "PRF 362J": 3,
+        "PRF 462J": 4
+      },
+      "level": "upper",
+      "description": "Improvisation for jazz composition and jazz performance majors. This course is offered in the following instruments: double bass, drum set, guitar, piano, saxophone, trombone, trumpet, and vibraphone. For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "For jazz composition majors, course 212J for two semesters, or the equivalent, and approval of the appropriate music faculty; for jazz performance majors, course 412J for two semesters, or the equivalent, and approval of the appropriate music faculty.",
+      "restrictions": "Restricted to jazz composition and jazz performance majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PRF 280",
+      "codes": [
+        "PRF 280",
+        "PRF 380",
+        "PRF 480"
+      ],
+      "prefix": "PRF",
+      "number": "280",
+      "title": "Graduate Course in Performance",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": null,
+        "text": "2-4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 280": 2,
+        "PRF 380": 3,
+        "PRF 480": 4
+      },
+      "level": "doctoral",
+      "description": "Music performance offered in opera and in the following instruments: bassoon, clarinet, double bass, euphonium, flute, French horn, guitar, harp, oboe, organ, percussion, piano, saxophone, trombone, trumpet, tuba, viola, violin, violoncello, and voice. For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing in music and consent of the graduate advisor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PRF 280J",
+      "codes": [
+        "PRF 280J",
+        "PRF 480J"
+      ],
+      "prefix": "PRF",
+      "number": "280J",
+      "title": "Graduate Course in Performance: Jazz Improvisation",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": [
+          2,
+          4
+        ],
+        "text": "2,4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 280J": 2,
+        "PRF 480J": 4
+      },
+      "level": "doctoral",
+      "description": "Jazz improvisation in the following instruments: double bass, drum set, guitar, piano, saxophone, trombone, trumpet, and vibraphone. For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing in music and consent of the graduate advisor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PRF 280V",
+      "codes": [
+        "PRF 280V",
+        "PRF 480V"
+      ],
+      "prefix": "PRF",
+      "number": "280V",
+      "title": "Graduate Course in Performance: Collaborative Piano",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": [
+          2,
+          4
+        ],
+        "text": "2,4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 280V": 2,
+        "PRF 480V": 4
+      },
+      "level": "doctoral",
+      "description": "Collaborative piano (accompanying) performance. For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Admission to a graduate program in music and consent of the graduate advisor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PRF 290",
+      "codes": [
+        "PRF 290",
+        "PRF 490"
+      ],
+      "prefix": "PRF",
+      "number": "290",
+      "title": "Advanced Graduate Course in Performance",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": [
+          2,
+          4
+        ],
+        "text": "2,4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 290": 2,
+        "PRF 490": 4
+      },
+      "level": "doctoral",
+      "description": "Music performance offered in opera and in the following instruments: bassoon, clarinet, double bass, euphonium, flute, French horn, guitar, harp, oboe, organ, percussion, piano, saxophone, trombone, trumpet, tuba, viola, violin, violoncello, and voice. For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Admission to a doctoral degree program in music and consent of the graduate advisor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PRF 290J",
+      "codes": [
+        "PRF 290J",
+        "PRF 490J"
+      ],
+      "prefix": "PRF",
+      "number": "290J",
+      "title": "Advanced Graduate Course in Performance: Jazz Improvisation",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": [
+          2,
+          4
+        ],
+        "text": "2,4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 290J": 2,
+        "PRF 490J": 4
+      },
+      "level": "doctoral",
+      "description": "Jazz improvisation in the following instruments: double bass, drum set, guitar, piano, saxophone, trombone, trumpet, and vibraphone. For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Admission to a doctoral degree program in music and consent of the graduate advisor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PRF 290V",
+      "codes": [
+        "PRF 290V",
+        "PRF 490V"
+      ],
+      "prefix": "PRF",
+      "number": "290V",
+      "title": "Advanced Graduate Course in Performance: Collaborative Piano",
+      "hours": {
+        "min": 2,
+        "max": 4,
+        "values": [
+          2,
+          4
+        ],
+        "text": "2,4"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "PRF 290V": 2,
+        "PRF 490V": 4
+      },
+      "level": "doctoral",
+      "description": "Music performance in collaborative piano (accompanying). For each semester hour of credit earned, the equivalent of one class hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Admission to a doctoral program in music and consent of the graduate advisor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Performance",
+      "departmentSlug": "prf",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/prf/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

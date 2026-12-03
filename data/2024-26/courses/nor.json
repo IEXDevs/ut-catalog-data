@@ -1,0 +1,364 @@
+{
+  "slug": "nor",
+  "prefix": "NOR",
+  "name": "Norwegian",
+  "file": "nor.json",
+  "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/nor/",
+  "courseCount": 8,
+  "format": "summary",
+  "catalog": "2025-26",
+  "courses": [
+    {
+      "code": "NOR 604",
+      "codes": [
+        "NOR 604"
+      ],
+      "prefix": "NOR",
+      "number": "604",
+      "title": "Accelerated First-Year Norwegian",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "NOR 604": 6
+      },
+      "level": "lower",
+      "description": "Six lecture hours a week for one semester, with optional laboratory available.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Norwegian",
+      "departmentSlug": "nor",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/nor/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "NOR 612",
+      "codes": [
+        "NOR 612"
+      ],
+      "prefix": "NOR",
+      "number": "612",
+      "title": "Accelerated Second-Year Norwegian",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "NOR 612": 6
+      },
+      "level": "lower",
+      "description": "Six lecture hours a week for one semester, with optional laboratory available. Prerequisite: Norwegian 604.",
+      "topics": [],
+      "prerequisites": "Norwegian 604.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Norwegian",
+      "departmentSlug": "nor",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/nor/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-arts-plan-i",
+        "bachelor-of-arts-plan-ii",
+        "bs-behavioral-and-social-data-science"
+      ]
+    },
+    {
+      "code": "NOR 119S",
+      "codes": [
+        "NOR 119S",
+        "NOR 219S",
+        "NOR 319S",
+        "NOR 419S",
+        "NOR 519S",
+        "NOR 619S",
+        "NOR 719S",
+        "NOR 819S",
+        "NOR 919S"
+      ],
+      "prefix": "NOR",
+      "number": "119S",
+      "title": "Topics in Norwegian",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "NOR 119S": 1,
+        "NOR 219S": 2,
+        "NOR 319S": 3,
+        "NOR 419S": 4,
+        "NOR 519S": 5,
+        "NOR 619S": 6,
+        "NOR 719S": 7,
+        "NOR 819S": 8,
+        "NOR 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser for the Department of Germanic Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer work is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Norwegian",
+      "departmentSlug": "nor",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/nor/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "NOR 327",
+      "codes": [
+        "NOR 327"
+      ],
+      "prefix": "NOR",
+      "number": "327",
+      "title": "Advanced Norwegian I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "NOR 327": 3
+      },
+      "level": "upper",
+      "description": "Norwegian language and culture with a focus on the skills of speaking, comprehension, reading, and writing Norwegian. Three lecture hours a week for one semester. Norwegian 327 and Scandinavian 369 (Topic: Advanced Norwegian Language and Culture I) may not both be counted. Prerequisite: Norwegian 612 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Norwegian 612 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Norwegian",
+      "departmentSlug": "nor",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/nor/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "NOR 328",
+      "codes": [
+        "NOR 328"
+      ],
+      "prefix": "NOR",
+      "number": "328",
+      "title": "Advanced Norwegian II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "NOR 328": 3
+      },
+      "level": "upper",
+      "description": "Continuation of Norwegian 327. Further study of Norwegian reading, writing, speaking, and aural comprehension. Readings include contemporary journalism, fiction, and other texts that promote the understanding of a modern Scandinavian society. Three lecture hours a week for one semester. Norwegian 328 and Scandinavian 369 (Topic: Advanced Norwegian Language and Culture II) may not both be counted. Prerequisite: Norwegian 327 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Norwegian 327 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Norwegian",
+      "departmentSlug": "nor",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/nor/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "NOR 129S",
+      "codes": [
+        "NOR 129S",
+        "NOR 229S",
+        "NOR 329S",
+        "NOR 429S",
+        "NOR 529S",
+        "NOR 629S",
+        "NOR 729S",
+        "NOR 829S",
+        "NOR 929S"
+      ],
+      "prefix": "NOR",
+      "number": "129S",
+      "title": "Topics in Norwegian",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "NOR 129S": 1,
+        "NOR 229S": 2,
+        "NOR 329S": 3,
+        "NOR 429S": 4,
+        "NOR 529S": 5,
+        "NOR 629S": 6,
+        "NOR 729S": 7,
+        "NOR 829S": 8,
+        "NOR 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Germanic Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Norwegian",
+      "departmentSlug": "nor",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/nor/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "NOR 130D",
+      "codes": [
+        "NOR 130D"
+      ],
+      "prefix": "NOR",
+      "number": "130D",
+      "title": "Norwegian across Disciplines",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "NOR 130D": 1
+      },
+      "level": "upper",
+      "description": "Read and discuss Norwegian language materials related to the subject matter of another designated course. One lecture hour per week for one semester. May be repeated for credit. Prerequisite: Three semester hours of upper-division coursework in Norwegian with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Three semester hours of upper-division coursework in Norwegian with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Norwegian",
+      "departmentSlug": "nor",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/nor/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "NOR 379",
+      "codes": [
+        "NOR 379"
+      ],
+      "prefix": "NOR",
+      "number": "379",
+      "title": "Conference Course in Norwegian Language or Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "NOR 379": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual study of selected problems in Norwegian language or literature. Conference course. May be repeated for credit. Prerequisite: Upper-division standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Norwegian",
+      "departmentSlug": "nor",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/nor/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

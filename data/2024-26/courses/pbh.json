@@ -1,0 +1,970 @@
+{
+  "slug": "pbh",
+  "prefix": "PBH",
+  "name": "Public Health",
+  "file": "pbh.json",
+  "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+  "courseCount": 23,
+  "format": "summary",
+  "catalog": "2025-26",
+  "courses": [
+    {
+      "code": "PBH 317",
+      "codes": [
+        "PBH 317"
+      ],
+      "prefix": "PBH",
+      "number": "317",
+      "title": "Introduction to Public Health",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 317": 3
+      },
+      "level": "lower",
+      "description": "Overview and basic principles of public health, including the public health system, concepts and tools for measuring health in populations, the relationship between public health and the medical care system, and the role of law and government in public health. Three lecture hours a week for one semester. Biology 317 and Public Health 317 may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-communication-and-leadership",
+        "bs-human-development-and-family-sciences",
+        "bs-nutrition",
+        "bs-public-health",
+        "business-health-care-reform-and-innovation-minor",
+        "communication-health-communication-minor",
+        "human-development-and-family-studies",
+        "human-ecology",
+        "natural-sciences-pre-health-professions-certificate"
+      ]
+    },
+    {
+      "code": "PBH 119S",
+      "codes": [
+        "PBH 119S",
+        "PBH 219S",
+        "PBH 319S",
+        "PBH 419S",
+        "PBH 519S",
+        "PBH 619S",
+        "PBH 719S",
+        "PBH 819S",
+        "PBH 919S"
+      ],
+      "prefix": "PBH",
+      "number": "119S",
+      "title": "Topics in Public Health",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 119S": 1,
+        "PBH 219S": 2,
+        "PBH 319S": 3,
+        "PBH 419S": 4,
+        "PBH 519S": 5,
+        "PBH 619S": 6,
+        "PBH 719S": 7,
+        "PBH 819S": 8,
+        "PBH 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the School of Human Ecology. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PBH 320",
+      "codes": [
+        "PBH 320"
+      ],
+      "prefix": "PBH",
+      "number": "320",
+      "title": "Topics in Health Informatics and Health Information Technology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 320": 3
+      },
+      "level": "upper",
+      "description": "Concepts, theories, and issues in health informatics and health information technology. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Biology 325 or 325H with a grade of C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PBH 323",
+      "codes": [
+        "PBH 323"
+      ],
+      "prefix": "PBH",
+      "number": "323",
+      "title": "Introduction to Health Informatics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 323": 3
+      },
+      "level": "upper",
+      "description": "Introduces theoretical foundations of health informatics, database theory and management, healthcare standards, and medical decision making. Only one of the following may be counted: Biology 337 (Topic: Introduction to Health Informatics), 353, Public Health 323.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PBH 129S",
+      "codes": [
+        "PBH 129S",
+        "PBH 229S",
+        "PBH 329S",
+        "PBH 429S",
+        "PBH 529S",
+        "PBH 629S",
+        "PBH 729S",
+        "PBH 829S",
+        "PBH 929S"
+      ],
+      "prefix": "PBH",
+      "number": "129S",
+      "title": "Topics in Public Health",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 129S": 1,
+        "PBH 229S": 2,
+        "PBH 329S": 3,
+        "PBH 429S": 4,
+        "PBH 529S": 5,
+        "PBH 629S": 6,
+        "PBH 729S": 7,
+        "PBH 829S": 8,
+        "PBH 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the School of Human Ecology. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PBH 330",
+      "codes": [
+        "PBH 330"
+      ],
+      "prefix": "PBH",
+      "number": "330",
+      "title": "Topics in Public Health",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 330": 3
+      },
+      "level": "upper",
+      "description": "Concepts, theories, and issues in public health. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Biology 325 or 325H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PBH 334",
+      "codes": [
+        "PBH 334"
+      ],
+      "prefix": "PBH",
+      "number": "334",
+      "title": "Global Health",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 334": 3
+      },
+      "level": "upper",
+      "description": "An investigation of global health issues, including the principles of global health, the burden of morbidity and mortality, health determinants, health care and public health systems, socioeconomic development, and human rights. Three lecture hours a week for one semester. Biology 334 and Public Health 334 may not both be counted. Prerequisite: Public Health 356 and 358D with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Public Health 356 and 358D with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health",
+        "communication-health-communication-minor"
+      ]
+    },
+    {
+      "code": "PBH 137",
+      "codes": [
+        "PBH 137",
+        "PBH 237",
+        "PBH 337",
+        "PBH 437"
+      ],
+      "prefix": "PBH",
+      "number": "137",
+      "title": "Selected Topics in Public Health",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 137": 1,
+        "PBH 237": 2,
+        "PBH 337": 3,
+        "PBH 437": 4
+      },
+      "level": "upper",
+      "description": "Recent developments and research methods in the field of public health will be explored. For each semester hour of credit earned, one lecture hour a week for one semester. Some topics may require additional hours. May be repeated for credit when the topics vary. Prerequisite: Varies with the topic.",
+      "topics": [],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    },
+    {
+      "code": "PBH 338",
+      "codes": [
+        "PBH 338"
+      ],
+      "prefix": "PBH",
+      "number": "338",
+      "title": "Environmental Health",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 338": 3
+      },
+      "level": "upper",
+      "description": "Introduction to the major areas of environmental health presented in the context of epidemiology, toxicology, and health effects. Subjects include water and air quality, solid and liquid waste, hazardous chemicals, radiation, infectious agents, food safety, and occupational health. Three lecture hours a week for one semester; several field trips to be arranged outside of the lecture. Prerequisite: Public Health 356 and 358D with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Public Health 356 and 358D with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health",
+        "communication-health-communication-minor"
+      ]
+    },
+    {
+      "code": "PBH 341R",
+      "codes": [
+        "PBH 341R"
+      ],
+      "prefix": "PBH",
+      "number": "341R",
+      "title": "Public Health Research",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 341R": 3
+      },
+      "level": "upper",
+      "description": "Conduct research mentored by public health practitioners at governmental agencies, non-governmental organizations, or health care facilities. The equivalent of twelve fieldwork hours a week for one semester. May be repeated for credit. Prerequisite: Public Health 354 with a grade of at least C- and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Public Health 354 with a grade of at least C- and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health",
+        "communication-health-communication-minor"
+      ]
+    },
+    {
+      "code": "PBH 354",
+      "codes": [
+        "PBH 354"
+      ],
+      "prefix": "PBH",
+      "number": "354",
+      "title": "Epidemiology I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 354": 3
+      },
+      "level": "upper",
+      "description": "Restricted to public health majors. Introduction to basic principles and concepts in epidemiology, including descriptive epidemiology, association and causation, basic epidemiological study design, evidence-based decision analysis, and applications of epidemiology methods to basic and clinical science. Three lecture hours a week for one semester. Prerequisite: Public Health 317 with a grade of at least C-; and credit with a grade of at least C- or registration for Biology 325 or 325H, and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "topics": [],
+      "prerequisites": "Public Health 317 with a grade of at least C-; and credit with a grade of at least C- or registration for Biology 325 or 325H, and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "restrictions": "Restricted to public health majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health",
+        "natural-sciences-applied-statistical-modeling-certificate"
+      ]
+    },
+    {
+      "code": "PBH 356",
+      "codes": [
+        "PBH 356"
+      ],
+      "prefix": "PBH",
+      "number": "356",
+      "title": "Health Behavior Theory and Practice",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 356": 3
+      },
+      "level": "upper",
+      "description": "Restricted to public health majors. An introduction to social and behavioral theories that inform the discipline of public health and applied public health practice, including practical examples of how these theories inform and influence health promotion to understand and modify health-related behaviors. Focus on health inequities and inequalities of populations living in the United States and how underlying cultures and social structures impact the health of individuals and communities. Three lecture hours a week for one semester. Only one of the following may be counted: Public Health 356, 368D, or Sociology 368D. Prerequisite: The following coursework with a grade of at least C- in each: Public Health 354, Biology 325 or 325H, and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "topics": [],
+      "prerequisites": "The following coursework with a grade of at least C- in each: Public Health 354, Biology 325 or 325H, and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "restrictions": "Restricted to public health majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health",
+        "communication-health-communication-minor"
+      ]
+    },
+    {
+      "code": "PBH 358D",
+      "codes": [
+        "PBH 358D"
+      ],
+      "prefix": "PBH",
+      "number": "358D",
+      "title": "Health Policy and Health Systems",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 358D": 3
+      },
+      "level": "upper",
+      "description": "Explore an overview of the U.S. health care system and the impact of policy and legislative actions on the essentials of organization, financing, management, and delivery of private and public health care. Three lecture hours a week for one semester. Only one of the following may be counted: Health and Society 330, Public Health 358D, Sociology 358D. Prerequisite: The following coursework with a grade of at least C- in each: Public Health 354, and Statistics and Data Sciences 320E (or 328M).",
+      "topics": [],
+      "prerequisites": "The following coursework with a grade of at least C- in each: Public Health 354, and Statistics and Data Sciences 320E (or 328M).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health",
+        "communication-health-communication-minor"
+      ]
+    },
+    {
+      "code": "PBH 361P",
+      "codes": [
+        "PBH 361P"
+      ],
+      "prefix": "PBH",
+      "number": "361P",
+      "title": "Public Health Internship",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 361P": 3
+      },
+      "level": "upper",
+      "description": "Includes a public health research project off campus at a public health practice agency or a graduate school of public health. The equivalent of twelve lecture hours a week for one semester, with additional hours to be arranged. May be repeated once for credit. May be repeated for credit. Offered on the letter-grade basis only. Prerequisite: Biology 325 or 325H and Statistics and Data Sciences 328M with a grade of at least C- in each; and completion and approval of an internship application, available online at the Public Health website.",
+      "topics": [],
+      "prerequisites": "Biology 325 or 325H and Statistics and Data Sciences 328M with a grade of at least C- in each; and completion and approval of an internship application, available online at the Public Health website.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    },
+    {
+      "code": "PBH 362",
+      "codes": [
+        "PBH 362"
+      ],
+      "prefix": "PBH",
+      "number": "362",
+      "title": "Epidemiology II: Quantitative Methods",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 362": 3
+      },
+      "level": "upper",
+      "description": "Introduction to advanced applied statistical and analytical techniques used for public health research and practice. Examine both continuous and categorical data often used in public health research and apply appropriate data analysis techniques for purposes of data collection, analysis, and evaluation. Three lecture hours a week for one semester. Prerequisite: Upper-division standing and the following coursework with a grade of at least C- in each: Public Health 354, and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "topics": [],
+      "prerequisites": "Upper-division standing and the following coursework with a grade of at least C- in each: Public Health 354, and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    },
+    {
+      "code": "PBH 363",
+      "codes": [
+        "PBH 363"
+      ],
+      "prefix": "PBH",
+      "number": "363",
+      "title": "Project Management, Planning, and Evaluation",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 363": 3
+      },
+      "level": "upper",
+      "description": "Investigate the importance of and the key approaches used to lead, conduct and evaluate effective public health programs. Examine practical management and program evaluation tools and techniques such budgeting, proposal/application development and use of logic models. Apply these concepts and tools within the context of service delivery and policy making in the field of public health. Recommended for students who are interested in the Certified Associate in Project Management (CAPM) exam from the Project Management Institute. Three lecture hours a week for one semester. Prerequisite: Upper-division standing and the following coursework with a grade of at least C- in each: Public Health 354 and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "topics": [],
+      "prerequisites": "Upper-division standing and the following coursework with a grade of at least C- in each: Public Health 354 and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    },
+    {
+      "code": "PBH 364",
+      "codes": [
+        "PBH 364"
+      ],
+      "prefix": "PBH",
+      "number": "364",
+      "title": "Field Epidemiology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 364": 3
+      },
+      "level": "upper",
+      "description": "Explore an overview and basic principles of field epidemiology including initiating operations, collecting and managing data, analyzing and interpreting data, developing interventions, and communicating during investigations Three lecture hours a week for one semester. Prerequisite: Upper-division standing, and the following coursework with a grade of at least C- in each: Public Health 354 and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "topics": [],
+      "prerequisites": "Upper-division standing, and the following coursework with a grade of at least C- in each: Public Health 354 and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    },
+    {
+      "code": "PBH 365",
+      "codes": [
+        "PBH 365"
+      ],
+      "prefix": "PBH",
+      "number": "365",
+      "title": "Public Health Informatics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 365": 3
+      },
+      "level": "upper",
+      "description": "Examine fundamental concepts in the application of informatics and information technology to the practice of public health. Investigate how interoperable information systems are used to facilitate a variety of public health functions, including outbreak management, bio-surveillance, disease prevention, and electronic laboratory reporting. Three lecture hours a week for one semester. Prerequisite: Upper-division standing, and the following coursework with a grade of at least C- in each: Public Health 354 and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "topics": [],
+      "prerequisites": "Upper-division standing, and the following coursework with a grade of at least C- in each: Public Health 354 and Statistics and Data Sciences 320E or 320H (or credit for Statistics and Data Sciences 328M).",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    },
+    {
+      "code": "PBH 366",
+      "codes": [
+        "PBH 366"
+      ],
+      "prefix": "PBH",
+      "number": "366",
+      "title": "Global Health in Action",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 366": 3
+      },
+      "level": "upper",
+      "description": "Restricted to Public Health majors. Interact with non-profit organizations to improve social determinants of health in communities globally. Participate in activities including needs assessments; Internal Review Board (IRB) applications; data collection, management, analysis, and visualization; report preparation; and resource identification as well as gain cultural understanding of the community. Three lecture hours a week for one semester Public Health 337 (Topic: Global Health in Action) and 366 may not both be counted. Prerequisite: Upper-division standing and the following coursework with a grade of at least C- in each: Public Health 354 and Statistics and Data Sciences 320E or 320H (or Statistics and Data Sciences 328M).",
+      "topics": [],
+      "prerequisites": "Upper-division standing and the following coursework with a grade of at least C- in each: Public Health 354 and Statistics and Data Sciences 320E or 320H (or Statistics and Data Sciences 328M).",
+      "restrictions": "Restricted to Public Health majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    },
+    {
+      "code": "PBH 367",
+      "codes": [
+        "PBH 367"
+      ],
+      "prefix": "PBH",
+      "number": "367",
+      "title": "Emerging and Re-emerging Infectious Diseases",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 367": 3
+      },
+      "level": "upper",
+      "description": "Explore, research, and present emerging and re-emerging infectious diseases, including factors in disease emergence, animal reservoirs, and the principles that govern the detection, mitigation and control of pandemic disease. Study a detailed analysis of host-pathogen interactions, illuminating how viral and bacterial pathogens defeat the host's immune defenses and cause disease. Examine representative emerging and re-emerging pathogens, case-based outbreak investigations, and individual case studies. Three lecture hours a week for one semester. Public Health 337 (Topic: Emerg/Re-emerg Infect Diseases) and 367 may not both be counted. Prerequisite: Upper division standing.",
+      "topics": [],
+      "prerequisites": "Upper division standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PBH 368",
+      "codes": [
+        "PBH 368"
+      ],
+      "prefix": "PBH",
+      "number": "368",
+      "title": "Maternal, Child, and Family Health",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 368": 3
+      },
+      "level": "upper",
+      "description": "Explore an overview of maternal, child, and family related services in the US and the historical and current paradigms in the field with a focus on the life course perspective, health equity, and social determinants of health. Three lecture hours a week for one semester. May be repeated for credit. Prerequisite: Upper-division standing or consent of instructor.",
+      "topics": [],
+      "prerequisites": "Upper-division standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PBH 369",
+      "codes": [
+        "PBH 369"
+      ],
+      "prefix": "PBH",
+      "number": "369",
+      "title": "Diverse Communities and Health Equity",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 369": 3
+      },
+      "level": "upper",
+      "description": "Examine historical and current subjects related to social disparities, structural and institutional inequalities, social determinants of health, racially and ethnically classified social groups, gender inequity, and other forms of inequality and disparities in society and their links with human health. Explore how to work towards health equity by addressing the historical, social, and political drivers of health disparities through implementation of community centered and culturally congruent health equity strategies across varies levels of intervention. Three lecture hours a week for one semester. May be repeated for credit. Prerequisite: Upper-division standing or consent of instructor.",
+      "topics": [],
+      "prerequisites": "Upper-division standing or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "PBH 379H",
+      "codes": [
+        "PBH 379H"
+      ],
+      "prefix": "PBH",
+      "number": "379H",
+      "title": "Honors Tutorial Course",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "PBH 379H": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual research on a special topic in public health, leading to an honors thesis and an oral presentation. May be based on laboratory, library, or field research. Three lecture hours a week for one semester. May be repeated once for credit. May be repeated for credit. Prerequisite: Upper-division standing; a university grade point average of at least 3.0; admission to the public health honors program; and consent of the honors adviser.",
+      "topics": [],
+      "prerequisites": "Upper-division standing; a university grade point average of at least 3.0; admission to the public health honors program; and consent of the honors adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Public Health",
+      "departmentSlug": "pbh",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/pbh/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-public-health"
+      ]
+    }
+  ]
+}

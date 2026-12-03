@@ -1,0 +1,227 @@
+{
+  "slug": "mdv",
+  "prefix": "MDV",
+  "name": "Medieval Studies",
+  "file": "mdv.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/mdv/",
+  "courseCount": 5,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "MDV 385L",
+      "codes": [
+        "MDV 385L",
+        "MDV 685L"
+      ],
+      "prefix": "MDV",
+      "number": "385L",
+      "title": "Conference Course on Special Topics",
+      "hours": {
+        "min": 3,
+        "max": 6,
+        "values": [
+          3,
+          6
+        ],
+        "text": "3,6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MDV 385L": 3,
+        "MDV 685L": 6
+      },
+      "level": "0",
+      "description": "Conference course.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Medieval Studies",
+      "departmentSlug": "mdv",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mdv/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MDV 392L",
+      "codes": [
+        "MDV 392L"
+      ],
+      "prefix": "MDV",
+      "number": "392L",
+      "title": "Topics in Readings in Medieval Latin",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MDV 392L": 3
+      },
+      "level": "doctoral",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Medieval Studies",
+      "departmentSlug": "mdv",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mdv/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MDV 392M",
+      "codes": [
+        "MDV 392M",
+        "MDV 692M"
+      ],
+      "prefix": "MDV",
+      "number": "392M",
+      "title": "Topics in Seminar in Medieval Culture",
+      "hours": {
+        "min": 3,
+        "max": 6,
+        "values": [
+          3,
+          6
+        ],
+        "text": "3,6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MDV 392M": 3,
+        "MDV 692M": 6
+      },
+      "level": "doctoral",
+      "description": "Major medieval historical developments and monuments of culture in thought, literature, art, architecture, and music. For 392M, three lecture hours a week for one semester; for 692M, six lecture hours a week for one semester.",
+      "topics": [
+        {
+          "number": 1,
+          "title": "The Islamic City",
+          "description": "Explore the morphology, sociology, and historiography of cities in the Islamic world over time, from the medieval period to the present. Only one of the following may be counted: Art History 383 (Topic 1), 394 (Topic: The Islamic City), Medieval Studies 392M (Topic 1), Middle Eastern Studies 386 (Topic: The Islamic City)."
+        }
+      ],
+      "prerequisites": "Graduate standing and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Medieval Studies",
+      "departmentSlug": "mdv",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mdv/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MDV 392M.1",
+      "codes": [
+        "MDV 392M.1",
+        "MDV 692M.1"
+      ],
+      "prefix": "MDV",
+      "number": "392M.1",
+      "title": "The Islamic City",
+      "hours": {
+        "min": 3,
+        "max": 6,
+        "values": [
+          3,
+          6
+        ],
+        "text": "3,6"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MDV 392M.1": 3,
+        "MDV 692M.1": 6
+      },
+      "level": "doctoral",
+      "description": "Explore the morphology, sociology, and historiography of cities in the Islamic world over time, from the medieval period to the present. Only one of the following may be counted: Art History 383 (Topic 1), 394 (Topic: The Islamic City), Medieval Studies 392M (Topic 1), Middle Eastern Studies 386 (Topic: The Islamic City).",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Medieval Studies",
+      "departmentSlug": "mdv",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mdv/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "MDV 399W",
+      "codes": [
+        "MDV 399W",
+        "MDV 699W",
+        "MDV 999W"
+      ],
+      "prefix": "MDV",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": "3,6,9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "MDV 399W": 3,
+        "MDV 699W": 6,
+        "MDV 999W": 9
+      },
+      "level": "doctoral",
+      "description": null,
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit No Credit",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Medieval Studies",
+      "departmentSlug": "mdv",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/mdv/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

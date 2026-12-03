@@ -1,0 +1,336 @@
+{
+  "slug": "arts-management-administration-minor",
+  "name": "Arts Management and Administration Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/arts-management-administration-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "F A 362",
+                  "title": "Foundations of Arts Management",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "F A 340",
+                  "title": "Fine Arts Internship",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved F A",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "F A 313C",
+                      "title": "Engaging with the Arts from the Audience",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "F A 364",
+                      "title": "Developing and Reaching Audiences",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "F A 365",
+                      "title": "Fundraising in the Arts",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "F A 366",
+                      "title": "Managing Arts Organizations",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "F A 368",
+                      "title": "Cultural Policy and Participation",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "F A 370",
+                      "title": "Longhorn Startup Seminar",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "F A 371",
+                      "title": "Special Topics in Arts Management and Administration (Any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ACC 310F",
+                      "title": "Foundations of Accounting",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "ACC 312",
+                          "title": "Fundamentals of Managerial Accounting",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MAN 320F",
+                      "title": "Foundations of Management and Organizational Behavior",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "MAN 336",
+                          "title": "Organizational Behavior",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MKT 320F",
+                      "title": "Foundations of Marketing",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "MKT 337",
+                          "title": "Principles of Marketing",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FIN 320F",
+                      "title": "Foundations of Finance",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "FIN 357",
+                          "title": "Business Finance",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "LEB 320F",
+                      "title": "Foundations of Business Law and Ethics",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "LEB 323",
+                          "title": "Business Law and Ethics",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "I B 320F",
+                      "title": "Foundations of International Business",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "I B 350",
+                          "title": "International Trade",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Fine Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "A 2.50 overall grade point average in minor coursework is required.",
+    "All courses must be taken on the letter-grade basis."
+  ],
+  "reviewCount": 5,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Arts Management and Administration",
+  "option": null,
+  "honors": false,
+  "college": "College of Fine Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "F A",
+  "deptLong": "Fine Arts",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ACC 310F",
+    "ACC 312",
+    "F A 313C",
+    "F A 340",
+    "F A 362",
+    "F A 364",
+    "F A 365",
+    "F A 366",
+    "F A 368",
+    "F A 370",
+    "F A 371",
+    "FIN 320F",
+    "FIN 357",
+    "I B 320F",
+    "I B 350",
+    "LEB 320F",
+    "LEB 323",
+    "MAN 320F",
+    "MAN 336",
+    "MKT 320F",
+    "MKT 337"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "african-studies-certificate",
+  "name": "African Studies Certificate",
+  "kind": "certificate",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/african-studies-certificate/",
+  "totalHours": 18,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "AFR 304",
+                  "title": "Introduction to the Study of Africa (or an alternative course taken with approval from AADS)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "AFR 310K",
+                  "title": "Introduction to Modern Africa (or an alternative course taken with approval from AADS)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved list or with prior approval from AADS. One course must emphasize research and writing or an alternative course taken with approval from AADS. AFR Course List",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 18
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "The student must earn a grade of at least C in all courses taken to fulfill the African Studies Certificate requirements.",
+    "Courses the student has completed at the time of application to the program may be counted toward the certificate."
+  ],
+  "reviewCount": 5,
+  "credential": "certificate",
+  "degrees": [],
+  "major": "African Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "AFR",
+  "deptLong": "African and African Diaspora Studies",
+  "deptSource": "courses",
+  "courseCodes": [
+    "AFR 304",
+    "AFR 310K"
+  ],
+  "unknownCourseCodes": []
+}

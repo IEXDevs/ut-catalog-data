@@ -1,0 +1,924 @@
+{
+  "slug": "interior-design-bsid",
+  "name": "Interior Design (BSID)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/interior-design-bsid/",
+  "totalHours": 126,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Design:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 310K",
+                  "title": "Design I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 310L",
+                  "title": "Design II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 320K",
+                  "title": "Design III--Interiors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 520L",
+                  "title": "Design IV--Interiors",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 530K",
+                  "title": "Design V--Interiors",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 530T",
+                  "title": "Design VI--Interiors",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 10,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ARI 560E",
+                      "title": "Advanced Design Studio (may be taken twice)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 5,
+                        "max": 5
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ARC 561E",
+                      "title": "Advanced Design Studio (may be taken twice)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 5,
+                        "max": 6
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ARC 562E",
+                      "title": "Advanced Design Professional Residency Program Internship",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 5,
+                        "max": 6
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ARC 578S",
+                      "title": "Bachelor Design Study, Part II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 5,
+                        "max": 5
+                      }
+                    },
+                    {
+                      "kind": "group",
+                      "label": "Visual Communication",
+                      "hours": null,
+                      "courses": []
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 311K",
+                  "title": "Visual Communication I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 311L",
+                  "title": "Visual Communication II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 221K",
+                  "title": "Visual Communication III",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Design Theory:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 350R",
+                  "title": "Topics in Interior Design Theory",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ARC 327R",
+                      "title": "Topics in Architectural Theory",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Interior Building Systems and Construction:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 434J",
+                  "title": "Construction I",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 434K",
+                  "title": "Construction II--Interior Materials and Assemblies",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Professional Practice:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 362",
+                  "title": "Interior Design Practice",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "History:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 318K",
+                  "title": "Interiors and Society",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 318M",
+                  "title": "Interior Design History",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 368R",
+                  "title": "Interior Design History II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARC 342R",
+                  "title": "Topics in the History of Architecture (All ARC 342 courses in the series ARC 342C-W may count)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Environmental Controls:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 324K",
+                  "title": "Environmental Controls I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 333L",
+                  "title": "Environmental Controls II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Human Behavior:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 338",
+                  "title": "Designing for Human Behavior",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Professional Internship:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ARI 130",
+                  "title": "Interior Design Internship",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Additional Coursework",
+          "subtotal": 6,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "PSY 301",
+                  "title": "Introduction to Psychology (may also be counted towards Core curriculum Social and Behavioral Sciences (080) requirement)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARC 318L",
+                  "title": "World Architecture: The Industrial Revolution to the Present (may also be counted towards Core curriculum Visual and Performing Arts (050) requirement)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Art History",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 6,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 33,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 33,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Architecture",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 126
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ARI 310K"
+                ],
+                "title": "Design I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 311K"
+                ],
+                "title": "Visual Communication I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 318K"
+                ],
+                "title": "Interiors and Society",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Mathematics (020)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ARI 310L"
+                ],
+                "title": "Design II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 311L"
+                ],
+                "title": "Visual Communication II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "PSY 301"
+                ],
+                "title": "Introduction to Psychology",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ARI 320K"
+                ],
+                "title": "Design III--Interiors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 221K"
+                ],
+                "title": "Visual Communication III",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 434J"
+                ],
+                "title": "Construction I",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARC 318L"
+                ],
+                "title": "World Architecture: The Industrial Revolution to the Present",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ARI 520L"
+                ],
+                "title": "Design IV--Interiors",
+                "hours": 5,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 434K"
+                ],
+                "title": "Construction II--Interior Materials and Assemblies",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 318M"
+                ],
+                "title": "Interior Design History",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "ARI 530K"
+                ],
+                "title": "Design V--Interiors",
+                "hours": 5,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 324K"
+                ],
+                "title": "Environmental Controls I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 368R"
+                ],
+                "title": "Interior Design History II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 338"
+                ],
+                "title": "Designing for Human Behavior",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "ARI 530T"
+                ],
+                "title": "Design VI--Interiors",
+                "hours": 5,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 333L"
+                ],
+                "title": "Environmental Controls II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 362"
+                ],
+                "title": "Interior Design Practice",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 4,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "ARI 560E"
+                ],
+                "title": "Advanced Design Studio",
+                "hours": 5,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "ARC 342R"
+                    ],
+                    "title": "Topics in the History of Architecture"
+                  },
+                  {
+                    "codes": [
+                      "ARC 342C"
+                    ],
+                    "title": "Mexican Architecture and Urbanism: From Pre-Columbian to Contemporary"
+                  },
+                  {
+                    "codes": [
+                      "ARC 342E"
+                    ],
+                    "title": "History and Theories of Landscape Architecture I"
+                  },
+                  {
+                    "codes": [
+                      "ARC 342F"
+                    ],
+                    "title": "History and Theories of Landscape Architecture II"
+                  },
+                  {
+                    "codes": [
+                      "ARC 342S"
+                    ],
+                    "title": "Modern European Architecture"
+                  },
+                  {
+                    "codes": [
+                      "ARC 342T"
+                    ],
+                    "title": "Advanced Architecture History"
+                  },
+                  {
+                    "codes": [
+                      "ARC 342U"
+                    ],
+                    "title": "Modern History of Sustainable Architecture"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "ARI 560E"
+                ],
+                "title": "Advanced Design Studio",
+                "hours": 5,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARI 350R"
+                ],
+                "title": "Topics in Interior Design Theory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: ARH",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 126
+  },
+  "policies": [],
+  "reviewCount": 14,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSID",
+      "title": "Bachelor of Science in Interior Design",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Interior Design",
+  "option": null,
+  "honors": false,
+  "college": "School of Architecture",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "ARI",
+  "deptLong": "Architectural Interior Design",
+  "deptSource": "courses",
+  "courseCodes": [
+    "ARC 318L",
+    "ARC 327R",
+    "ARC 342R",
+    "ARC 561E",
+    "ARC 562E",
+    "ARC 578S",
+    "ARI 130",
+    "ARI 221K",
+    "ARI 310K",
+    "ARI 310L",
+    "ARI 311K",
+    "ARI 311L",
+    "ARI 318K",
+    "ARI 318M",
+    "ARI 320K",
+    "ARI 324K",
+    "ARI 333L",
+    "ARI 338",
+    "ARI 350R",
+    "ARI 362",
+    "ARI 368R",
+    "ARI 434J",
+    "ARI 434K",
+    "ARI 520L",
+    "ARI 530K",
+    "ARI 530T",
+    "ARI 560E",
+    "PSY 301"
+  ],
+  "unknownCourseCodes": []
+}

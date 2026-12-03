@@ -1,0 +1,844 @@
+{
+  "slug": "chi",
+  "prefix": "CHI",
+  "name": "Chinese",
+  "file": "chi.json",
+  "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+  "courseCount": 20,
+  "format": "summary",
+  "catalog": "2023-24",
+  "courses": [
+    {
+      "code": "CHI 604",
+      "codes": [
+        "CHI 604"
+      ],
+      "prefix": "CHI",
+      "number": "604",
+      "title": "Accelerated First-Year Chinese",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 604": 6
+      },
+      "level": "lower",
+      "description": "Designed for students who understand or speak but do not read or write Mandarin Chinese. Six class hours a week for one semester. Chinese 604 and 506 may not both be counted; Chinese 604 and 507 may not both be counted. Prerequisite: Results on the placement examination in Chinese that indicate that the student is ineligible to receive credit for Chinese 507. If the student is eligible to receive credit by examination for Chinese 506, this credit must not appear on the student's record.",
+      "topics": [],
+      "prerequisites": "Results on the placement examination in Chinese that indicate that the student is ineligible to receive credit for Chinese 507. If the student is eligible to receive credit by examination for Chinese 506, this credit must not appear on the student's record.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CHI 506",
+      "codes": [
+        "CHI 506",
+        "CHI 606"
+      ],
+      "prefix": "CHI",
+      "number": "506",
+      "title": "First-Year Chinese I",
+      "hours": {
+        "min": 5,
+        "max": 6,
+        "values": [
+          5,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 506": 5,
+        "CHI 606": 6
+      },
+      "level": "lower",
+      "description": "Modern Standard Chinese (Mandarin). Intended for students who do not understand or speak Mandarin Chinese. Six lecture hours a week for one semester. Chinese 604 and 506, 606 may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "liberal-arts-chinese-minor"
+      ]
+    },
+    {
+      "code": "CHI 507",
+      "codes": [
+        "CHI 507",
+        "CHI 607"
+      ],
+      "prefix": "CHI",
+      "number": "507",
+      "title": "First-Year Chinese II",
+      "hours": {
+        "min": 5,
+        "max": 6,
+        "values": [
+          5,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 507": 5,
+        "CHI 607": 6
+      },
+      "level": "lower",
+      "description": "Continuation of Chinese 506, 606. Intended for non-native speakers of Chinese. Six lecture hours a week for one semester. Chinese 604 and 507, 607 may not both be counted. Prerequisite: Chinese 506, 606 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 506, 606 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "liberal-arts-chinese-minor"
+      ]
+    },
+    {
+      "code": "CHI 612",
+      "codes": [
+        "CHI 612"
+      ],
+      "prefix": "CHI",
+      "number": "612",
+      "title": "Accelerated Second-Year Chinese",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 612": 6
+      },
+      "level": "lower",
+      "description": "Continuation of Chinese 604. Six class hours a week for one semester. Chinese 612 and 412K may not both be counted; Chinese 612 and 412L may not both be counted. Prerequisite: Chinese 604 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 604 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-arts-plan-i",
+        "bachelor-of-arts-plan-ii"
+      ]
+    },
+    {
+      "code": "CHI 312K",
+      "codes": [
+        "CHI 312K",
+        "CHI 412K"
+      ],
+      "prefix": "CHI",
+      "number": "312K",
+      "title": "Second-Year Chinese I",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": [
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 312K": 3,
+        "CHI 412K": 4
+      },
+      "level": "lower",
+      "description": "Modern Standard Chinese (Mandarin). Intended for non-native speakers of Chinese. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. Chinese 612 and 312K, 412K may not both be counted. Prerequisite: Chinese 507, 607 with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 507, 607 with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "liberal-arts-chinese-minor"
+      ]
+    },
+    {
+      "code": "CHI 312L",
+      "codes": [
+        "CHI 312L",
+        "CHI 412L"
+      ],
+      "prefix": "CHI",
+      "number": "312L",
+      "title": "Second-Year Chinese II",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": [
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 312L": 3,
+        "CHI 412L": 4
+      },
+      "level": "lower",
+      "description": "Intended for non-native speakers of Chinese. Continuation of Chinese 312K, 412K. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. Chinese 612 and 312L, 412L may not both be counted. Prerequisite: Chinese 312K, 412K with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 312K, 412K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-arts-plan-i",
+        "liberal-arts-chinese-minor"
+      ]
+    },
+    {
+      "code": "CHI 119S",
+      "codes": [
+        "CHI 119S",
+        "CHI 219S",
+        "CHI 319S",
+        "CHI 419S",
+        "CHI 519S",
+        "CHI 619S",
+        "CHI 719S",
+        "CHI 819S",
+        "CHI 919S"
+      ],
+      "prefix": "CHI",
+      "number": "119S",
+      "title": "Topics in Chinese",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 119S": 1,
+        "CHI 219S": 2,
+        "CHI 319S": 3,
+        "CHI 419S": 4,
+        "CHI 519S": 5,
+        "CHI 619S": 6,
+        "CHI 719S": 7,
+        "CHI 819S": 8,
+        "CHI 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Asian Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CHI 320K",
+      "codes": [
+        "CHI 320K"
+      ],
+      "prefix": "CHI",
+      "number": "320K",
+      "title": "Readings in Modern Chinese I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 320K": 3
+      },
+      "level": "upper",
+      "description": "Readings in expository prose: selections from journals, newspapers, and other sources. Three lecture hours a week for one semester. Prerequisite: Chinese 612 or 412L with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 612 or 412L with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CHI 320L",
+      "codes": [
+        "CHI 320L"
+      ],
+      "prefix": "CHI",
+      "number": "320L",
+      "title": "Readings in Modern Chinese II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 320L": 3
+      },
+      "level": "upper",
+      "description": "Readings in modern fiction, poetry, and drama. Three lecture hours a week for one semester. Prerequisite: Chinese 320K with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 320K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "asian-cultures-and-languages"
+      ]
+    },
+    {
+      "code": "CHI 322",
+      "codes": [
+        "CHI 322"
+      ],
+      "prefix": "CHI",
+      "number": "322",
+      "title": "Introduction to Classical Chinese",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 322": 3
+      },
+      "level": "upper",
+      "description": "Beginning study of wen yen, the particles, and syntax of the Chinese classics. Three lecture hours a week for one semester. Prerequisite: Chinese 612 or 412L with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 612 or 412L with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "asian-cultures-and-languages"
+      ]
+    },
+    {
+      "code": "CHI 325K",
+      "codes": [
+        "CHI 325K"
+      ],
+      "prefix": "CHI",
+      "number": "325K",
+      "title": "Advanced Conversation I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 325K": 3
+      },
+      "level": "upper",
+      "description": "Not open to native speakers of Chinese. Drill in conversation on general topics. Three lecture hours a week for one semester. Prerequisite: Chinese 412L with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 412L with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CHI 325L",
+      "codes": [
+        "CHI 325L"
+      ],
+      "prefix": "CHI",
+      "number": "325L",
+      "title": "Advanced Conversation II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 325L": 3
+      },
+      "level": "upper",
+      "description": "Not open to native speakers of Chinese. Practice in speaking Modern Standard Chinese. Three lecture hours a week for one semester. Prerequisite: Chinese 325K with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 325K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CHI 326",
+      "codes": [
+        "CHI 326"
+      ],
+      "prefix": "CHI",
+      "number": "326",
+      "title": "Business Chinese",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 326": 3
+      },
+      "level": "upper",
+      "description": "Advanced Chinese conversation, with emphasis on business vocabulary. Three lecture hours a week for one semester. Chinese 326 and 330 (Topic: Business Chinese) may not both be counted. Prerequisite: Chinese 612, 320K, or 325K with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 612, 320K, or 325K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CHI 129S",
+      "codes": [
+        "CHI 129S",
+        "CHI 229S",
+        "CHI 329S",
+        "CHI 429S",
+        "CHI 529S",
+        "CHI 629S",
+        "CHI 729S",
+        "CHI 829S",
+        "CHI 929S"
+      ],
+      "prefix": "CHI",
+      "number": "129S",
+      "title": "Topics in Chinese",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 129S": 1,
+        "CHI 229S": 2,
+        "CHI 329S": 3,
+        "CHI 429S": 4,
+        "CHI 529S": 5,
+        "CHI 629S": 6,
+        "CHI 729S": 7,
+        "CHI 829S": 8,
+        "CHI 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Asian Studies. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CHI 130D",
+      "codes": [
+        "CHI 130D"
+      ],
+      "prefix": "CHI",
+      "number": "130D",
+      "title": "Chinese across Disciplines",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 130D": 1
+      },
+      "level": "upper",
+      "description": "Reading and discussion of Chinese language materials related to the subject matter of another designated course in Asian studies. Meetings with the instructor will be devoted to the discussion of linguistic problems, literary features, and crucial passages. Individual instruction. May not be counted toward fulfillment of the foreign language requirement for any bachelor's degree. May be repeated for credit. Offered on the pass/fail basis only. Prerequisite: Upper-division standing, concurrent enrollment in an appropriate Asian studies course, and written consent of instructor on form obtained from the undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, concurrent enrollment in an appropriate Asian studies course, and written consent of instructor on form obtained from the undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CHI 340",
+      "codes": [
+        "CHI 340"
+      ],
+      "prefix": "CHI",
+      "number": "340",
+      "title": "Topics in Chinese Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 340": 3
+      },
+      "level": "upper",
+      "description": "Study of Chinese literary texts in the original. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Chinese 320K with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 320K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "asian-cultures-and-languages"
+      ]
+    },
+    {
+      "code": "CHI 341",
+      "codes": [
+        "CHI 341"
+      ],
+      "prefix": "CHI",
+      "number": "341",
+      "title": "Classical Chinese Poetry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 341": 3
+      },
+      "level": "upper",
+      "description": "Study of Chinese poetry in the original. Three lecture hours a week for one semester. Chinese 340 (Topic: Classical Chinese Poetry) and 341 may not both be counted. Prerequisite: Chinese 320K with a grade of at least C.",
+      "topics": [],
+      "prerequisites": "Chinese 320K with a grade of at least C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "asian-cultures-and-languages"
+      ]
+    },
+    {
+      "code": "CHI 360",
+      "codes": [
+        "CHI 360"
+      ],
+      "prefix": "CHI",
+      "number": "360",
+      "title": "Conference Course in Chinese Language and Literature",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 360": 3
+      },
+      "level": "upper",
+      "description": "Supervised individual study of selected problems in Chinese language or literature. Conference course. May be repeated for credit. Prerequisite: Upper-division standing and written consent of instructor on form obtained from the undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and written consent of instructor on form obtained from the undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CHI 381",
+      "codes": [
+        "CHI 381"
+      ],
+      "prefix": "CHI",
+      "number": "381",
+      "title": "Conference Course in Chinese Language and Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 381": 3
+      },
+      "level": "graduate",
+      "description": "Supervised individual study in Chinese language or culture. The equivalent of three lecture hours a week for one semester. May be repeated for credit. Prerequisite: Graduate standing and written consent of instructor on form obtained from the graduate coordinator.",
+      "topics": [],
+      "prerequisites": "Graduate standing and written consent of instructor on form obtained from the graduate coordinator.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CHI 384",
+      "codes": [
+        "CHI 384"
+      ],
+      "prefix": "CHI",
+      "number": "384",
+      "title": "Topics in Chinese Language and Culture",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CHI 384": 3
+      },
+      "level": "graduate",
+      "description": "Study of various aspects and periods of Chinese language or culture. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing; additional prerequisites vary with the topic.",
+      "topics": [],
+      "prerequisites": "Graduate standing; additional prerequisites vary with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chinese",
+      "departmentSlug": "chi",
+      "source": "https://catalog.utexas.edu/archive/2023-24/general-information/coursesatoz/chi/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

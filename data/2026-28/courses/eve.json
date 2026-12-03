@@ -1,0 +1,635 @@
+{
+  "slug": "eve",
+  "prefix": "EVE",
+  "name": "Environmental Engineering",
+  "file": "eve.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+  "courseCount": 15,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "EVE 302",
+      "codes": [
+        "EVE 302"
+      ],
+      "prefix": "EVE",
+      "number": "302",
+      "title": "Foundations of Environmental Engineering",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 302": 3
+      },
+      "level": "lower",
+      "description": "Foundational principles in environmental engineering, sources of contaminants, physics and chemistry of water, air, soil, concepts and tools for assessing sustainability. Two lecture hours and three laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Credit or registration for Chemistry 302.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "environment-and-sustainability-bridging-disciplines-program-certificate",
+        "environmental-engineering-bsenve",
+        "leadership-global-sustainability-minor",
+        "sustainability-studies-ba"
+      ]
+    },
+    {
+      "code": "EVE 103",
+      "codes": [
+        "EVE 103"
+      ],
+      "prefix": "EVE",
+      "number": "103",
+      "title": "First-Year Seminar",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 103": 1
+      },
+      "level": "lower",
+      "description": "Introduction to the field of environmental engineering. Explore future opportunities for careers and research in environmental engineering. Environmental Engineering 103 and 177K (Topic: First Year Seminar In EVE) may not both be counted. One lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "environmental-engineering-bsenve"
+      ]
+    },
+    {
+      "code": "EVE 107K",
+      "codes": [
+        "EVE 107K",
+        "EVE 207K",
+        "EVE 307K"
+      ],
+      "prefix": "EVE",
+      "number": "107K",
+      "title": "Topics in Environmental Engineering",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 107K": 1,
+        "EVE 207K": 2,
+        "EVE 307K": 3
+      },
+      "level": "lower",
+      "description": "For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVE 310",
+      "codes": [
+        "EVE 310"
+      ],
+      "prefix": "EVE",
+      "number": "310",
+      "title": "Sustainable Systems Engineering",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 310": 3
+      },
+      "level": "lower",
+      "description": "Integration and optimization of engineering systems for water treatment, water reuse, and energy production processes given technical, economic, and environmental constraints. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Credit or registration for Physics 303L.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "community-resilience-and-the-environment-bridging-disciplines-program-certificate",
+        "environmental-engineering-bsenve",
+        "leadership-global-sustainability-minor",
+        "sustainable-energy-minor"
+      ]
+    },
+    {
+      "code": "EVE 312",
+      "codes": [
+        "EVE 312"
+      ],
+      "prefix": "EVE",
+      "number": "312",
+      "title": "Environmental Engineering and Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 312": 3
+      },
+      "level": "lower",
+      "description": "Quantitative evaluations of environmental processes including mass and energy balances, mass and heat transfer, chemical kinetics, water quality modeling, water treatment, indoor and outdoor air quality, and risk analyses. Two lecture hours and three laboratory hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Environmental Engineering 302 and credit or registration for Civil Engineering 333T or Engineering Studies 333T, and Mathematics 427J.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "environmental-engineering-bsenve",
+        "sustainable-energy-minor"
+      ]
+    },
+    {
+      "code": "EVE 119S",
+      "codes": [
+        "EVE 119S",
+        "EVE 219S",
+        "EVE 319S",
+        "EVE 419S",
+        "EVE 519S",
+        "EVE 619S",
+        "EVE 719S",
+        "EVE 819S",
+        "EVE 919S"
+      ],
+      "prefix": "EVE",
+      "number": "119S",
+      "title": "Topics in Environmental Engineering",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 119S": 1,
+        "EVE 219S": 2,
+        "EVE 319S": 3,
+        "EVE 419S": 4,
+        "EVE 519S": 5,
+        "EVE 619S": 6,
+        "EVE 719S": 7,
+        "EVE 819S": 8,
+        "EVE 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Civil, Architectural and Environmental Engineering. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVE 129S",
+      "codes": [
+        "EVE 129S",
+        "EVE 229S",
+        "EVE 329S",
+        "EVE 429S",
+        "EVE 529S",
+        "EVE 629S",
+        "EVE 729S",
+        "EVE 829S",
+        "EVE 929S"
+      ],
+      "prefix": "EVE",
+      "number": "129S",
+      "title": "Topics in Environmental Engineering",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": null,
+        "text": "1-9"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 129S": 1,
+        "EVE 229S": 2,
+        "EVE 329S": 3,
+        "EVE 429S": 4,
+        "EVE 529S": 5,
+        "EVE 629S": 6,
+        "EVE 729S": 7,
+        "EVE 829S": 8,
+        "EVE 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Civil, Architectural and Environmental Engineering. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVE 350",
+      "codes": [
+        "EVE 350"
+      ],
+      "prefix": "EVE",
+      "number": "350",
+      "title": "Environmental Chemistry for a Sustainable World",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 350": 3
+      },
+      "level": "upper",
+      "description": "Application of chemical concepts to understand the fate of contaminants in natural and engineered systems. Focus on the use of analytical and graphical tools for solving chemical equilibrium and kinetic problems. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Environmental Engineering 312.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "environmental-engineering-bsenve"
+      ]
+    },
+    {
+      "code": "EVE 360",
+      "codes": [
+        "EVE 360"
+      ],
+      "prefix": "EVE",
+      "number": "360",
+      "title": "Design for Air Quality Improvement",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 360": 3
+      },
+      "level": "upper",
+      "description": "Analysis, synthesis, and integrated design of air pollution control systems for improvements in outdoor and indoor air quality. Design for reduction of high impact pollutants of local, regional and global significance with consideration of human inhalation exposure and climate impacts. Three lecture hours a week for one semester, with additional hours to be arranged for design laboratory, system testing, and field trips.",
+      "topics": [],
+      "prerequisites": "Civil Engineering 319F and 333T; and Civil Engineering 369L or 369R; and Mechanical Engineering 320 or 326.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVE 369N",
+      "codes": [
+        "EVE 369N"
+      ],
+      "prefix": "EVE",
+      "number": "369N",
+      "title": "Novel Air Quality Measurement Techniques",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 369N": 3
+      },
+      "level": "upper",
+      "description": "Explore technological advancements in measurements of indoor and outdoor air quality. Discuss operation principles of novel real-time trace-gas sensors and mass spectrometers. Examine air quality measurements at different spatiotemporal scales, utilizing analytical instrumentation, data acquisition, and data processing. Explore research questions in air quality through hands-on laboratory and field measurements. Environmental Engineering 369N and 377K (Topic: Novel Air Qual Meas Technqs) may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Civil Engineering 369R or Civil Engineering 369L, or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVE 369Q",
+      "codes": [
+        "EVE 369Q"
+      ],
+      "prefix": "EVE",
+      "number": "369Q",
+      "title": "Air Quality, Aerosols, and Health",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 369Q": 3
+      },
+      "level": "upper",
+      "description": "Explore physicochemical processes governing indoor and outdoor air quality, human exposure to gas-phase and particle-phase pollutants, and factors affecting human health. Examine the connection between air quality, regulatory perspectives, engineering solutions and acute and chronic environmental issues impacting human exposure. Discuss research questions through efficient data retrieval and run simple dispersion models. Environmental Engineering 369Q and 377K (Topic: Air Quality/Aerosols/Health) may not both be counted. Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Civil Engineering 369R or Civil Engineering 369L, or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVE 370",
+      "codes": [
+        "EVE 370"
+      ],
+      "prefix": "EVE",
+      "number": "370",
+      "title": "Design for Environmental Community Improvement",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 370": 3
+      },
+      "level": "upper",
+      "description": "Application of engineering to a project that addresses a local, national or international community or design challenge. Problem statement, project objectives, stakeholder input, technical problem solving, environmental, social and economic assessment is performed collaboratively within a multidisciplinary team to develop a final design for a comprehensive service-learning project. Three lecture hours a week for one semester, with additional hours to be arranged for design laboratory.",
+      "topics": [],
+      "prerequisites": "Civil Engineering 342 or 369L.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVE 177K",
+      "codes": [
+        "EVE 177K",
+        "EVE 277K",
+        "EVE 377K"
+      ],
+      "prefix": "EVE",
+      "number": "177K",
+      "title": "Topics in Environmental Engineering",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 177K": 1,
+        "EVE 277K": 2,
+        "EVE 377K": 3
+      },
+      "level": "upper",
+      "description": "Various specified topics or conference course. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester.",
+      "topics": [
+        {
+          "number": 7,
+          "title": "Independent Study",
+          "description": "Conduct independent research with a tenure track faculty member in the Fariborz Maseeh Department of Civil, Architectural, and Environmental Engineering. Prepare a project proposal and a final report, each of which is evaluated by the faculty supervisor. Environmental Engineering 377K (Topic: Independent Study) and 177K, 277K, 377K (Topic 7) may not both be counted. Additional prerequisite: Consent of instructor. Restrictions: Restricted to environmental engineering majors."
+        }
+      ],
+      "prerequisites": "Varies with the topic.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVE 177K.7",
+      "codes": [
+        "EVE 177K.7",
+        "EVE 277K.7",
+        "EVE 377K.7"
+      ],
+      "prefix": "EVE",
+      "number": "177K.7",
+      "title": "Independent Study",
+      "hours": {
+        "min": 1,
+        "max": 3,
+        "values": null,
+        "text": "1-3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 177K.7": 1,
+        "EVE 277K.7": 2,
+        "EVE 377K.7": 3
+      },
+      "level": "upper",
+      "description": "Conduct independent research with a tenure track faculty member in the Fariborz Maseeh Department of Civil, Architectural, and Environmental Engineering. Prepare a project proposal and a final report, each of which is evaluated by the faculty supervisor. Environmental Engineering 377K (Topic: Independent Study) and 177K, 277K, 377K (Topic 7) may not both be counted.",
+      "topics": [],
+      "prerequisites": "Consent of instructor.",
+      "restrictions": "Restricted to environmental engineering majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": false,
+      "repeatableNote": null,
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "EVE 177R",
+      "codes": [
+        "EVE 177R"
+      ],
+      "prefix": "EVE",
+      "number": "177R",
+      "title": "Internship",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": "1"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "EVE 177R": 1
+      },
+      "level": "upper",
+      "description": "The equivalent of one lecture hour a week for one semester.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": true,
+      "repeatableNote": "Yes (Unlimited)",
+      "format": "full",
+      "department": "Environmental Engineering",
+      "departmentSlug": "eve",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/eve/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

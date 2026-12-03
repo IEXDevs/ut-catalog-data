@@ -1,0 +1,840 @@
+{
+  "slug": "sport-management-bskinhealth",
+  "name": "Sport Management (BSKin&Health)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/sport-management-bskinhealth/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Major",
+          "subtotal": 45,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Three hours computer applications",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 312.5",
+                  "title": "Sport Industry in America",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "KIN 316",
+                      "title": "Structure and Organization of Sport Programs",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "KIN 350",
+                      "title": "Sociological Aspects of Sport and Physical Activity",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 352L",
+                      "title": "Women and Sport",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 352M",
+                      "title": "Sport, Fitness, and Mass Media",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 352K.6",
+                      "title": "Race and Sport in African American Life",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 353",
+                  "title": "Sport Law",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 354",
+                  "title": "Sport and Event Marketing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 355",
+                  "title": "Media and Public Relations in Sport",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 356",
+                  "title": "Revenue and Budgeting in Sport",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 357",
+                  "title": "Strategic Management of Sport Organizations",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "KIN 628",
+                      "title": "Internship/Fieldwork in Sport Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 6,
+                        "max": 6
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 328C",
+                      "title": "Internship in Sport Management (and three additional hours chosen from the following fields: KIN or HED)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 301",
+                  "title": "Introduction to Economics",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ECO 304K",
+                      "title": "Introduction to Microeconomics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "code": "ECO 304L",
+                      "title": "Introduction to Macroeconomics",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CMS 306M",
+                  "title": "Professional Communication Skills",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 312M",
+                  "title": "Management of Physical Activity and Sport Programs",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "KIN 347",
+                  "title": "Historical and Ethical Issues in Physical Culture and Sports",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "HED 311",
+                      "title": "Introduction to Health Promotion and Behavioral Science",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 310",
+                      "title": "Physiological Basis of Conditioning",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "KIN 335C",
+                      "title": "Motor Learning",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 33,
+          "hours": 21,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 12,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 42,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Core Curriculum",
+                  "hours": 42,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Education",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Degree - Bachelor of Science in Kinesiology and Health (BSKin&Health)",
+      "sections": [
+        {
+          "title": "Hours chosen from:",
+          "subtotal": null,
+          "hours": 3,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "PSY 301",
+                  "title": "Introduction to Psychology",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Social and Behavioral Sciences (080) chosen from: ANT, ECO, GRG, LIN, or SOC.",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "KIN 119",
+                      "title": "Topics in Movement Competence (any 3 topics)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "PED",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Transcript-recognized minor or certificate or College-level concentration (specialization or track in a second field of study)",
+                  "hours": 15,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 21
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "KIN 312M"
+                ],
+                "title": "Management of Physical Activity and Sport Programs",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Mathematics (020)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 119"
+                ],
+                "title": "Topics in Movement Competence ( or PED Course )",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "HED 311"
+                ],
+                "title": "Introduction to Health Promotion and Behavioral Science",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PSY 301"
+                ],
+                "title": "Introduction to Psychology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "KIN 119"
+                ],
+                "title": "Topics in Movement Competence ( or PED Course )",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 3,
+            "items": [
+              {
+                "codes": [
+                  "ECO 301",
+                  "ECO 304K"
+                ],
+                "title": "Introduction to Economics or Introduction to Microeconomics",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "KIN 347"
+                ],
+                "title": "Historical and Ethical Issues in Physical Culture and Sports",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Communication (010)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "KIN 119"
+                ],
+                "title": "Topics in Movement Competence ( or PED Course )",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "KIN 312"
+                ],
+                "title": "Topics in Kinesiology: Issues ( Topic 5 )",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Computer Applications",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "KIN 350",
+                  "KIN 352K"
+                ],
+                "title": "Sociological Aspects of Sport and Physical Activity or Topics in Human Movement Studies",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 354"
+                ],
+                "title": "Sport and Event Marketing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate or College-level concentration (specialization or track in a second field of study)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "KIN 349"
+                ],
+                "title": "History of Sport and Physical Activity",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "KIN 353"
+                ],
+                "title": "Sport Law",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 356"
+                ],
+                "title": "Revenue and Budgeting in Sport",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CMS 306M"
+                ],
+                "title": "Professional Communication Skills",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate or College-level concentration (specialization or track in a second field of study)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "KIN 355"
+                ],
+                "title": "Media and Public Relations in Sport",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "KIN 346"
+                ],
+                "title": "Athletic Training Program Administration",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division Hours chosen from: Transcript-recognized minor or certificate or College-level concentration (specialization or track in a second field of study)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "KIN 357"
+                ],
+                "title": "Strategic Management of Sport Organizations",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Transcript-recognized minor or certificate or College-level concentration (specialization or track in a second field of study)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Upper-division Hours chosen from: Transcript-recognized minor or certificate or College-level concentration (specialization or track in a second field of study)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 6,
+            "items": [
+              {
+                "codes": [
+                  "KIN 628"
+                ],
+                "title": "Internship/Fieldwork in Sport Management",
+                "hours": 6,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "At least 36 hours must be upper-division coursework.",
+    "More information, including a list of specializations, tracks, and minors is available."
+  ],
+  "reviewCount": 11,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSKin&Health",
+      "title": "Bachelor of Science in Kinesiology and Health",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Sport Management",
+  "option": null,
+  "honors": false,
+  "college": "College of Education",
+  "department": "Department of Kinesiology and Health Education",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "KIN",
+  "deptLong": "Kinesiology",
+  "deptSource": "courses",
+  "courseCodes": [
+    "CMS 306M",
+    "ECO 301",
+    "ECO 304K",
+    "ECO 304L",
+    "HED 311",
+    "KIN 119",
+    "KIN 310",
+    "KIN 312.5",
+    "KIN 312M",
+    "KIN 316",
+    "KIN 328C",
+    "KIN 335C",
+    "KIN 347",
+    "KIN 350",
+    "KIN 352K.6",
+    "KIN 352L",
+    "KIN 352M",
+    "KIN 353",
+    "KIN 354",
+    "KIN 355",
+    "KIN 356",
+    "KIN 357",
+    "KIN 628",
+    "PSY 301"
+  ],
+  "unknownCourseCodes": []
+}

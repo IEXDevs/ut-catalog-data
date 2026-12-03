@@ -1,0 +1,937 @@
+{
+  "slug": "music-composition-bamusic",
+  "name": "Music, Composition (BAMusic)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/music-composition-bamusic/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Concentration: Composition",
+          "subtotal": 8,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "MUS 224G",
+                      "title": "Intermediate Composition (taken twice)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "MUS 224L",
+                      "title": "Advanced Composition (taken twice)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Approval of the music theory and composition faculty",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Major (see details below)",
+          "subtotal": null,
+          "hours": 51,
+          "groups": []
+        },
+        {
+          "title": "Degree (see details below)",
+          "subtotal": 73,
+          "hours": 16,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 6,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 39,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 39,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language - Fine Arts (Note: this requirement may already be fulfilled by high school coursework)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Fine Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    },
+    {
+      "heading": "Major - Music (BAMusic)",
+      "sections": [
+        {
+          "title": "Major",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Performance (as described in College Requirements - Fine Arts )",
+                  "hours": 8,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "MUS 201M",
+                  "title": "Beginning Music Performance: Class Piano",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MUS 201N",
+                  "title": "Beginning Music Performance: Second-Semester Class Piano (Completed to the satisfaction of faculty for students whose principal instrument is not piano)",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Music Literature and Music Theory",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MUS 605",
+                  "title": "Musicianship",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MUS 411",
+                  "title": "Ear Training and Sight-Singing",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MUS 612",
+                  "title": "Structure of Tonal Music",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MUS 312C",
+                  "title": "Music and Culture",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "MUS 303M",
+                      "title": "Introduction to Music in World Cultures",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 303N",
+                      "title": "Introduction to Popular Music in World Cultures",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 303P",
+                      "title": "Topics in Music of World Cultures",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 213M",
+                      "title": "History of Music I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 213N",
+                      "title": "History of Music II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 230L",
+                      "title": "History of Music III",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 334",
+                      "title": "Topics in The Music of the Americas",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 342",
+                      "title": "Topics in Ethnomusicology Areas",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Other courses from a list approved by the Musicology/Ethnomusicology Division",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Music Elective",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: upper-division coursework in Music. A list of courses recommended by the faculty advisor toward various academic and professional pursuits can be found on the Butler School of Music website.",
+                  "hours": 12,
+                  "options": [
+                    {
+                      "kind": "group",
+                      "label": "Free electives",
+                      "hours": 2,
+                      "courses": [],
+                      "note": "Additional coursework to reach total hours required. (Same as with music may not be counted toward this requirement)"
+                    }
+                  ],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 51
+    },
+    {
+      "heading": "Advancement to Upper-Division Standing",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "MUS 201M",
+                  "title": "Beginning Music Performance: Class Piano",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MUS 201N",
+                  "title": "Beginning Music Performance: Second-Semester Class Piano (required only for students whose principal instrument is not piano )",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MUS 605",
+                  "title": "Musicianship",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MUS 411",
+                  "title": "Ear Training and Sight-Singing",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MUS 612",
+                  "title": "Structure of Tonal Music",
+                  "hours": 6,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 6,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MUS 312C",
+                  "title": "Music and Culture",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: music literature chosen to complete major requirement",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    },
+    {
+      "heading": "Degree-Bachelor of Arts in Music (BAMusic)",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "F A 101F",
+                  "title": "Steer Your Future in the Arts",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language - Fine Arts",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Humanities Hours chosen from: AFR, AMS, AHC, AAS, ANS, C C, C L, E, EUS, HIS, J S, LAS, MAS, MES, PHL, R S, REE, RHE, WGS, or three hours of additional foreign language",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Social and Behavioral Sciences Hours chosen from: ANT, CIV, CMS, ECO, EDP, GRG, GOV, HDF, LIN, PSY, SOC",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Visual, Performing, and Applied Arts HR ADV, ARI, ARC, ARH, AET, CRW, DES, ENS, F A, ITD, LAR, RTF, ART, T D",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 16
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "MUS 201M"
+                ],
+                "title": "Beginning Music Performance: Class Piano",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "MUS 605"
+                    ],
+                    "title": "Musicianship"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Ensemble",
+                "hours": 1,
+                "inCatalog": null
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "F A 101F"
+                ],
+                "title": "Steer Your Future in the Arts",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 2,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "MUS 201N"
+                ],
+                "title": "Beginning Music Performance: Second-Semester Class Piano",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MUS 312C"
+                ],
+                "title": "Music and Culture",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "MUS 605"
+                    ],
+                    "title": "Musicianship"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Ensemble",
+                "hours": 1,
+                "inCatalog": null
+              },
+              {
+                "comment": "Mathematics (020)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 2,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "MUS 214C"
+                ],
+                "title": "Beginning Composition",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Music Literature",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Ensemble",
+                "hours": 1,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 2,
+                "options": [
+                  {
+                    "codes": [
+                      "MUS 411"
+                    ],
+                    "title": "Ear Training and Sight-Singing ( Part A )"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "MUS 612"
+                    ],
+                    "title": "Structure of Tonal Music ( Part A )"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Music Literature",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Ensemble",
+                "hours": 1,
+                "inCatalog": null
+              },
+              {
+                "comment": "Additional Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 2,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "MUS 224G"
+                ],
+                "title": "Intermediate Composition",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-divsion MUS course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Foreign Language - Fine Arts",
+                "hours": 6,
+                "inCatalog": null
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "MUS 224G"
+                ],
+                "title": "Intermediate Composition",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division MUS course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Additional Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Additional Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "MUS 224L"
+                ],
+                "title": "Advanced Composition",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division MUS course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "MUS 224L"
+                ],
+                "title": "Advanced Composition",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Upper-division MUS course",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Communication (010)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [],
+  "reviewCount": 14,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BAMusic",
+      "title": "Bachelor of Arts in Music",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Music",
+  "option": "Composition",
+  "honors": false,
+  "college": "College of Fine Arts",
+  "department": "Sarah and Ernest Butler School of Music",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "MUS",
+  "deptLong": "Music",
+  "deptSource": "major",
+  "courseCodes": [
+    "F A 101F",
+    "MUS 201M",
+    "MUS 201N",
+    "MUS 213M",
+    "MUS 213N",
+    "MUS 224G",
+    "MUS 224L",
+    "MUS 230L",
+    "MUS 303M",
+    "MUS 303N",
+    "MUS 303P",
+    "MUS 312C",
+    "MUS 334",
+    "MUS 342",
+    "MUS 411",
+    "MUS 605",
+    "MUS 612"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "business-analytics-minor",
+  "name": "Business Analytics for Business Majors Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/business-analytics-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "STA 235",
+                  "title": "Data Science for Business Applications",
+                  "hours": 2,
+                  "alternatives": [
+                    {
+                      "code": "STA 235H",
+                      "title": "Data Science for Business Applications: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "D S 235",
+                  "title": "Introduction to Decision Science",
+                  "hours": 2,
+                  "alternatives": [
+                    {
+                      "code": "D S 235H",
+                      "title": "Introduction to Decision Science: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 2,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "O M 235",
+                      "title": "Operations Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "O M 235H",
+                      "title": "Operations Management: Honors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "O M 334M",
+                      "title": "Healthcare Operations Management",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from a single sequence below:",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Sequence 1",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Nine additional semester hours of upper-division coursework in business analytics",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Sequence 2",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BAX 304",
+                      "title": "Introduction to Problem Solving and Programming",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "And six additional semester hours of upper-division coursework in business analytics",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Business",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 6,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Business Analytics for Business Majors",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "BAX",
+  "deptLong": "Business Analytics",
+  "deptSource": "major",
+  "courseCodes": [
+    "BAX 304",
+    "D S 235",
+    "D S 235H",
+    "O M 235",
+    "O M 235H",
+    "O M 334M",
+    "STA 235",
+    "STA 235H"
+  ],
+  "unknownCourseCodes": []
+}

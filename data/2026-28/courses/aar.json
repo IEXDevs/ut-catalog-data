@@ -1,0 +1,50 @@
+{
+  "slug": "aar",
+  "prefix": "AAR",
+  "name": "Applied Archaeology",
+  "file": "aar.json",
+  "source": "https://catalog.utexas.edu/general-information/coursesatoz/aar/",
+  "courseCount": 1,
+  "format": "full",
+  "pageIssue": null,
+  "catalog": "2026-27",
+  "courses": [
+    {
+      "code": "AAR 380",
+      "codes": [
+        "AAR 380"
+      ],
+      "prefix": "AAR",
+      "number": "380",
+      "title": "Topics in Applied Archaeology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": "3"
+      },
+      "hoursSource": "catalog",
+      "hoursByCode": {
+        "AAR 380": 3
+      },
+      "level": "Master's",
+      "description": "Three lecture hours a week for one semester.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Student Option",
+      "repeatable": true,
+      "repeatableNote": "May be repeated for credit when the topics vary.",
+      "format": "full",
+      "department": "Applied Archaeology",
+      "departmentSlug": "aar",
+      "source": "https://catalog.utexas.edu/general-information/coursesatoz/aar/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

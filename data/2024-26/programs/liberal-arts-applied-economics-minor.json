@@ -1,0 +1,126 @@
+{
+  "slug": "liberal-arts-applied-economics-minor",
+  "name": "Applied Economics Minor",
+  "kind": "minor",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Applied Economics Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304K",
+                  "title": "Introduction to Microeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304L",
+                  "title": "Introduction to Macroeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Three upper-division ECO courses",
+                  "hours": 9,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    },
+    {
+      "heading": "Applied Economics Minor",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": null,
+                  "text": "The transcript-recognized Applied Economics Minor allows students not majoring in economics to master an important and useful set of economics concepts and models. The Applied Economics Minor is intended for students who would like to survey topics in economics and who seek an in-depth introduction, at the upper-division level, to how economists reason about various policy issues and economic trends and events. This may be out of interest or because of complementarities with a different major. Any three upper-division courses in economics may be counted toward the Minor in Applied Economics, including those that do not have calculus or microeconomic theory in the prerequisite. Students who have taken or who plan to take microeconomic theory (Economics 420K, 420S, 421K, or Finance 321K) are advised to consider the Economics Minor as an alternative.",
+                  "codes": [
+                    "ECO 420K",
+                    "ECO 420S",
+                    "ECO 421K",
+                    "FIN 321K"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "suggestedArrangement": null,
+  "archiveEdition": "2025-26",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Applied Economics",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "ECO",
+  "deptLong": "Economics",
+  "deptSource": "courses",
+  "degreesSource": null,
+  "courseCodes": [
+    "ECO 304K",
+    "ECO 304L",
+    "ECO 420K",
+    "ECO 420S",
+    "ECO 421K",
+    "FIN 321K"
+  ],
+  "unknownCourseCodes": []
+}

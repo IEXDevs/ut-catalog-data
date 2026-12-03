@@ -1,0 +1,590 @@
+{
+  "slug": "art-education-bfa",
+  "name": "Art Education (BFA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/art-education-bfa/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree",
+          "subtotal": 93,
+          "hours": null,
+          "groups": [
+            {
+              "title": "Studio Art",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ART 311C",
+                  "title": "Core Studio: Drawing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ART 312C",
+                  "title": "Core Studio: 2D",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ART 313C",
+                  "title": "Core Studio: 3D",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ART 314C",
+                  "title": "Core Studio: Time and Technology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Art area below",
+                  "hours": 9,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Drawing, life drawing, painting",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Printmaking and photography",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Transmedia and sculpture",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division studio art",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Art History",
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ARH 302",
+                  "title": "Survey of Ancient through Medieval Art",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ARH 303",
+                  "title": "Survey of Renaissance through Modern Art",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division art history",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": "Art Education",
+              "rules": []
+            },
+            {
+              "title": "Electives",
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Approved Electives",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "UTeach-Fine Arts Professional Development Sequence",
+                  "hours": 27,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 0,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 27,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 27,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language - Fine Arts (Note: this requirement may already be fulfilled by high school coursework)",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Fine Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ART 311C"
+                ],
+                "title": "Core Studio: Drawing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ART 312C"
+                ],
+                "title": "Core Studio: 2D",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARH 302"
+                ],
+                "title": "Survey of Ancient through Medieval Art",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "ART 313C"
+                ],
+                "title": "Core Studio: 3D",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ART 314C"
+                ],
+                "title": "Core Studio: Time and Technology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ARH 303"
+                ],
+                "title": "Survey of Renaissance through Modern Art",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Mathematics (020)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 12,
+            "items": [
+              {
+                "codes": [
+                  "AED 330"
+                ],
+                "title": "Introduction to Art Education",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "SED 322C"
+                ],
+                "title": "Individual Differences",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: ART area",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "AED 351C"
+                ],
+                "title": "Art Materials, Techniques, and Processes",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: ART area",
+                "hours": 6,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 6,
+            "items": [
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from:",
+                "hours": 3,
+                "options": [
+                  {
+                    "codes": [
+                      "PSY 304"
+                    ],
+                    "title": "Introduction to Child Psychology"
+                  },
+                  {
+                    "codes": [
+                      "HDF 313"
+                    ],
+                    "title": "Child Development"
+                  },
+                  {
+                    "codes": [
+                      "EDP 350G"
+                    ],
+                    "title": "Adolescent Development"
+                  }
+                ],
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "AED 341C"
+                ],
+                "title": "Learners and Instructional Sites",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part I (030)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "EDC 331S"
+                ],
+                "title": "School Organization and Classroom Management in Secondary Schools",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Natural Science and Technology, Part II (093)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ART",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "AED 361C"
+                ],
+                "title": "Criticism and Conversation about Art",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 332S"
+                ],
+                "title": "Designs for Instruction",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ARH",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Free Elective",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 9,
+            "items": [
+              {
+                "codes": [
+                  "EDC 370S"
+                ],
+                "title": "Topics in Secondary School Subjects",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 350E"
+                ],
+                "title": "Elementary Grade Teaching Practicum",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "EDC 351S"
+                ],
+                "title": "Topics in Secondary School Teaching Practicum",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "Field observations and practical classroom teaching in community and school environments are required of all students in the program."
+  ],
+  "reviewCount": 14,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BFA",
+      "title": "Bachelor of Fine Arts",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Art Education",
+  "option": null,
+  "honors": false,
+  "college": "College of Fine Arts",
+  "department": "Department of Art and Art History",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "AED",
+  "deptLong": "Art Education",
+  "deptSource": "major",
+  "courseCodes": [
+    "ARH 302",
+    "ARH 303",
+    "ART 311C",
+    "ART 312C",
+    "ART 313C",
+    "ART 314C"
+  ],
+  "unknownCourseCodes": []
+}

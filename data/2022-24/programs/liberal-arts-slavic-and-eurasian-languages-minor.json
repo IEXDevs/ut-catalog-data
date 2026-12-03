@@ -1,0 +1,373 @@
+{
+  "slug": "liberal-arts-slavic-and-eurasian-languages-minor",
+  "name": "Slavic and Eurasian Languages Minor",
+  "kind": "minor",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Slavic and Eurasian Languages Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "For Bosnian-Croatian-Serbian:",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "S C 506",
+                  "title": "First-Year Bosnian/Croatian/Serbian I",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "S C 507",
+                  "title": "First-Year Bosnian/Croatian/Serbian II",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "S C 312K",
+                  "title": "Second-Year Bosnian/Croatian/Serbian I and Second-Year Bosnian/Croatian/Serbian II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "with": [
+                    "S C 312L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  },
+                  "withCourses": [
+                    {
+                      "code": "S C 312L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "title": "Second-Year Bosnian/Croatian/Serbian II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "S C 325",
+                  "title": "Third-Year Bosnian/Croatian/Serbian I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "For Czech:",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "CZ 506",
+                  "title": "First-Year Czech I",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CZ 507",
+                  "title": "First-Year Czech II",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CZ 412K",
+                  "title": "Second-Year Czech I and Second-Year Czech II",
+                  "hours": 8,
+                  "alternatives": [],
+                  "with": [
+                    "CZ 412L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  },
+                  "withCourses": [
+                    {
+                      "code": "CZ 412L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      },
+                      "title": "Second-Year Czech II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "CZ 325",
+                  "title": "Third-Year Czech I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "For Polish:",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "POL 506",
+                  "title": "First-Year Polish I",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "POL 507",
+                  "title": "First-Year Polish II",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "POL 312K",
+                  "title": "Second-Year Polish I and Second-Year Polish II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "with": [
+                    "POL 312L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  },
+                  "withCourses": [
+                    {
+                      "code": "POL 312L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "title": "Second-Year Polish II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "POL 325",
+                  "title": "Third-Year Polish I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Other Slavic and Eurasian Languages:",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "SEL 506",
+                  "title": "First-Year Slavic and Eurasian Languages I",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SEL 507",
+                  "title": "First-Year Slavic and Eurasian Languages II",
+                  "hours": 5,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SEL 312K",
+                  "title": "Second-Year Slavic and Eurasian Languages I and Second-Year Slavic and Eurasian Languages II",
+                  "hours": 6,
+                  "alternatives": [],
+                  "with": [
+                    "SEL 312L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  },
+                  "withCourses": [
+                    {
+                      "code": "SEL 312L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      },
+                      "title": "Second-Year Slavic and Eurasian Languages II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or SEL 611C",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Three hours of upper-division coursework in Slavic and Eurasian Languages",
+                  "hours": 3,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "suggestedArrangement": null,
+  "archiveEdition": "2023-24",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Slavic and Eurasian Languages",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "SEL",
+  "deptLong": "Slavic and Eurasian Languages",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "CZ 325",
+    "CZ 412K",
+    "CZ 412L",
+    "CZ 506",
+    "CZ 507",
+    "POL 312K",
+    "POL 312L",
+    "POL 325",
+    "POL 506",
+    "POL 507",
+    "S C 312K",
+    "S C 312L",
+    "S C 325",
+    "S C 506",
+    "S C 507",
+    "SEL 312K",
+    "SEL 312L",
+    "SEL 506",
+    "SEL 507"
+  ],
+  "unknownCourseCodes": []
+}

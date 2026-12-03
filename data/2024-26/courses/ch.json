@@ -1,0 +1,4383 @@
+{
+  "slug": "ch",
+  "prefix": "CH",
+  "name": "Chemistry",
+  "file": "ch.json",
+  "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+  "courseCount": 103,
+  "format": "summary",
+  "catalog": "2025-26",
+  "courses": [
+    {
+      "code": "CH 301",
+      "codes": [
+        "CH 301",
+        "CH 401"
+      ],
+      "prefix": "CH",
+      "number": "301",
+      "title": "Principles of Chemistry I",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": [
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 301": 3,
+        "CH 401": 4
+      },
+      "level": "lower",
+      "description": "For 301, three lecture hours a week for one semester; for 401, three lecture hours and two laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 301, 301C, 301H, 301N, 304K. Prerequisite: An appropriate score on the Department of Chemistry placement examination.",
+      "topics": [],
+      "prerequisites": "An appropriate score on the Department of Chemistry placement examination.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "CHEM 1309",
+        "CHEM 1311"
+      ],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "ba-geological-sciences",
+        "bachelor-of-architecture-bs-arch-engr-ddp",
+        "bachelor-of-science-and-arts-chemistry",
+        "biology",
+        "bs-aerospace-engineering",
+        "bs-architectural-engineering",
+        "bs-astronomy",
+        "bs-athletic-training",
+        "bs-behavioral-and-social-data-science",
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-biomedical-engineering",
+        "bs-chemistry",
+        "bs-civil-engineering",
+        "bs-computational-engineering",
+        "bs-computer-science",
+        "bs-environmental-engineering",
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences",
+        "bs-geological-sciences",
+        "bs-geosystems-engineering",
+        "bs-geosystems-engineering-geosciences",
+        "bs-human-development-and-family-sciences",
+        "bs-mathematics",
+        "bs-mechanical-engineering",
+        "bs-medical-laboratory-science",
+        "bs-neuroscience",
+        "bs-nutrition",
+        "bs-petroleum-engineering",
+        "bs-physics",
+        "bs-psychology",
+        "bs-public-health",
+        "business-honors-program",
+        "chemistry",
+        "engineering-materials-science-and-engineering-minor",
+        "engineering-sustainable-energy-minor",
+        "human-development-and-family-studies",
+        "human-ecology",
+        "natural-sciences-marine-science-certificate",
+        "natural-sciences-pre-health-professions-certificate",
+        "natural-sciences-uteach-natural-sciences-secondary-teaching-option-certificate",
+        "neuroscience",
+        "nutrition",
+        "physics",
+        "preprofessional-professional-coursework"
+      ]
+    },
+    {
+      "code": "CH 301C",
+      "codes": [
+        "CH 301C",
+        "CH 401C"
+      ],
+      "prefix": "CH",
+      "number": "301C",
+      "title": "Foundations of Chemistry I",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": [
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 301C": 3,
+        "CH 401C": 4
+      },
+      "level": "lower",
+      "description": "An introduction to chemistry for chemistry majors. Includes gases, atomic theory, bonding, and thermodynamics. For 301C, three lecture hours a week for one semester; for 401C three lecture and three laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 301, 301C, 301H, 301N, 304K.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "biology",
+        "bs-astronomy",
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-chemistry",
+        "bs-computer-science",
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences",
+        "bs-human-development-and-family-sciences",
+        "bs-mathematics",
+        "bs-medical-laboratory-science",
+        "bs-neuroscience",
+        "bs-nutrition",
+        "bs-physics",
+        "bs-public-health",
+        "business-honors-program",
+        "chemistry",
+        "human-development-and-family-studies",
+        "human-ecology",
+        "natural-sciences-marine-science-certificate",
+        "neuroscience",
+        "physics"
+      ]
+    },
+    {
+      "code": "CH 301N",
+      "codes": [
+        "CH 301N"
+      ],
+      "prefix": "CH",
+      "number": "301N",
+      "title": "Chemistry in Our World I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 301N": 3
+      },
+      "level": "lower",
+      "description": "Designed for non-science and Textiles and Apparel majors. Examine the nature of matter, energy, chemical reactions, and chemical thermodynamics. Discuss how these fundamentals of chemistry relate to real-world applications. Not intended as preparation for Chemistry 301. Three lecture hours a week for one semester. Only one of the following may be counted: Chemistry 301, 301C, 301H, 301N, 304K.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-athletic-training",
+        "bs-textiles-and-apparel"
+      ]
+    },
+    {
+      "code": "CH 302",
+      "codes": [
+        "CH 302",
+        "CH 402"
+      ],
+      "prefix": "CH",
+      "number": "302",
+      "title": "Principles of Chemistry II",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": [
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 302": 3,
+        "CH 402": 4
+      },
+      "level": "lower",
+      "description": "Development and application of concepts, theories, and laws underlying chemistry. For 302, three lecture hours a week for one semester; for 402, three lecture hours and two laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 302, 302C, 302H, 302N, 305. Prerequisite: Chemistry 301 or 301H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 301 or 301H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "CHEM 1312"
+      ],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "ba-geological-sciences",
+        "bachelor-of-science-and-arts-chemistry",
+        "biology",
+        "bs-athletic-training",
+        "bs-behavioral-and-social-data-science",
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-biomedical-engineering",
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-civil-engineering",
+        "bs-computer-science",
+        "bs-environmental-engineering",
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences",
+        "bs-geological-sciences",
+        "bs-geosystems-engineering",
+        "bs-geosystems-engineering-geosciences",
+        "bs-human-development-and-family-sciences",
+        "bs-mathematics",
+        "bs-medical-laboratory-science",
+        "bs-neuroscience",
+        "bs-nutrition",
+        "bs-petroleum-engineering",
+        "bs-physics",
+        "bs-psychology",
+        "bs-public-health",
+        "business-honors-program",
+        "chemistry",
+        "human-development-and-family-studies",
+        "human-ecology",
+        "natural-sciences-marine-science-certificate",
+        "natural-sciences-pre-health-professions-certificate",
+        "natural-sciences-uteach-natural-sciences-secondary-teaching-option-certificate",
+        "neuroscience",
+        "nutrition",
+        "physics",
+        "preprofessional-professional-coursework"
+      ]
+    },
+    {
+      "code": "CH 302C",
+      "codes": [
+        "CH 302C",
+        "CH 402C"
+      ],
+      "prefix": "CH",
+      "number": "302C",
+      "title": "Foundations of Chemistry II",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": [
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 302C": 3,
+        "CH 402C": 4
+      },
+      "level": "lower",
+      "description": "An introduction to chemistry for chemistry majors. Includes equilibria, kinetics, nuclear chemistry, inorganic chemistry, and electrochemistry. For 301C, three lecture hours a week for one semester; for 401C three lecture hours and three laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 302, 302C, 302H, 302N, 305. Prerequisite: Chemistry 301C with a grade of C- or higher.",
+      "topics": [],
+      "prerequisites": "Chemistry 301C with a grade of C- or higher.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "biology",
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-chemistry",
+        "bs-computer-science",
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences",
+        "bs-human-development-and-family-sciences",
+        "bs-mathematics",
+        "bs-medical-laboratory-science",
+        "bs-neuroscience",
+        "bs-nutrition",
+        "bs-physics",
+        "bs-public-health",
+        "business-honors-program",
+        "chemistry",
+        "human-development-and-family-studies",
+        "human-ecology",
+        "natural-sciences-marine-science-certificate",
+        "neuroscience",
+        "physics"
+      ]
+    },
+    {
+      "code": "CH 302N",
+      "codes": [
+        "CH 302N"
+      ],
+      "prefix": "CH",
+      "number": "302N",
+      "title": "Chemistry in Our World II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 302N": 3
+      },
+      "level": "lower",
+      "description": "Designed for non-science and Textiles and Apparel majors. Survey organic chemistry including the nature of chemical bonding, molecular structure, nomenclature, and reaction types. Examine polymers and nutrition. Discuss how these fundamentals of chemistry relate to real-world applications. Three lecture hours a week for one semester. Only one of the following may be counted: Chemistry 302, 302C, 302H, 302N, or 305.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-athletic-training",
+        "bs-textiles-and-apparel"
+      ]
+    },
+    {
+      "code": "CH 303",
+      "codes": [
+        "CH 303"
+      ],
+      "prefix": "CH",
+      "number": "303",
+      "title": "Mathematical Introduction to Theories of Matter",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 303": 3
+      },
+      "level": "lower",
+      "description": "Introduction to the quantum theoretic description of atoms, molecules, solids, nuclei, elementary particles, and cosmology. Matrix mechanics and group theory. Three lecture hours a week for one semester. Chemistry 303 may be used instead of either Chemistry 302 or Chemistry 301 and 302 in fulfilling the prerequisites of other chemistry courses, except by students seeking the Bachelor of Science in Chemistry degree. Chemistry 303 may be counted in addition to Chemistry 301 and 302. Not recommended by the Health Professions Office for Medical College Admission Test preparation.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-mathematics"
+      ]
+    },
+    {
+      "code": "CH 204",
+      "codes": [
+        "CH 204"
+      ],
+      "prefix": "CH",
+      "number": "204",
+      "title": "Introduction to Chemical Practice",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 204": 2
+      },
+      "level": "lower",
+      "description": "Introduction to the techniques of modern experimental chemistry. Designed to provide basic laboratory and analytical skills. May include organic, analytical, and physical chemistry, as well as materials science. Four laboratory hours and one hour of discussion a week for one semester. Some sections may also require one hour of computer laboratory a week. Only one of the following may be counted: Chemistry 204, 317, or 104M and 104N. Prerequisite: Credit with a grade of at least C- or registration for Chemistry 302 or 302C.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- or registration for Chemistry 302 or 302C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "biology",
+        "bs-behavioral-and-social-data-science",
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-biomedical-engineering",
+        "bs-chemical-engineering",
+        "bs-environmental-engineering",
+        "bs-environmental-science-natural-sciences",
+        "bs-mathematics",
+        "bs-medical-laboratory-science",
+        "bs-neuroscience",
+        "bs-nutrition",
+        "bs-physics",
+        "bs-psychology",
+        "bs-public-health",
+        "chemistry",
+        "natural-sciences-pre-health-professions-certificate",
+        "natural-sciences-uteach-natural-sciences-secondary-teaching-option-certificate",
+        "neuroscience",
+        "nutrition",
+        "physics",
+        "preprofessional-professional-coursework"
+      ]
+    },
+    {
+      "code": "CH 104M",
+      "codes": [
+        "CH 104M"
+      ],
+      "prefix": "CH",
+      "number": "104M",
+      "title": "Introduction to Chemical Practice I",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 104M": 1
+      },
+      "level": "lower",
+      "description": "Introduction to the techniques of modern experimental chemistry. Designed to provide basic laboratory and analytical skills. May include organic, analytical, and physical chemistry, as well as materials science. One lecture hour and three laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 204, 317, or 104M and 104N. Prerequisite: Credit with a grade of at least C- or registration for Chemistry 301, 301C, or 301H.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- or registration for Chemistry 301, 301C, or 301H.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "CHEM 1109",
+        "CHEM 1111"
+      ],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biochemistry"
+      ]
+    },
+    {
+      "code": "CH 104N",
+      "codes": [
+        "CH 104N"
+      ],
+      "prefix": "CH",
+      "number": "104N",
+      "title": "Introduction to Chemical Practice II",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 104N": 1
+      },
+      "level": "lower",
+      "description": "Introduction to the techniques of modern experimental chemistry. Designed to provide basic laboratory and analytical skills. May include organic, analytical, and physical chemistry, as well as materials science. One lecture hour and three laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 204, 317, or 104M and 104N. Prerequisite: Credit with a grade of at least a C- or registration for Chemistry 302, 302C, or 302H; and credit with a grade of at least C- in the following coursework: Chemistry 104M, and Chemistry 301, 301C, or 301H.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least a C- or registration for Chemistry 302, 302C, or 302H; and credit with a grade of at least C- in the following coursework: Chemistry 104M, and Chemistry 301, 301C, or 301H.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "CHEM 1112"
+      ],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "biology",
+        "bs-biochemistry"
+      ]
+    },
+    {
+      "code": "CH 206K",
+      "codes": [
+        "CH 206K"
+      ],
+      "prefix": "CH",
+      "number": "206K",
+      "title": "Undergraduate Research",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 206K": 2
+      },
+      "level": "lower",
+      "description": "Introduction to research practices; supervised individual undergraduate research in chemistry. Six to ten laboratory hours a week for one semester. May be repeated for credit, but no more than four semester hours may be counted toward a degree in chemistry. Hours beyond four must be taken on the pass/fail basis. May be repeated for credit. Prerequisite: Consent of the undergraduate adviser in chemistry.",
+      "topics": [],
+      "prerequisites": "Consent of the undergraduate adviser in chemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 107",
+      "codes": [
+        "CH 107",
+        "CH 207"
+      ],
+      "prefix": "CH",
+      "number": "107",
+      "title": "Topics in Conference Course",
+      "hours": {
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          2
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 107": 1,
+        "CH 207": 2
+      },
+      "level": "lower",
+      "description": "Supervised study in chemistry. One discussion hour a week for one semester, with additional hours to be arranged. May not be counted toward a major or minor in chemistry. May be repeated for credit when the topics vary. Offered on the pass/fail basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 207K",
+      "codes": [
+        "CH 207K"
+      ],
+      "prefix": "CH",
+      "number": "207K",
+      "title": "Introduction to Science Outreach in Elementary Schools",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 207K": 2
+      },
+      "level": "lower",
+      "description": "Developing and presenting level-appropriate science laboratories to students in local elementary schools. A hands-on, discovery learning approach to science is emphasized. The equivalent of five lecture hours a week for one semester, with field hours to be arranged. May be counted as an elective only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 207L",
+      "codes": [
+        "CH 207L"
+      ],
+      "prefix": "CH",
+      "number": "207L",
+      "title": "Peer Teaching",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 207L": 2
+      },
+      "level": "lower",
+      "description": "Students act as peer teaching assistants in other University chemistry courses, mainly large general chemistry lecture sections. Two hours of lecture and training a week for one semester, and two to three hours a week leading student group discussions. May not be counted toward any degree in chemistry. Prerequisite: Chemistry 301 and consent of the coordinator of the Peer Teaching Assistant Program.",
+      "topics": [],
+      "prerequisites": "Chemistry 301 and consent of the coordinator of the Peer Teaching Assistant Program.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 108",
+      "codes": [
+        "CH 108",
+        "CH 208",
+        "CH 308",
+        "CH 408"
+      ],
+      "prefix": "CH",
+      "number": "108",
+      "title": "Topics in Chemistry",
+      "hours": {
+        "min": 1,
+        "max": 4,
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 108": 1,
+        "CH 208": 2,
+        "CH 308": 3,
+        "CH 408": 4
+      },
+      "level": "lower",
+      "description": "For each semester hour of credit earned, one lecture hour a week for one semester; some topics may require additional discussion hours. May not be counted toward a major or minor in chemistry. May be repeated for credit when the topics vary. Offered on the pass/fail basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 110K",
+      "codes": [
+        "CH 110K"
+      ],
+      "prefix": "CH",
+      "number": "110K",
+      "title": "Organic Chemistry Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 110K": 1
+      },
+      "level": "lower",
+      "description": "Primarily for premedical, predental, life sciences, and pharmacy majors. One lecture hour and three laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 110K, 110L, 220C, 120K, 128K, 128L. Prerequisite: Credit with a grade of at least C- in the following coursework: Chemistry 302, 302C, or 302H, 204, 317, or 104M and 104N; and credit or registration for one of the following: Chemistry 320M or 328M.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- in the following coursework: Chemistry 302, 302C, or 302H, 204, 317, or 104M and 104N; and credit or registration for one of the following: Chemistry 320M or 328M.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "CHEM 2123"
+      ],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 110L",
+      "codes": [
+        "CH 110L"
+      ],
+      "prefix": "CH",
+      "number": "110L",
+      "title": "Organic Chemistry Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 110L": 1
+      },
+      "level": "lower",
+      "description": "Primarily for premedical, predental, life sciences, and pharmacy majors. One lecture hour and three laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 110K, 110L, 220C, 120K, 128K, 128L. Prerequisite: Chemistry 110K.",
+      "topics": [],
+      "prerequisites": "Chemistry 110K.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "CHEM 2125"
+      ],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 317",
+      "codes": [
+        "CH 317"
+      ],
+      "prefix": "CH",
+      "number": "317",
+      "title": "Descriptive Inorganic Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 317": 3
+      },
+      "level": "lower",
+      "description": "Synthesis and properties of inorganic, bioinorganic, and organometallic compounds. One lecture hour and six laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 204, 317, or 104M and 104N. Prerequisite: Credit with a grade of at least C- or registration for Chemistry 302, 302C, 402C, or 302H.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- or registration for Chemistry 302, 302C, 402C, or 302H.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-chemistry",
+        "bs-physics",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "CH 119C",
+      "codes": [
+        "CH 119C"
+      ],
+      "prefix": "CH",
+      "number": "119C",
+      "title": "Professional Development for Chemists",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 119C": 1
+      },
+      "level": "lower",
+      "description": "Restricted to chemistry majors. Explore professional development in chemistry, excellence in research, scientific communication, ethics, and career planning. One lecture hour a week for one semester. Offered on the pass/fail basis only.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": "Restricted to chemistry majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Pass/Fail",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 119S",
+      "codes": [
+        "CH 119S",
+        "CH 219S",
+        "CH 319S",
+        "CH 419S",
+        "CH 519S",
+        "CH 619S",
+        "CH 719S",
+        "CH 819S",
+        "CH 919S"
+      ],
+      "prefix": "CH",
+      "number": "119S",
+      "title": "Topics in Chemistry",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 119S": 1,
+        "CH 219S": 2,
+        "CH 319S": 3,
+        "CH 419S": 4,
+        "CH 519S": 5,
+        "CH 619S": 6,
+        "CH 719S": 7,
+        "CH 819S": 8,
+        "CH 919S": 9
+      },
+      "level": "lower",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Chemistry. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 220C",
+      "codes": [
+        "CH 220C"
+      ],
+      "prefix": "CH",
+      "number": "220C",
+      "title": "Organic Chemistry Laboratory",
+      "hours": {
+        "min": 2,
+        "max": 2,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 220C": 2
+      },
+      "level": "upper",
+      "description": "One lecture hour and five laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 110K, 110L, 220C, 120K, 128K, 128L. Prerequisite: Credit with a grade of at least C- or registration for Chemistry 320N; and the following coursework with a grade of at least C- in each: Chemistry 204, 317, or 104M and 104N; and 320M or 328M.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- or registration for Chemistry 320N; and the following coursework with a grade of at least C- in each: Chemistry 204, 317, or 104M and 104N; and 320M or 328M.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-chemistry",
+        "bs-medical-laboratory-science",
+        "chemistry",
+        "natural-sciences-forensic-science-certificate",
+        "natural-sciences-pre-health-professions-certificate",
+        "preprofessional-professional-coursework"
+      ]
+    },
+    {
+      "code": "CH 120K",
+      "codes": [
+        "CH 120K"
+      ],
+      "prefix": "CH",
+      "number": "120K",
+      "title": "Health Professions Organic Chemistry Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 120K": 1
+      },
+      "level": "upper",
+      "description": "Restricted to students pursuing the Pre-Health Professions Certificate. One lecture hour and three laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 110K, 110L, 220C, 120K, 128K, 128L. Prerequisite: Credit with a grade of at least C- or registration for Chemistry 320M or 328M; and the following coursework with a grade of at least C- in each: Chemistry 302, 302C, 402C, or 302H; and 204, 317, or 104M and 104N",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- or registration for Chemistry 320M or 328M; and the following coursework with a grade of at least C- in each: Chemistry 302, 302C, 402C, or 302H; and 204, 317, or 104M and 104N",
+      "restrictions": "Restricted to students pursuing the Pre-Health Professions Certificate.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 320M",
+      "codes": [
+        "CH 320M"
+      ],
+      "prefix": "CH",
+      "number": "320M",
+      "title": "Organic Chemistry I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 320M": 3
+      },
+      "level": "upper",
+      "description": "Primarily for premedical, predental, life sciences, and pharmacy majors. Development of organic chemical structure, nomenclature, and reactivity. Three lecture hours a week for one semester. Only one of the following may be counted: Chemistry 320M, 328C, 328M. Prerequisite: Chemistry 302, 302C, 402C, or 302H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 302, 302C, 402C, or 302H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "CHEM 2323"
+      ],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-biomedical-engineering",
+        "bs-chemistry",
+        "bs-environmental-science",
+        "bs-environmental-science-liberal-arts",
+        "bs-environmental-science-natural-sciences",
+        "bs-medical-laboratory-science",
+        "bs-nutrition",
+        "bs-physics",
+        "bs-public-health",
+        "chemistry",
+        "natural-sciences-forensic-science-certificate",
+        "natural-sciences-pre-health-professions-certificate",
+        "nutrition",
+        "preprofessional-professional-coursework"
+      ]
+    },
+    {
+      "code": "CH 320N",
+      "codes": [
+        "CH 320N"
+      ],
+      "prefix": "CH",
+      "number": "320N",
+      "title": "Organic Chemistry II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 320N": 3
+      },
+      "level": "upper",
+      "description": "Primarily for premedical, predental, life sciences, and pharmacy majors. The development of organic chemical functional group reactivity, reaction mechanics, with analogous aqueous transformations in biochemical settings. Three lecture hours a week for one semester. Only one of the following may be counted: Chemistry 320N, 328N, 329C. Prerequisite: The following coursework with a grade of at least C-: Chemistry 320M, or 328M.",
+      "topics": [],
+      "prerequisites": "The following coursework with a grade of at least C-: Chemistry 320M, or 328M.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [
+        "CHEM 2325"
+      ],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-biology",
+        "bs-biomedical-engineering",
+        "bs-chemistry",
+        "bs-medical-laboratory-science",
+        "bs-nutrition",
+        "chemistry",
+        "natural-sciences-forensic-science-certificate",
+        "natural-sciences-pre-health-professions-certificate",
+        "preprofessional-professional-coursework"
+      ]
+    },
+    {
+      "code": "CH 328C",
+      "codes": [
+        "CH 328C"
+      ],
+      "prefix": "CH",
+      "number": "328C",
+      "title": "Structure and Reactivity of Organic Molecules I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 328C": 3
+      },
+      "level": "upper",
+      "description": "Explore the development of organic chemical structure, nomenclature, and reactivity. Three lecture hours a week for one semester. Only one of the following may be counted: Chemistry 320M, 328C, 328M. Prerequisite: One of the following with a grade of at least C-: Chemistry 302, 302C, 402C, or 302H.",
+      "topics": [],
+      "prerequisites": "One of the following with a grade of at least C-: Chemistry 302, 302C, 402C, or 302H.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 128K",
+      "codes": [
+        "CH 128K"
+      ],
+      "prefix": "CH",
+      "number": "128K",
+      "title": "Organic Chemistry Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 128K": 1
+      },
+      "level": "upper",
+      "description": "One lecture hour and three laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 110K, 110L, 220C, 120K, 128K, 128L. Prerequisite: Credit with a grade of at least C- or registration for Chemistry 328M or Chemistry 328C; and the following coursework with a grade of at least C- in each: Chemistry 302, 302C, 402C or 302H; and 204, 317, or 104M and 104N.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- or registration for Chemistry 328M or Chemistry 328C; and the following coursework with a grade of at least C- in each: Chemistry 302, 302C, 402C or 302H; and 204, 317, or 104M and 104N.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-neuroscience",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "CH 128L",
+      "codes": [
+        "CH 128L"
+      ],
+      "prefix": "CH",
+      "number": "128L",
+      "title": "Organic Chemistry Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 128L": 1
+      },
+      "level": "upper",
+      "description": "One lecture hour and three laboratory hours a week for one semester. Only one of the following may be counted: Chemistry 110K, 110L, 220C, 120K, 128K, 128L. Prerequisite: Credit or registration for Chemistry 318N, or 328N, or Chemistry 329C; and the following coursework with a grade of at least C- in each: Chemistry 118K or 128K; and Chemistry 318M, 328M, or 328C.",
+      "topics": [],
+      "prerequisites": "Credit or registration for Chemistry 318N, or 328N, or Chemistry 329C; and the following coursework with a grade of at least C- in each: Chemistry 118K or 128K; and Chemistry 318M, 328M, or 328C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-neuroscience",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "CH 328M",
+      "codes": [
+        "CH 328M"
+      ],
+      "prefix": "CH",
+      "number": "328M",
+      "title": "Organic Chemistry I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 328M": 3
+      },
+      "level": "upper",
+      "description": "Primarily for chemistry and chemical engineering majors. The development of organic chemical structure, nomenclature, and reactivity. Three lecture hours a week for one semester. Only one of the following may be counted: Chemistry 320M, 328C, 328M. Prerequisite: Chemistry 302, 302C, 402C, or 302H with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 302, 302C, 402C, or 302H with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-environmental-engineering",
+        "bs-neuroscience",
+        "bs-physics",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "CH 328N",
+      "codes": [
+        "CH 328N"
+      ],
+      "prefix": "CH",
+      "number": "328N",
+      "title": "Organic Chemistry II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 328N": 3
+      },
+      "level": "upper",
+      "description": "Primarily for chemistry and chemical engineering majors. The development of organic chemical reactivity, with an emphasis on synthesis and polymers. Three lecture hours a week for one semester. Only one of the following may be counted: Chemistry 320N, 328N, 329C. Prerequisite: The following coursework with a grade of at least C- in each: Chemistry 328M and 128K.",
+      "topics": [],
+      "prerequisites": "The following coursework with a grade of at least C- in each: Chemistry 328M and 128K.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-biomedical-engineering",
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-neuroscience",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "CH 329C",
+      "codes": [
+        "CH 329C"
+      ],
+      "prefix": "CH",
+      "number": "329C",
+      "title": "Structure and Reactivity of Organic Molecules II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 329C": 3
+      },
+      "level": "upper",
+      "description": "Explore the development of organic chemical reactivity, with an emphasis on synthesis and polymers. Three lecture hours a week for one semester. Only one of the following may be counted: Chemistry 320N, 328N, 329C. Prerequisite: Chemistry 328C with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 328C with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 129S",
+      "codes": [
+        "CH 129S",
+        "CH 229S",
+        "CH 329S",
+        "CH 429S",
+        "CH 529S",
+        "CH 629S",
+        "CH 729S",
+        "CH 829S",
+        "CH 929S"
+      ],
+      "prefix": "CH",
+      "number": "129S",
+      "title": "Topics in Chemistry",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 129S": 1,
+        "CH 229S": 2,
+        "CH 329S": 3,
+        "CH 429S": 4,
+        "CH 529S": 5,
+        "CH 629S": 6,
+        "CH 729S": 7,
+        "CH 829S": 8,
+        "CH 929S": 9
+      },
+      "level": "upper",
+      "description": "This course is used to record credit the student earns while enrolled at another institution in a program administered by the University's Study Abroad Office. Credit is recorded as assigned by the study abroad adviser in the Department of Chemistry. University credit is awarded for work in an exchange program; it may be counted as coursework taken in residence. Transfer credit is awarded for work in an affiliated studies program. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 329W",
+      "codes": [
+        "CH 329W"
+      ],
+      "prefix": "CH",
+      "number": "329W",
+      "title": "Cooperative Chemistry/Biochemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 329W": 3
+      },
+      "level": "upper",
+      "description": "This course covers the work period of chemistry and biochemistry students in the Cooperative Education program, which provides supervised work experience by arrangement with the employer and the supervising instructor. Forty laboratory hours a week for one semester. The student must repeat the course each work period and must take it twice to receive credit toward the degree; at least one of these registrations must be during a fall or spring semester. No more than three semester hours may be counted toward the major requirement; no more than six semester hours may be counted toward the degree. The student's first registration must be on the pass/fail basis. Prerequisite: Application to become a member of the Cooperative Chemistry/Biochemistry Program, and consent of the Department of Chemistry and Biochemistry undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "Application to become a member of the Cooperative Chemistry/Biochemistry Program, and consent of the Department of Chemistry and Biochemistry undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 431",
+      "codes": [
+        "CH 431"
+      ],
+      "prefix": "CH",
+      "number": "431",
+      "title": "Inorganic Chemistry",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 431": 4
+      },
+      "level": "upper",
+      "description": "Survey of the chemistry of the elements, incorporating both descriptive and theoretical aspects. Open-ended experiments designed to illustrate a variety of synthetic techniques. Three lecture hours and three laboratory hours a week for one semester. Prerequisite: The following coursework with a grade of at least C- in each: Chemistry 302, 302C, 402C or 302H; Chemistry 204, 317, or 104M and 104N; and Chemistry 320M, 328M or 328C.",
+      "topics": [],
+      "prerequisites": "The following coursework with a grade of at least C- in each: Chemistry 302, 302C, 402C or 302H; Chemistry 204, 317, or 104M and 104N; and Chemistry 320M, 328M or 328C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-chemical-engineering",
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 341",
+      "codes": [
+        "CH 341"
+      ],
+      "prefix": "CH",
+      "number": "341",
+      "title": "Special Topics in Laboratory Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 341": 3
+      },
+      "level": "upper",
+      "description": "Examples of topics are physical measurements techniques; electronics for scientists; advanced synthetic chemistry (organic or inorganic); separation techniques. One lecture hour and six laboratory hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Eight semester hours of coursework in organic chemistry and consent of the undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "Eight semester hours of coursework in organic chemistry and consent of the undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemical-engineering",
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 644",
+      "codes": [
+        "CH 644"
+      ],
+      "prefix": "CH",
+      "number": "644",
+      "title": "Chemical Education: Secondary School",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 644": 6
+      },
+      "level": "upper",
+      "description": "Issues and techniques in secondary school teaching of chemical sciences. Three lecture hours a week for two semesters. For students seeking the Bachelor of Science in Chemistry: Teaching Option degree. May not be counted toward any other degree in chemistry or biochemistry. Prerequisite: For 644A, eight semester hours of coursework in organic chemistry and credit or registration for Chemistry 144K; for 644B, Chemistry 644A, 144K, and credit or registration for Chemistry 144L.",
+      "topics": [],
+      "prerequisites": "For 644A, eight semester hours of coursework in organic chemistry and credit or registration for Chemistry 144K; for 644B, Chemistry 644A, 144K, and credit or registration for Chemistry 144L.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 144K",
+      "codes": [
+        "CH 144K"
+      ],
+      "prefix": "CH",
+      "number": "144K",
+      "title": "Chemical Education Laboratory I",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 144K": 1
+      },
+      "level": "upper",
+      "description": "Development of classroom demonstrations, laboratory experiments, and teaching aids for secondary school teaching of the chemical sciences. Two laboratory hours a week for one semester. For students seeking the Bachelor of Science in Chemistry: Teaching Option degree. May not be counted toward any other degree in chemistry. Prerequisite: Credit or registration for Chemistry 644A.",
+      "topics": [],
+      "prerequisites": "Credit or registration for Chemistry 644A.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 144L",
+      "codes": [
+        "CH 144L"
+      ],
+      "prefix": "CH",
+      "number": "144L",
+      "title": "Chemical Education Laboratory II",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 144L": 1
+      },
+      "level": "upper",
+      "description": "Development of classroom demonstrations, laboratory experiments, and teaching aids for secondary school teaching of the chemical sciences. Two laboratory hours a week for one semester. For students seeking the Bachelor of Science in Chemistry: Teaching Option degree. May not be counted toward any other degree in chemistry. Prerequisite: Credit or registration for Chemistry 644B.",
+      "topics": [],
+      "prerequisites": "Credit or registration for Chemistry 644B.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 352D",
+      "codes": [
+        "CH 352D"
+      ],
+      "prefix": "CH",
+      "number": "352D",
+      "title": "Chemical Data Analysis",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 352D": 3
+      },
+      "level": "upper",
+      "description": "An introduction to the analysis and interpretation of data gathered from chemical instrumentation. Three lecture hours a week for one semester. Prerequisite: Mathematics 408D or 408M. Credit with a grade of at least C- in Physics 316 and 116L, or Physics 303L and 103N.",
+      "topics": [],
+      "prerequisites": "Mathematics 408D or 408M. Credit with a grade of at least C- in Physics 316 and 116L, or Physics 303L and 103N.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 353",
+      "codes": [
+        "CH 353"
+      ],
+      "prefix": "CH",
+      "number": "353",
+      "title": "Physical Chemistry I",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 353": 3
+      },
+      "level": "upper",
+      "description": "For chemistry and chemical engineering majors. Equations of state, laws of thermodynamics, ideal and nonideal solutions, phase equilibria, thermodynamics of chemical reactions. Three lecture hours a week for one semester. Chemistry 353 and 353M may not both be counted. Prerequisite: Mathematics 408C and 408D, or two of the following: Mathematics 408K, 408L, 408M, 408N, 408S; Chemistry 302, 302C, 402C or 302H with a grade of at least C-; and Physics 316 and 116L, 303L and 103N or 105N, or 317L and 117N or 105N.",
+      "topics": [],
+      "prerequisites": "Mathematics 408C and 408D, or two of the following: Mathematics 408K, 408L, 408M, 408N, 408S; Chemistry 302, 302C, 402C or 302H with a grade of at least C-; and Physics 316 and 116L, 303L and 103N or 105N, or 317L and 117N or 105N.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-mathematics",
+        "bs-neuroscience",
+        "bs-physics",
+        "chemistry",
+        "engineering-materials-science-and-engineering-minor",
+        "engineering-sustainable-energy-minor",
+        "natural-sciences-uteach-natural-sciences-secondary-teaching-option-certificate"
+      ]
+    },
+    {
+      "code": "CH 153K",
+      "codes": [
+        "CH 153K"
+      ],
+      "prefix": "CH",
+      "number": "153K",
+      "title": "Physical Chemistry Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 153K": 1
+      },
+      "level": "upper",
+      "description": "Three laboratory hours a week for one semester. Prerequisite: Chemistry 353 or 353M with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 353 or 353M with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-physics",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "CH 353M",
+      "codes": [
+        "CH 353M"
+      ],
+      "prefix": "CH",
+      "number": "353M",
+      "title": "Physical Chemistry I for Life Sciences",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 353M": 3
+      },
+      "level": "upper",
+      "description": "For biochemistry and biology majors. Thermochemistry and kinetics of reactions in cells, enzyme catalysis, electrical and transport properties of membranes. Three lecture hours a week for one semester. Chemistry 353 and 353M may not both be counted. Prerequisite: Chemistry 302, 302C, 402C or 302H with a grade of at least C-; credit with a grade of at least C- in one of the following: Mathematics 408C, 408K, 408N or 408R; Physics 316 and 116L, 303L and 103N or 105N, or 317L and 117N or 105N.",
+      "topics": [],
+      "prerequisites": "Chemistry 302, 302C, 402C or 302H with a grade of at least C-; credit with a grade of at least C- in one of the following: Mathematics 408C, 408K, 408N or 408R; Physics 316 and 116L, 303L and 103N or 105N, or 317L and 117N or 105N.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-chemistry",
+        "bs-neuroscience"
+      ]
+    },
+    {
+      "code": "CH 354",
+      "codes": [
+        "CH 354"
+      ],
+      "prefix": "CH",
+      "number": "354",
+      "title": "Quantum Chemistry and Spectroscopy",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 354": 3
+      },
+      "level": "upper",
+      "description": "Fundamental principles of quantum mechanics, exactly soluble model problems, electronic structure of atoms and molecules, spectroscopy. Three lecture hours a week for one semester. Prerequisite: Chemistry 353 or 353M with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 353 or 353M with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-mathematics",
+        "chemistry",
+        "engineering-semiconductor-science-and-engineering-minor"
+      ]
+    },
+    {
+      "code": "CH 354C",
+      "codes": [
+        "CH 354C"
+      ],
+      "prefix": "CH",
+      "number": "354C",
+      "title": "Statistical Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 354C": 3
+      },
+      "level": "upper",
+      "description": "An introduction to statistical mechanics. Three lecture hours a week for one semester. Chemistry 354C and 354L may not both be counted. Prerequisite: Chemistry 354 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 354 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 154K",
+      "codes": [
+        "CH 154K"
+      ],
+      "prefix": "CH",
+      "number": "154K",
+      "title": "Physical Chemistry Laboratory",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 154K": 1
+      },
+      "level": "upper",
+      "description": "Three laboratory hours a week for one semester. Prerequisite: Chemistry 153K, and 353 or 353M with a grade of at least C-; and credit or registration for Chemistry 354 or 354L.",
+      "topics": [],
+      "prerequisites": "Chemistry 153K, and 353 or 353M with a grade of at least C-; and credit or registration for Chemistry 354 or 354L.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-physics",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "CH 354L",
+      "codes": [
+        "CH 354L"
+      ],
+      "prefix": "CH",
+      "number": "354L",
+      "title": "Physical Chemistry II",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 354L": 3
+      },
+      "level": "upper",
+      "description": "Molecular energy levels, statistical thermodynamics (macroscopic thermodynamic functions from molecular input), and physical and chemical kinetics, with emphasis on the molecular viewpoint. Three lecture hours a week for one semester. Chemistry 354C and 354L may not both be counted. Prerequisite: Chemistry 354 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 354 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemical-engineering",
+        "bs-physics",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "CH 354M",
+      "codes": [
+        "CH 354M"
+      ],
+      "prefix": "CH",
+      "number": "354M",
+      "title": "Introduction to Computational Methods in Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 354M": 3
+      },
+      "level": "upper",
+      "description": "Construction and implementation of numerical algorithms for solving differential equations which are common in chemistry. Subjects include chemical reaction rates, quantum mechanics, molecular dynamics, normal modes of vibration, and Monte Carlo methods. Three lecture hours a week for one semester. Only one of the following may be counted: Chemistry 354M, 368 (Topic: Applied Math and Computation in Chemistry), 368 (Topic: Computational Chemistry), 368 (Topic: Intro to Computational Methods in Chemistry). Prerequisite: The following coursework with a grade of at least C- in each: Chemistry 302, 302C, or 302H, and Chemistry 353 or 353M.",
+      "topics": [],
+      "prerequisites": "The following coursework with a grade of at least C- in each: Chemistry 302, 302C, or 302H, and Chemistry 353 or 353M.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry",
+        "engineering-semiconductor-science-and-engineering-minor",
+        "natural-sciences-scientific-computation-and-data-sciences-certificate"
+      ]
+    },
+    {
+      "code": "CH 354S",
+      "codes": [
+        "CH 354S"
+      ],
+      "prefix": "CH",
+      "number": "354S",
+      "title": "Elements of Spectroscopy",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 354S": 3
+      },
+      "level": "upper",
+      "description": "Primarily for chemistry and biochemistry majors. Fundamentals of spectroscopy, with knowledge of elementary quantum mechanics. Separation of electronic, vibrational, rotational and spin quantum states; interaction of radiation and matter; theory and application of different types of spectroscopy including photoelectron, electronic absorption and emission, vibrational (infrared and Raman), rotational and magnetic resonance. Three lecture hours a week for one semester. Prerequisite: The following coursework with a grade of at least C- in each: Chemistry 353 or 353M, and 354 or 354L.",
+      "topics": [],
+      "prerequisites": "The following coursework with a grade of at least C- in each: Chemistry 353 or 353M, and 354 or 354L.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry",
+        "engineering-materials-science-and-engineering-minor",
+        "engineering-semiconductor-science-and-engineering-minor"
+      ]
+    },
+    {
+      "code": "CH 455",
+      "codes": [
+        "CH 455"
+      ],
+      "prefix": "CH",
+      "number": "455",
+      "title": "Fundamentals of Analytical Chemistry",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 455": 4
+      },
+      "level": "upper",
+      "description": "For biochemistry, engineering, and clinical laboratory science majors. Chemical and instrumental methods in analytical chemistry. Three lecture hours and three laboratory hours a week for one semester. Chemistry 455 and 456 may not both be counted. Prerequisite: The following coursework with a grade of at least C- in each: Chemistry 302, 302C, 402C, or 302H; and Chemistry 204, 317, or 104M and 104N.",
+      "topics": [],
+      "prerequisites": "The following coursework with a grade of at least C- in each: Chemistry 302, 302C, 402C, or 302H; and Chemistry 204, 317, or 104M and 104N.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-biochemistry",
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "bs-medical-laboratory-science",
+        "bs-physics",
+        "engineering-semiconductor-science-and-engineering-minor",
+        "natural-sciences-forensic-science-certificate",
+        "natural-sciences-uteach-natural-sciences-secondary-teaching-option-certificate"
+      ]
+    },
+    {
+      "code": "CH 456",
+      "codes": [
+        "CH 456"
+      ],
+      "prefix": "CH",
+      "number": "456",
+      "title": "Analytical Chemistry",
+      "hours": {
+        "min": 4,
+        "max": 4,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 456": 4
+      },
+      "level": "upper",
+      "description": "For chemistry majors. Three lecture hours and three laboratory hours a week for one semester. Chemistry 455 and 456 may not both be counted. Prerequisite: The following coursework with a grade of at least C- in each: Chemistry 302, 302C, 402C, or 302H; and Chemistry 204, 317, or 104M and 104N.",
+      "topics": [],
+      "prerequisites": "The following coursework with a grade of at least C- in each: Chemistry 302, 302C, 402C, or 302H; and Chemistry 204, 317, or 104M and 104N.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bachelor-of-science-and-arts-chemistry",
+        "bs-chemistry",
+        "bs-physics",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "CH 366C",
+      "codes": [
+        "CH 366C"
+      ],
+      "prefix": "CH",
+      "number": "366C",
+      "title": "Advanced Inorganic Chemistry: Organometallics & Catalysis",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 366C": 3
+      },
+      "level": "upper",
+      "description": "An in-depth and mostly chronological study of the evolution of organometallic and inorganic coordination chemistry, and its continued critical importance in a range of industrial processes. Covers a range of topical catalytic processes, paying particular attention to how chemical bonding and kinetics can be exploited to affect the relative rates of reaction. Three lecture hours a week for one semester. Chemistry 366C and 368 (Topic: Advanced Inorganic Chemistry: Organometallic Chemistry and Catalysis) may not both be counted. Prerequisite: Credit with a grade of at least C- in Chemistry 431.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- in Chemistry 431.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 366D",
+      "codes": [
+        "CH 366D"
+      ],
+      "prefix": "CH",
+      "number": "366D",
+      "title": "Bio-inorganic Chemistry and Spectroscopy",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 366D": 3
+      },
+      "level": "upper",
+      "description": "Covers the roles of transition metals in biology, mostly with respect to protein structure, function, and catalysis. Also covers methods of spectroscopy that are used to probe the geometrical and electronic structure of metal ions in proteins. Exposure to modern areas of study in bio-inorganic chemistry. Explores the principles of transition metal chemistry in the context of biological systems. Three lecture hours a week for one semester Chemistry 366D and 368 (Topic: Bio-inorganic Chemistry) may not both be counted. Prerequisite: Chemistry 431 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 431 with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 366E",
+      "codes": [
+        "CH 366E"
+      ],
+      "prefix": "CH",
+      "number": "366E",
+      "title": "Chemistry of the s-, p-, d-, and f-Block Elements",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 366E": 3
+      },
+      "level": "upper",
+      "description": "Focuses on the electronic structure of molecules and complexes, and how such information can predict important properties such as chemical reactivity, spectroscopy, and magnetism. Intended for upper-division chemistry majors with a basic understanding of concepts in inorganic chemistry. Three lecture hours a week for one semester. Chemistry 366E and 368 (Topic: Inorganic Reactions and Structures) may not both be counted. Prerequisite: Credit with a grade of at least C- for Chemistry 431.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- for Chemistry 431.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 367C",
+      "codes": [
+        "CH 367C"
+      ],
+      "prefix": "CH",
+      "number": "367C",
+      "title": "Materials Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 367C": 3
+      },
+      "level": "upper",
+      "description": "Restricted to chemistry majors. Introduction to structural and physical properties of materials and synthetic strategies for making new materials in the nanoscale and mesoscale regimes, in addition to covering instrumental methods used to probe materials properties. Some aspects of applications (semiconductor devices, solar and fuel cells, smart and responsive materials) will be covered to illustrate the kinds of material properties that need to be considered in designing novel materials of specific function. Three lecture hours a week for one semester. Prerequisite: Chemistry 431 with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 431 with a grade of at least C-.",
+      "restrictions": "Restricted to chemistry majors.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry",
+        "engineering-materials-science-and-engineering-minor",
+        "engineering-semiconductor-science-and-engineering-minor",
+        "engineering-sustainable-energy-minor"
+      ]
+    },
+    {
+      "code": "CH 367L",
+      "codes": [
+        "CH 367L"
+      ],
+      "prefix": "CH",
+      "number": "367L",
+      "title": "Macromolecular Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 367L": 3
+      },
+      "level": "upper",
+      "description": "Designed for chemistry and chemical engineering students. Occurrence, preparation, structure, and properties of macromolecular substances. Three lecture hours a week for one semester. Only one of the following may be counted: Chemical Engineering 355, Chemistry 367L, 367P. Prerequisite: Credit with a grade of at least C- in the following coursework: Chemistry 320M and 320N, or 328M and 328N; Chemistry 220C, or 128K and 128L; and Chemistry 353 or 353M.",
+      "topics": [],
+      "prerequisites": "Credit with a grade of at least C- in the following coursework: Chemistry 320M and 320N, or 328M and 328N; Chemistry 220C, or 128K and 128L; and Chemistry 353 or 353M.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemical-engineering"
+      ]
+    },
+    {
+      "code": "CH 367P",
+      "codes": [
+        "CH 367P"
+      ],
+      "prefix": "CH",
+      "number": "367P",
+      "title": "Introduction to Polymer Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 367P": 3
+      },
+      "level": "upper",
+      "description": "Explore an overview of macromolecular soft materials including the fundamentals of polymer chemistry, physics, and engineering. Three lecture hours a week for one semester. Only one of the following may be counted: Chemical Engineering 355, Chemistry 367L, 367P. Prerequisite: Chemistry 320N, 328N, or 329C with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 320N, 328N, or 329C with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry",
+        "engineering-semiconductor-science-and-engineering-minor"
+      ]
+    },
+    {
+      "code": "CH 368",
+      "codes": [
+        "CH 368"
+      ],
+      "prefix": "CH",
+      "number": "368",
+      "title": "Advanced Topics in Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 368": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: The following coursework with a grade of least C- in each: Chemistry 320M and 320N, or Chemistry 328M and 328N, or Chemistry 328C and 329C.",
+      "topics": [],
+      "prerequisites": "The following coursework with a grade of least C- in each: Chemistry 320M and 320N, or Chemistry 328M and 328N, or Chemistry 328C and 329C.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-biology",
+        "bs-chemistry",
+        "bs-geological-sciences",
+        "bs-mathematics",
+        "mathematics",
+        "natural-sciences-scientific-computation-and-data-sciences-certificate",
+        "natural-sciences-uteach-natural-sciences-secondary-teaching-option-certificate"
+      ]
+    },
+    {
+      "code": "CH 368L",
+      "codes": [
+        "CH 368L"
+      ],
+      "prefix": "CH",
+      "number": "368L",
+      "title": "Peer Teaching",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 368L": 3
+      },
+      "level": "upper",
+      "description": "Equivalent of three lecture hours a week for one semester. Chemistry 368 (Topic: Peer Teaching) and 368L may not both be counted.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 168Q",
+      "codes": [
+        "CH 168Q",
+        "CH 268Q",
+        "CH 368Q",
+        "CH 468Q",
+        "CH 568Q",
+        "CH 668Q",
+        "CH 768Q",
+        "CH 868Q",
+        "CH 968Q"
+      ],
+      "prefix": "CH",
+      "number": "168Q",
+      "title": "Advanced Topics in Chemistry",
+      "hours": {
+        "min": 1,
+        "max": 9,
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 168Q": 1,
+        "CH 268Q": 2,
+        "CH 368Q": 3,
+        "CH 468Q": 4,
+        "CH 568Q": 5,
+        "CH 668Q": 6,
+        "CH 768Q": 7,
+        "CH 868Q": 8,
+        "CH 968Q": 9
+      },
+      "level": "upper",
+      "description": "For each semester hour of credit earned, one lecture hour a week for one semester. May be repeated for credit when the topics vary.",
+      "topics": [],
+      "prerequisites": null,
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 369K",
+      "codes": [
+        "CH 369K"
+      ],
+      "prefix": "CH",
+      "number": "369K",
+      "title": "Techniques of Research",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 369K": 3
+      },
+      "level": "upper",
+      "description": "Advanced laboratory practice and introduction to research. One lecture hour and six laboratory hours a week for one semester. May be taken for a letter grade no more than twice. No more than six semester hours may be counted toward a degree in chemistry or biochemistry. May be repeated for credit. Prerequisite: Eight semester hours of coursework in organic chemistry; and six semester hours of upper-division chemistry courses approved by the undergraduate adviser's office, or consent of the undergraduate adviser in chemistry.",
+      "topics": [],
+      "prerequisites": "Eight semester hours of coursework in organic chemistry; and six semester hours of upper-division chemistry courses approved by the undergraduate adviser's office, or consent of the undergraduate adviser in chemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 371K",
+      "codes": [
+        "CH 371K"
+      ],
+      "prefix": "CH",
+      "number": "371K",
+      "title": "Science Outreach in Elementary Schools",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 371K": 3
+      },
+      "level": "upper",
+      "description": "Students develop and present level-appropriate science laboratories to students in local elementary schools. Students also plan and create the infrastructure needed to administer the science program in concert with the science curriculum at a specific elementary school. A hands-on, discovery learning approach to science is emphasized. One class hour and six hours of fieldwork a week for one semester. May be taken for a letter grade no more than twice. No more than six semester hours may be counted toward a degree in chemistry. May be repeated for credit. Prerequisite: Upper-division standing and at least 30 hours in residence.",
+      "topics": [],
+      "prerequisites": "Upper-division standing and at least 30 hours in residence.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 372C",
+      "codes": [
+        "CH 372C"
+      ],
+      "prefix": "CH",
+      "number": "372C",
+      "title": "Chemistry Peer Mentors in Research and Teaching",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 372C": 3
+      },
+      "level": "upper",
+      "description": "Students work as peer mentors and assistants in the teaching of chemistry, with emphasis on developing instructional materials and laboratories that teach fundamental chemistry with real world data. Students mentor students for at least six hours a week in addition to other weekly meetings. Hours to be arranged. May be taken for a letter grade no more than twice. No more than six semester hours may be counted toward a degree in chemistry. Biology 372C and Chemistry 372C may not both be counted. May be repeated for credit. Prerequisite: Chemistry 301, 301C, or 301H, and 302, 302C, or 302H with a grade of at least B in each; and consent of the undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "Chemistry 301, 301C, or 301H, and 302, 302C, or 302H with a grade of at least B in each; and consent of the undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 372S",
+      "codes": [
+        "CH 372S"
+      ],
+      "prefix": "CH",
+      "number": "372S",
+      "title": "Study and Research Abroad: Austin International Framework",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 372S": 3
+      },
+      "level": "upper",
+      "description": "Designed specifically for students participating in the AIF program. Facilitates student-led mini-seminars and video conference call discussions. Explores student research and wider learning and cultural experiences in Austin and abroad. Three lecture hours a week for one semester. May be repeated for credit. Prerequisite: Enrollment in the Austin International Framework (AIF) program and consent of the instructor.",
+      "topics": [],
+      "prerequisites": "Enrollment in the Austin International Framework (AIF) program and consent of the instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 375K",
+      "codes": [
+        "CH 375K",
+        "CH 475K"
+      ],
+      "prefix": "CH",
+      "number": "375K",
+      "title": "Individual Study in Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 4,
+        "values": [
+          3,
+          4
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 375K": 3,
+        "CH 475K": 4
+      },
+      "level": "upper",
+      "description": "Supervised reading or individual tutorial sessions on advanced topics in chemistry. Three or four class hours a week for one semester. No more than six semester hours may be counted toward a degree in chemistry. May be repeated for credit. Prerequisite: Eight semester hours of coursework in organic chemistry, Chemistry 353, and consent of the undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "Eight semester hours of coursework in organic chemistry, Chemistry 353, and consent of the undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 375P",
+      "codes": [
+        "CH 375P"
+      ],
+      "prefix": "CH",
+      "number": "375P",
+      "title": "Advanced Topics in Polymer Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 375P": 3
+      },
+      "level": "upper",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Chemistry 367P with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Chemistry 367P with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry",
+        "engineering-materials-science-and-engineering-minor",
+        "engineering-semiconductor-science-and-engineering-minor"
+      ]
+    },
+    {
+      "code": "CH 376K",
+      "codes": [
+        "CH 376K"
+      ],
+      "prefix": "CH",
+      "number": "376K",
+      "title": "Advanced Analytical Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 376K": 3
+      },
+      "level": "upper",
+      "description": "Two lecture hours and three laboratory hours a week for one semester. Prerequisite: Chemistry 353 and 456 with a grade of at least C- in each.",
+      "topics": [],
+      "prerequisites": "Chemistry 353 and 456 with a grade of at least C- in each.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemical-engineering",
+        "bs-chemistry",
+        "chemistry"
+      ]
+    },
+    {
+      "code": "CH 378L",
+      "codes": [
+        "CH 378L"
+      ],
+      "prefix": "CH",
+      "number": "378L",
+      "title": "Capstone Research and Thesis",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 378L": 3
+      },
+      "level": "upper",
+      "description": "Develop a capstone project with a faculty adviser, with a focus on advanced laboratory techniques and experimental design. One lecture hour and six laboratory hours a week for one semester. Prerequisite: Upper-division standing, completion of at least ninety semester hours of coursework, and consent of the undergraduate adviser.",
+      "topics": [],
+      "prerequisites": "Upper-division standing, completion of at least ninety semester hours of coursework, and consent of the undergraduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 379H",
+      "codes": [
+        "CH 379H"
+      ],
+      "prefix": "CH",
+      "number": "379H",
+      "title": "Chemistry Honors Tutorial Course",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 379H": 3
+      },
+      "level": "upper",
+      "description": "Laboratory research project in a specific field of chemistry under the supervision of one or more faculty members. Conference course. May be taken twice for credit. Must be taken in addition to the required hours for the Bachelor of Science in Chemistry degree. Students must enter no later than the first semester of the year of graduation. May be repeated for credit. Prerequisite: Consent of the student's research supervisor and the departmental honors adviser.",
+      "topics": [],
+      "prerequisites": "Consent of the student's research supervisor and the departmental honors adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": [
+        "bs-chemistry"
+      ]
+    },
+    {
+      "code": "CH 380L",
+      "codes": [
+        "CH 380L"
+      ],
+      "prefix": "CH",
+      "number": "380L",
+      "title": "Inorganic Reactions and Structures",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 380L": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 380M",
+      "codes": [
+        "CH 380M"
+      ],
+      "prefix": "CH",
+      "number": "380M",
+      "title": "Topics in Advanced Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 380M": 3
+      },
+      "level": "graduate",
+      "description": "For nonchemistry majors. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing, a bachelor's degree with a major in science or mathematics, and consent of the graduate adviser in chemistry.",
+      "topics": [],
+      "prerequisites": "Graduate standing, a bachelor's degree with a major in science or mathematics, and consent of the graduate adviser in chemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 380N",
+      "codes": [
+        "CH 380N"
+      ],
+      "prefix": "CH",
+      "number": "380N",
+      "title": "Advanced Inorganic Chemistry: Spectroscopy and Structure",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 380N": 3
+      },
+      "level": "graduate",
+      "description": "Advanced inorganic chemistry, with emphasis on structure, spectroscopy, and ligand field theory. Three lecture hours a week for one semester. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 080R",
+      "codes": [
+        "CH 080R"
+      ],
+      "prefix": "CH",
+      "number": "080R",
+      "title": "Dual MD/PhD Program with UT Medical Branch",
+      "hours": {
+        "min": 0,
+        "max": 0,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 080R": 0
+      },
+      "level": "graduate",
+      "description": "Preclinical medical study at the University of Texas Medical Branch at Galveston. May not be taken concurrently with another course at the University of Texas at Austin. Prerequisite: Graduate standing and admission to the MD/PhD dual degree program in chemistry.",
+      "topics": [],
+      "prerequisites": "Graduate standing and admission to the MD/PhD dual degree program in chemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 380T",
+      "codes": [
+        "CH 380T"
+      ],
+      "prefix": "CH",
+      "number": "380T",
+      "title": "Current Concepts in Chemistry and Biochemistry: UTeach",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 380T": 3
+      },
+      "level": "graduate",
+      "description": "Designed for beginning graduate students seeking a review of modern chemical concepts. Three lecture hours a week for one semester. May be repeated for credit with consent of instructor. Prerequisite: Graduate standing and consent of instructor and the graduate adviser.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor and the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 381M",
+      "codes": [
+        "CH 381M"
+      ],
+      "prefix": "CH",
+      "number": "381M",
+      "title": "Advanced Analytical Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 381M": 3
+      },
+      "level": "graduate",
+      "description": "Theory and application of special methods and recent advances. Three lecture hours a week for one semester. Prerequisite: Graduate standing in chemistry and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing in chemistry and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 382J",
+      "codes": [
+        "CH 382J"
+      ],
+      "prefix": "CH",
+      "number": "382J",
+      "title": "Survey of Physical Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 382J": 3
+      },
+      "level": "graduate",
+      "description": "Surface chemistry and catalysis, transport properties, macromolecules, electrochemistry and electrolyte solutions, molecular thermodynamics, solution kinetics, and photochemistry. Three lecture hours a week for one semester. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 382K",
+      "codes": [
+        "CH 382K"
+      ],
+      "prefix": "CH",
+      "number": "382K",
+      "title": "Advanced Physical Chemistry: Introduction to Quantum Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 382K": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. Prerequisite: Graduate standing, and Chemistry 354 or the equivalent.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and Chemistry 354 or the equivalent.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 382L",
+      "codes": [
+        "CH 382L"
+      ],
+      "prefix": "CH",
+      "number": "382L",
+      "title": "Advanced Physical Chemistry: Statistical Mechanics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 382L": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 382M",
+      "codes": [
+        "CH 382M"
+      ],
+      "prefix": "CH",
+      "number": "382M",
+      "title": "Advanced Physical Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 382M": 3
+      },
+      "level": "graduate",
+      "description": "Quantum chemistry. Three lecture hours a week for one semester. Prerequisite: Graduate standing, and Chemistry 354, 382K, or consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and Chemistry 354, 382K, or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 182T",
+      "codes": [
+        "CH 182T",
+        "CH 282T",
+        "CH 382T",
+        "CH 682T"
+      ],
+      "prefix": "CH",
+      "number": "182T",
+      "title": "Advanced Study and Research: UTeach",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 182T": 1,
+        "CH 282T": 2,
+        "CH 382T": 3,
+        "CH 682T": 6
+      },
+      "level": "graduate",
+      "description": "Designed for beginning graduate students seeking review of modern chemical concepts. For each semester hour of credit earned, the equivalent of one lecture hour a week for one semester. May be repeated for credit. Prerequisite: Graduate standing and consent of instructor and the graduate adviser.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor and the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 386J",
+      "codes": [
+        "CH 386J"
+      ],
+      "prefix": "CH",
+      "number": "386J",
+      "title": "Advanced Organic Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 386J": 3
+      },
+      "level": "graduate",
+      "description": "Advanced organic chemistry, with emphasis on theory and reaction mechanisms. Three lecture hours a week for one semester. Prerequisite: Graduate standing, six semester hours of coursework in organic chemistry, and six semester hours of coursework in physical chemistry.",
+      "topics": [],
+      "prerequisites": "Graduate standing, six semester hours of coursework in organic chemistry, and six semester hours of coursework in physical chemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 386K",
+      "codes": [
+        "CH 386K"
+      ],
+      "prefix": "CH",
+      "number": "386K",
+      "title": "Advanced Organic Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 386K": 3
+      },
+      "level": "graduate",
+      "description": "Advanced organic chemistry, with emphasis on synthetic methods. Three lecture hours a week for one semester. Prerequisite: Graduate standing, six semester hours of coursework in organic chemistry, and six semester hours of coursework in physical chemistry.",
+      "topics": [],
+      "prerequisites": "Graduate standing, six semester hours of coursework in organic chemistry, and six semester hours of coursework in physical chemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 387K",
+      "codes": [
+        "CH 387K"
+      ],
+      "prefix": "CH",
+      "number": "387K",
+      "title": "Biochemical Techniques",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 387K": 3
+      },
+      "level": "graduate",
+      "description": "Discussion of procedures and equipment used in modern biochemical investigation, with laboratory work to provide experience in techniques of general importance. Two lecture hours and seven laboratory hours a week for one semester. Prerequisite: Graduate standing, six semester hours of undergraduate coursework in biochemistry, and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing, six semester hours of undergraduate coursework in biochemistry, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 190",
+      "codes": [
+        "CH 190"
+      ],
+      "prefix": "CH",
+      "number": "190",
+      "title": "Topics in Chemistry: Seminar",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 190": 1
+      },
+      "level": "graduate",
+      "description": "The equivalent of one class hour a week for one semester. May be repeated for credit when the topics vary. Offered on the credit/no credit basis only. Prerequisite: Graduate standing in chemistry.",
+      "topics": [],
+      "prerequisites": "Graduate standing in chemistry.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 390K",
+      "codes": [
+        "CH 390K"
+      ],
+      "prefix": "CH",
+      "number": "390K",
+      "title": "Advanced Topics in Inorganic Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 390K": 3
+      },
+      "level": "graduate",
+      "description": "Topics include magnetic resonance; organometallic, main-group, and transition metal chemistry; nonaqueous solvents; high-temperature superconductors; new developments in synthetic chemistry; and aspects of inorganic chemistry relevant to material science. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing in chemistry, Chemistry 380L, and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing in chemistry, Chemistry 380L, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 390L",
+      "codes": [
+        "CH 390L"
+      ],
+      "prefix": "CH",
+      "number": "390L",
+      "title": "Advanced Topics in Analytical Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 390L": 3
+      },
+      "level": "graduate",
+      "description": "Topics include electrochemistry, electronics, mathematical methods, mass spectrometry, and optical methods. For most topics, three lecture hours a week for one semester; for topics on electronics and optical methods, two lecture hours and three laboratory hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 391",
+      "codes": [
+        "CH 391"
+      ],
+      "prefix": "CH",
+      "number": "391",
+      "title": "Advanced Topics in Organic Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 391": 3
+      },
+      "level": "graduate",
+      "description": "Topics include organic photochemistry; molecular orbital theory; free radical chemistry; organometallic compounds; nuclear magnetic resonance and mass spectrometry; organic synthesis. Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 391P",
+      "codes": [
+        "CH 391P"
+      ],
+      "prefix": "CH",
+      "number": "391P",
+      "title": "Introduction to Polymer Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 391P": 3
+      },
+      "level": "graduate",
+      "description": "Explore an overview of macromolecular soft materials including the fundamentals of polymer chemistry, physics, and engineering. Three lecture hours a week for one semester. Chemistry 391P and 392N may not both be counted. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 392H",
+      "codes": [
+        "CH 392H"
+      ],
+      "prefix": "CH",
+      "number": "392H",
+      "title": "Biomolecular Structure by Nuclear Magnetic Resonance Spectroscopy",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 392H": 3
+      },
+      "level": "graduate",
+      "description": "Theory and application of modern nuclear magnetic resonance spectroscopy methods. Emphasis on applications to biological macromolecules, including protein and nucleic acid structure determination. Three lecture hours a week for one semester. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 392J",
+      "codes": [
+        "CH 392J"
+      ],
+      "prefix": "CH",
+      "number": "392J",
+      "title": "Molecular Biology of the Yeast Saccharomyces",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 392J": 3
+      },
+      "level": "graduate",
+      "description": "The use of yeast as a tool for the study of important areas of eukaryotic biology; the use of classical and molecular genetic techniques in the study of gene expression, DNA replication and repair, development and growth control, protein targeting, and metabolism. Three lecture hours a week for one semester. Prerequisite: Graduate standing, and Chemistry 329D or the equivalent or consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and Chemistry 329D or the equivalent or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 392N",
+      "codes": [
+        "CH 392N"
+      ],
+      "prefix": "CH",
+      "number": "392N",
+      "title": "Physical Chemistry of Macromolecular Systems",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 392N": 3
+      },
+      "level": "graduate",
+      "description": "Theory of macromolecular solutions and methods for characterization of macromolecular systems. Three lecture hours a week for one semester. Chemistry 391P and 392N may not both be counted. Prerequisite: Graduate standing, and undergraduate coursework in physical chemistry or consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and undergraduate coursework in physical chemistry or consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 392T",
+      "codes": [
+        "CH 392T"
+      ],
+      "prefix": "CH",
+      "number": "392T",
+      "title": "Biotransformations of Drugs and Other Nonnutritive Compounds",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 392T": 3
+      },
+      "level": "graduate",
+      "description": "Absorption and metabolism of naturally occurring and synthetic nonnutritive compounds. Three lecture hours a week for one semester. Prerequisite: Graduate standing, and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing, and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 392U",
+      "codes": [
+        "CH 392U"
+      ],
+      "prefix": "CH",
+      "number": "392U",
+      "title": "Comparative Biochemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 392U": 3
+      },
+      "level": "graduate",
+      "description": "Comparative aspects of protein structure, metabolism, respiration, and cellular regulation. Three lecture hours a week for one semester. Prerequisite: Graduate standing; and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing; and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 192W",
+      "codes": [
+        "CH 192W"
+      ],
+      "prefix": "CH",
+      "number": "192W",
+      "title": "Analytical Student Seminar",
+      "hours": {
+        "min": 1,
+        "max": 1,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 192W": 1
+      },
+      "level": "graduate",
+      "description": "Student seminar presentations covering current research topics. Two lecture hours a week for one semester. Offered on the credit/no credit basis only. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 393L",
+      "codes": [
+        "CH 393L"
+      ],
+      "prefix": "CH",
+      "number": "393L",
+      "title": "Advanced Topics in Physical Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 393L": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing in chemistry and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing in chemistry and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 393P",
+      "codes": [
+        "CH 393P"
+      ],
+      "prefix": "CH",
+      "number": "393P",
+      "title": "Advanced Topics in Polymer Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 393P": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Prerequisite: Graduate standing and Chemistry 391P with a grade of at least C-.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Chemistry 391P with a grade of at least C-.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 395F",
+      "codes": [
+        "CH 395F"
+      ],
+      "prefix": "CH",
+      "number": "395F",
+      "title": "Genetics",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 395F": 3
+      },
+      "level": "graduate",
+      "description": "Same as Biology 395F and Molecular Biology 395F. Basic principles of Mendelian and molecular genetics, and an exploration of the genetic toolbox using examples of analytic methods and modern genetic manipulations. Focus on the genetic analysis of model organisms. Use of genetic tools in dissecting complex biological pathways, developmental processes, and regulatory systems. Three lecture hours a week for one semester. Prerequisite: Graduate standing. An introductory course in genetics, such as Biology 325, is strongly recommended.",
+      "topics": [],
+      "prerequisites": "Graduate standing. An introductory course in genetics, such as Biology 325, is strongly recommended.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 395H",
+      "codes": [
+        "CH 395H"
+      ],
+      "prefix": "CH",
+      "number": "395H",
+      "title": "Cell Biology",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 395H": 3
+      },
+      "level": "graduate",
+      "description": "Same as Molecular Biology 395H. Detailed consideration of mechanisms of growth control, cell cycle regulation, mitosis, cell signaling, protein targeting, and the integration of these processes. Three lecture hours a week for one semester. Only one of the following may be counted: Biology 395H, Chemistry 395H, Molecular Biology 395H, Microbiology 395H. Prerequisite: Graduate standing; and consent of instructor or Biology 395F and 395G, Chemistry 395F, Molecular Biology 395F and 395G.",
+      "topics": [],
+      "prerequisites": "Graduate standing; and consent of instructor or Biology 395F and 395G, Chemistry 395F, Molecular Biology 395F and 395G.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": null,
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 395K",
+      "codes": [
+        "CH 395K",
+        "CH 695K"
+      ],
+      "prefix": "CH",
+      "number": "395K",
+      "title": "Topics in Advanced Individual Study in Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 6,
+        "values": [
+          3,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 395K": 3,
+        "CH 695K": 6
+      },
+      "level": "graduate",
+      "description": "Supervised reading or individual tutorial sessions on advanced topics in chemistry. For each semester hour of credit earned, one class hour a week for one semester. May be repeated for credit when the topics vary. Offered on the letter-grade basis only. Prerequisite: Graduate standing in chemistry and consent of the graduate adviser.",
+      "topics": [],
+      "prerequisites": "Graduate standing in chemistry and consent of the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 197C",
+      "codes": [
+        "CH 197C",
+        "CH 297C",
+        "CH 397C",
+        "CH 597C",
+        "CH 697C"
+      ],
+      "prefix": "CH",
+      "number": "197C",
+      "title": "Problems in Chemistry",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 197C": 1,
+        "CH 297C": 2,
+        "CH 397C": 3,
+        "CH 597C": 5,
+        "CH 697C": 6
+      },
+      "level": "graduate",
+      "description": "Conference course with laboratory work. May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Graduate standing in chemistry and consent of instructor and the graduate adviser.",
+      "topics": [],
+      "prerequisites": "Graduate standing in chemistry and consent of instructor and the graduate adviser.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 197P",
+      "codes": [
+        "CH 197P",
+        "CH 297P",
+        "CH 397P",
+        "CH 597P",
+        "CH 697P"
+      ],
+      "prefix": "CH",
+      "number": "197P",
+      "title": "Problems in Chemistry",
+      "hours": {
+        "min": 1,
+        "max": 6,
+        "values": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 197P": 1,
+        "CH 297P": 2,
+        "CH 397P": 3,
+        "CH 597P": 5,
+        "CH 697P": 6
+      },
+      "level": "graduate",
+      "description": "Conference course with laboratory. May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Graduate standing in chemistry and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing in chemistry and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 397S",
+      "codes": [
+        "CH 397S"
+      ],
+      "prefix": "CH",
+      "number": "397S",
+      "title": "Advanced Topics in Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 397S": 3
+      },
+      "level": "graduate",
+      "description": "Three lecture hours a week for one semester. May be repeated for credit when the topics vary. Offered on the credit/no credit basis only. Prerequisite: Graduate standing and consent of instructor.",
+      "topics": [],
+      "prerequisites": "Graduate standing and consent of instructor.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 698",
+      "codes": [
+        "CH 698"
+      ],
+      "prefix": "CH",
+      "number": "698",
+      "title": "Thesis",
+      "hours": {
+        "min": 6,
+        "max": 6,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 698": 6
+      },
+      "level": "graduate",
+      "description": "The equivalent of three lecture hours a week for two semesters. Offered on the credit/no credit basis only. Prerequisite: For 698A, graduate standing in chemistry and consent of the graduate adviser; for 698B, Chemistry 698A.",
+      "topics": [],
+      "prerequisites": "For 698A, graduate standing in chemistry and consent of the graduate adviser; for 698B, Chemistry 698A.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 398T",
+      "codes": [
+        "CH 398T"
+      ],
+      "prefix": "CH",
+      "number": "398T",
+      "title": "Professional Development for Graduate Students in Chemistry",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 398T": 3
+      },
+      "level": "graduate",
+      "description": "Restricted to graduate students in chemistry. Provides professional development skills to graduate students in chemistry. Subjects include excellence in teaching, scientific communication, grantsmanship, ethics, and career planning. Three lecture hours a week for one semester. Offered on the credit/no credit basis only. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": "Restricted to graduate students in chemistry.",
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "CH 399W",
+      "codes": [
+        "CH 399W",
+        "CH 699W",
+        "CH 999W"
+      ],
+      "prefix": "CH",
+      "number": "399W",
+      "title": "Dissertation",
+      "hours": {
+        "min": 3,
+        "max": 9,
+        "values": [
+          3,
+          6,
+          9
+        ],
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "CH 399W": 3,
+        "CH 699W": 6,
+        "CH 999W": 9
+      },
+      "level": "graduate",
+      "description": "May be repeated for credit. Offered on the credit/no credit basis only. Prerequisite: Admission to candidacy for the doctoral degree.",
+      "topics": [],
+      "prerequisites": "Admission to candidacy for the doctoral degree.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Credit/No Credit",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Chemistry",
+      "departmentSlug": "ch",
+      "source": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/ch/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}

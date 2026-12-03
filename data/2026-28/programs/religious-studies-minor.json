@@ -1,0 +1,83 @@
+{
+  "slug": "religious-studies-minor",
+  "name": "Religious Studies Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/religious-studies-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "R S 310",
+                  "title": "Introduction to the Study of Religion",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: an approved list",
+                  "hours": 12,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Liberal Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Must include at least six hours of upper-division coursework.",
+    "Fifty percent of coursework must be taken in residence.",
+    "Specified coursework cannot include unnumbered topics.",
+    "Students may not earn a minor in the same field of study as their major, and at least nine of the hours required for the minor must include coursework not used to satisfy the requirements of the student’s major. However, courses in the minor may fulfill other degree requirements such as general education requirements or required elective hours."
+  ],
+  "reviewCount": 7,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Religious Studies",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "R S",
+  "deptLong": "Religious Studies",
+  "deptSource": "major",
+  "courseCodes": [
+    "R S 310"
+  ],
+  "unknownCourseCodes": []
+}

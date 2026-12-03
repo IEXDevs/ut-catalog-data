@@ -1,0 +1,1309 @@
+{
+  "slug": "music-minor",
+  "name": "Music Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/music-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 15,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Any ENS course open to any University student who can qualify by audition",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 201J",
+                      "title": "Beginning Class Piano for Nonmusic Majors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 201K",
+                      "title": "Second-Semester Class Piano for Nonmusic Majors",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 101Q",
+                      "title": "Beginning Guitar Class",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 201S",
+                      "title": "Beginning Music Performance: Class Harp",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 201T",
+                      "title": "Beginning Music Performance: Second-Semester Class Harp",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 101V",
+                      "title": "Beginning Violin Class",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 302L",
+                      "title": "An Introduction to Western Music",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 302P",
+                      "title": "Introductory Topics in Western Music",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 303C",
+                      "title": "Fundamentals of Music: Classroom Instruments",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 303D",
+                      "title": "Fundamentals of Music: Guitar",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 303E",
+                      "title": "Fundamentals of Music: Piano",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 303M",
+                      "title": "Introduction to Music in World Cultures",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 303N",
+                      "title": "Introduction to Popular Music in World Cultures",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 303P",
+                      "title": "Topics in Music of World Cultures",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 605",
+                      "title": "Musicianship",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 6,
+                        "max": 6
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 306M",
+                      "title": "Elements of Music",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 307",
+                      "title": "Topics in Popular Music",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 312C",
+                      "title": "Music and Culture",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 214C",
+                      "title": "Beginning Composition",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 319D",
+                      "title": "Foundations of Digital Sound and Music",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 220P",
+                      "title": "Practicum in a World Music Tradition",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 321J",
+                      "title": "Twentieth-Century Musical Analysis",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 329E",
+                      "title": "Introduction to Electronic Media",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 329F",
+                      "title": "Projects in Electronic Media",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 329J",
+                      "title": "Introduction to Computer Music",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 329M",
+                      "title": "Intermediate Computer Music",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 331J",
+                      "title": "Advanced Topics in Music Theory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 334",
+                      "title": "Topics in The Music of the Americas",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 337",
+                      "title": "Music and Film Sound",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 342",
+                      "title": "Topics in Ethnomusicology Areas",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 343J",
+                      "title": "History of Jazz",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 346R",
+                      "title": "Music and Religious Identities in the US",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 354F",
+                      "title": "Music Performance, Listening, and Appreciation",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 259T",
+                      "title": "Topics in Instrumental Technology",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 275T",
+                      "title": "Teaching and Learning in Music",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 176M",
+                      "title": "Special Topics in Music Studies",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 376J",
+                      "title": "Special Topics in Music Theory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 379K",
+                      "title": "Advanced Topics in Music Literature",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "MUS 379Q",
+                      "title": "Musical Acoustics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BSN 201",
+                      "title": "Lower-Division Bassoon: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "BSN 251",
+                      "title": "Upper-Division Bassoon: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CLA 201",
+                      "title": "Lower-Division Clarinet: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CLA 251",
+                      "title": "Upper-Division Clarinet: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "D B 201",
+                      "title": "Lower-Division Double Bass: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "D B 251",
+                      "title": "Upper-Division Double Bass: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EUP 201",
+                      "title": "Lower-Division Euphonium: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "EUP 251",
+                      "title": "Upper-Division Euphonium: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FLU 201",
+                      "title": "Lower-Division Flute: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "FLU 251",
+                      "title": "Upper-Division Flute: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "F H 201",
+                      "title": "Lower-Division French Horn: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "F H 251",
+                      "title": "Upper-Division French Horn: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GUI 201",
+                      "title": "Lower-Division Guitar: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "GUI 251",
+                      "title": "Upper-Division Guitar: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HAR 201",
+                      "title": "Lower-Division Harp: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HAR 251",
+                      "title": "Upper-Division Harp: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "HSC 251",
+                      "title": "Upper-Division Harpsichord: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "OBO 201",
+                      "title": "Lower-Division Oboe: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "OBO 251",
+                      "title": "Upper-Division Oboe: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ORG 201",
+                      "title": "Lower-Division Organ: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ORG 251",
+                      "title": "Upper-Division Organ: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PER 201",
+                      "title": "Lower-Division Percussion: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PER 251",
+                      "title": "Upper-Division Percussion: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PIA 201",
+                      "title": "Lower-Division Piano: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PIA 251",
+                      "title": "Upper-Division Piano: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "REC 201",
+                      "title": "Lower-Division Recorder: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "REC 251",
+                      "title": "Upper-Division Recorder: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SAX 201",
+                      "title": "Lower-Division Saxophone: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "SAX 251",
+                      "title": "Upper-Division Saxophone: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "TRO 201",
+                      "title": "Lower-Division Trombone: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "TRO 251",
+                      "title": "Upper-Division Trombone: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "TRU 201",
+                      "title": "Lower-Division Trumpet: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "TRU 251",
+                      "title": "Upper-Division Trumpet: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "TBA 201",
+                      "title": "Lower-Division Tuba: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "TBA 251",
+                      "title": "Upper-Division Tuba: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "VIA 201",
+                      "title": "Lower-Division Viola: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "VIA 251",
+                      "title": "Upper-Division Viola: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "VIO 201",
+                      "title": "Lower-Division Violin: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "VIO 251",
+                      "title": "Upper-Division Violin: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "V C 201",
+                      "title": "Lower-Division Violoncello: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "V C 251",
+                      "title": "Upper-Division Violoncello: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "VOI 201",
+                      "title": "Lower-Division Voice: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 201"
+                      ]
+                    },
+                    {
+                      "kind": "course",
+                      "code": "VOI 251",
+                      "title": "Upper-Division Voice: Secondary",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      },
+                      "catalogMatch": "instrument",
+                      "catalogCodes": [
+                        "PRF 251"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Fine Arts",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 3,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Music",
+  "option": null,
+  "honors": false,
+  "college": "College of Fine Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "MUS",
+  "deptLong": "Music",
+  "deptSource": "major",
+  "courseCodes": [
+    "BSN 201",
+    "BSN 251",
+    "CLA 201",
+    "CLA 251",
+    "D B 201",
+    "D B 251",
+    "EUP 201",
+    "EUP 251",
+    "F H 201",
+    "F H 251",
+    "FLU 201",
+    "FLU 251",
+    "GUI 201",
+    "GUI 251",
+    "HAR 201",
+    "HAR 251",
+    "HSC 251",
+    "MUS 101Q",
+    "MUS 101V",
+    "MUS 176M",
+    "MUS 201J",
+    "MUS 201K",
+    "MUS 201S",
+    "MUS 201T",
+    "MUS 214C",
+    "MUS 220P",
+    "MUS 259T",
+    "MUS 275T",
+    "MUS 302L",
+    "MUS 302P",
+    "MUS 303C",
+    "MUS 303D",
+    "MUS 303E",
+    "MUS 303M",
+    "MUS 303N",
+    "MUS 303P",
+    "MUS 306M",
+    "MUS 307",
+    "MUS 312C",
+    "MUS 319D",
+    "MUS 321J",
+    "MUS 329E",
+    "MUS 329F",
+    "MUS 329J",
+    "MUS 329M",
+    "MUS 331J",
+    "MUS 334",
+    "MUS 337",
+    "MUS 342",
+    "MUS 343J",
+    "MUS 346R",
+    "MUS 354F",
+    "MUS 376J",
+    "MUS 379K",
+    "MUS 379Q",
+    "MUS 605",
+    "OBO 201",
+    "OBO 251",
+    "ORG 201",
+    "ORG 251",
+    "PER 201",
+    "PER 251",
+    "PIA 201",
+    "PIA 251",
+    "REC 201",
+    "REC 251",
+    "SAX 201",
+    "SAX 251",
+    "TBA 201",
+    "TBA 251",
+    "TRO 201",
+    "TRO 251",
+    "TRU 201",
+    "TRU 251",
+    "V C 201",
+    "V C 251",
+    "VIA 201",
+    "VIA 251",
+    "VIO 201",
+    "VIO 251",
+    "VOI 201",
+    "VOI 251"
+  ],
+  "unknownCourseCodes": []
+}

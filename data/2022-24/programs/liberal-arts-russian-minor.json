@@ -1,0 +1,144 @@
+{
+  "slug": "liberal-arts-russian-minor",
+  "name": "Russian Minor",
+  "kind": "minor",
+  "catalog": "2022-24",
+  "source": "https://catalog.utexas.edu/archive/2023-24/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Russian Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "RUS 506",
+                  "title": "First-Year Russian I and First-Year Russian II",
+                  "hours": {
+                    "min": 6,
+                    "max": 10
+                  },
+                  "alternatives": [],
+                  "with": [
+                    "RUS 507"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 5
+                  },
+                  "withCourses": [
+                    {
+                      "code": "RUS 507",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 5
+                      },
+                      "title": "First-Year Russian II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or RUS 601C",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "RUS 412K",
+                  "title": "Second-Year Russian I and Second-Year Russian II",
+                  "hours": {
+                    "min": 6,
+                    "max": 8
+                  },
+                  "alternatives": [],
+                  "with": [
+                    "RUS 412L"
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  },
+                  "withCourses": [
+                    {
+                      "code": "RUS 412L",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      },
+                      "title": "Second-Year Russian II"
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "or RUS 611C",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Please Note:",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Must include three hours of upper-division coursework.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 5,
+  "suggestedArrangement": null,
+  "archiveEdition": "2023-24",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Russian",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "RUS",
+  "deptLong": "Russian",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "RUS 412K",
+    "RUS 412L",
+    "RUS 506",
+    "RUS 507"
+  ],
+  "unknownCourseCodes": []
+}

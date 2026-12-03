@@ -1,0 +1,1529 @@
+{
+  "slug": "medical-laboratory-science-bsmedlabsci",
+  "name": "Medical Laboratory Science (BSMedLabSci)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/medical-laboratory-science-bsmedlabsci/",
+  "totalHours": 120,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Major",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from one of the following foreign language/culture choices:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "note",
+                      "text": "Beginning level proficiency coursework, or the equivalent, in a foreign language.",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "First course in a foreign language and a three-semester-hour course in the culture of the same language area.",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "note",
+                      "text": "Two three-semester-hour courses in one foreign culture area; the courses must be chosen from an approved list available in the dean’s office and the college advising centers.",
+                      "hours": null,
+                      "needsReview": true
+                    }
+                  ],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "M 408R",
+                  "title": "Differential and Integral Calculus for the Sciences",
+                  "hours": 4,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SDS 320E",
+                  "title": "Elements of Statistics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from a single sequence below:",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 1",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311C",
+                  "title": "Introductory Biology I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11C"
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "&",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 311D",
+                  "title": "Introductory Biology II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X11D"
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "&",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 325",
+                  "title": "Genetics",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X25"
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "Sequence 2",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 315H",
+                  "title": "Advanced Introduction to Genetics: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X15H"
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "&",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "BIO 325H",
+                  "title": "Genetics: Honors",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": null,
+                    "max": null
+                  },
+                  "catalogMatch": "variable-hours",
+                  "catalogCodes": [
+                    "BIO X25H"
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 226L",
+                  "title": "General Microbiology Laboratory",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 326M",
+                  "title": "Introductory Medical Microbiology and Immunology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 330",
+                  "title": "Molecular Biology of Animal Viruses",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 446L",
+                  "title": "Human Microscopic and Gross Anatomy",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 344",
+                  "title": "Molecular Biology",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "MBS 366R",
+                      "title": "Molecular Genetics and Medicine",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 360K",
+                  "title": "Immunology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 260L",
+                  "title": "Immunology Laboratory",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 361",
+                  "title": "Human Infectious Diseases",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MBS 361L",
+                  "title": "Clinical Bacteriology Laboratory",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "INB 365S",
+                  "title": "Human Systems Physiology",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 301",
+                  "title": "Principles of Chemistry I",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CH 301C",
+                      "title": "Foundations of Chemistry I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 302",
+                  "title": "Principles of Chemistry II",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "CH 302C",
+                      "title": "Foundations of Chemistry II",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 204",
+                  "title": "Introduction to Chemical Practice",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "CH 320M",
+                  "title": "Organic Chemistry I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CH 320N",
+                      "title": "Organic Chemistry II",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 220C",
+                      "title": "Organic Chemistry Laboratory",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 455",
+                      "title": "Fundamentals of Analytical Chemistry",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "BCH 369",
+                  "title": "Fundamentals of Biochemistry",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "C S 303E",
+                  "title": "Elements of Computers and Programming",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MIS 302F",
+                  "title": "Foundations of Information Technology Management",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Clinical Education Practicum",
+          "subtotal": 92,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Completion of the clinical education practicum, which requires a minimum of 24 semester hours of clinical education coursework selected from the following: (Students must consult with their advisor before enrolling in clinical education coursework requirements)",
+                  "hours": 24,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 155M",
+                  "title": "Topics in Medical Laboratory Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 255M",
+                  "title": "Topics in Medical Laboratory Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 355M",
+                  "title": "Topics in Medical Laboratory Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 455M",
+                  "title": "Topics in Medical Laboratory Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 555M",
+                  "title": "Topics in Medical Laboratory Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 655M",
+                  "title": "Topics in Medical Laboratory Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 755M",
+                  "title": "Topics in Medical Laboratory Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 855M",
+                  "title": "Topics in Medical Laboratory Science",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 955M",
+                  "title": "Topics in Medical Laboratory Science (any topic)",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 156M",
+                  "title": "Medical Laboratory Science Clinical Education Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 256M",
+                  "title": "Medical Laboratory Science Clinical Education Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 356M",
+                  "title": "Medical Laboratory Science Clinical Education Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 456M",
+                  "title": "Medical Laboratory Science Clinical Education Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 556M",
+                  "title": "Medical Laboratory Science Clinical Education Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 656M",
+                  "title": "Medical Laboratory Science Clinical Education Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 756M",
+                  "title": "Medical Laboratory Science Clinical Education Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 856M",
+                  "title": "Medical Laboratory Science Clinical Education Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MLS 956M",
+                  "title": "Medical Laboratory Science Clinical Education Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 9
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Degree",
+          "subtotal": 0,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 28,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 28,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Natural Sciences",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 120
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "M 408R"
+                ],
+                "title": "Differential and Integral Calculus for the Sciences",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 301"
+                ],
+                "title": "Principles of Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 311C"
+                ],
+                "title": "Introductory Biology I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "CH 302C"
+                ],
+                "title": "Foundations of Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 311D"
+                ],
+                "title": "Introductory Biology II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 204"
+                ],
+                "title": "Introduction to Chemical Practice",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 6,
+            "items": [
+              {
+                "codes": [
+                  "GOV 310L"
+                ],
+                "title": "American and Texas Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "CH 320M"
+                ],
+                "title": "Organic Chemistry I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BIO 325"
+                ],
+                "title": "Genetics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "SDS 320E"
+                ],
+                "title": "Elements of Statistics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MIS 302F"
+                ],
+                "title": "Foundations of Information Technology Management",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 13,
+            "items": [
+              {
+                "codes": [
+                  "CH 320N"
+                ],
+                "title": "Organic Chemistry II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "CH 220C"
+                ],
+                "title": "Organic Chemistry Laboratory",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MBS 326M"
+                ],
+                "title": "Introductory Medical Microbiology and Immunology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MBS 226L"
+                ],
+                "title": "General Microbiology Laboratory",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "comment": "Foreign Language and Culture",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 6,
+            "items": [
+              {
+                "codes": [
+                  "GOV 312L"
+                ],
+                "title": "Issues and Policies in American Government",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "MBS 360K"
+                ],
+                "title": "Immunology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MBS 260L"
+                ],
+                "title": "Immunology Laboratory",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MBS 361"
+                ],
+                "title": "Human Infectious Diseases",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BCH 369"
+                ],
+                "title": "Fundamentals of Biochemistry",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Humanities (040)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 15,
+            "items": [
+              {
+                "codes": [
+                  "MBS 330"
+                ],
+                "title": "Molecular Biology of Animal Viruses",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MBS 344"
+                ],
+                "title": "Molecular Biology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MBS 361L"
+                ],
+                "title": "Clinical Bacteriology Laboratory",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "INB 365S"
+                ],
+                "title": "Human Systems Physiology",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 9,
+            "items": [
+              {
+                "comment": "Hours chosen from: Clinical Education coursework",
+                "hours": 9,
+                "options": [
+                  {
+                    "codes": [
+                      "MLS 155M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 255M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 355M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 455M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 555M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 655M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 755M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 855M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 955M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 156M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 256M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 356M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 456M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 556M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 656M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 756M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 856M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 956M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  }
+                ],
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 9,
+            "items": [
+              {
+                "comment": "Hours chosen from: Clinical Education coursework",
+                "hours": 9,
+                "options": [
+                  {
+                    "codes": [
+                      "MLS 155M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 255M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 355M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 455M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 555M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 655M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 755M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 855M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 955M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science ( any topic )"
+                  },
+                  {
+                    "codes": [
+                      "MLS 156M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 256M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 356M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 456M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 556M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 656M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 756M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 856M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 956M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  }
+                ],
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 3",
+            "hours": 6,
+            "items": [
+              {
+                "comment": "Hours chosen from: Clinical Education coursework",
+                "hours": 6,
+                "options": [
+                  {
+                    "codes": [
+                      "MLS 155M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 255M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 355M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 455M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 555M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 655M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 755M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 855M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 955M"
+                    ],
+                    "title": "Topics in Medical Laboratory Science"
+                  },
+                  {
+                    "codes": [
+                      "MLS 156M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 256M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 356M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 456M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 556M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 656M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 756M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 856M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  },
+                  {
+                    "codes": [
+                      "MLS 956M"
+                    ],
+                    "title": "Medical Laboratory Science Clinical Education Practicum"
+                  }
+                ],
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 120
+  },
+  "policies": [
+    "To advance to the clinical education practicum, medical laboratory science (MLS), students must:",
+    "complete a minimum of 96 semester hours of coursework,",
+    "have the approval to advance to the clinical education practicum by the university program director, and",
+    "apply to and be accepted into a MLS clinical education program, which requires 12 to 16 months of clinical education in a program of medical laboratory science (or clinical laboratory science) accredited by the National Accrediting Agency for Clinical Laboratory Sciences (NAACLS).",
+    "During the clinical education practicum, the MLS clinical education program director works closely with the University and each student to ensure their success in the program. The University verifies completion of coursework and grades upon completion of the MLS clinical education program. MLS clinical education coursework must be approved by the University to be counted toward the degree. Coursework completed in the MLS clinical education program may be used to fulfill clinical education practicum requirements only and applies solely to the Bachelor of Science in Medical Laboratory Science degree.",
+    "Students completing the MLS clinical education program offered by an affiliated university register for and complete clinical education coursework at the affiliated university. During the practicum, students remain enrolled at UT Austin, which remains the home institution. Upon completion of the practicum, MLS clinical education coursework credit completed at the affiliated university program is transferred to the University to count toward the Bachelor of Science in Medical Laboratory Science degree at UT Austin.",
+    "Students completing the MLS clinical education program offered by a program that is not university-based, such as a hospital, enroll each semester in clinical education coursework at UT Austin and complete coursework off-campus at their specific MLS clinical education program’s location.",
+    "The student must take elective coursework, if necessary, to complete a minimum of 96 semester hours of academic work required for advancement to the clinical education practicum requirement for the Bachelor of Science in Medical Laboratory Science.",
+    "Students must fulfill both the University's General Requirements for graduation and the college requirements . They must also earn a grade of at least C- in each mathematics and science course required for the degree, and a grade point average in these courses of at least 2.00. Students must also earn a grade of at least C- or receive a passing grade for each pass/fail course taken in the 12 to 16-month clinical education program of medical laboratory science (or clinical laboratory science) accredited by the National Accrediting Agency for Clinical Laboratory Sciences (NAACLS). More information about grades and the grade point average is given in the General Information Catalog .",
+    "The student should consult with their academic and faculty advisors each semester regarding order and choice of work and balancing the laboratory load. To complete the program within four years, it may be necessary for the student to take some courses during the summer."
+  ],
+  "reviewCount": 27,
+  "credential": "bachelor",
+  "degrees": [
+    {
+      "abbreviation": "BSMedLabSci",
+      "title": "Bachelor of Science in Medical Laboratory Science",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Medical Laboratory Science",
+  "option": null,
+  "honors": false,
+  "college": "College of Natural Sciences",
+  "department": "Department of Molecular Biosciences",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "MLS",
+  "deptLong": "Medical Laboratory Science",
+  "deptSource": "major",
+  "courseCodes": [
+    "BCH 369",
+    "BIO 311C",
+    "BIO 311D",
+    "BIO 315H",
+    "BIO 325",
+    "BIO 325H",
+    "C S 303E",
+    "CH 204",
+    "CH 220C",
+    "CH 301",
+    "CH 301C",
+    "CH 302",
+    "CH 302C",
+    "CH 320M",
+    "CH 320N",
+    "CH 455",
+    "INB 365S",
+    "INB 446L",
+    "M 408R",
+    "MBS 226L",
+    "MBS 260L",
+    "MBS 326M",
+    "MBS 330",
+    "MBS 344",
+    "MBS 360K",
+    "MBS 361",
+    "MBS 361L",
+    "MBS 366R",
+    "MIS 302F",
+    "MLS 155M",
+    "MLS 156M",
+    "MLS 255M",
+    "MLS 256M",
+    "MLS 355M",
+    "MLS 356M",
+    "MLS 455M",
+    "MLS 456M",
+    "MLS 555M",
+    "MLS 556M",
+    "MLS 655M",
+    "MLS 656M",
+    "MLS 755M",
+    "MLS 756M",
+    "MLS 855M",
+    "MLS 856M",
+    "MLS 955M",
+    "MLS 956M",
+    "SDS 320E"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "accounting-minor-business-economics",
+  "name": "Accounting for Business Economics Program Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/accounting-minor-business-economics/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ACC 311",
+                  "title": "Fundamentals of Financial Accounting",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ACC 312",
+                  "title": "Fundamentals of Managerial Accounting",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FIN 357",
+                  "title": "Business Finance",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Six additional semester hours of upper-division coursework in accounting",
+                  "hours": 6,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Business",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "The student must fulfill the requirements for an economics major and apply to graduate with an economics major, in addition to fulfilling the BEOP ACC Minor requirements, in order to receive the BEOP ACC transcript-recognized minor. Registration for any of these courses will require that existing prerequisite course requirements are adequately met."
+  ],
+  "reviewCount": 4,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Accounting for Business Economics Program",
+  "option": null,
+  "honors": false,
+  "college": "Red McCombs School of Business",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "ACC",
+  "deptLong": "Accounting",
+  "deptSource": "major",
+  "courseCodes": [
+    "ACC 311",
+    "ACC 312",
+    "FIN 357"
+  ],
+  "unknownCourseCodes": []
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "liberal-arts-economics-minor",
+  "name": "Economics Minor",
+  "kind": "minor",
+  "catalog": "2024-26",
+  "source": "https://catalog.utexas.edu/archive/2025-26/undergraduate/liberal-arts/minor-and-certificate-programs/",
+  "format": "prose",
+  "description": null,
+  "totalHours": null,
+  "courseLists": [
+    {
+      "heading": "Economics Minor",
+      "format": "table",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Requirements",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304K",
+                  "title": "Introduction to Microeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304L",
+                  "title": "Introduction to Macroeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "One of the following:",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 420K",
+                  "title": "Microeconomic Theory",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 421K",
+                  "title": "Microeconomic Theory For Business",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 420S",
+                  "title": "Mathematical Microeconomic Theory with Advanced Applications",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FIN 321K",
+                  "title": "Intermediate Microeconomics for Business",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Two additional upper-division economics courses, excluding: ECO 420K, 421K, 420S, and FIN 321K",
+                  "hours": 6,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    },
+    {
+      "heading": "Economics Minor",
+      "format": "prose",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "number": null,
+                  "text": "To fulfill the requirements of the transcript-recognized Economics Minor, students must complete at least 15 semester hours of coursework as described below. All of the upper-division economics courses must be taken in residence at The University of Texas at Austin. All courses must be taken on a letter-grade basis. An approved substitute for Economics 329 may satisfy the prerequisite for Economics 420K, Economics 420S, or 421K, but may not count toward upper-division economics hours applied to the Economics Minor. A student may complete only one of the Economics Minor and the Applied Economics Minor.",
+                  "codes": [
+                    "ECO 329",
+                    "ECO 420K",
+                    "ECO 420S",
+                    "ECO 421K"
+                  ],
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": null
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [],
+  "reviewCount": 4,
+  "suggestedArrangement": null,
+  "archiveEdition": "2025-26",
+  "credential": "minor",
+  "degrees": [],
+  "major": "Economics",
+  "option": null,
+  "honors": false,
+  "college": "College of Liberal Arts",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "archive-url",
+  "deptShort": "ECO",
+  "deptLong": "Economics",
+  "deptSource": "major",
+  "degreesSource": null,
+  "courseCodes": [
+    "ECO 304K",
+    "ECO 304L",
+    "ECO 329",
+    "ECO 420K",
+    "ECO 420S",
+    "ECO 421K",
+    "FIN 321K"
+  ],
+  "unknownCourseCodes": []
+}

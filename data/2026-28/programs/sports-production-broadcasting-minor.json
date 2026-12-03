@@ -1,0 +1,122 @@
+{
+  "slug": "sports-production-broadcasting-minor",
+  "name": "Sports Production and Broadcasting Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/sports-production-broadcasting-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "SPB 301",
+                  "title": "Introduction to Sports Production and Broadcasting I",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SPB 302",
+                  "title": "Introduction to Sports Production and Broadcasting II",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "SPB 322",
+                  "title": "Storytelling in Sports Production and Broadcasting",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 6,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "SPB 370",
+                      "title": "Topics in Advanced Sports Production and Broadcasting (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Communication",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Undergraduate Minor and Certificate Requirements and Policies",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "Nine hours of in residence coursework and nine hours of upper-division coursework are required.",
+    "All courses must be taken for a letter grade, unless the course is only offered on the pass/fail basis.",
+    "A minimum grade of C- (or CR for courses offered only on a pass/fail basis) is required for all minor coursework.",
+    "Courses that appear in multiple lists may only be counted once, unless topics vary."
+  ],
+  "reviewCount": 6,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Sports Production and Broadcasting",
+  "option": null,
+  "honors": false,
+  "college": "Moody College of Communication",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "SPB",
+  "deptLong": "Sports Production and Broadcasting",
+  "deptSource": "major",
+  "courseCodes": [
+    "SPB 301",
+    "SPB 302",
+    "SPB 322",
+    "SPB 370"
+  ],
+  "unknownCourseCodes": []
+}

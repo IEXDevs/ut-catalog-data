@@ -1,0 +1,330 @@
+{
+  "slug": "semiconductor-science-engineering-semiconductor-devices-minor",
+  "name": "Semiconductor Science and Engineering: Semiconductor Devices Minor",
+  "kind": "minor",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/semiconductor-science-engineering-semiconductor-devices-minor/",
+  "totalHours": 15,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": null,
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "SSE 360",
+                  "title": "Introduction to Semiconductor Science and Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 302",
+                  "title": "Introduction to Electrical Engineering",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 311",
+                  "title": "Circuit Theory",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "SSE 310",
+                      "title": "Circuit Theory",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": false,
+                  "catalogHours": null
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 339",
+                  "title": "Solid-State Electronic Devices",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "CH 354",
+                      "title": "Quantum Chemistry and Spectroscopy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 354M",
+                      "title": "Introduction to Computational Methods in Chemistry",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 354S",
+                      "title": "Elements of Spectroscopy",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 455",
+                      "title": "Fundamentals of Analytical Chemistry",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "CH 367C",
+                      "title": "Materials Chemistry",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 325",
+                      "title": "Electromagnetic Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 334K",
+                      "title": "Quantum Theory of Electronic Materials",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 339S",
+                      "title": "Solar Energy Conversion Devices",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 347",
+                      "title": "Modern Optics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 379K",
+                      "title": "Topics in Electrical Engineering (any topic)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 348",
+                      "title": "Laser and Optical Engineering",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 440",
+                      "title": "Integrated Circuit Nanomanufacturing Techniques",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 362K",
+                      "title": "Quantum Physics II: Atoms and Molecules",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 369",
+                      "title": "Thermodynamics and Statistical Mechanics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 373",
+                      "title": "Quantum Physics I: Foundations",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 375S",
+                      "title": "Introductory Solid-State Physics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 15
+    }
+  ],
+  "planOfStudy": null,
+  "policies": [
+    "It is expected that students will start the minor in the second semester of their sophomore year.",
+    "Academic course requirements include a three-hour gateway course and 12 additional hours from one of four tracks, for a total of 15 semester credit hours. Students may select from one of four tracks: semiconductor manufacturing, circuits and systems, heterogeneous integration, or semiconductor devices.",
+    "All students must take Gateway class SSE 360 .",
+    "Students with credit for ECE 302 or M E 340 or PHY 338K will take 12 semester credit hours in their chosen track. Students who have not taken ECE 302 or M E 340 or PHY 338K are required to take ECE 302 as preparation for semiconductors-relevant courses in areas outside of their declared major and 9 semester credit hours in one of the four tracks.",
+    "At least nine of the hours required for the minor must include coursework not used to satisfy the requirements of the student’s major.",
+    "All courses must be taken on a letter-grade basis, with a combined grade point average of at least 2.00."
+  ],
+  "reviewCount": 6,
+  "credential": "minor",
+  "degrees": [],
+  "major": "Semiconductor Science and Engineering: Semiconductor Devices",
+  "option": null,
+  "honors": false,
+  "college": "Cockrell School of Engineering",
+  "department": null,
+  "jointly": null,
+  "collegeSource": "certificates-minors",
+  "deptShort": "SSE",
+  "deptLong": "Semiconductor Science and Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "CH 354",
+    "CH 354M",
+    "CH 354S",
+    "CH 367C",
+    "CH 455",
+    "ECE 302",
+    "ECE 311",
+    "ECE 325",
+    "ECE 334K",
+    "ECE 339",
+    "ECE 339S",
+    "ECE 347",
+    "ECE 348",
+    "ECE 379K",
+    "ECE 440",
+    "PHY 362K",
+    "PHY 369",
+    "PHY 373",
+    "PHY 375S",
+    "SSE 310",
+    "SSE 360"
+  ],
+  "unknownCourseCodes": [
+    "ECE 311"
+  ]
+}

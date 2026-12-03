@@ -1,0 +1,1669 @@
+{
+  "slug": "electrical-computer-engineering-business-honors-bsece-bba",
+  "name": "Electrical and Computer Engineering/Business Administration, Honors (BSECE/BBA)",
+  "kind": "degree",
+  "catalog": "2026-28",
+  "source": "https://catalog.utexas.edu/undergraduate/programs/electrical-computer-engineering-business-honors-bsece-bba/",
+  "totalHours": 159,
+  "courseLists": [
+    {
+      "heading": "Requirements",
+      "sections": [
+        {
+          "title": "Degree (see details below)",
+          "subtotal": null,
+          "hours": null,
+          "groups": []
+        },
+        {
+          "title": "Bachelor of Business Administration",
+          "subtotal": null,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Anthropology, psychology, educational psychology, or sociology with a primary focus other than statistics or data processing or for Plan II dual majors, S S 302C, S S 302D, S S 302E, S S 302F",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 324H",
+                  "title": "Business Communication: Oral and Written: Honors (substitutes for ECE 333T)",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "COM 324H",
+                      "title": "Introduction to Business Communication: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ACC 311H",
+                  "title": "Fundamentals of Financial Accounting: Honors (substitutes for ECE lower-division elective)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ACC 312H",
+                  "title": "Fundamentals of Managerial Accounting: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STA 235H",
+                  "title": "Data Science for Business Applications: Honors (substitutes for ECE advanced math or basic science)",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FIN 357H",
+                  "title": "Business Finance: Honors (substitutes for ECE technical component elective)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 336H",
+                  "title": "Organizational Behavior: Honors (substitutes for ECE free elective)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 327H",
+                  "title": "Innovation and Entrepreneurship: Honors (substitutes for ECE free elective)",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BAH 110G",
+                  "title": "Topics in Professional Growth I",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BAH 111G",
+                  "title": "Topics in Professional Growth II",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 120G",
+                  "title": "Topics in Professional Growth III",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 130G",
+                  "title": "Topics in Professional Growth IV",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 140G",
+                  "title": "Topics in Professional Growth V",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "BAH 151H",
+                  "title": "Lyceum",
+                  "hours": 1,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "A professional, business-related experiential learning course chosen from the following:",
+                  "hours": 3,
+                  "needsReview": true
+                },
+                {
+                  "kind": "course",
+                  "code": "ACC 366P",
+                  "title": "Accounting Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 353",
+                  "title": "Internship in Business Administration",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "B A 653",
+                  "title": "Internship in Business Administration",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 1,
+                    "max": 6
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "FIN 366P",
+                  "title": "Finance Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 347P",
+                  "title": "Entrepreneurship Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 366P",
+                  "title": "Management Practicum: Social Entrepreneurship I",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 367P",
+                  "title": "Social Entrepreneurship II",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 369P",
+                  "title": "Social Innovation Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MIS 366P",
+                  "title": "Management Information Systems Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MKT 366P",
+                  "title": "Marketing Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "O M 366P",
+                  "title": "Operations Management Practicum",
+                  "hours": null,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "D S 235H",
+                  "title": "Introduction to Decision Science: Honors",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "LEB 323H",
+                  "title": "Business Law and Ethics: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MAN 374H",
+                  "title": "General Management and Strategy: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MIS 301H",
+                  "title": "Introduction to Information Technology Management: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "MKT 337H",
+                  "title": "Principles of Marketing: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "O M 235H",
+                  "title": "Operations Management: Honors",
+                  "hours": 2,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 2,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "STA 301H",
+                  "title": "Introduction to Data Science: Honors",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bachelor of Science in Electrical and Computer Engineering",
+          "subtotal": 115,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "course",
+                  "code": "ECE 402H",
+                  "title": "Introduction to Electrical Engineering: Honors (Taken in their first year)",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 402",
+                      "title": "Introduction to Electrical Engineering",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 406H",
+                  "title": "Introduction to Computing: Honors (Taken in their first year)",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 406",
+                      "title": "Introduction to Computing",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 412H",
+                  "title": "Software Design and Implementation I: Honors (Taken in their first year)",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 412",
+                      "title": "Software Design and Implementation I",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 419H",
+                  "title": "Introduction to Embedded Systems: Honors (Taken in their first year)",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 419K",
+                      "title": "Introduction to Embedded Systems",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from:",
+                  "hours": 3,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "ECE 411H",
+                      "title": "Circuit Theory: Honors",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "ECE 411",
+                          "title": "Circuit Theory",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 313H",
+                      "title": "Linear Systems and Signals: Honors",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "ECE 313",
+                          "title": "Linear Systems and Signals",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 351H",
+                      "title": "Probability and Random Processes: Honors",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "ECE 351K",
+                          "title": "Probability and Random Processes",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 3,
+                            "max": 3
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 464H",
+                      "title": "Honors Senior Design Project",
+                      "hours": null,
+                      "alternatives": [
+                        {
+                          "code": "ECE 464K",
+                          "title": "Senior Design Project",
+                          "inCatalog": true,
+                          "catalogHours": {
+                            "min": 4,
+                            "max": 4
+                          }
+                        }
+                      ],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "ECE 364D",
+                      "title": "Introduction to Engineering Design (when taken in conjuction with ECE 464H)",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 306",
+                  "title": "Introduction to Computing",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 411",
+                  "title": "Circuit Theory",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 411H",
+                      "title": "Circuit Theory: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 313",
+                  "title": "Linear Systems and Signals",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ECE 313H",
+                      "title": "Linear Systems and Signals: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 351K",
+                  "title": "Probability and Random Processes",
+                  "hours": 3,
+                  "alternatives": [
+                    {
+                      "code": "ECE 351H",
+                      "title": "Probability and Random Processes: Honors",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 364D",
+                  "title": "Introduction to Engineering Design",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECE 464K",
+                  "title": "Senior Design Project",
+                  "hours": 4,
+                  "alternatives": [
+                    {
+                      "code": "ECE 464H",
+                      "title": "Honors Senior Design Project",
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    }
+                  ],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 4,
+                    "max": 4
+                  }
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Advanced technical elective",
+                  "hours": 6,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Advanced technical elective lab",
+                  "hours": 4,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Mathematics techincal course",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: ECE technical component elective",
+                  "hours": 9,
+                  "options": [],
+                  "needsReview": true
+                },
+                {
+                  "kind": "choice",
+                  "text": "Hours chosen from: Upper-division ECE course or ECE 316",
+                  "hours": 3,
+                  "options": [],
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Shared Requirements",
+          "subtotal": 21,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "choice",
+                  "text": "Select one of the following sequences:",
+                  "hours": 8,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "M 408C",
+                      "title": "Differential and Integral Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408D",
+                      "title": "Sequences, Series, and Multivariable Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 408K",
+                      "title": "Differential Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 4,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 308L",
+                      "title": "Integral Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "M 308M",
+                      "title": "Multivariable Calculus",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 4
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "choice",
+                  "text": "Select one of the following sequences:",
+                  "hours": 4,
+                  "options": [
+                    {
+                      "kind": "course",
+                      "code": "PHY 303K",
+                      "title": "Engineering Physics I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 105M",
+                      "title": "Laboratory For Physics 302K, 303K, and 317K",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 301",
+                      "title": "Mechanics",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 101L",
+                      "title": "Laboratory for Physics 301",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 317K",
+                      "title": "General Physics I",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 3,
+                        "max": 3
+                      }
+                    },
+                    {
+                      "kind": "note",
+                      "text": "&",
+                      "hours": null,
+                      "needsReview": true
+                    },
+                    {
+                      "kind": "course",
+                      "code": "PHY 117M",
+                      "title": "Laboratory for Physics 317K",
+                      "hours": null,
+                      "alternatives": [],
+                      "inCatalog": true,
+                      "catalogHours": {
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kind": "course",
+                  "code": "PHY 303E",
+                  "title": "Electromagnetic, Quantum, and Semiconductor Physics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304K",
+                  "title": "Introduction to Microeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "course",
+                  "code": "ECO 304L",
+                  "title": "Introduction to Macroeconomics",
+                  "hours": 3,
+                  "alternatives": [],
+                  "inCatalog": true,
+                  "catalogHours": {
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                {
+                  "kind": "note",
+                  "text": "Free electives: Additional coursework to reach total hours required.",
+                  "hours": 0,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Education",
+          "subtotal": 23,
+          "hours": null,
+          "groups": [
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "Remaining Core Curriculum (42 hours total)",
+                  "hours": 23,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "Foreign Language other than English, Beginning Proficiency",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            },
+            {
+              "title": null,
+              "rules": [
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Engineering",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "College Requirements - Business",
+                  "hours": null,
+                  "needsReview": true
+                },
+                {
+                  "kind": "note",
+                  "text": "General University Requirements",
+                  "hours": null,
+                  "needsReview": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 159
+    }
+  ],
+  "planOfStudy": {
+    "years": [
+      {
+        "label": "Year 1",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "RHE 306"
+                ],
+                "title": "Rhetoric and Writing",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "First-Year Signature Course (090)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "M 408C"
+                ],
+                "title": "Differential and Integral Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 402H"
+                ],
+                "title": "Introduction to Electrical Engineering: Honors",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "comment": "Visual and Performing Arts (050)",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 17,
+            "items": [
+              {
+                "codes": [
+                  "ECE 419H"
+                ],
+                "title": "Introduction to Embedded Systems: Honors",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "M 408D"
+                ],
+                "title": "Sequences, Series, and Multivariable Calculus",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "B A 324H"
+                ],
+                "title": "Business Communication: Oral and Written: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "Social and Behavioral Sciences (080)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Approved PSY, SOC, ANT, EDP",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 2",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "PHY 303K"
+                ],
+                "title": "Engineering Physics I",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECO 304K"
+                ],
+                "title": "Introduction to Microeconomics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "ACC 366P"
+                ],
+                "title": "Accounting Practicum",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MAN 336H"
+                ],
+                "title": "Organizational Behavior: Honors",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "PHY 105M"
+                ],
+                "title": "Laboratory For Physics 302K, 303K, and 317K",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECO 304L"
+                ],
+                "title": "Introduction to Macroeconomics",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "comment": "U.S. History (060)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "American and Texas Government (070)",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "MAN 327H"
+                ],
+                "title": "Innovation and Entrepreneurship: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ACC 312H"
+                ],
+                "title": "Fundamentals of Managerial Accounting: Honors",
+                "hours": 3,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 3",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "PHY 303L"
+                ],
+                "title": "Engineering Physics II",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "PHY 105N"
+                ],
+                "title": "Laboratory For Physics 302L, 303L, and 317L",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ACC 311H"
+                ],
+                "title": "Fundamentals of Financial Accounting: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 411H"
+                ],
+                "title": "Circuit Theory: Honors",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 313H"
+                ],
+                "title": "Linear Systems and Signals: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BAH 110G"
+                ],
+                "title": "Topics in Professional Growth I",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BAH 151H"
+                ],
+                "title": "Lyceum",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 18,
+            "items": [
+              {
+                "codes": [
+                  "STA 235H"
+                ],
+                "title": "Data Science for Business Applications: Honors",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "FIN 357H"
+                ],
+                "title": "Business Finance: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 351H"
+                ],
+                "title": "Probability and Random Processes: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 406"
+                ],
+                "title": "Introduction to Computing",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "D S 235H"
+                ],
+                "title": "Introduction to Decision Science: Honors",
+                "hours": 2,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "LEB 323H"
+                ],
+                "title": "Business Law and Ethics: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "BAH 111G"
+                ],
+                "title": "Topics in Professional Growth II",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 4",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 16,
+            "items": [
+              {
+                "codes": [
+                  "ECE 411"
+                ],
+                "title": "Circuit Theory",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 313"
+                ],
+                "title": "Linear Systems and Signals",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MAN 101H"
+                ],
+                "title": "Leadership Challenges and Innovation: Honors",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MAN 374H"
+                ],
+                "title": "General Management and Strategy: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MIS 301H"
+                ],
+                "title": "Introduction to Information Technology Management: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "B A 120G"
+                ],
+                "title": "Topics in Professional Growth III",
+                "hours": 1,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "B A 130G"
+                ],
+                "title": "Topics in Professional Growth IV",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 14,
+            "items": [
+              {
+                "codes": [
+                  "ECE 351K"
+                ],
+                "title": "Probability and Random Processes",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 364D"
+                ],
+                "title": "Introduction to Engineering Design",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "ECE 464K"
+                ],
+                "title": "Senior Design Project",
+                "hours": 4,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "MKT 337H"
+                ],
+                "title": "Principles of Marketing: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "B A 140G"
+                ],
+                "title": "Topics in Professional Growth V",
+                "hours": 1,
+                "inCatalog": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Year 5",
+        "terms": [
+          {
+            "label": "Semester 1",
+            "hours": 15,
+            "items": [
+              {
+                "comment": "Hours chosen from: Advanced technical elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Advanced technical elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Advanced technical elective lab",
+                "hours": 4,
+                "inCatalog": null
+              },
+              {
+                "codes": [
+                  "STA 301H"
+                ],
+                "title": "Introduction to Data Science: Honors",
+                "hours": 3,
+                "inCatalog": true
+              },
+              {
+                "codes": [
+                  "O M 235H"
+                ],
+                "title": "Operations Management: Honors",
+                "hours": 2,
+                "inCatalog": true
+              }
+            ]
+          },
+          {
+            "label": "Semester 2",
+            "hours": 12,
+            "items": [
+              {
+                "comment": "Hours chosen from: ECE advanced technical elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: ECE advanced technical elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: ECE advanced technical elective",
+                "hours": 3,
+                "inCatalog": null
+              },
+              {
+                "comment": "Hours chosen from: Upper-division ECE",
+                "hours": 3,
+                "inCatalog": null
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 159
+  },
+  "policies": [
+    "Students are expected to take the Honors version of any ECE course being offered.",
+    "Students in the ECB Honors Program must complete all ECE curriculum requirements and a minimum of 125 hours. Please refer to the Engineering “Degrees and Programs” section of this catalog for technical course options within each linked degree major program.",
+    "Students may appeal to take an ECE graduate course for undergraduate credit to substitute for ECE Honors credit, but are not permitted to exceed 6 hours of graduate coursework for honors requirements. Note that this does not apply for graduate courses taken for graduate credit as part of a graduate or integrated BSECE/MSECE program.",
+    "All ECE honors courses are used to fulfill ECE course requirements.",
+    "A student who enters ECB as a freshman must have a grade point average (GPA) of at least 3.25 on the Canfield BHP courses taken in residence during the fall and spring semesters of the first year to continue in the program. An ECB student must maintain a GPA of at least 3.3 in their ECE courses (honors and non-honors) and must be in good standing according to current policies of the ECE department and Canfield BHP. Students must complete at least 12 semester hours in residence on a letter-grade basis during the fall and spring semesters of the first year.",
+    "After freshman year, students are dismissed from the program if their overall business GPA drops below 3.25 or ECE GPA drops below a 3.3. Students failing to meet these requirements will be placed on warning for one semester, and then dismissed from the ECB program if they fail to improve their GPA. Students dismissed from the honors program become part of their first-choice major indicated on their admissions application unless they petition to join their second-choice major.",
+    "Students must also know and abide by the academic and disciplinary policies given in this catalog and in the General Information Catalog. Those who fail to do so will be considered for academic dismissal from the program. Under special circumstances, and at the discretion of the ECB program committee, a student will be allowed to continue in the program under academic review. Students in scholastic difficulty should discuss their problems with the ECB program director(s) and their academic advisor(s).",
+    "To graduate under the ECB program, the student must earn a university GPA of at least 3.25, a GPA of at least 3.25 in business courses, and a GPA of at least a 3.3 in electrical and computer engineering courses. A candidate for any degree must be enrolled at The University of Texas at Austin in the semester or summer session in which the degree is awarded.",
+    "Students in the ECB program must satisfy the university Core Curriculum and the combined degree requirements for a Bachelor of Science in Electrical and Computer Engineering with the ECE Honors transcript distinction and a Bachelor in Business Administration. If students later elect to complete only one degree, they must consult their academic advisor(s) and fulfill all degree requirements."
+  ],
+  "reviewCount": 28,
+  "credential": "dual-degree",
+  "degrees": [
+    {
+      "abbreviation": "BSECE",
+      "title": "Bachelor of Science in Electrical and Computer Engineering",
+      "level": "bachelor"
+    },
+    {
+      "abbreviation": "BBA",
+      "title": "Bachelor of Business Administration",
+      "level": "bachelor"
+    }
+  ],
+  "major": "Electrical and Computer Engineering/Business Administration",
+  "option": "Honors",
+  "honors": true,
+  "college": "Cockrell School of Engineering",
+  "department": "Chandra Family Department of Electrical and Computer Engineering",
+  "jointly": null,
+  "collegeSource": "degree-programs",
+  "deptShort": "ECE",
+  "deptLong": "Electrical and Computer Engineering",
+  "deptSource": "major",
+  "courseCodes": [
+    "ACC 311H",
+    "ACC 312H",
+    "ACC 366P",
+    "B A 120G",
+    "B A 130G",
+    "B A 140G",
+    "B A 324H",
+    "B A 353",
+    "B A 653",
+    "BAH 110G",
+    "BAH 111G",
+    "BAH 151H",
+    "COM 324H",
+    "D S 235H",
+    "ECE 306",
+    "ECE 313",
+    "ECE 313H",
+    "ECE 351H",
+    "ECE 351K",
+    "ECE 364D",
+    "ECE 402",
+    "ECE 402H",
+    "ECE 406",
+    "ECE 406H",
+    "ECE 411",
+    "ECE 411H",
+    "ECE 412",
+    "ECE 412H",
+    "ECE 419H",
+    "ECE 419K",
+    "ECE 464H",
+    "ECE 464K",
+    "ECO 304K",
+    "ECO 304L",
+    "FIN 357H",
+    "FIN 366P",
+    "LEB 323H",
+    "M 308L",
+    "M 308M",
+    "M 408C",
+    "M 408D",
+    "M 408K",
+    "MAN 327H",
+    "MAN 336H",
+    "MAN 347P",
+    "MAN 366P",
+    "MAN 367P",
+    "MAN 369P",
+    "MAN 374H",
+    "MIS 301H",
+    "MIS 366P",
+    "MKT 337H",
+    "MKT 366P",
+    "O M 235H",
+    "O M 366P",
+    "PHY 101L",
+    "PHY 105M",
+    "PHY 117M",
+    "PHY 301",
+    "PHY 303E",
+    "PHY 303K",
+    "PHY 317K",
+    "STA 235H",
+    "STA 301H"
+  ],
+  "unknownCourseCodes": []
+}

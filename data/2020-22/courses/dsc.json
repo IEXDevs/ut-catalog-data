@@ -1,0 +1,345 @@
+{
+  "slug": "dsc",
+  "prefix": "DSC",
+  "name": "Data Science",
+  "file": "dsc.json",
+  "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dsc/",
+  "courseCount": 9,
+  "format": "summary",
+  "catalog": "2020-21",
+  "courses": [
+    {
+      "code": "DSC 381",
+      "codes": [
+        "DSC 381"
+      ],
+      "prefix": "DSC",
+      "number": "381",
+      "title": "Probability and Simulation-Based Inference for Data Science",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DSC 381": 3
+      },
+      "level": "graduate",
+      "description": "Introduction to inference, through the simulation process. Explore probability, exponential families, conditional probabilities and Bayes theorem, inference and Maximum Likelihood estimation, confidence intervals, and hypothesis testing (emphasis on simulation). The equivalent of three lecture hours a week for one semester. Offered on the letter-grade basis only. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 382",
+      "codes": [
+        "DSC 382"
+      ],
+      "prefix": "DSC",
+      "number": "382",
+      "title": "Foundations of Regression and Predictive Modeling",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DSC 382": 3
+      },
+      "level": "graduate",
+      "description": "Introduction to the basics of regression-based modeling. Explore simple and multiple regression, interpretation of models and coefficients, prediction and estimates, regularization processes, and generalized linear models. The equivalent of three lecture hours a week for one semester. Offered on the letter-grade basis only. Prerequisite: Graduate standing and Data Science 381.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 381.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 383",
+      "codes": [
+        "DSC 383"
+      ],
+      "prefix": "DSC",
+      "number": "383",
+      "title": "Advanced Predictive Models for Complex Data",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DSC 383": 3
+      },
+      "level": "graduate",
+      "description": "Explore advanced techniques used in practice for regression-based models. Examine time series and longitudinal data, repeated and mixed models, spatially correlated data, and Random Forest models. The equivalent of three lecture hours a week for one semester. Offered on the letter-grade basis only. Prerequisite: Graduate standing; Data Science 382 and 388G.",
+      "topics": [],
+      "prerequisites": "Graduate standing; Data Science 382 and 388G.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 384",
+      "codes": [
+        "DSC 384"
+      ],
+      "prefix": "DSC",
+      "number": "384",
+      "title": "Design Principles and Causal Inference",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DSC 384": 3
+      },
+      "level": "graduate",
+      "description": "Explore the field of big data and the rigors of determining applicable design structures from that data. Examine classic design structures, non-typical data structures and novel design processes, and causal inference, and explore data-based decision making. The equivalent of three lecture hours a week for one semester. Offered on the letter-grade basis only. Prerequisite: Graduate standing and Data Science 381.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 381.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 385",
+      "codes": [
+        "DSC 385"
+      ],
+      "prefix": "DSC",
+      "number": "385",
+      "title": "Data Exploration, Visualization, and Foundations of Unsupervised Learning",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DSC 385": 3
+      },
+      "level": "graduate",
+      "description": "Examine visualization techniques used in practice to discover insights about data. Explore data quality and relevance, data ethics and providence, clustering, dimension reduction, and reproducibility. The equivalent of three lecture hours a week for one semester. Offered on the letter-grade basis only. Prerequisite: Graduate standing and Data Science 388G.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 388G.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 387",
+      "codes": [
+        "DSC 387"
+      ],
+      "prefix": "DSC",
+      "number": "387",
+      "title": "Topics in Statistics for Data Sciences",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DSC 387": 3
+      },
+      "level": "graduate",
+      "description": "Explore topics in data science with a general overview of statistics theory and application. The equivalent of three lecture hours a week for one semester. May be repeated for credit when the topics vary. Offered on the letter-grade basis only. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 388G",
+      "codes": [
+        "DSC 388G"
+      ],
+      "prefix": "DSC",
+      "number": "388G",
+      "title": "Algorithms: Techniques and Theory",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DSC 388G": 3
+      },
+      "level": "graduate",
+      "description": "Explore algorithm design and analysis including algorithmic paradigms, maximum flow, randomized algorithms, data structures, NP-completeness and approximation algorithms. The equivalent of three lecture hours a week for one semester. Data Science 388G and Computer Science 388G may not both be counted. Offered on the letter-grade basis only. Prerequisite: Graduate standing.",
+      "topics": [],
+      "prerequisites": "Graduate standing.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 391L",
+      "codes": [
+        "DSC 391L"
+      ],
+      "prefix": "DSC",
+      "number": "391L",
+      "title": "Principles of Machine Learning",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DSC 391L": 3
+      },
+      "level": "graduate",
+      "description": "Examine computing systems that automatically improve their performance with experience, including various approaches to inductive classification such as version space, decision tree, rule-based, neural network, Bayesian, and instance-based methods; as well as computational learning theory, explanation-based learning, and knowledge refinement. The equivalent of three lecture hours a week for one semester. Data Science 391L and Computer Science 391L may not both be counted. Offered on the letter-grade basis only. Prerequisite: Graduate standing and Data Science 382.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 382.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": null,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    },
+    {
+      "code": "DSC 395T",
+      "codes": [
+        "DSC 395T"
+      ],
+      "prefix": "DSC",
+      "number": "395T",
+      "title": "Topics in Computer Science for Data Sciences",
+      "hours": {
+        "min": 3,
+        "max": 3,
+        "values": null,
+        "text": null
+      },
+      "hoursSource": "course-number",
+      "hoursByCode": {
+        "DSC 395T": 3
+      },
+      "level": "graduate",
+      "description": "Explore topics in data science with a general overview of computer science application. The equivalent of three lecture hours a week for one semester. May be repeated for credit when the topics vary. Offered on the letter-grade basis only. Prerequisite: Graduate standing and Data Science 381.",
+      "topics": [],
+      "prerequisites": "Graduate standing and Data Science 381.",
+      "restrictions": null,
+      "crossListings": [],
+      "coreCurriculumSec": null,
+      "coreCurriculumText": null,
+      "tccn": [],
+      "grading": "Letter grade",
+      "repeatable": true,
+      "repeatableNote": null,
+      "format": "summary",
+      "department": "Data Science",
+      "departmentSlug": "dsc",
+      "source": "https://catalog.utexas.edu/archive/2020-21/general-information/coursesatoz/dsc/",
+      "levelSource": "catalog",
+      "usedBy": []
+    }
+  ]
+}
