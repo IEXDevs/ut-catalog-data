@@ -2,7 +2,7 @@
 
 Structured, machine-readable data from public UT Austin sources: undergraduate catalog programs and courses for the 2020–22 through 2026–28 catalog editions, a verified department/course-prefix table, public IRRIS grade distributions for Fall 2022 through Spring 2026, and minimized public Course Evaluation Survey (CES) instructor and course ratings.
 
-Every value comes from a public UT Austin page or report. Catalog records link to their source pages, and the other datasets name their source reports. When a source does not publish a value, the field is `null` or absent as documented; nothing is guessed or filled in by hand. The data was collected only from public pages and reports, without signing in to UT Direct, running an Interactive Degree Audit (IDA), or using authenticated/Expanded Course Evaluation Survey data.
+Catalog, grade-distribution and CES values come from public UT Austin pages or reports. Catalog records link to their source pages, and the grade and CES datasets name their source reports. Department prefixes are compiled from a 232-code source list and verified/enriched against the public catalog; each record says which source contains it. When a source does not publish a value, the field is `null` or absent as documented; nothing is guessed or filled in by hand. The data was collected only from public pages and reports, without signing in to UT Direct, running an Interactive Degree Audit (IDA), or using authenticated/Expanded Course Evaluation Survey data.
 
 This is **not an official degree audit, institutional research report, or evaluation of instruction**. Use UT's IDA for a student's official progress, confirm requirements with an academic advisor, and use the linked UT sources as authoritative.
 
