@@ -251,7 +251,7 @@ The two sources both contain 232 prefixes, but they are not identical: 209 prefi
 | `courseCount` | Number of course entries in the 2026–28 catalog file, or `null` |
 | `format` | Catalog page format (`full`, `summary` or `search`), or `null` |
 | `pageIssue` | Catalog page issue recorded by the catalog dataset, or `null` |
-| `inPrefixList` | Whether the prefix appears in the 232-code source prefix list |
+| `inSourcePrefixList` | Whether the prefix appears in the 232-code source prefix list |
 | `inCatalog2026_28` | Whether the prefix appears in the 2026–28 Courses A–Z index |
 | `status` | `both`, `prefix-list-only` or `catalog-only` |
 
@@ -444,7 +444,7 @@ jq -r '. as $root | .courses | to_entries[] | .key as $course | .value[] | selec
 
 * This is a minimized extract of public reports. It omits the rest of the report HTML and all non-public/Expanded data.
 * The initial snapshot is near-complete but not represented as final; a small number of public reports may be missing. Replacing `ces-public.json` with the final minimized export is intentional and requires no schema change.
-* Because the data comes from web reports, validate it before analysis. In the initial snapshot, 14 rows have at least one comma-separated unique token that is not five digits, and six rows contain averages above the documented 1–5 scale. Those values are preserved verbatim rather than guessed or corrected; treat them as extraction defects. Zero response counts can produce zero averages, and a missing average is `null`.
+* Because the data comes from web reports, validate it before analysis. In the initial snapshot, 13 rows contain 14 comma-separated unique tokens that are not five digits, 62 rows repeat a unique within the comma list, two rows are exact duplicates within their course key, and six rows contain averages above the documented 1–5 scale. Those values are preserved verbatim rather than guessed or corrected; treat them as extraction defects. Zero response counts can produce zero averages, and a missing average is `null`.
 * `audience` is the report denominator, not necessarily current enrollment in the course.
 * Instructor names are display strings, not stable person identifiers. The same person can appear with formatting variations, and different people can share a name.
 * Course keys use catalog-style spacing but are not normalized against the catalog dataset. Cross-listed courses can appear under more than one key.
